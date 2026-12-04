@@ -1,0 +1,2680 @@
+{
+  "id": "l20261203",
+  "date": "3 декабря",
+  "sortDate": "2026-12-03",
+  "art": "street",
+  "title": "Еда, вкусы и рынок",
+  "subtitle": "Вы потренируетесь рассказывать о пищевых привычках в детстве, оценивать блюда и говорить о покупках на рынке.",
+  "book": "Тема «L’alimentation»",
+  "vocab": [
+    [
+      "des cuisses de grenouilles",
+      "лягушачьи лапки"
+    ],
+    [
+      "des escargots",
+      "улитки"
+    ],
+    [
+      "une huître",
+      "устрица"
+    ],
+    [
+      "le jambon-beurre",
+      "сэндвич с ветчиной и сливочным маслом"
+    ],
+    [
+      "une tranche de jambon",
+      "ломтик ветчины"
+    ],
+    [
+      "une demi-baguette beurrée",
+      "половина багета со сливочным маслом"
+    ],
+    [
+      "gras",
+      "жирный"
+    ],
+    [
+      "plein de sucre",
+      "с большим количеством сахара"
+    ],
+    [
+      "par habitant",
+      "на одного жителя"
+    ],
+    [
+      "une variété de fromage",
+      "сорт сыра"
+    ],
+    [
+      "partout",
+      "везде"
+    ],
+    [
+      "fade",
+      "пресный"
+    ],
+    [
+      "amer",
+      "горький"
+    ],
+    [
+      "appétissant",
+      "аппетитный"
+    ],
+    [
+      "le chou-fleur",
+      "цветная капуста"
+    ],
+    [
+      "finir son assiette",
+      "доесть всё с тарелки"
+    ],
+    [
+      "quelques bouchées",
+      "несколько кусочков"
+    ],
+    [
+      "goûter",
+      "пробовать"
+    ],
+    [
+      "dégoûter",
+      "вызывать отвращение"
+    ],
+    [
+      "dégoûtant(e)",
+      "отвратительный"
+    ],
+    [
+      "un délice",
+      "наслаждение, объедение"
+    ],
+    [
+      "délicieux / délicieuse",
+      "очень вкусный / очень вкусная"
+    ],
+    [
+      "avoir horreur de",
+      "не терпеть"
+    ],
+    [
+      "avoir l’air bon",
+      "выглядеть аппетитно"
+    ],
+    [
+      "trop salé",
+      "слишком солёный"
+    ],
+    [
+      "être au régime",
+      "сидеть на диете"
+    ],
+    [
+      "renoncer au sucre",
+      "отказаться от сахара"
+    ],
+    [
+      "un producteur",
+      "производитель"
+    ],
+    [
+      "de bonne qualité",
+      "хорошего качества"
+    ],
+    [
+      "un prix raisonnable",
+      "разумная цена"
+    ],
+    [
+      "une dizaine de producteurs",
+      "около десяти производителей"
+    ],
+    [
+      "des dizaines de producteurs",
+      "десятки производителей"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Французская кухня",
+      "size": 11
+    },
+    {
+      "title": "Вкусы и привычки",
+      "size": 16
+    },
+    {
+      "title": "Рынок",
+      "size": 5
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "food-matching-review",
+      "title": "Слово и перевод",
+      "instruction": "Подберите русский перевод.",
+      "items": [
+        {
+          "q": "fade",
+          "answers": [
+            "пресный"
+          ],
+          "options": [
+            "горький",
+            "аппетитный",
+            "пресный"
+          ]
+        },
+        {
+          "q": "amer",
+          "answers": [
+            "горький"
+          ],
+          "options": [
+            "горький",
+            "пресный",
+            "жирный"
+          ]
+        },
+        {
+          "q": "appétissant",
+          "answers": [
+            "аппетитный"
+          ],
+          "options": [
+            "горький",
+            "аппетитный",
+            "пресный"
+          ]
+        },
+        {
+          "q": "le chou-fleur",
+          "answers": [
+            "цветная капуста"
+          ],
+          "options": [
+            "устрица",
+            "цветная капуста",
+            "ветчина"
+          ]
+        },
+        {
+          "q": "finir son assiette",
+          "answers": [
+            "доесть всё с тарелки"
+          ],
+          "options": [
+            "доесть всё с тарелки",
+            "попробовать блюдо",
+            "отказаться от сахара"
+          ]
+        },
+        {
+          "q": "une huître",
+          "answers": [
+            "устрица"
+          ],
+          "options": [
+            "улитка",
+            "устрица",
+            "цветная капуста"
+          ]
+        },
+        {
+          "q": "partout",
+          "answers": [
+            "везде"
+          ],
+          "options": [
+            "иногда",
+            "везде",
+            "обычно"
+          ]
+        },
+        {
+          "q": "une tranche de jambon",
+          "answers": [
+            "ломтик ветчины"
+          ],
+          "options": [
+            "ломтик ветчины",
+            "сорт сыра",
+            "половина багета"
+          ]
+        },
+        {
+          "q": "par habitant",
+          "answers": [
+            "на одного жителя"
+          ],
+          "options": [
+            "на одного жителя",
+            "в год",
+            "по выходным"
+          ]
+        },
+        {
+          "q": "de bonne qualité",
+          "answers": [
+            "хорошего качества"
+          ],
+          "options": [
+            "по разумной цене",
+            "хорошего качества",
+            "слишком солёный"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-reactions",
+      "title": "Реакции на еду",
+      "instruction": "Выберите «+», если реакция положительная, и «–», если отрицательная.",
+      "items": [
+        {
+          "q": "C’est un délice !",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Beurk, c’est dégoûtant.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "J’ai horreur de ça.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Miam, ça a l’air bon !",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "C’est fade.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Je trouve ça délicieux.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "C’est trop salé.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "C’est très appétissant.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Je déteste le goût amer.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "J’adore les escargots.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-in-context",
+      "title": "От багета до рынка",
+      "instruction": "Заполните пропуски подходящими словами и выражениями.",
+      "items": [
+        {
+          "q": "En France, il existe plus de mille ___ de fromages.",
+          "answers": [
+            "variétés"
+          ]
+        },
+        {
+          "q": "Les Français consomment environ 25 kilos de fromage par an et ___.",
+          "answers": [
+            "par habitant"
+          ]
+        },
+        {
+          "q": "Le jambon-beurre, c’est une ___ de jambon dans une demi-baguette beurrée.",
+          "answers": [
+            "tranche"
+          ]
+        },
+        {
+          "q": "Le croissant est très ___ et plein de sucre.",
+          "answers": [
+            "gras"
+          ]
+        },
+        {
+          "q": "Используйте régime. Elle ___ (сидит на диете).",
+          "answers": [
+            "est au régime"
+          ]
+        },
+        {
+          "q": "Elle est au régime. Elle veut ___ (отказаться от сахара).",
+          "answers": [
+            "renoncer au sucre"
+          ]
+        },
+        {
+          "q": "Au marché, des dizaines de ___ viennent vendre leurs légumes.",
+          "answers": [
+            "producteurs"
+          ]
+        },
+        {
+          "q": "Les produits sont de bonne qualité et le prix est ___.",
+          "answers": [
+            "raisonnable"
+          ]
+        },
+        {
+          "q": "Le plat manque de goût. Il est ___.",
+          "answers": [
+            "fade"
+          ]
+        },
+        {
+          "q": "Le plat donne envie de manger. Il est très ___.",
+          "answers": [
+            "appétissant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-phrases",
+      "title": "Еда в коротких фразах",
+      "instruction": "Переведите, соберите фразу или выберите реплику по ситуации.",
+      "items": [
+        {
+          "q": "Переведите «На рынке я покупаю цветную капусту».",
+          "answers": [
+            "Au marché, j’achète du chou-fleur.",
+            "J’achète du chou-fleur au marché."
+          ]
+        },
+        {
+          "q": "Переведите «Моя сестра попробовала устрицы».",
+          "answers": [
+            "Ma sœur a goûté des huîtres."
+          ]
+        },
+        {
+          "q": "Переведите «Эти продукты хорошего качества».",
+          "answers": [
+            "Ces produits sont de bonne qualité."
+          ]
+        },
+        {
+          "q": "Переведите «Я съела несколько кусочков».",
+          "answers": [
+            "J’ai mangé quelques bouchées."
+          ]
+        },
+        {
+          "q": "Соберите «Это слишком солёное».",
+          "answers": [
+            "C’est trop salé."
+          ],
+          "pieces": [
+            "C’est",
+            "trop salé."
+          ]
+        },
+        {
+          "q": "Соберите «Она хочет отказаться от сахара».",
+          "answers": [
+            "Elle veut renoncer au sucre."
+          ],
+          "pieces": [
+            "Elle veut",
+            "renoncer au sucre."
+          ]
+        },
+        {
+          "q": "Соберите «Мне нужно доесть всё с тарелки» с devoir.",
+          "answers": [
+            "Je dois finir mon assiette."
+          ],
+          "pieces": [
+            "Je dois",
+            "finir mon assiette."
+          ]
+        },
+        {
+          "q": "Вы нашли улиток в меню. Какое слово вы увидели?",
+          "answers": [
+            "escargots"
+          ],
+          "options": [
+            "huîtres",
+            "escargots",
+            "croissants"
+          ]
+        },
+        {
+          "q": "На рынке цена вас устраивает. Что скажете?",
+          "answers": [
+            "Le prix est raisonnable."
+          ],
+          "options": [
+            "Le prix est raisonnable.",
+            "C’est trop salé.",
+            "Ça a l’air bon."
+          ]
+        },
+        {
+          "q": "Вы описываете состав jambon-beurre. Что в нём есть?",
+          "answers": [
+            "Une tranche de jambon."
+          ],
+          "options": [
+            "Des cuisses de grenouilles.",
+            "Une tranche de jambon.",
+            "Une huître."
+          ]
+        },
+        {
+          "q": "Вы называете пирог объедением. Как скажете это с существительным?",
+          "answers": [
+            "C’est un délice !"
+          ],
+          "options": [
+            "C’est un délice !",
+            "C’est délicieux !",
+            "C’est dégoûtant !"
+          ]
+        },
+        {
+          "q": "Вы хотите попробовать блюдо. Какой глагол употребите?",
+          "answers": [
+            "goûter"
+          ],
+          "options": [
+            "dégoûter",
+            "goûter",
+            "renoncer"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "past",
+      "title": "Imparfait и passé composé",
+      "rules": [
+        "В рассказе используйте imparfait для привычек, описаний и ощущений, а passé composé — для завершённых событий.",
+        "Для imparfait отбросьте -ons у формы nous настоящего времени. У être особая основа ét-. Слова вроде souvent и un jour помогают понять контекст."
+      ],
+      "examples": [
+        [
+          "Quand j’étais petite, je détestais les légumes.",
+          "Когда я была маленькой, я терпеть не могла овощи."
+        ],
+        [
+          "Je trouvais ça dégoûtant.",
+          "Я считала это отвратительным."
+        ],
+        [
+          "Mon père décorait mes plats.",
+          "Мой отец украшал мои блюда."
+        ],
+        [
+          "Un jour, j’ai goûté le chou-fleur.",
+          "Однажды я попробовала цветную капусту."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Imparfait и passé composé",
+          "text": "В рассказе используйте imparfait для привычек, описаний и ощущений, а passé composé — для завершённых событий.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Quand [[j’étais]] petite, je [[détestais]] les légumes.",
+              "Когда я была маленькой, я терпеть не могла овощи."
+            ],
+            [
+              "Je [[trouvais]] ça dégoûtant.",
+              "Я считала это отвратительным."
+            ],
+            [
+              "Mon père [[décorait]] mes plats.",
+              "Мой отец украшал мои блюда."
+            ],
+            [
+              "Un jour, [[j’ai goûté]] le chou-fleur.",
+              "Однажды я попробовала цветную капусту."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Окончания imparfait",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Окончание",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Manger",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Être",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "-ais",
+                  "je mangeais",
+                  "j’étais"
+                ],
+                [
+                  "tu",
+                  "-ais",
+                  "tu mangeais",
+                  "tu étais"
+                ],
+                [
+                  "il / elle",
+                  "-ait",
+                  "il mangeait",
+                  "il était"
+                ],
+                [
+                  "nous",
+                  "-ions",
+                  "nous mangions",
+                  "nous étions"
+                ],
+                [
+                  "vous",
+                  "-iez",
+                  "vous mangiez",
+                  "vous étiez"
+                ],
+                [
+                  "ils / elles",
+                  "-aient",
+                  "ils mangeaient",
+                  "ils étaient"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "Для imparfait отбросьте -ons у формы nous настоящего времени. У être особая основа ét-. Слова вроде souvent и un jour помогают понять контекст.",
+          "kind": "note",
+          "examples": [
+            [
+              "Nous mangeons → je [[mangeais]].",
+              "Мы едим → я ела."
+            ],
+            [
+              "Nous faisons → je [[faisais]].",
+              "Мы делаем → я делала."
+            ],
+            [
+              "Nous finissons → je [[finissais]].",
+              "Мы заканчиваем → я заканчивала."
+            ],
+            [
+              "Être → [[j’étais]], il [[était]].",
+              "Быть → я была, он был."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "past-practice",
+          "title": "Imparfait и passé composé",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Quand il (être) petit, il (ne pas aimer) les carottes.",
+              "answers": [
+                "Quand il était petit, il n’aimait pas les carottes."
+              ]
+            },
+            {
+              "q": "Tous les dimanches, ma mère (faire) des crêpes.",
+              "answers": [
+                "Tous les dimanches, ma mère faisait des crêpes.",
+                "Ma mère faisait des crêpes tous les dimanches."
+              ]
+            },
+            {
+              "q": "Un jour, j’(goûter) des escargots pour la première fois.",
+              "answers": [
+                "Un jour, j’ai goûté des escargots pour la première fois.",
+                "J’ai goûté des escargots pour la première fois un jour."
+              ]
+            },
+            {
+              "q": "Avant, nous (manger) beaucoup de pâtes.",
+              "answers": [
+                "Avant, nous mangions beaucoup de pâtes."
+              ]
+            },
+            {
+              "q": "Mon père (décorer) toujours mes plats.",
+              "answers": [
+                "Mon père décorait toujours mes plats."
+              ]
+            },
+            {
+              "q": "Hier, au restaurant, elle (prendre) une salade.",
+              "answers": [
+                "Hier, au restaurant, elle a pris une salade.",
+                "Elle a pris une salade au restaurant hier.",
+                "Hier, elle a pris une salade au restaurant."
+              ]
+            },
+            {
+              "q": "Ça (avoir) l’air bon, alors j’(manger) quelques bouchées.",
+              "answers": [
+                "Ça avait l’air bon, alors j’ai mangé quelques bouchées."
+              ]
+            },
+            {
+              "q": "D’habitude, mes parents (cuisiner) le soir.",
+              "answers": [
+                "D’habitude, mes parents cuisinaient le soir.",
+                "Mes parents cuisinaient d’habitude le soir.",
+                "Mes parents cuisinaient le soir d’habitude."
+              ]
+            },
+            {
+              "q": "Переведите «В детстве я часто ела макароны».",
+              "answers": [
+                "Quand j’étais petite, je mangeais souvent des pâtes.",
+                "Je mangeais souvent des pâtes quand j’étais petite.",
+                "Dans mon enfance, je mangeais souvent des pâtes.",
+                "Je mangeais souvent des pâtes dans mon enfance."
+              ]
+            },
+            {
+              "q": "Соберите «Вчера мы попробовали устрицы».",
+              "answers": [
+                "Hier, nous avons goûté des huîtres."
+              ],
+              "pieces": [
+                "Hier,",
+                "nous avons goûté",
+                "des huîtres."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faire-infinitif",
+      "title": "Faire + инфинитив",
+      "rules": [
+        "Используйте faire с инфинитивом, когда кто-то побуждает другого сделать что-либо. Местоимение, обозначающее исполнителя, ставьте перед faire.",
+        "В passé composé перед инфинитивом причастие fait сохраняет одну форму."
+      ],
+      "examples": [
+        [
+          "Mes parents faisaient goûter les légumes à mon frère.",
+          "Родители давали брату попробовать овощи."
+        ],
+        [
+          "Ma grand-mère me faisait finir mon assiette.",
+          "Бабушка заставляла меня доедать всё с тарелки."
+        ],
+        [
+          "Que faisaient tes parents pour te faire goûter les plats ?",
+          "Что делали твои родители, чтобы ты попробовала блюда?"
+        ],
+        [
+          "Ils la font manger.",
+          "Они заставляют её есть."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Faire + инфинитив",
+          "text": "Используйте faire с инфинитивом, когда кто-то побуждает другого сделать что-либо. Местоимение, обозначающее исполнителя, ставьте перед faire.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Mes parents [[faisaient goûter]] les légumes à mon frère.",
+              "Родители давали брату попробовать овощи."
+            ],
+            [
+              "Ma grand-mère [[me faisait finir]] mon assiette.",
+              "Бабушка заставляла меня доедать всё с тарелки."
+            ],
+            [
+              "Que faisaient tes parents pour [[te faire goûter]] les plats ?",
+              "Что делали твои родители, чтобы ты попробовала блюда?"
+            ],
+            [
+              "Ils [[la font manger]].",
+              "Они заставляют её есть."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "В passé composé перед инфинитивом причастие fait сохраняет одну форму.",
+          "kind": "note",
+          "examples": [
+            [
+              "Elle m’a [[fait goûter]] des escargots.",
+              "Она дала мне попробовать улиток."
+            ],
+            [
+              "Ma sœur m’a [[fait goûter]] des huîtres.",
+              "Сестра заставила меня попробовать устриц."
+            ],
+            [
+              "Ma mère nous a [[fait finir]] nos assiettes.",
+              "Мама заставила нас доесть всё с тарелок."
+            ],
+            [
+              "Mon père les a [[fait manger]].",
+              "Отец заставил их поесть."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "faire-infinitif-practice",
+          "title": "Faire + инфинитив",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Преобразуйте с faire. Mon père m’obligeait à goûter le fromage.",
+              "answers": [
+                "Mon père me faisait goûter le fromage."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Ma grand-mère m’obligeait à finir mon assiette.",
+              "answers": [
+                "Ma grand-mère me faisait finir mon assiette."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Les parents obligent les enfants à manger des fruits.",
+              "answers": [
+                "Les parents font manger des fruits aux enfants."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Le professeur nous oblige à lire le texte.",
+              "answers": [
+                "Le professeur nous fait lire le texte."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Ma sœur m’a obligée à goûter des huîtres.",
+              "answers": [
+                "Ma sœur m’a fait goûter des huîtres."
+              ]
+            },
+            {
+              "q": "Переведите с faire «Мама дала мне попробовать цветную капусту».",
+              "answers": [
+                "Ma mère m’a fait goûter le chou-fleur.",
+                "Ma mère m’a fait goûter du chou-fleur."
+              ]
+            },
+            {
+              "q": "Соберите «Они заставляют её есть».",
+              "answers": [
+                "Ils la font manger."
+              ],
+              "pieces": [
+                "Ils",
+                "la font",
+                "manger."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Они заставили их поесть».",
+              "answers": [
+                "Ils les ont fait manger."
+              ],
+              "options": [
+                "Ils les ont fait manger.",
+                "Ils les ont faits manger.",
+                "Ils ont fait les manger."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Mes parents m’obligeaient à manger des carottes.",
+              "answers": [
+                "Mes parents me faisaient manger des carottes."
+              ]
+            },
+            {
+              "q": "Преобразуйте с faire. Elle nous a obligés à goûter les crêpes.",
+              "answers": [
+                "Elle nous a fait goûter les crêpes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-quantite",
+      "title": "Местоимение en и количество",
+      "rules": [
+        "Замените название уже упомянутого продукта на en. Поставьте en перед глаголом, а количество сохраните после глагола.",
+        "В passé composé ставьте en перед вспомогательным глаголом, а при инфинитиве, к которому оно относится, — перед инфинитивом."
+      ],
+      "examples": [
+        [
+          "Les Français mangent des croissants ? Ils en mangent parfois le week-end.",
+          "Французы едят круассаны? Они едят их иногда по выходным."
+        ],
+        [
+          "Les Français en consomment 25 kilos par an.",
+          "Французы потребляют их по 25 килограммов в год."
+        ],
+        [
+          "J’en mange un tous les matins.",
+          "Я съедаю по одному каждое утро."
+        ],
+        [
+          "J’en veux un kilo.",
+          "Я хочу килограмм."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимение en и количество",
+          "text": "Замените название уже упомянутого продукта на en. Поставьте en перед глаголом, а количество сохраните после глагола.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Les Français mangent des croissants ? Ils [[en mangent]] parfois le week-end.",
+              "Французы едят круассаны? Они едят их иногда по выходным."
+            ],
+            [
+              "Les Français [[en consomment 25 kilos]] par an.",
+              "Французы потребляют их по 25 килограммов в год."
+            ],
+            [
+              "J’[[en mange un]] tous les matins.",
+              "Я съедаю по одному каждое утро."
+            ],
+            [
+              "J’[[en veux un kilo]].",
+              "Я хочу килограмм."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "В passé composé ставьте en перед вспомогательным глаголом, а при инфинитиве, к которому оно относится, — перед инфинитивом.",
+          "kind": "note",
+          "examples": [
+            [
+              "Des escargots ? J’[[en ai goûté]] une fois.",
+              "Улитки? Я однажды их пробовала."
+            ],
+            [
+              "Non, je [[n’en ai pas goûté]].",
+              "Нет, я их не пробовала."
+            ],
+            [
+              "Ce n’est pas possible [[d’en manger]] deux.",
+              "Невозможно съесть две штуки."
+            ],
+            [
+              "Je veux [[en goûter]] une.",
+              "Я хочу попробовать одну штуку."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-quantite-practice",
+          "title": "Местоимение en и количество",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Les Français consomment combien de fromage ? (25 kilos par an)",
+              "answers": [
+                "Ils en consomment 25 kilos par an.",
+                "Les Français en consomment 25 kilos par an.",
+                "Ils en consomment 25 kilos chaque année."
+              ]
+            },
+            {
+              "q": "Tu as goûté des cuisses de grenouilles ? (non)",
+              "answers": [
+                "Non, je n’en ai pas goûté.",
+                "Je n’en ai pas goûté."
+              ]
+            },
+            {
+              "q": "Tu manges des croissants ? (un tous les matins)",
+              "answers": [
+                "J’en mange un tous les matins.",
+                "Oui, j’en mange un tous les matins.",
+                "J’en mange un chaque matin.",
+                "Tous les matins, j’en mange un."
+              ]
+            },
+            {
+              "q": "Ils mangent des croissants tous les jours ? (non, parfois le week-end)",
+              "answers": [
+                "Non, ils en mangent parfois le week-end.",
+                "Non, ils en mangent le week-end, parfois."
+              ]
+            },
+            {
+              "q": "Vous voulez des tomates ? (un kilo)",
+              "answers": [
+                "J’en veux un kilo.",
+                "Nous en voulons un kilo.",
+                "Oui, j’en veux un kilo.",
+                "Oui, nous en voulons un kilo."
+              ]
+            },
+            {
+              "q": "Tu mets du sucre dans ton thé ? (non)",
+              "answers": [
+                "Non, je n’en mets pas.",
+                "Je n’en mets pas.",
+                "Non, je n’en mets pas dans mon thé.",
+                "Je n’en mets pas dans mon thé."
+              ]
+            },
+            {
+              "q": "Переведите с en «Я хочу попробовать одну» (об устрицах).",
+              "answers": [
+                "Je veux en goûter une."
+              ]
+            },
+            {
+              "q": "Соберите «Я однажды пробовала их» (об улитках).",
+              "answers": [
+                "J’en ai goûté une fois."
+              ],
+              "pieces": [
+                "J’en ai goûté",
+                "une fois."
+              ]
+            },
+            {
+              "q": "Выберите ответ с en и числом. Vous avez des crêpes ? (deux)",
+              "answers": [
+                "Nous en avons deux."
+              ],
+              "options": [
+                "Nous avons en deux.",
+                "Nous en avons deux.",
+                "Nous en avons des deux."
+              ]
+            },
+            {
+              "q": "Замените « de fromage » на en. Nous mangeons deux morceaux de fromage.",
+              "answers": [
+                "Nous en mangeons deux morceaux."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ne-que",
+      "title": "Ne … que — «только»",
+      "rules": [
+        "Поставьте ne перед глаголом, а que — перед тем, что ограничиваете.",
+        "После que сохраняйте нужный артикль: de l’eau, du fromage, des pâtes. Перед гласной употребляйте n’ и qu’."
+      ],
+      "examples": [
+        [
+          "Il ne mangeait que des pâtes.",
+          "Он ел только макароны."
+        ],
+        [
+          "Je ne bois que de l’eau.",
+          "Я пью только воду."
+        ],
+        [
+          "Elle ne vient que le dimanche.",
+          "Она приходит только по воскресеньям."
+        ],
+        [
+          "Nous ne prenons que deux croissants.",
+          "Мы берём только два круассана."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ne … que — «только»",
+          "text": "Поставьте ne перед глаголом, а que — перед тем, что ограничиваете.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il [[ne]] mangeait [[que]] des pâtes.",
+              "Он ел только макароны."
+            ],
+            [
+              "Je [[ne]] bois [[que]] de l’eau.",
+              "Я пью только воду."
+            ],
+            [
+              "Elle [[ne]] vient [[que]] le dimanche.",
+              "Она приходит только по воскресеньям."
+            ],
+            [
+              "Nous [[ne]] prenons [[que]] deux croissants.",
+              "Мы берём только два круассана."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "После que сохраняйте нужный артикль: de l’eau, du fromage, des pâtes. Перед гласной употребляйте n’ и qu’.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je [[ne]] mange [[que du]] fromage.",
+              "Я ем только сыр."
+            ],
+            [
+              "Elle [[n’]]achète [[que des]] carottes.",
+              "Она покупает только морковь."
+            ],
+            [
+              "Il ne prend [[qu’une]] tranche de jambon.",
+              "Он берёт только один ломтик ветчины."
+            ],
+            [
+              "Nous ne goûtons [[que de la]] tarte.",
+              "Мы пробуем только пирог."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ne-que-practice",
+          "title": "Ne … que — «только»",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Переведите «Я пью только воду».",
+              "answers": [
+                "Je ne bois que de l’eau."
+              ]
+            },
+            {
+              "q": "Переведите «Он ел только макароны».",
+              "answers": [
+                "Il ne mangeait que des pâtes."
+              ]
+            },
+            {
+              "q": "Соберите «Она покупает только морковь».",
+              "answers": [
+                "Elle n’achète que des carottes."
+              ],
+              "pieces": [
+                "Elle n’achète",
+                "que des carottes."
+              ]
+            },
+            {
+              "q": "Соберите «Мы берём только два круассана».",
+              "answers": [
+                "Nous ne prenons que deux croissants."
+              ],
+              "pieces": [
+                "Nous ne prenons",
+                "que deux croissants."
+              ]
+            },
+            {
+              "q": "Как сказать, что вы едите только сыр?",
+              "answers": [
+                "Je ne mange que du fromage."
+              ],
+              "options": [
+                "Je ne mange pas de fromage.",
+                "Je ne mange que du fromage.",
+                "Je ne mange que de fromage."
+              ]
+            },
+            {
+              "q": "Il ne prend ___ une tranche de jambon. (только)",
+              "answers": [
+                "qu’"
+              ],
+              "options": [
+                "que",
+                "qu’",
+                "pas"
+              ]
+            },
+            {
+              "q": "Elle ne vient ___ le dimanche. (только)",
+              "answers": [
+                "que"
+              ]
+            },
+            {
+              "q": "Je n’achète ___ kilo de tomates. (только один)",
+              "answers": [
+                "qu’un"
+              ]
+            },
+            {
+              "q": "Начните с Au marché и переведите «На рынке мы покупаем только фрукты».",
+              "answers": [
+                "Au marché, nous n’achetons que des fruits."
+              ]
+            },
+            {
+              "q": "Сделайте ограничение на продукт. Ils vendent du pain.",
+              "answers": [
+                "Ils ne vendent que du pain."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-opinion",
+      "title": "Trouver ça и c’est",
+      "rules": [
+        "Оценивайте блюдо с помощью trouver ça или c’est и прилагательного. После ça и c’est здесь используйте мужской род."
+      ],
+      "examples": [
+        [
+          "Je trouve ça délicieux.",
+          "Я считаю это очень вкусным."
+        ],
+        [
+          "Je trouvais ça dégoûtant.",
+          "Я считала это отвратительным."
+        ],
+        [
+          "Les tartes, je trouve ça délicieux.",
+          "Пироги, по-моему, очень вкусные."
+        ],
+        [
+          "C’est appétissant.",
+          "Это аппетитно."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Trouver ça и c’est",
+          "text": "Оценивайте блюдо с помощью trouver ça или c’est и прилагательного. После ça и c’est здесь используйте мужской род.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je trouve ça [[délicieux]].",
+              "Я считаю это очень вкусным."
+            ],
+            [
+              "Je trouvais ça [[dégoûtant]].",
+              "Я считала это отвратительным."
+            ],
+            [
+              "Les tartes, je trouve ça [[délicieux]].",
+              "Пироги, по-моему, очень вкусные."
+            ],
+            [
+              "C’est [[appétissant]].",
+              "Это аппетитно."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "food-opinion-practice",
+          "title": "Trouver ça и c’est",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Les tartes, je trouve ça ___. (очень вкусно)",
+              "answers": [
+                "délicieux"
+              ],
+              "options": [
+                "délicieuses",
+                "délicieux",
+                "délicieuse"
+              ]
+            },
+            {
+              "q": "Речь о блинах. C’est ___. (аппетитно)",
+              "answers": [
+                "appétissant"
+              ],
+              "options": [
+                "appétissantes",
+                "appétissante",
+                "appétissant"
+              ]
+            },
+            {
+              "q": "Je trouvais ça ___. (отвратительно)",
+              "answers": [
+                "dégoûtant"
+              ],
+              "options": [
+                "dégoûtants",
+                "dégoûtant",
+                "dégoûtante"
+              ]
+            },
+            {
+              "q": "Речь о салате. C’est ___. (вкусно, bon)",
+              "answers": [
+                "bon"
+              ]
+            },
+            {
+              "q": "Переведите с trouver ça в настоящем времени «По-моему, это пресно».",
+              "answers": [
+                "Je trouve ça fade."
+              ]
+            },
+            {
+              "q": "Переведите с trouver ça в imparfait «Я считала это слишком солёным».",
+              "answers": [
+                "Je trouvais ça trop salé."
+              ]
+            },
+            {
+              "q": "Соберите «По-моему, устрицы очень вкусные» с trouver ça.",
+              "answers": [
+                "Les huîtres, je trouve ça délicieux."
+              ],
+              "pieces": [
+                "Les huîtres,",
+                "je trouve ça",
+                "délicieux."
+              ]
+            },
+            {
+              "q": "Соберите «Это слишком жирно» с c’est.",
+              "answers": [
+                "C’est trop gras."
+              ],
+              "pieces": [
+                "C’est",
+                "trop gras."
+              ]
+            },
+            {
+              "q": "Скажите «По-моему, это аппетитно» с Je trouve ça.",
+              "answers": [
+                "Je trouve ça appétissant."
+              ]
+            },
+            {
+              "q": "Как сказать о нескольких блюдах «Это отвратительно» с c’est?",
+              "answers": [
+                "C’est dégoûtant."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "horreur",
+      "title": "Avoir horreur de",
+      "rules": [
+        "Чтобы выразить сильную неприязнь, используйте avoir horreur de. Перед названием продукта ставьте определённый артикль.",
+        "De с le даёт du, а с les — des. Перед la и l’ предлог сохраняется. Когда предмет уже понятен, можно сказать de ça."
+      ],
+      "examples": [
+        [
+          "J’avais horreur des carottes.",
+          "Я терпеть не могла морковь."
+        ],
+        [
+          "J’ai horreur du chou-fleur.",
+          "Я терпеть не могу цветную капусту."
+        ],
+        [
+          "J’ai horreur de ça.",
+          "Я этого терпеть не могу."
+        ],
+        [
+          "Il a horreur des huîtres.",
+          "Он терпеть не может устриц."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Avoir horreur de",
+          "text": "Чтобы выразить сильную неприязнь, используйте avoir horreur de. Перед названием продукта ставьте определённый артикль.",
+          "kind": "rule",
+          "examples": [
+            [
+              "J’[[avais horreur des]] carottes.",
+              "Я терпеть не могла морковь."
+            ],
+            [
+              "J’[[ai horreur du]] chou-fleur.",
+              "Я терпеть не могу цветную капусту."
+            ],
+            [
+              "J’[[ai horreur de ça]].",
+              "Я этого терпеть не могу."
+            ],
+            [
+              "Il [[a horreur des]] huîtres.",
+              "Он терпеть не может устриц."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "De с le даёт du, а с les — des. Перед la и l’ предлог сохраняется. Когда предмет уже понятен, можно сказать de ça.",
+          "kind": "note",
+          "examples": [
+            [
+              "Elle a horreur [[de la]] salade.",
+              "Она терпеть не может салат."
+            ],
+            [
+              "Il a horreur [[de l’]]eau salée.",
+              "Он терпеть не может солёную воду."
+            ],
+            [
+              "J’ai horreur [[du]] goût amer.",
+              "Я терпеть не могу горький вкус."
+            ],
+            [
+              "Nous avons horreur [[des]] escargots.",
+              "Мы терпеть не можем улиток."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "horreur-practice",
+          "title": "Avoir horreur de",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Quand il était petit, il ___ (терпеть не мог морковь).",
+              "answers": [
+                "avait horreur des carottes"
+              ]
+            },
+            {
+              "q": "Aujourd’hui, elle ___ (терпеть не может цветную капусту).",
+              "answers": [
+                "a horreur du chou-fleur"
+              ]
+            },
+            {
+              "q": "Quand nous étions petits, nous ___ (терпеть не могли рыбу).",
+              "answers": [
+                "avions horreur du poisson"
+              ]
+            },
+            {
+              "q": "Ils ___ (терпеть не могут устриц).",
+              "answers": [
+                "ont horreur des huîtres"
+              ]
+            },
+            {
+              "q": "Переведите с avoir horreur de «Я терпеть не могу горький вкус».",
+              "answers": [
+                "J’ai horreur du goût amer."
+              ]
+            },
+            {
+              "q": "Переведите с avoir horreur de «Она терпеть не может салат».",
+              "answers": [
+                "Elle a horreur de la salade."
+              ]
+            },
+            {
+              "q": "Соберите «Я этого терпеть не могу».",
+              "answers": [
+                "J’ai horreur de ça."
+              ],
+              "pieces": [
+                "J’ai horreur",
+                "de ça."
+              ]
+            },
+            {
+              "q": "Вы хотите сказать, что терпеть не можете улиток. Что скажете?",
+              "answers": [
+                "J’ai horreur des escargots."
+              ],
+              "options": [
+                "J’ai horreur du escargots.",
+                "J’ai horreur de ça.",
+                "J’ai horreur des escargots."
+              ]
+            },
+            {
+              "q": "Поставьте предложение в настоящее время. Elle avait horreur du fromage.",
+              "answers": [
+                "Elle a horreur du fromage."
+              ]
+            },
+            {
+              "q": "Скажите «Мы терпеть не можем цветную капусту» с avoir horreur de.",
+              "answers": [
+                "Nous avons horreur du chou-fleur.",
+                "On a horreur du chou-fleur."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gouts-articles",
+      "title": "Артикли после глаголов вкуса",
+      "rules": [
+        "Когда говорите, что любите, обожаете, терпеть не можете или предпочитаете продукт в целом, используйте aimer, adorer, détester или préférer с определённым артиклем."
+      ],
+      "examples": [
+        [
+          "Je déteste le goût amer.",
+          "Я терпеть не могу горький вкус."
+        ],
+        [
+          "J’adore les escargots.",
+          "Я обожаю улиток."
+        ],
+        [
+          "Quand j’étais petite, je détestais les légumes.",
+          "Когда я была маленькой, я терпеть не могла овощи."
+        ],
+        [
+          "Il n’aimait pas les carottes.",
+          "Он не любил морковь."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикли после глаголов вкуса",
+          "text": "Когда говорите, что любите, обожаете, терпеть не можете или предпочитаете продукт в целом, используйте aimer, adorer, détester или préférer с определённым артиклем.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je déteste [[le]] goût amer.",
+              "Я терпеть не могу горький вкус."
+            ],
+            [
+              "J’adore [[les]] escargots.",
+              "Я обожаю улиток."
+            ],
+            [
+              "Quand j’étais petite, je détestais [[les]] légumes.",
+              "Когда я была маленькой, я терпеть не могла овощи."
+            ],
+            [
+              "Il n’aimait pas [[les]] carottes.",
+              "Он не любил морковь."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "gouts-articles-practice",
+          "title": "Артикли после глаголов вкуса",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "J’aime ___ chou-fleur. (цветную капусту вообще)",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "du",
+                "le",
+                "un"
+              ]
+            },
+            {
+              "q": "Elle adore ___ crêpes.",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "des",
+                "les",
+                "aux"
+              ]
+            },
+            {
+              "q": "Ils détestent ___ goût amer.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Nous préférons ___ salade.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Вставьте определённый артикль. Il aime ___ eau.",
+              "answers": [
+                "l’"
+              ]
+            },
+            {
+              "q": "Переведите «Я обожаю устриц».",
+              "answers": [
+                "J’adore les huîtres."
+              ]
+            },
+            {
+              "q": "Переведите «Она не любит сыр».",
+              "answers": [
+                "Elle n’aime pas le fromage."
+              ]
+            },
+            {
+              "q": "Переведите «Мы предпочитаем овощи».",
+              "answers": [
+                "Nous préférons les légumes.",
+                "On préfère les légumes."
+              ]
+            },
+            {
+              "q": "Соберите «Она терпеть не может морковь».",
+              "answers": [
+                "Elle déteste les carottes."
+              ],
+              "pieces": [
+                "Elle déteste",
+                "les carottes."
+              ]
+            },
+            {
+              "q": "Выберите фразу о любви к улиткам вообще.",
+              "answers": [
+                "J’adore les escargots."
+              ],
+              "options": [
+                "J’adore des escargots.",
+                "J’adore les escargots.",
+                "Je goûte des escargots."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venir-but",
+      "title": "Venir + инфинитив",
+      "rules": [
+        "Используйте venir с инфинитивом без предлога, чтобы сказать, зачем кто-то приходит или приезжает."
+      ],
+      "examples": [
+        [
+          "Des producteurs viennent vendre leurs légumes.",
+          "Производители приезжают продавать свои овощи."
+        ],
+        [
+          "Des dizaines de producteurs viennent vendre leurs légumes.",
+          "Десятки производителей приезжают продавать овощи."
+        ],
+        [
+          "Je viens goûter le fromage.",
+          "Я прихожу попробовать сыр."
+        ],
+        [
+          "Nous venons acheter des tomates.",
+          "Мы приходим купить помидоры."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Venir + инфинитив",
+          "text": "Используйте venir с инфинитивом без предлога, чтобы сказать, зачем кто-то приходит или приезжает.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Des producteurs [[viennent vendre]] leurs légumes.",
+              "Производители приезжают продавать свои овощи."
+            ],
+            [
+              "Des dizaines de producteurs [[viennent vendre]] leurs légumes.",
+              "Десятки производителей приезжают продавать овощи."
+            ],
+            [
+              "Je [[viens goûter]] le fromage.",
+              "Я прихожу попробовать сыр."
+            ],
+            [
+              "Nous [[venons acheter]] des tomates.",
+              "Мы приходим купить помидоры."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "venir-but-practice",
+          "title": "Venir + инфинитив",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Des producteurs viennent ___ leurs légumes. (продавать)",
+              "answers": [
+                "vendre"
+              ],
+              "options": [
+                "vendre",
+                "à vendre",
+                "de vendre"
+              ]
+            },
+            {
+              "q": "Соберите «Мы приходим попробовать сыр».",
+              "answers": [
+                "Nous venons goûter le fromage."
+              ],
+              "pieces": [
+                "Nous venons",
+                "goûter le fromage."
+              ]
+            },
+            {
+              "q": "Соберите «Она приходит купить устриц».",
+              "answers": [
+                "Elle vient acheter des huîtres."
+              ],
+              "pieces": [
+                "Elle vient",
+                "acheter des huîtres."
+              ]
+            },
+            {
+              "q": "Начните с Je viens и переведите «Я прихожу купить помидоры».",
+              "answers": [
+                "Je viens acheter des tomates."
+              ]
+            },
+            {
+              "q": "Начните с Ils viennent и переведите «Они приезжают продавать свой хлеб».",
+              "answers": [
+                "Ils viennent vendre leur pain."
+              ]
+            },
+            {
+              "q": "Начните с Tu viens и переведите «Ты приходишь попробовать цветную капусту».",
+              "answers": [
+                "Tu viens goûter le chou-fleur.",
+                "Tu viens goûter du chou-fleur."
+              ]
+            },
+            {
+              "q": "Перепишите без pour. Vous venez au marché pour prendre des crêpes.",
+              "answers": [
+                "Vous venez au marché prendre des crêpes.",
+                "Vous venez prendre des crêpes au marché."
+              ]
+            },
+            {
+              "q": "Вы приезжаете на рынок, чтобы попробовать улиток. Что скажете?",
+              "answers": [
+                "Je viens goûter des escargots."
+              ],
+              "options": [
+                "Je viens à goûter des escargots.",
+                "Je viens goûter des escargots.",
+                "Je viens vendre des escargots."
+              ]
+            },
+            {
+              "q": "Поставьте venir в форму nous. Je viens manger une crêpe.",
+              "answers": [
+                "Nous venons manger une crêpe."
+              ]
+            },
+            {
+              "q": "Поставьте venir в форму elles. Elle vient vendre des fruits.",
+              "answers": [
+                "Elles viennent vendre des fruits."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venir-vendre",
+      "title": "Формы venir и vendre",
+      "rules": [
+        "Сверяйте формы venir и vendre в настоящем времени по таблице. В ils viennent пишите два n, а в ils vendent сохраняйте основу vend-."
+      ],
+      "examples": [
+        [
+          "Des producteurs viennent vendre leurs légumes.",
+          "Производители приезжают продавать овощи."
+        ],
+        [
+          "Je sais d’où viennent les produits.",
+          "Я знаю, откуда эти продукты."
+        ],
+        [
+          "Ils vendent leur pain.",
+          "Они продают свой хлеб."
+        ],
+        [
+          "Nous vendons des fruits.",
+          "Мы продаём фрукты."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы venir и vendre",
+          "text": "Сверяйте формы venir и vendre в настоящем времени по таблице. В ils viennent пишите два n, а в ils vendent сохраняйте основу vend-.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Des producteurs [[viennent]] vendre leurs légumes.",
+              "Производители приезжают продавать овощи."
+            ],
+            [
+              "Je sais d’où [[viennent]] les produits.",
+              "Я знаю, откуда эти продукты."
+            ],
+            [
+              "Ils [[vendent]] leur pain.",
+              "Они продают свой хлеб."
+            ],
+            [
+              "Nous [[vendons]] des fruits.",
+              "Мы продаём фрукты."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Настоящее время",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Venir",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Vendre",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "viens",
+                  "vends"
+                ],
+                [
+                  "tu",
+                  "viens",
+                  "vends"
+                ],
+                [
+                  "il / elle",
+                  "vient",
+                  "vend"
+                ],
+                [
+                  "nous",
+                  "venons",
+                  "vendons"
+                ],
+                [
+                  "vous",
+                  "venez",
+                  "vendez"
+                ],
+                [
+                  "ils / elles",
+                  "viennent",
+                  "vendent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "venir-vendre-practice",
+          "title": "Формы venir и vendre",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Au marché, les producteurs ___ pour vendre leurs légumes. (venir)",
+              "answers": [
+                "viennent"
+              ],
+              "options": [
+                "venent",
+                "viennent",
+                "vient"
+              ]
+            },
+            {
+              "q": "Les producteurs ___ leurs fruits. (vendre)",
+              "answers": [
+                "vendent"
+              ],
+              "options": [
+                "vends",
+                "vendent",
+                "vend"
+              ]
+            },
+            {
+              "q": "Nous ___ vendre notre pain. (venir)",
+              "answers": [
+                "venons"
+              ]
+            },
+            {
+              "q": "Vous ___ acheter du fromage. (venir)",
+              "answers": [
+                "venez"
+              ]
+            },
+            {
+              "q": "Au marché, nous ___ des fleurs. (vendre)",
+              "answers": [
+                "vendons"
+              ]
+            },
+            {
+              "q": "Au marché, vous ___ du chou-fleur. (vendre)",
+              "answers": [
+                "vendez"
+              ]
+            },
+            {
+              "q": "Il ___ goûter des huîtres. (venir)",
+              "answers": [
+                "vient"
+              ]
+            },
+            {
+              "q": "Je ___ du pain et des crêpes. (vendre)",
+              "answers": [
+                "vends"
+              ]
+            },
+            {
+              "q": "Замените Il на Ils. Il vend des tomates.",
+              "answers": [
+                "Ils vendent des tomates."
+              ]
+            },
+            {
+              "q": "Замените Tu на Elles. Tu viens goûter le fromage.",
+              "answers": [
+                "Elles viennent goûter le fromage."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "venir-origine",
+      "title": "Venir de и происхождение",
+      "rules": [
+        "Чтобы назвать место происхождения, используйте venir de. О происхождении спрашивайте с d’où."
+      ],
+      "examples": [
+        [
+          "Je sais d’où viennent les produits.",
+          "Я знаю, откуда эти продукты."
+        ],
+        [
+          "Les tomates viennent de France.",
+          "Помидоры из Франции."
+        ],
+        [
+          "Le pain vient de Paris.",
+          "Хлеб из Парижа."
+        ],
+        [
+          "D’où vient ce fromage ?",
+          "Откуда этот сыр?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Venir de и происхождение",
+          "text": "Чтобы назвать место происхождения, используйте venir de. О происхождении спрашивайте с d’où.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je sais [[d’où viennent]] les produits.",
+              "Я знаю, откуда эти продукты."
+            ],
+            [
+              "Les tomates [[viennent de]] France.",
+              "Помидоры из Франции."
+            ],
+            [
+              "Le pain [[vient de]] Paris.",
+              "Хлеб из Парижа."
+            ],
+            [
+              "[[D’où vient]] ce fromage ?",
+              "Откуда этот сыр?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "venir-origine-practice",
+          "title": "Venir de и происхождение",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Переведите с venir «Откуда эти помидоры?»",
+              "answers": [
+                "D’où viennent ces tomates ?",
+                "Ces tomates viennent d’où ?",
+                "D’où est-ce que ces tomates viennent ?",
+                "D’où ces tomates viennent-elles ?"
+              ]
+            },
+            {
+              "q": "Переведите с venir «Этот сыр из Франции».",
+              "answers": [
+                "Ce fromage vient de France."
+              ]
+            },
+            {
+              "q": "Переведите с venir «Эти продукты из Парижа».",
+              "answers": [
+                "Ces produits viennent de Paris."
+              ]
+            },
+            {
+              "q": "Соберите «Я знаю, откуда эти продукты».",
+              "answers": [
+                "Je sais d’où viennent les produits."
+              ],
+              "pieces": [
+                "Je sais",
+                "d’où viennent",
+                "les produits."
+              ]
+            },
+            {
+              "q": "Соберите «Откуда эта морковь?»",
+              "answers": [
+                "D’où viennent ces carottes ?"
+              ],
+              "pieces": [
+                "D’où viennent",
+                "ces carottes ?"
+              ]
+            },
+            {
+              "q": "Вы хотите сказать, что круассаны из Франции. Что скажете?",
+              "answers": [
+                "Les croissants viennent de France."
+              ],
+              "options": [
+                "Les croissants viennent de France.",
+                "Les croissants viennent en France.",
+                "Les croissants viennent vendre en France."
+              ]
+            },
+            {
+              "q": "Le chou-fleur vient ___ France. (из)",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "___ viennent ces huîtres ? (откуда)",
+              "answers": [
+                "D’où"
+              ]
+            },
+            {
+              "q": "Выберите утверждение о происхождении сыра.",
+              "answers": [
+                "Ce fromage vient de Paris."
+              ],
+              "options": [
+                "Ce fromage vient de Paris.",
+                "On vend ce fromage à Paris.",
+                "On vient goûter ce fromage."
+              ]
+            },
+            {
+              "q": "Начните с Je sais и переведите с venir «Я знаю, откуда этот хлеб».",
+              "answers": [
+                "Je sais d’où vient ce pain.",
+                "Je sais d’où ce pain vient."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leur-leurs",
+      "title": "Leur и leurs",
+      "rules": [
+        "Выбирайте leur перед существительным в единственном числе и leurs перед существительным во множественном числе. Обе формы относятся к нескольким владельцам."
+      ],
+      "examples": [
+        [
+          "Ils vendent leur pain, leurs légumes, leurs fruits et leurs fleurs.",
+          "Они продают свой хлеб, овощи, фрукты и цветы."
+        ],
+        [
+          "Des producteurs viennent vendre leurs légumes.",
+          "Производители приезжают продавать свои овощи."
+        ],
+        [
+          "Ils vendent leur fromage.",
+          "Они продают свой сыр."
+        ],
+        [
+          "Elles vendent leurs tartes.",
+          "Они продают свои пироги."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Leur и leurs",
+          "text": "Выбирайте leur перед существительным в единственном числе и leurs перед существительным во множественном числе. Обе формы относятся к нескольким владельцам.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Ils vendent [[leur]] pain, [[leurs]] légumes, [[leurs]] fruits et [[leurs]] fleurs.",
+              "Они продают свой хлеб, овощи, фрукты и цветы."
+            ],
+            [
+              "Des producteurs viennent vendre [[leurs]] légumes.",
+              "Производители приезжают продавать свои овощи."
+            ],
+            [
+              "Ils vendent [[leur]] fromage.",
+              "Они продают свой сыр."
+            ],
+            [
+              "Elles vendent [[leurs]] tartes.",
+              "Они продают свои пироги."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "leur-leurs-practice",
+          "title": "Leur и leurs",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Ils vendent ___ pain.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "leurs",
+                "leur"
+              ]
+            },
+            {
+              "q": "Elles vendent ___ fleurs.",
+              "answers": [
+                "leurs"
+              ],
+              "options": [
+                "leur",
+                "leurs"
+              ]
+            },
+            {
+              "q": "Des producteurs viennent vendre ___ légumes.",
+              "answers": [
+                "leurs"
+              ]
+            },
+            {
+              "q": "Ils préparent ___ salade.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Elles vendent ___ crêpes au marché.",
+              "answers": [
+                "leurs"
+              ]
+            },
+            {
+              "q": "Ces producteurs présentent ___ fromage.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Переведите «Они продают свои фрукты на рынке».",
+              "answers": [
+                "Ils vendent leurs fruits au marché.",
+                "Au marché, ils vendent leurs fruits.",
+                "Elles vendent leurs fruits au marché.",
+                "Au marché, elles vendent leurs fruits."
+              ]
+            },
+            {
+              "q": "Начните с Ils и переведите «Они продают свой хлеб и свои овощи».",
+              "answers": [
+                "Ils vendent leur pain et leurs légumes."
+              ]
+            },
+            {
+              "q": "Соберите «Они продают свои пироги» (elles).",
+              "answers": [
+                "Elles vendent leurs tartes."
+              ],
+              "pieces": [
+                "Elles vendent",
+                "leurs tartes."
+              ]
+            },
+            {
+              "q": "Выберите фразу о нескольких сортах сыра, которые продают сами производители.",
+              "answers": [
+                "Ils vendent leurs fromages."
+              ],
+              "options": [
+                "Ils vendent leur fromage.",
+                "Ils vendent leurs fromages."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantites-approximatives",
+      "title": "Приблизительные количества",
+      "rules": [
+        "Формы с -aine передают приблизительное количество. После них перед названием продукта или группы людей ставьте de.",
+        "Une douzaine обозначает дюжину. Во множественном числе des dizaines de означает «десятки»."
+      ],
+      "examples": [
+        [
+          "Une dizaine de producteurs.",
+          "Около десяти производителей."
+        ],
+        [
+          "Une vingtaine de variétés.",
+          "Около двадцати сортов."
+        ],
+        [
+          "Une trentaine de croissants.",
+          "Около тридцати круассанов."
+        ],
+        [
+          "Une centaine de producteurs.",
+          "Около ста производителей."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Приблизительные количества",
+          "text": "Формы с -aine передают приблизительное количество. После них перед названием продукта или группы людей ставьте de.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Une dizaine de]] producteurs.",
+              "Около десяти производителей."
+            ],
+            [
+              "[[Une vingtaine de]] variétés.",
+              "Около двадцати сортов."
+            ],
+            [
+              "[[Une trentaine de]] croissants.",
+              "Около тридцати круассанов."
+            ],
+            [
+              "[[Une centaine de]] producteurs.",
+              "Около ста производителей."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Количество и выражение",
+              "columns": [
+                {
+                  "label": "Количество"
+                },
+                {
+                  "label": "Выражение",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Около 10",
+                  "une dizaine de"
+                ],
+                [
+                  "12, дюжина",
+                  "une douzaine de"
+                ],
+                [
+                  "Около 20",
+                  "une vingtaine de"
+                ],
+                [
+                  "Около 30",
+                  "une trentaine de"
+                ],
+                [
+                  "Около 100",
+                  "une centaine de"
+                ],
+                [
+                  "Десятки",
+                  "des dizaines de"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "text": "Une douzaine обозначает дюжину. Во множественном числе des dizaines de означает «десятки».",
+          "kind": "note",
+          "examples": [
+            [
+              "[[Une douzaine d’]]huîtres.",
+              "Дюжина устриц."
+            ],
+            [
+              "[[Des dizaines de]] producteurs.",
+              "Десятки производителей."
+            ],
+            [
+              "[[Une douzaine de]] crêpes.",
+              "Дюжина блинов."
+            ],
+            [
+              "[[Des dizaines de]] variétés de fromage.",
+              "Десятки сортов сыра."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantites-approximatives-practice",
+          "title": "Приблизительные количества",
+          "instruction": "Выполните задания. Если нужно преобразовать фразу или раскрыть скобки, запишите её целиком.",
+          "items": [
+            {
+              "q": "Au marché, il y a ___ producteurs. (около десяти)",
+              "answers": [
+                "une dizaine de"
+              ]
+            },
+            {
+              "q": "Le producteur vend ___ variétés de fromage. (около двадцати)",
+              "answers": [
+                "une vingtaine de"
+              ]
+            },
+            {
+              "q": "Il y a ___ croissants. (около тридцати)",
+              "answers": [
+                "une trentaine de"
+              ]
+            },
+            {
+              "q": "___ producteurs viennent vendre leurs produits. (около ста)",
+              "answers": [
+                "Une centaine de"
+              ]
+            },
+            {
+              "q": "Je veux ___ huîtres. (дюжину)",
+              "answers": [
+                "une douzaine d’"
+              ]
+            },
+            {
+              "q": "Переведите «На рынке десятки производителей».",
+              "answers": [
+                "Au marché, il y a des dizaines de producteurs.",
+                "Il y a des dizaines de producteurs au marché."
+              ]
+            },
+            {
+              "q": "Переведите с prendre «Я беру около десяти блинов».",
+              "answers": [
+                "Je prends une dizaine de crêpes."
+              ]
+            },
+            {
+              "q": "Соберите «Она покупает дюжину круассанов».",
+              "answers": [
+                "Elle achète une douzaine de croissants."
+              ],
+              "pieces": [
+                "Elle achète",
+                "une douzaine de croissants."
+              ]
+            },
+            {
+              "q": "Какая фраза выражает приблизительное количество около двадцати?",
+              "answers": [
+                "Une vingtaine de variétés."
+              ],
+              "options": [
+                "Une douzaine de variétés.",
+                "Une vingtaine de variétés.",
+                "Une centaine de variétés."
+              ]
+            },
+            {
+              "q": "Выберите выражение для «десятки сортов сыра».",
+              "answers": [
+                "Des dizaines de variétés de fromage."
+              ],
+              "options": [
+                "Une dizaine de variétés de fromage.",
+                "Des dizaines de variétés de fromage.",
+                "Une trentaine de variétés de fromage."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [],
+  "homework": {
+    "title": "Пищевые привычки в детстве",
+    "instruction": "Напишите 6–8 предложений о своих пищевых привычках в детстве. Используйте imparfait для привычек и описаний и passé composé для одного конкретного случая. Выберите подходящие вопросы из плана и отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "Какие блюда вы любили в детстве?",
+      "Что вы ели часто?",
+      "Какую еду вы не любили?",
+      "Каким вам казался вкус этой еды?",
+      "Было ли блюдо, которое вы ели только по выходным?",
+      "Что делали родители, чтобы вы попробовали новые блюда?",
+      "Какое блюдо вы однажды попробовали впервые?",
+      "Как оно выглядело перед тем, как вы его попробовали?",
+      "Сколько вы тогда съели?",
+      "Что изменилось в ваших вкусах сейчас?"
+    ]
+  },
+  "final": {
+    "title": "От детских вкусов до покупок на рынке",
+    "paragraphs": [
+      "Quand j’{{0}} petite, je {{1}} les légumes. Les carottes, je trouvais ça {{2}}. J’avais surtout horreur {{3}} chou-fleur. Je ne mangeais {{4}} des pâtes. Mon père décorait mes plats pour {{5}} faire goûter les légumes. Un jour, il m’a {{6}} goûter du chou-fleur. Ça {{7}} l’air bon, alors j’{{8}} quelques bouchées. Finalement, je n’ai rien laissé dans l’assiette. Le chou-fleur, aujourd’hui, j’{{9}} mange souvent.",
+      "Le dimanche, je vais au marché. Il y a dix stands. Une {{10}} de producteurs {{11}} vendre leurs produits. Certains {{12}} du pain, d’autres vendent {{13}} légumes et {{14}} fromage. Je demande {{15}} viennent les tomates. J’{{16}} prends un {{17}}. J’achète aussi du fromage. Les produits sont {{18}} et le prix est {{19}}. En rentrant, je prépare une salade de tomates."
+    ],
+    "gaps": [
+      {
+        "answer": "étais",
+        "options": [
+          "étais",
+          "était",
+          "ai été"
+        ]
+      },
+      {
+        "answer": "détestais",
+        "options": [
+          "détestait",
+          "détestais",
+          "détestions"
+        ]
+      },
+      {
+        "answer": "dégoûtant",
+        "options": [
+          "dégoûtantes",
+          "dégoûtant",
+          "dégoûtante"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "des",
+          "de le"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "qu’",
+          "de",
+          "que"
+        ]
+      },
+      {
+        "answer": "me",
+        "options": [
+          "mon",
+          "me",
+          "ma"
+        ]
+      },
+      {
+        "answer": "fait",
+        "options": [
+          "faits",
+          "faite",
+          "fait"
+        ]
+      },
+      {
+        "answer": "avait",
+        "options": [
+          "avait",
+          "avaient",
+          "avions"
+        ]
+      },
+      {
+        "answer": "ai mangé",
+        "options": [
+          "a mangé",
+          "ai mangé",
+          "ont mangé"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "lui",
+          "en"
+        ]
+      },
+      {
+        "answer": "dizaine",
+        "options": [
+          "dizaine",
+          "vingtaine",
+          "centaine"
+        ]
+      },
+      {
+        "answer": "viennent",
+        "options": [
+          "venez",
+          "viennent",
+          "venons"
+        ]
+      },
+      {
+        "answer": "vendent",
+        "options": [
+          "vends",
+          "vendez",
+          "vendent"
+        ]
+      },
+      {
+        "answer": "leurs",
+        "options": [
+          "leur",
+          "son",
+          "leurs"
+        ]
+      },
+      {
+        "answer": "leur",
+        "options": [
+          "leurs",
+          "leur",
+          "ses"
+        ]
+      },
+      {
+        "answer": "d’où",
+        "options": [
+          "d’où",
+          "où est-ce",
+          "que"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "les",
+          "lui"
+        ]
+      },
+      {
+        "answer": "kilo",
+        "options": [
+          "tranche",
+          "kilo",
+          "bouchée"
+        ]
+      },
+      {
+        "answer": "de bonne qualité",
+        "options": [
+          "de bonne qualité",
+          "par habitant",
+          "au régime"
+        ]
+      },
+      {
+        "answer": "raisonnable",
+        "options": [
+          "raisonnables",
+          "raisonnable",
+          "raisonnablement"
+        ]
+      }
+    ]
+  }
+}

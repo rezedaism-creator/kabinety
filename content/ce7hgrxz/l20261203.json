@@ -1,0 +1,2458 @@
+{
+  "id": "l20261203",
+  "sortDate": "2026-12-03",
+  "date": "3 декабря",
+  "art": "street",
+  "title": "Здоровье и образ жизни",
+  "subtitle": "Вы потренируетесь говорить о самочувствии и сравнивать привычки.",
+  "book": "Mon alter ego 3 · Dossier 1 · Leçon 1 · с. 18, упр. 4–6 · Cahier d’activités, с. 5, упр. 3",
+  "vocab": [
+    [
+      "Ça fait longtemps qu’on ne s’est pas vus.",
+      "Давно не виделись."
+    ],
+    [
+      "Quoi de neuf ?",
+      "Что нового?"
+    ],
+    [
+      "être en pleine forme",
+      "быть в отличной форме"
+    ],
+    [
+      "aller pas mal",
+      "чувствовать себя неплохо, дела неплохо"
+    ],
+    [
+      "arrêter de courir / reprendre",
+      "перестать бегать / снова начать"
+    ],
+    [
+      "se blesser",
+      "получить травму, пораниться"
+    ],
+    [
+      "tomber malade",
+      "заболеть"
+    ],
+    [
+      "faire un burn-out",
+      "выгореть (эмоционально)"
+    ],
+    [
+      "à cause du boulot (fam.) = à cause du travail",
+      "из-за работы (разг.)"
+    ],
+    [
+      "craquer",
+      "сорваться, не выдержать"
+    ],
+    [
+      "ne pas avoir le moral",
+      "быть не в духе, в плохом настроении"
+    ],
+    [
+      "rester enfermé(e) chez soi",
+      "сидеть дома взаперти"
+    ],
+    [
+      "être déprimé(e)",
+      "быть в подавленном состоянии"
+    ],
+    [
+      "prendre du poids / grossir",
+      "набрать вес / поправиться"
+    ],
+    [
+      "maigrir de 10 kilos / perdre 10 kilos",
+      "похудеть на 10 кг / сбросить 10 кг"
+    ],
+    [
+      "être essoufflé(e)",
+      "задыхаться, быть с одышкой"
+    ],
+    [
+      "consulter un coach santé",
+      "обратиться к коучу по здоровью"
+    ],
+    [
+      "se remettre en forme",
+      "вернуть себе форму"
+    ],
+    [
+      "se sentir de mieux en mieux",
+      "чувствовать себя всё лучше и лучше"
+    ],
+    [
+      "une alimentation équilibrée",
+      "сбалансированное питание"
+    ],
+    [
+      "gérer ses émotions",
+      "справляться со своими эмоциями"
+    ],
+    [
+      "supporter le stress",
+      "переносить стресс"
+    ],
+    [
+      "se mettre la pression",
+      "давить на себя, загонять себя"
+    ],
+    [
+      "avoir des soucis de santé",
+      "иметь проблемы со здоровьем"
+    ],
+    [
+      "la soixantaine approche",
+      "скоро шестьдесят"
+    ],
+    [
+      "dernièrement",
+      "в последнее время"
+    ],
+    [
+      "garder la ligne",
+      "сохранять стройность"
+    ],
+    [
+      "entretenir sa forme",
+      "поддерживать форму"
+    ],
+    [
+      "faire pas mal d’activités physiques",
+      "довольно много заниматься физической активностью"
+    ],
+    [
+      "se motiver seul(e)",
+      "мотивировать себя самому"
+    ],
+    [
+      "les coordonnées (f.)",
+      "контактные данные"
+    ],
+    [
+      "appeler de ma part",
+      "позвонить от моего имени"
+    ],
+    [
+      "une légère dégradation de son état de santé",
+      "небольшое ухудшение состояния здоровья"
+    ],
+    [
+      "justifier sa réponse",
+      "обосновать ответ (найти подтверждение в тексте)"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Встреча и самочувствие",
+      "size": 13
+    },
+    {
+      "title": "Вес, форма и привычки",
+      "size": 10
+    },
+    {
+      "title": "Здоровье и общение",
+      "size": 11
+    }
+  ],
+  "notes": [
+    [
+      "éternuer",
+      "чихать"
+    ],
+    [
+      "avoir le nez bouché",
+      "заложен нос"
+    ],
+    [
+      "être enrhumé(e)",
+      "быть простуженным, с насморком"
+    ],
+    [
+      "Je me suis endormie trop tard.",
+      "Я заснула слишком поздно."
+    ],
+    [
+      "Je n’arrive pas à me lever.",
+      "Не могу встать (с кровати)."
+    ],
+    [
+      "la troisième tasse de café",
+      "третья чашка кофе"
+    ],
+    [
+      "reporter (à vendredi)",
+      "перенести (на пятницу)"
+    ],
+    [
+      "emmener qqn quelque part",
+      "отвезти, отвести кого-то куда-то"
+    ],
+    [
+      "emporter qqch",
+      "взять с собой (вещь)"
+    ],
+    [
+      "soutenir qqn",
+      "поддерживать кого-то (в трудной ситуации)"
+    ],
+    [
+      "entretenir sa forme",
+      "поддерживать в хорошем состоянии (форму)"
+    ],
+    [
+      "l’état (m.) / en bon état",
+      "состояние / в хорошем состоянии (о технике, мебели)"
+    ],
+    [
+      "pas mal / pas mal de",
+      "неплохо / довольно много"
+    ],
+    [
+      "le boulot (fam.)",
+      "работа (разг.)"
+    ],
+    [
+      "C’est très motivant.",
+      "Это очень мотивирует."
+    ],
+    [
+      "se sentir isolé(e)",
+      "чувствовать себя оторванным от всех"
+    ],
+    [
+      "être assis(e)",
+      "сидеть"
+    ],
+    [
+      "avoir mal au dos",
+      "болит спина"
+    ],
+    [
+      "la compréhension orale / la production orale",
+      "понимание на слух / устная речь"
+    ],
+    [
+      "reformuler",
+      "перефразировать"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "context",
+      "title": "Выражения в контексте",
+      "instruction": "Выберите перевод указанного выражения.",
+      "items": [
+        {
+          "q": "Après trop de stress, il a fini par craquer. Что значит craquer?",
+          "answers": [
+            "сорваться, не выдержать"
+          ],
+          "options": [
+            "сорваться, не выдержать",
+            "заболеть",
+            "вернуть себе форму"
+          ]
+        },
+        {
+          "q": "Elle a arrêté de courir après s’être blessée. Что значит se blesser?",
+          "answers": [
+            "получить травму"
+          ],
+          "options": [
+            "набрать вес",
+            "заболеть",
+            "получить травму"
+          ]
+        },
+        {
+          "q": "Dernièrement, je marche pas mal. Что значит dernièrement?",
+          "answers": [
+            "в последнее время"
+          ],
+          "options": [
+            "в последнее время",
+            "всё время",
+            "слишком поздно"
+          ]
+        },
+        {
+          "q": "Je te donne les coordonnées de mon coach. Что значит les coordonnées?",
+          "answers": [
+            "контактные данные"
+          ],
+          "options": [
+            "проблемы со здоровьем",
+            "советы коуча",
+            "контактные данные"
+          ]
+        },
+        {
+          "q": "Il est essoufflé quand il court. Что значит essoufflé?",
+          "answers": [
+            "с одышкой"
+          ],
+          "options": [
+            "с одышкой",
+            "в отличной форме",
+            "в подавленном состоянии"
+          ]
+        },
+        {
+          "q": "Appelle ce coach de ma part. Что значит de ma part?",
+          "answers": [
+            "от моего имени"
+          ],
+          "options": [
+            "из-за работы",
+            "снова",
+            "от моего имени"
+          ]
+        },
+        {
+          "q": "Il fait pas mal d’activités physiques. Что значит pas mal de?",
+          "answers": [
+            "довольно много"
+          ],
+          "options": [
+            "довольно много",
+            "слишком мало",
+            "столько же"
+          ]
+        },
+        {
+          "q": "Il marche pour garder la ligne. Что значит garder la ligne?",
+          "answers": [
+            "сохранять стройность"
+          ],
+          "options": [
+            "давить на себя",
+            "набрать вес",
+            "сохранять стройность"
+          ]
+        },
+        {
+          "q": "Après son burn-out, il n’avait pas le moral. Что значит ne pas avoir le moral?",
+          "answers": [
+            "быть не в духе"
+          ],
+          "options": [
+            "быть не в духе",
+            "получить травму",
+            "быть с одышкой"
+          ]
+        },
+        {
+          "q": "Après une pause, elle a repris la course. Что значит reprendre в этом контексте?",
+          "answers": [
+            "снова начать"
+          ],
+          "options": [
+            "перестать",
+            "перенести",
+            "снова начать"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Разговор о здоровье",
+      "instruction": "Заполните пропуски по смыслу.",
+      "items": [
+        {
+          "q": "Salut Jérôme, ça fait longtemps ! ___ (Что нового?)",
+          "answers": [
+            "Quoi de neuf"
+          ],
+          "options": [
+            "Quoi de neuf",
+            "Ça fait longtemps",
+            "C’est très motivant"
+          ]
+        },
+        {
+          "q": "Il avait trop de stress au travail et un jour, il a ___ (сорвался).",
+          "answers": [
+            "craqué"
+          ],
+          "options": [
+            "maigri",
+            "repris",
+            "craqué"
+          ]
+        },
+        {
+          "q": "Il ne sortait plus, il ___ (сидел дома взаперти).",
+          "answers": [
+            "restait enfermé chez lui"
+          ],
+          "options": [
+            "restait enfermé chez lui",
+            "était en pleine forme",
+            "appelait de ma part"
+          ]
+        },
+        {
+          "q": "Je suis fatiguée ___ (из-за работы) : j’ai trop de travail en ce moment.",
+          "answers": [
+            "à cause du boulot",
+            "à cause du travail"
+          ],
+          "options": [
+            "de ma part",
+            "dernièrement",
+            "à cause du boulot",
+            "à cause du travail"
+          ]
+        },
+        {
+          "q": "Grâce au coach, il ___ (похудел на 10 кг).",
+          "answers": [
+            "a maigri de 10 kilos",
+            "a perdu 10 kilos"
+          ],
+          "options": [
+            "a maigri de 10 kilos",
+            "a perdu 10 kilos",
+            "a pris dix kilos",
+            "s’est blessé"
+          ]
+        },
+        {
+          "q": "Pour moi, tout va bien, je ___ (у меня нет проблем со здоровьем).",
+          "answers": [
+            "n’ai pas de soucis de santé"
+          ],
+          "options": [
+            "ne me sens pas bien",
+            "n’ai pas le moral",
+            "n’ai pas de soucis de santé"
+          ]
+        },
+        {
+          "q": "Ce n’est pas facile de ___ (мотивировать себя самому) : j’ai besoin d’un coach.",
+          "answers": [
+            "se motiver seul"
+          ],
+          "options": [
+            "se motiver seul",
+            "garder la ligne",
+            "se mettre la pression"
+          ]
+        },
+        {
+          "q": "Je te donne ___ (контактные данные) de mon médecin.",
+          "answers": [
+            "les coordonnées"
+          ],
+          "options": [
+            "les soucis de santé",
+            "l’état de santé",
+            "les coordonnées"
+          ]
+        },
+        {
+          "q": "Elle a arrêté de courir parce qu’elle ___ (получила травму).",
+          "answers": [
+            "s’est blessée"
+          ],
+          "options": [
+            "s’est blessée",
+            "a repris",
+            "a gardé la ligne"
+          ]
+        },
+        {
+          "q": "Après quelques semaines avec le coach, elle ___ (чувствует себя всё лучше и лучше).",
+          "answers": [
+            "se sent de mieux en mieux"
+          ],
+          "options": [
+            "se met la pression",
+            "n’a pas le moral",
+            "se sent de mieux en mieux"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "Здоровье и привычки",
+      "instruction": "Переведите на французский. Если даны фрагменты, соберите из них фразу.",
+      "items": [
+        {
+          "q": "У меня заложен нос, и я всё время чихаю.",
+          "answers": [
+            "J’ai le nez bouché et j’éternue tout le temps.",
+            "J’ai le nez bouché et j’éternue sans arrêt."
+          ]
+        },
+        {
+          "q": "Вчера я заснула слишком поздно и сегодня не могу встать.",
+          "answers": [
+            "Hier, je me suis endormie trop tard et aujourd’hui, je n’arrive pas à me lever.",
+            "Je me suis endormie trop tard hier et aujourd’hui, je n’arrive pas à me lever.",
+            "Hier, je me suis endormie trop tard et je n’arrive pas à me lever aujourd’hui."
+          ]
+        },
+        {
+          "q": "Ты можешь отвезти меня на вокзал?",
+          "answers": [
+            "Tu peux m’emmener à la gare ?",
+            "Peux-tu m’emmener à la gare ?",
+            "Est-ce que tu peux m’emmener à la gare ?"
+          ]
+        },
+        {
+          "q": "Я стараюсь поддерживать форму: довольно много хожу пешком.",
+          "answers": [
+            "J’essaie d’entretenir ma forme : je marche pas mal.",
+            "J’essaie d’entretenir ma forme en marchant pas mal."
+          ]
+        },
+        {
+          "q": "С возрастом всё сложнее сохранять стройность.",
+          "answers": [
+            "Avec l’âge, c’est de plus en plus difficile de garder la ligne.",
+            "Plus on vieillit, moins on garde la ligne.",
+            "Il est de plus en plus difficile de garder la ligne avec l’âge."
+          ]
+        },
+        {
+          "q": "Он обратился к коучу и чувствует себя всё лучше и лучше.",
+          "answers": [
+            "Il a consulté un coach et il se sent de mieux en mieux.",
+            "Il a consulté un coach et se sent de mieux en mieux."
+          ]
+        },
+        {
+          "q": "Я перестала бегать, потому что получила травму.",
+          "answers": [
+            "J’ai arrêté de courir parce que je me suis blessée."
+          ],
+          "pieces": [
+            "J’ai arrêté de courir",
+            "parce que",
+            "je me suis blessée."
+          ]
+        },
+        {
+          "q": "Она справляется со своими эмоциями и лучше переносит стресс.",
+          "answers": [
+            "Elle gère ses émotions et supporte mieux le stress."
+          ],
+          "pieces": [
+            "Elle gère ses émotions",
+            "et supporte mieux le stress."
+          ]
+        },
+        {
+          "q": "Позвони от моего имени. Используйте appeler и обращение на tu.",
+          "answers": [
+            "Appelle de ma part."
+          ]
+        },
+        {
+          "q": "Я стараюсь сохранять стройность, но не давлю на себя.",
+          "answers": [
+            "J’essaie de garder la ligne, mais je ne me mets pas la pression."
+          ],
+          "pieces": [
+            "J’essaie de garder la ligne,",
+            "mais",
+            "je ne me mets pas la pression."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "bon-bien",
+      "title": "Bon, bien, meilleur и mieux",
+      "rules": [
+        "Bon описывает предмет и согласуется с ним. Bien описывает, как происходит действие, и сохраняет одну форму.",
+        "Замените bon на meilleur с согласованием, а bien на неизменяемое mieux. Обе формы уже выражают сравнение, поэтому plus опускается."
+      ],
+      "examples": [
+        [
+          "La vie en France est meilleure.",
+          "Жизнь во Франции лучше."
+        ],
+        [
+          "Je dors mieux qu’avant.",
+          "Я сплю лучше, чем раньше."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Bon, bien, meilleur и mieux",
+          "text": "Bon описывает предмет и согласуется с ним. Bien описывает, как происходит действие, и сохраняет одну форму.",
+          "examples": [
+            [
+              "La vie en France est [[meilleure]].",
+              "Жизнь во Франции лучше."
+            ],
+            [
+              "Je dors [[mieux]] qu’avant.",
+              "Я сплю лучше, чем раньше."
+            ],
+            [
+              "Le poisson frais est [[meilleur]] que le poisson surgelé.",
+              "Свежая рыба лучше замороженной."
+            ],
+            [
+              "Il chante [[bien]].",
+              "Он хорошо поёт."
+            ],
+            [
+              "Une [[bonne]] idée.",
+              "Хорошая идея."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Описание предмета",
+                  "bon, bonne, bons, bonnes"
+                ],
+                [
+                  "Описание действия",
+                  "bien"
+                ],
+                [
+                  "Сравнение предметов",
+                  "meilleur, meilleure, meilleurs, meilleures"
+                ],
+                [
+                  "Сравнение действий",
+                  "mieux"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Сравнительная степень",
+          "text": "Замените bon на meilleur с согласованием, а bien на неизменяемое mieux. Обе формы уже выражают сравнение, поэтому plus опускается.",
+          "kind": "note",
+          "examples": [
+            [
+              "Le choix des légumes est [[meilleur]] en France qu’en Russie.",
+              "Во Франции выбор овощей лучше, чем в России."
+            ],
+            [
+              "Je me sens [[mieux]] aujourd’hui qu’hier.",
+              "Сегодня я чувствую себя лучше, чем вчера."
+            ],
+            [
+              "Son père parle [[mieux]] français que lui.",
+              "Его отец говорит по-французски лучше него."
+            ],
+            [
+              "Les fruits de saison sont [[meilleurs]] que les fruits importés.",
+              "Сезонные фрукты вкуснее импортных."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-bon-bien",
+          "title": "Bon, bien, meilleur и mieux",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Ce gâteau est très ___ (вкусный) : je peux en reprendre ?",
+              "answers": [
+                "bon"
+              ]
+            },
+            {
+              "q": "Tu parles ___ français qu’il y a un an : bravo pour ton travail. (лучше)",
+              "answers": [
+                "mieux"
+              ]
+            },
+            {
+              "q": "Les fruits de saison sont ___ que les fruits importés. (вкуснее)",
+              "answers": [
+                "meilleurs"
+              ]
+            },
+            {
+              "q": "Elle se sent ___ aujourd’hui : elle n’a plus de fièvre. (лучше)",
+              "answers": [
+                "mieux"
+              ]
+            },
+            {
+              "q": "J’ai une ___ nouvelle : Paul s’est remis en forme !",
+              "answers": [
+                "bonne"
+              ]
+            },
+            {
+              "q": "Завтрак кажется вам вкусным. Как описать кофе?",
+              "answers": [
+                "C’est un bon café."
+              ],
+              "options": [
+                "C’est un bien café.",
+                "C’est un bon café."
+              ]
+            },
+            {
+              "q": "Как сказать, что вы хорошо спите?",
+              "answers": [
+                "Je dors bien."
+              ],
+              "options": [
+                "Je dors bien.",
+                "Je dors bon."
+              ]
+            },
+            {
+              "q": "Сегодня я чувствую себя лучше, чем вчера.",
+              "answers": [
+                "Je me sens mieux aujourd’hui qu’hier."
+              ],
+              "pieces": [
+                "Je me sens",
+                "mieux",
+                "aujourd’hui",
+                "qu’hier."
+              ]
+            },
+            {
+              "q": "Во Франции выбор овощей лучше, чем в России.",
+              "answers": [
+                "Le choix des légumes est meilleur en France qu’en Russie."
+              ],
+              "pieces": [
+                "Le choix des légumes",
+                "est meilleur",
+                "en France",
+                "qu’en Russie."
+              ]
+            },
+            {
+              "q": "Ces résultats sont ___ qu’avant. (лучше)",
+              "answers": [
+                "meilleurs"
+              ],
+              "options": [
+                "mieux",
+                "plus bons",
+                "meilleurs"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cest",
+      "title": "C’est bon и c’est bien",
+      "rules": [
+        "Для вкуса и приятных ощущений используйте c’est bon, для оценки действия или решения используйте c’est bien. При сравнении сохраняйте это различие в c’est meilleur и c’est mieux."
+      ],
+      "examples": [
+        [
+          "Le vin blanc, c’est bon, mais le champagne, c’est meilleur.",
+          "Белое вино вкусное, а шампанское вкуснее."
+        ],
+        [
+          "Visiter Paris en bus, c’est bien, mais visiter Paris à pied, c’est mieux.",
+          "Посмотреть Париж из автобуса хорошо, а пройтись по нему пешком лучше."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "C’est bon и c’est bien",
+          "text": "Для вкуса и приятных ощущений используйте c’est bon, для оценки действия или решения используйте c’est bien. При сравнении сохраняйте это различие в c’est meilleur и c’est mieux.",
+          "examples": [
+            [
+              "Le vin blanc, [[c’est bon]], mais le champagne, [[c’est meilleur]].",
+              "Белое вино вкусное, а шампанское вкуснее."
+            ],
+            [
+              "Visiter Paris en bus, [[c’est bien]], mais visiter Paris à pied, [[c’est mieux]].",
+              "Посмотреть Париж из автобуса хорошо, а пройтись по нему пешком лучше."
+            ],
+            [
+              "Les crêpes au sucre, [[c’est bon]], mais les crêpes au chocolat, [[c’est meilleur]].",
+              "Блинчики с сахаром вкусные, а с шоколадом вкуснее."
+            ],
+            [
+              "Parler deux langues, [[c’est bien]], mais parler trois langues, [[c’est mieux]].",
+              "Говорить на двух языках хорошо, а на трёх лучше."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Вкус",
+                  "c’est bon → c’est meilleur"
+                ],
+                [
+                  "Оценка действия",
+                  "c’est bien → c’est mieux"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-cest",
+          "title": "C’est bon и c’est bien",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Aller au travail à vélo, c’est ___, mais y aller à pied, c’est encore ___ . Впишите два слова через пробел (хорошо, лучше).",
+              "answers": [
+                "bien mieux"
+              ]
+            },
+            {
+              "q": "Вы попробовали блинчик и хвалите вкус. Les crêpes au sucre, ___ (вкусно) !",
+              "answers": [
+                "c’est bon"
+              ],
+              "options": [
+                "c’est bien",
+                "c’est bon"
+              ]
+            },
+            {
+              "q": "Вы одобряете решение снова начать бегать. Reprendre la course, ___ (это хорошо) !",
+              "answers": [
+                "c’est bien"
+              ],
+              "options": [
+                "c’est bien",
+                "c’est bon"
+              ]
+            },
+            {
+              "q": "На ваш вкус блинчики с шоколадом вкуснее. Les crêpes au chocolat, ___ (вкуснее).",
+              "answers": [
+                "c’est meilleur"
+              ],
+              "options": [
+                "c’est mieux",
+                "c’est meilleur"
+              ]
+            },
+            {
+              "q": "Вы считаете, что говорить на трёх языках лучше, чем на двух. Parler trois langues, ___ (это лучше).",
+              "answers": [
+                "c’est mieux"
+              ],
+              "options": [
+                "c’est mieux",
+                "c’est meilleur"
+              ]
+            },
+            {
+              "q": "Поддерживать форму — это хорошо.",
+              "answers": [
+                "Entretenir sa forme, c’est bien."
+              ],
+              "pieces": [
+                "Entretenir sa forme,",
+                "c’est bien."
+              ]
+            },
+            {
+              "q": "Как сказать «Свежая рыба вкусная», начав с Le poisson frais и используя c’est?",
+              "answers": [
+                "Le poisson frais, c’est bon."
+              ]
+            },
+            {
+              "q": "Как сказать «Ходить пешком — лучше», используя c’est?",
+              "answers": [
+                "Marcher, c’est mieux.",
+                "Marcher à pied, c’est mieux."
+              ]
+            },
+            {
+              "q": "Вы одобряете решение обратиться к коучу. Consulter un coach santé, ___ (это хорошо).",
+              "answers": [
+                "c’est bien"
+              ],
+              "options": [
+                "c’est bien",
+                "c’est bon"
+              ]
+            },
+            {
+              "q": "Как сказать «Кофе вкусный», начав с Le café и используя c’est?",
+              "answers": [
+                "Le café, c’est bon."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mauvais-mal",
+      "title": "Mauvais, mal, pire и plus mal",
+      "rules": [
+        "Mauvais описывает предмет и согласуется с ним. Для сравнения подходят plus mauvais и pire с согласованием. Mal описывает действие, а в сравнении принимает форму plus mal.",
+        "Форма pis сохранилась в устойчивых выражениях tant pis и de mal en pis."
+      ],
+      "examples": [
+        [
+          "Ce film est pire que le premier.",
+          "Этот фильм хуже первого."
+        ],
+        [
+          "Je dors plus mal qu’avant.",
+          "Я сплю хуже, чем раньше."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Mauvais, mal, pire и plus mal",
+          "text": "Mauvais описывает предмет и согласуется с ним. Для сравнения подходят plus mauvais и pire с согласованием. Mal описывает действие, а в сравнении принимает форму plus mal.",
+          "examples": [
+            [
+              "Ce film est [[pire]] que le premier.",
+              "Этот фильм хуже первого."
+            ],
+            [
+              "Je dors [[plus mal]] qu’avant.",
+              "Я сплю хуже, чем раньше."
+            ],
+            [
+              "Une [[mauvaise]] nouvelle.",
+              "Плохая новость."
+            ],
+            [
+              "Les résultats sont [[pires]] cette année.",
+              "В этом году результаты хуже."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Описание предмета",
+                  "mauvais, mauvaise"
+                ],
+                [
+                  "Сравнение предметов",
+                  "plus mauvais, pire"
+                ],
+                [
+                  "Описание действия",
+                  "mal"
+                ],
+                [
+                  "Сравнение действий",
+                  "plus mal"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Выражения с pis",
+          "text": "Форма pis сохранилась в устойчивых выражениях tant pis и de mal en pis.",
+          "kind": "note",
+          "examples": [
+            [
+              "On reporte à vendredi ? [[Tant pis]] !",
+              "Переносим на пятницу? Ну и ладно!"
+            ],
+            [
+              "Tu ne peux pas venir ? [[Tant pis]] !",
+              "Ты не можешь прийти? Ну и ладно!"
+            ],
+            [
+              "Au boulot, ça va [[de mal en pis]].",
+              "На работе дела идут всё хуже и хуже."
+            ],
+            [
+              "Sa santé se dégrade. Ça va [[de mal en pis]].",
+              "Его здоровье ухудшается. Дела идут всё хуже и хуже."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-mauvais-mal",
+          "title": "Mauvais, mal, pire и plus mal",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Depuis qu’il a arrêté le sport, il dort ___ qu’avant. (хуже — как?)",
+              "answers": [
+                "plus mal"
+              ]
+            },
+            {
+              "q": "Cette année, ses résultats sont ___ que l’année dernière. (хуже — какие?)",
+              "answers": [
+                "pires",
+                "plus mauvais"
+              ]
+            },
+            {
+              "q": "Как сказать «Я плохо сплю»?",
+              "answers": [
+                "Je dors mal."
+              ],
+              "options": [
+                "Je dors mal.",
+                "Je dors mauvais."
+              ]
+            },
+            {
+              "q": "Как описать плохой результат?",
+              "answers": [
+                "un mauvais résultat"
+              ],
+              "options": [
+                "un mal résultat",
+                "un mauvais résultat"
+              ]
+            },
+            {
+              "q": "Как сказать «Она говорит хуже, чем он», используя mal?",
+              "answers": [
+                "Elle parle plus mal que lui."
+              ]
+            },
+            {
+              "q": "Как сказать «Он плохо говорит по-французски», используя mal?",
+              "answers": [
+                "Il parle mal français."
+              ]
+            },
+            {
+              "q": "Как сказать «Эта новость хуже предыдущей», используя pire или mauvais?",
+              "answers": [
+                "Cette nouvelle est pire que la précédente.",
+                "Cette nouvelle est plus mauvaise que la précédente."
+              ]
+            },
+            {
+              "q": "Этот фильм хуже первого.",
+              "answers": [
+                "Ce film est pire que le premier."
+              ],
+              "pieces": [
+                "Ce film",
+                "est pire",
+                "que le premier."
+              ]
+            },
+            {
+              "q": "Как передать «Ну и ладно», узнав, что встречу перенесли?",
+              "answers": [
+                "Tant pis."
+              ],
+              "options": [
+                "Tant pis.",
+                "Plus mal.",
+                "Pire."
+              ]
+            },
+            {
+              "q": "Как сказать, что дела идут всё хуже и хуже, используя pis?",
+              "answers": [
+                "Ça va de mal en pis.",
+                "Les choses vont de mal en pis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "degree",
+      "title": "Усиление сравнения",
+      "rules": [
+        "Ставьте одно наречие степени перед сравнительной формой. Beaucoup, bien, nettement и vraiment усиливают сравнение. Plutôt его смягчает.",
+        "Для равенства используйте aussi с признаком или autant с количеством. Beaucoup с ними не сочетается."
+      ],
+      "examples": [
+        [
+          "Je dors beaucoup mieux qu’avant.",
+          "Я сплю намного лучше, чем раньше."
+        ],
+        [
+          "Je comprends nettement mieux.",
+          "Я понимаю заметно лучше."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Усиление сравнения",
+          "text": "Ставьте одно наречие степени перед сравнительной формой. Beaucoup, bien, nettement и vraiment усиливают сравнение. Plutôt его смягчает.",
+          "examples": [
+            [
+              "Je dors [[beaucoup mieux]] qu’avant.",
+              "Я сплю намного лучше, чем раньше."
+            ],
+            [
+              "Je comprends [[nettement mieux]].",
+              "Я понимаю заметно лучше."
+            ],
+            [
+              "Son alimentation est [[beaucoup plus]] équilibrée.",
+              "Его питание намного более сбалансированное."
+            ],
+            [
+              "Ça va [[plutôt mieux]].",
+              "Дела идут скорее лучше."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Усиление",
+                  "beaucoup, bien, nettement, vraiment"
+                ],
+                [
+                  "Смягчение",
+                  "plutôt"
+                ],
+                [
+                  "Частый усилитель с pire",
+                  "bien pire"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Равенство",
+          "text": "Для равенства используйте aussi с признаком или autant с количеством. Beaucoup с ними не сочетается.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je dors [[aussi bien]] qu’avant.",
+              "Я сплю так же хорошо, как раньше."
+            ],
+            [
+              "Je ne fais pas [[autant de cardio]] qu’avant.",
+              "Я занимаюсь кардио меньше, чем раньше."
+            ],
+            [
+              "Elle court [[aussi vite]] que lui.",
+              "Она бегает так же быстро, как он."
+            ],
+            [
+              "Je mange [[autant de sucre]] qu’avant.",
+              "Я ем столько же сахара, сколько раньше."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-degree",
+          "title": "Усиление сравнения",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Je dors ___ qu’avant. (намного лучше)",
+              "answers": [
+                "beaucoup mieux",
+                "bien mieux"
+              ],
+              "options": [
+                "beaucoup mieux",
+                "bien mieux",
+                "très mieux",
+                "beaucoup plus mieux"
+              ]
+            },
+            {
+              "q": "Je comprends ___ qu’avant. (заметно лучше, используйте nettement)",
+              "answers": [
+                "nettement mieux"
+              ]
+            },
+            {
+              "q": "Son alimentation est ___ équilibrée qu’avant. (намного более)",
+              "answers": [
+                "beaucoup plus",
+                "bien plus"
+              ],
+              "options": [
+                "beaucoup plus",
+                "bien plus",
+                "très plus",
+                "beaucoup autant"
+              ]
+            },
+            {
+              "q": "Самочувствие улучшилось, но вы оцениваете это сдержанно. Ça va ___ (скорее лучше).",
+              "answers": [
+                "plutôt mieux"
+              ],
+              "options": [
+                "bien pire",
+                "plutôt mieux"
+              ]
+            },
+            {
+              "q": "Je me sens ___ depuis que j’ai repris le sport. (действительно лучше)",
+              "answers": [
+                "vraiment mieux"
+              ],
+              "options": [
+                "vraiment mieux",
+                "vraiment meilleur",
+                "très mieux"
+              ]
+            },
+            {
+              "q": "Этот фильм гораздо хуже первого. Используйте bien и pire.",
+              "answers": [
+                "Ce film est bien pire que le premier."
+              ],
+              "pieces": [
+                "Ce film",
+                "est bien pire",
+                "que le premier."
+              ]
+            },
+            {
+              "q": "Я сплю так же хорошо, как раньше.",
+              "answers": [
+                "Je dors aussi bien qu’avant."
+              ],
+              "pieces": [
+                "Je dors",
+                "aussi bien",
+                "qu’avant."
+              ]
+            },
+            {
+              "q": "Как сказать, что вы занимаетесь кардио столько же, сколько раньше?",
+              "answers": [
+                "Je fais autant de cardio qu’avant."
+              ],
+              "options": [
+                "Je fais beaucoup autant de cardio qu’avant.",
+                "Je fais autant de cardio qu’avant."
+              ]
+            },
+            {
+              "q": "Выберите фразу с одним усилителем сравнения.",
+              "answers": [
+                "Je dors vraiment mieux."
+              ],
+              "options": [
+                "Je dors vraiment mieux.",
+                "Je dors vraiment beaucoup mieux."
+              ]
+            },
+            {
+              "q": "Я ем намного меньше сахара, чем раньше. Используйте beaucoup.",
+              "answers": [
+                "Je mange beaucoup moins de sucre qu’avant."
+              ],
+              "pieces": [
+                "Je mange",
+                "beaucoup moins de sucre",
+                "qu’avant."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superlative",
+      "title": "Превосходная степень",
+      "rules": [
+        "Перед plus или moins с прилагательным выберите le, la или les по роду и числу существительного. У bon особая форма le meilleur, la meilleure, les meilleurs или les meilleures. У mauvais употребляется le pire, la pire или les pires.",
+        "В превосходной степени наречия артикль всегда le, даже с подлежащим женского рода или во множественном числе."
+      ],
+      "examples": [
+        [
+          "Il est le plus grand de la classe.",
+          "Он самый высокий в классе."
+        ],
+        [
+          "C’est la plus belle ville de France.",
+          "Это самый красивый город Франции."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Превосходная степень",
+          "text": "Перед plus или moins с прилагательным выберите le, la или les по роду и числу существительного. У bon особая форма le meilleur, la meilleure, les meilleurs или les meilleures. У mauvais употребляется le pire, la pire или les pires.",
+          "examples": [
+            [
+              "Il est [[le plus grand]] de la classe.",
+              "Он самый высокий в классе."
+            ],
+            [
+              "C’est [[la plus belle]] ville de France.",
+              "Это самый красивый город Франции."
+            ],
+            [
+              "C’est [[le meilleur]] jour de ma vie.",
+              "Это лучший день моей жизни."
+            ],
+            [
+              "C’est [[la pire]] journée de la semaine.",
+              "Это худший день недели."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Прилагательное",
+                  "le / la / les + plus / moins + adjectif"
+                ],
+                [
+                  "Особые формы",
+                  "le meilleur, la meilleure, le pire, la pire"
+                ],
+                [
+                  "Наречие",
+                  "le plus vite, le mieux"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Артикль с наречиями",
+          "text": "В превосходной степени наречия артикль всегда le, даже с подлежащим женского рода или во множественном числе.",
+          "kind": "note",
+          "examples": [
+            [
+              "C’est Jean qui danse [[le mieux]].",
+              "Лучше всех танцует Жан."
+            ],
+            [
+              "C’est elle qui court [[le plus vite]].",
+              "Быстрее всех бегает она."
+            ],
+            [
+              "C’est ma sœur qui parle [[le mieux]] anglais.",
+              "Лучше всех по-английски говорит моя сестра."
+            ],
+            [
+              "C’est lui qui dort [[le moins bien]].",
+              "Он спит хуже всех."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-superlative",
+          "title": "Превосходная степень",
+          "instruction": "Составьте полное предложение в превосходной степени. В заданиях с выбором отметьте правильный вариант.",
+          "items": [
+            {
+              "q": "Le 3 décembre / le jour / bon / de la semaine",
+              "answers": [
+                "Le 3 décembre est le meilleur jour de la semaine.",
+                "Le meilleur jour de la semaine, c’est le 3 décembre."
+              ]
+            },
+            {
+              "q": "Marie / l’amie / bon / de ma fille",
+              "answers": [
+                "Marie est la meilleure amie de ma fille.",
+                "La meilleure amie de ma fille, c’est Marie."
+              ]
+            },
+            {
+              "q": "Ce restaurant / cher / du quartier",
+              "answers": [
+                "Ce restaurant est le plus cher du quartier.",
+                "C’est le restaurant le plus cher du quartier."
+              ]
+            },
+            {
+              "q": "C’est Paul qui / courir / vite",
+              "answers": [
+                "C’est Paul qui court le plus vite."
+              ]
+            },
+            {
+              "q": "C’est ma sœur qui / parler / bien / anglais",
+              "answers": [
+                "C’est ma sœur qui parle le mieux anglais.",
+                "C’est ma sœur qui parle anglais le mieux."
+              ]
+            },
+            {
+              "q": "Lundi / la journée / mauvais / de la semaine",
+              "answers": [
+                "Lundi est la pire journée de la semaine.",
+                "Lundi est la plus mauvaise journée de la semaine.",
+                "Le lundi est la pire journée de la semaine.",
+                "Le lundi est la plus mauvaise journée de la semaine."
+              ]
+            },
+            {
+              "q": "Она спит лучше всех. Начните с C’est elle qui.",
+              "answers": [
+                "C’est elle qui dort le mieux."
+              ],
+              "pieces": [
+                "C’est elle qui",
+                "dort",
+                "le mieux."
+              ]
+            },
+            {
+              "q": "Как сказать «Это самое сбалансированное питание»?",
+              "answers": [
+                "C’est l’alimentation la plus équilibrée."
+              ],
+              "options": [
+                "C’est l’alimentation le plus équilibrée.",
+                "C’est l’alimentation la plus équilibrée."
+              ]
+            },
+            {
+              "q": "Как сказать «Это лучшие результаты»?",
+              "answers": [
+                "Ce sont les meilleurs résultats."
+              ],
+              "options": [
+                "Ce sont les meilleurs résultats.",
+                "Ce sont les plus bons résultats."
+              ]
+            },
+            {
+              "q": "Это наименее дорогой ресторан района. Начните с C’est.",
+              "answers": [
+                "C’est le restaurant le moins cher du quartier."
+              ],
+              "pieces": [
+                "C’est le restaurant",
+                "le moins cher",
+                "du quartier."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tres-trop",
+      "title": "Très и trop",
+      "rules": [
+        "Très означает «очень» и ставится перед прилагательным или наречием. Trop означает «слишком» и тоже может стоять перед прилагательным или наречием.",
+        "После глагола используйте trop. Перед существительным ставьте trop de или trop d’."
+      ],
+      "examples": [
+        [
+          "Je suis très fatiguée.",
+          "Я очень устала."
+        ],
+        [
+          "Elle parle très bien.",
+          "Она очень хорошо говорит."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Très и trop",
+          "text": "Très означает «очень» и ставится перед прилагательным или наречием. Trop означает «слишком» и тоже может стоять перед прилагательным или наречием.",
+          "examples": [
+            [
+              "Je suis [[très fatiguée]].",
+              "Я очень устала."
+            ],
+            [
+              "Elle parle [[très bien]].",
+              "Она очень хорошо говорит."
+            ],
+            [
+              "Je suis [[trop fatiguée]].",
+              "Я слишком устала."
+            ],
+            [
+              "Je me suis endormie [[trop tard]].",
+              "Я заснула слишком поздно."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Перед прилагательным или наречием",
+                  "très, trop"
+                ],
+                [
+                  "После глагола",
+                  "trop"
+                ],
+                [
+                  "Перед существительным",
+                  "trop de / d’"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "С глаголом и существительным",
+          "text": "После глагола используйте trop. Перед существительным ставьте trop de или trop d’.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je mange [[trop]].",
+              "Я слишком много ем."
+            ],
+            [
+              "J’ai [[trop de travail]].",
+              "У меня слишком много работы."
+            ],
+            [
+              "Il travaille [[trop]].",
+              "Он слишком много работает."
+            ],
+            [
+              "Elle mange [[trop de sucre]].",
+              "Она ест слишком много сахара."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-tres-trop",
+          "title": "Très и trop",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Je suis ___ fatiguée pour courir. (слишком)",
+              "answers": [
+                "trop"
+              ],
+              "options": [
+                "trop",
+                "très"
+              ]
+            },
+            {
+              "q": "Elle parle ___ bien français. (очень)",
+              "answers": [
+                "très"
+              ],
+              "options": [
+                "trop",
+                "très"
+              ]
+            },
+            {
+              "q": "Я заснула слишком поздно.",
+              "answers": [
+                "Je me suis endormie trop tard."
+              ],
+              "pieces": [
+                "Je me suis endormie",
+                "trop tard."
+              ]
+            },
+            {
+              "q": "J’ai ___ travail en ce moment. (слишком много)",
+              "answers": [
+                "trop de"
+              ],
+              "options": [
+                "très de",
+                "trop",
+                "trop de"
+              ]
+            },
+            {
+              "q": "Он слишком много ест. Начните с Il mange.",
+              "answers": [
+                "Il mange trop."
+              ]
+            },
+            {
+              "q": "Как сказать, что у вас слишком много стресса?",
+              "answers": [
+                "J’ai trop de stress."
+              ],
+              "options": [
+                "J’ai très de stress.",
+                "J’ai trop de stress."
+              ]
+            },
+            {
+              "q": "Вы хотите похвалить занятие. C’est ___ motivant. (очень)",
+              "answers": [
+                "très"
+              ],
+              "options": [
+                "très",
+                "trop"
+              ]
+            },
+            {
+              "q": "Elle travaille ___ et se sent fatiguée. (слишком много)",
+              "answers": [
+                "trop"
+              ],
+              "options": [
+                "très",
+                "trop de",
+                "trop"
+              ]
+            },
+            {
+              "q": "Она очень устала. Начните с Elle est и используйте fatiguée.",
+              "answers": [
+                "Elle est très fatiguée."
+              ]
+            },
+            {
+              "q": "Я слишком устала, чтобы бегать. Используйте pour courir.",
+              "answers": [
+                "Je suis trop fatiguée pour courir."
+              ],
+              "pieces": [
+                "Je suis",
+                "trop fatiguée",
+                "pour courir."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "title": "Plus в отрицании и в сравнении",
+      "rules": [
+        "Ne … plus означает «больше не». Для сравнения количества ставьте plus de или moins de перед существительным без артикля. Перед гласной de сокращается до d’.",
+        "В отрицании конечная s в plus не произносится. При сравнении количества в plus de она обычно слышна."
+      ],
+      "examples": [
+        [
+          "Il ne mange presque plus de chocolat.",
+          "Он почти не ест шоколад."
+        ],
+        [
+          "Il mange plus de chocolat qu’avant.",
+          "Он ест больше шоколада, чем раньше."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Plus в отрицании и в сравнении",
+          "text": "Ne … plus означает «больше не». Для сравнения количества ставьте plus de или moins de перед существительным без артикля. Перед гласной de сокращается до d’.",
+          "examples": [
+            [
+              "Il [[ne]] mange presque [[plus]] de chocolat.",
+              "Он почти не ест шоколад."
+            ],
+            [
+              "Il mange [[plus de]] chocolat qu’avant.",
+              "Он ест больше шоколада, чем раньше."
+            ],
+            [
+              "[[Plus d’]]heures.",
+              "Больше часов."
+            ],
+            [
+              "[[Moins de]] sucre.",
+              "Меньше сахара."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Прекращение действия",
+                  "ne … plus"
+                ],
+                [
+                  "Большее количество",
+                  "plus de / d’"
+                ],
+                [
+                  "Меньшее количество",
+                  "moins de / d’"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Конечная s в plus",
+          "text": "В отрицании конечная s в plus не произносится. При сравнении количества в plus de она обычно слышна.",
+          "kind": "note",
+          "examples": [
+            [
+              "Il ne mange presque [[plus]] de chocolat.",
+              "Он почти не ест шоколад."
+            ],
+            [
+              "Je ne cours [[plus]].",
+              "Я больше не бегаю."
+            ],
+            [
+              "Il mange [[plus de]] chocolat qu’avant.",
+              "Он ест больше шоколада, чем раньше."
+            ],
+            [
+              "Elle fait [[plus de]] sport qu’avant.",
+              "Она занимается спортом больше, чем раньше."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-plus",
+          "title": "Plus в отрицании и в сравнении",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Как сказать, что вы больше не бегаете?",
+              "answers": [
+                "Je ne cours plus."
+              ],
+              "options": [
+                "Je ne cours plus.",
+                "Je cours plus qu’avant."
+              ]
+            },
+            {
+              "q": "Как сказать, что он ест больше шоколада, чем раньше?",
+              "answers": [
+                "Il mange plus de chocolat qu’avant."
+              ],
+              "options": [
+                "Il ne mange plus de chocolat.",
+                "Il mange plus de chocolat qu’avant."
+              ]
+            },
+            {
+              "q": "Как сказать «У неё больше нет температуры»?",
+              "answers": [
+                "Elle n’a plus de fièvre."
+              ],
+              "options": [
+                "Elle n’a plus de fièvre.",
+                "Elle a plus de fièvre."
+              ]
+            },
+            {
+              "q": "Il mange ___ sucre qu’avant. (меньше сахара)",
+              "answers": [
+                "moins de"
+              ],
+              "options": [
+                "moins du",
+                "moins d’",
+                "moins de"
+              ]
+            },
+            {
+              "q": "J’ai ___ énergie qu’hier. (больше сил)",
+              "answers": [
+                "plus d’"
+              ],
+              "options": [
+                "plus d’",
+                "plus de l’",
+                "plus de"
+              ]
+            },
+            {
+              "q": "Как сказать, что раньше вы пили кофе, а теперь больше не пьёте?",
+              "answers": [
+                "Je ne bois plus de café."
+              ],
+              "options": [
+                "Je bois plus de café qu’avant.",
+                "Je ne bois plus de café."
+              ]
+            },
+            {
+              "q": "Я почти больше не ем шоколад.",
+              "answers": [
+                "Je ne mange presque plus de chocolat."
+              ],
+              "pieces": [
+                "Je ne mange",
+                "presque plus",
+                "de chocolat."
+              ]
+            },
+            {
+              "q": "Она работает больше часов, чем раньше.",
+              "answers": [
+                "Elle travaille plus d’heures qu’avant."
+              ],
+              "pieces": [
+                "Elle travaille",
+                "plus d’heures",
+                "qu’avant."
+              ]
+            },
+            {
+              "q": "Как передать, что у него теперь меньше свободного времени?",
+              "answers": [
+                "Il a moins de temps libre qu’avant."
+              ],
+              "options": [
+                "Il a moins de temps libre qu’avant.",
+                "Il n’a plus de temps libre."
+              ]
+            },
+            {
+              "q": "В какой фразе у plus обычно слышно конечное s?",
+              "answers": [
+                "Elle fait plus de sport qu’avant."
+              ],
+              "options": [
+                "Elle ne fait plus de sport.",
+                "Elle fait plus de sport qu’avant."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linked",
+      "title": "Чем больше, тем лучше",
+      "rules": [
+        "Начинайте обе части с plus или moins, затем ставьте подлежащее и сказуемое. Если во второй части речь о том, как что-то получается, со значением «лучше» используйте mieux.",
+        "В начале части plus и moins стоят сами по себе. Если сравниваете количество, de ставится непосредственно перед существительным, после подлежащего и глагола."
+      ],
+      "examples": [
+        [
+          "Plus on vieillit, moins on garde la ligne.",
+          "Чем старше становишься, тем труднее сохранять стройность."
+        ],
+        [
+          "Plus je mange, plus je prends du poids.",
+          "Чем больше я ем, тем больше набираю вес."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Чем больше, тем лучше",
+          "text": "Начинайте обе части с plus или moins, затем ставьте подлежащее и сказуемое. Если во второй части речь о том, как что-то получается, со значением «лучше» используйте mieux.",
+          "examples": [
+            [
+              "[[Plus]] on vieillit, [[moins]] on garde la ligne.",
+              "Чем старше становишься, тем труднее сохранять стройность."
+            ],
+            [
+              "[[Plus]] je mange, [[plus]] je prends du poids.",
+              "Чем больше я ем, тем больше набираю вес."
+            ],
+            [
+              "[[Moins]] vous restez assis, [[moins]] vous avez mal au dos.",
+              "Чем меньше вы сидите, тем меньше у вас болит спина."
+            ],
+            [
+              "[[Plus]] je fais du sport, [[mieux]] je me sens.",
+              "Чем больше я занимаюсь спортом, тем лучше себя чувствую."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Два увеличения",
+                  "Plus …, plus …"
+                ],
+                [
+                  "Два уменьшения",
+                  "Moins …, moins …"
+                ],
+                [
+                  "Увеличение и уменьшение",
+                  "Plus …, moins …"
+                ],
+                [
+                  "Увеличение и улучшение",
+                  "Plus …, mieux …"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "De при сравнении количества",
+          "text": "В начале части plus и moins стоят сами по себе. Если сравниваете количество, de ставится непосредственно перед существительным, после подлежащего и глагола.",
+          "kind": "note",
+          "examples": [
+            [
+              "[[Plus]] elle fait [[de sport]], moins elle est stressée.",
+              "Чем больше она занимается спортом, тем меньше нервничает."
+            ],
+            [
+              "Plus on vieillit, [[moins]] on a [[d’énergie]].",
+              "Чем старше становишься, тем меньше сил."
+            ],
+            [
+              "Plus il travaille, [[moins]] il a [[de temps]] pour lui.",
+              "Чем больше он работает, тем меньше у него времени на себя."
+            ],
+            [
+              "[[Plus]] je mange [[de sucre]], plus je prends du poids.",
+              "Чем больше сахара я ем, тем больше набираю вес."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-linked",
+          "title": "Чем больше, тем лучше",
+          "instruction": "Перефразируйте французские фразы с plus, moins или mieux в начале частей. В заданиях на русском соберите или выберите перевод.",
+          "items": [
+            {
+              "q": "Quand on vieillit, on a moins d’énergie.",
+              "answers": [
+                "Plus on vieillit, moins on a d’énergie."
+              ]
+            },
+            {
+              "q": "Quand vous restez moins longtemps assis, vous avez moins mal au dos.",
+              "answers": [
+                "Moins vous restez assis, moins vous avez mal au dos.",
+                "Moins vous restez longtemps assis, moins vous avez mal au dos."
+              ]
+            },
+            {
+              "q": "Quand je dors plus, je me sens mieux.",
+              "answers": [
+                "Plus je dors, mieux je me sens."
+              ]
+            },
+            {
+              "q": "Quand il travaille plus, il a moins de temps pour lui.",
+              "answers": [
+                "Plus il travaille, moins il a de temps pour lui."
+              ]
+            },
+            {
+              "q": "Quand elle fait plus de sport, elle est moins stressée.",
+              "answers": [
+                "Plus elle fait de sport, moins elle est stressée."
+              ]
+            },
+            {
+              "q": "Quand on bouge moins, on grossit.",
+              "answers": [
+                "Moins on bouge, plus on grossit."
+              ]
+            },
+            {
+              "q": "Чем больше я ем, тем больше набираю вес.",
+              "answers": [
+                "Plus je mange, plus je prends du poids."
+              ],
+              "pieces": [
+                "Plus je mange,",
+                "plus je prends du poids."
+              ]
+            },
+            {
+              "q": "Чем больше она ходит пешком, тем лучше спит.",
+              "answers": [
+                "Plus elle marche, mieux elle dort."
+              ],
+              "pieces": [
+                "Plus elle marche,",
+                "mieux elle dort."
+              ]
+            },
+            {
+              "q": "Как связать сокращение сна с уменьшением количества сил?",
+              "answers": [
+                "Moins on dort, moins on a d’énergie."
+              ],
+              "options": [
+                "Moins on dort, moins on a d’énergie.",
+                "Moins on dort, plus on a d’énergie."
+              ]
+            },
+            {
+              "q": "Чем старше становишься, тем труднее сохранять стройность. Используйте moins и garder la ligne.",
+              "answers": [
+                "Plus on vieillit, moins on garde la ligne."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessive",
+      "title": "Mon, ton, son перед гласной",
+      "rules": [
+        "Перед словом женского рода, начинающимся с гласной или немого h, используйте mon, ton, son. Перед обычной согласной ставьте ma, ta, sa."
+      ],
+      "examples": [
+        [
+          "Son alimentation est beaucoup plus équilibrée.",
+          "Его питание намного более сбалансированное."
+        ],
+        [
+          "Mon énergie.",
+          "Моя энергия."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Mon, ton, son перед гласной",
+          "text": "Перед словом женского рода, начинающимся с гласной или немого h, используйте mon, ton, son. Перед обычной согласной ставьте ma, ta, sa.",
+          "examples": [
+            [
+              "[[Son alimentation]] est beaucoup plus équilibrée.",
+              "Его питание намного более сбалансированное."
+            ],
+            [
+              "[[Mon énergie]].",
+              "Моя энергия."
+            ],
+            [
+              "[[Ton amie]].",
+              "Твоя подруга."
+            ],
+            [
+              "[[Son habitude]].",
+              "Его привычка."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Употребление"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Согласная",
+                  "ma forme, ta forme, sa forme"
+                ],
+                [
+                  "Гласная",
+                  "mon énergie, ton amie, son alimentation"
+                ],
+                [
+                  "Немое h",
+                  "mon habitude, ton habitude, son habitude"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-possessive",
+          "title": "Mon, ton, son перед гласной",
+          "instruction": "Заполните пропуски, выберите вариант или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "___ alimentation est beaucoup plus équilibrée. (его)",
+              "answers": [
+                "Son"
+              ],
+              "options": [
+                "Son",
+                "Sa"
+              ]
+            },
+            {
+              "q": "J’ai retrouvé ___ énergie. (свою)",
+              "answers": [
+                "mon"
+              ],
+              "options": [
+                "ma",
+                "mon"
+              ]
+            },
+            {
+              "q": "___ amie se sent mieux. (твоя)",
+              "answers": [
+                "Ton"
+              ],
+              "options": [
+                "Ton",
+                "Ta"
+              ]
+            },
+            {
+              "q": "Il parle de ___ habitude. (своей)",
+              "answers": [
+                "son"
+              ],
+              "options": [
+                "sa",
+                "son"
+              ]
+            },
+            {
+              "q": "J’essaie d’entretenir ___ forme. (свою)",
+              "answers": [
+                "ma"
+              ],
+              "options": [
+                "ma",
+                "mon"
+              ]
+            },
+            {
+              "q": "Elle parle de ___ santé. (своём здоровье)",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "son",
+                "sa"
+              ]
+            },
+            {
+              "q": "Твоя подруга в отличной форме.",
+              "answers": [
+                "Ton amie est en pleine forme."
+              ],
+              "pieces": [
+                "Ton amie",
+                "est en pleine forme."
+              ]
+            },
+            {
+              "q": "Моё питание сбалансированное.",
+              "answers": [
+                "Mon alimentation est équilibrée."
+              ],
+              "pieces": [
+                "Mon alimentation",
+                "est équilibrée."
+              ]
+            },
+            {
+              "q": "Il essaie de garder ___ ligne. (свою)",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "sa",
+                "son"
+              ]
+            },
+            {
+              "q": "Вы говорите собеседнику о его привычке много ходить пешком. Как сказать «твоя привычка»?",
+              "answers": [
+                "ton habitude"
+              ],
+              "options": [
+                "ta habitude",
+                "ton habitude"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "История Поля",
+    "instruction": "Напишите 8–10 предложений о том, что случилось с Полем, как он себя чувствовал и как изменилась его жизнь после встречи с коучем. Используйте сравнение и выражения из документа «Paul et Jérôme». Выберите вопросы для плана и отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "Как Поль чувствовал себя до того, как появились трудности?",
+      "Что произошло у него на работе?",
+      "Как изменилось его настроение?",
+      "Какими стали его привычки дома?",
+      "Что произошло с его весом?",
+      "Как он чувствовал себя при физической нагрузке?",
+      "К кому Поль обратился за помощью?",
+      "Что изменилось в его питании?",
+      "Как изменилось его отношение к стрессу?",
+      "Как он чувствует себя теперь по сравнению с тем, как чувствовал себя раньше?"
+    ]
+  },
+  "final": {
+    "title": "Reprendre la course",
+    "paragraphs": [
+      "Il y a quelques mois, je travaillais {{0}} et je dormais {{1}}. Un jour, j’ai {{2}}. Je n’avais pas {{3}} et je restais {{4}} chez moi. J’ai aussi commencé à {{5}} : je bougeais moins et j’étais souvent {{6}} quand je montais les escaliers.",
+      "J’ai décidé de {{7}} un coach santé. Je voulais {{8}} en forme et apprendre à {{9}} mes émotions. J’ai repris la course, mais je ne {{10}} la pression. Je mange {{11}} sucre qu’avant et {{12}} alimentation est plus équilibrée. Pour moi, le poisson frais est {{13}} que le poisson surgelé.",
+      "Maintenant, je dors {{14}} depuis que j’ai repris la course. {{15}} je bouge, {{16}} je me sens. Je ne reste presque {{17}} assise toute la journée. Quelle est {{18}} récompense ? Je me sens {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "trop",
+        "options": [
+          "trop",
+          "très",
+          "trop de"
+        ]
+      },
+      {
+        "answer": "mal",
+        "options": [
+          "mauvaise",
+          "mal",
+          "pire de"
+        ]
+      },
+      {
+        "answer": "craqué",
+        "options": [
+          "craquer",
+          "craque",
+          "craqué"
+        ]
+      },
+      {
+        "answer": "le moral",
+        "options": [
+          "le moral",
+          "du moral",
+          "la pression"
+        ]
+      },
+      {
+        "answer": "enfermée",
+        "options": [
+          "enfermé",
+          "enfermée",
+          "enfermer"
+        ]
+      },
+      {
+        "answer": "prendre du poids",
+        "options": [
+          "prendre de poids",
+          "pris du poids",
+          "prendre du poids"
+        ]
+      },
+      {
+        "answer": "essoufflée",
+        "options": [
+          "essoufflée",
+          "essoufflé",
+          "essouffler"
+        ]
+      },
+      {
+        "answer": "consulter",
+        "options": [
+          "consulte",
+          "consulter",
+          "consulté"
+        ]
+      },
+      {
+        "answer": "me remettre",
+        "options": [
+          "me remets",
+          "me remis",
+          "me remettre"
+        ]
+      },
+      {
+        "answer": "gérer",
+        "options": [
+          "gérer",
+          "gère",
+          "géré"
+        ]
+      },
+      {
+        "answer": "me mets pas",
+        "options": [
+          "mets me pas",
+          "me mets pas",
+          "me mettre pas"
+        ]
+      },
+      {
+        "answer": "moins de",
+        "options": [
+          "moins du",
+          "moins d’",
+          "moins de"
+        ]
+      },
+      {
+        "answer": "mon",
+        "options": [
+          "mon",
+          "ma",
+          "mes"
+        ]
+      },
+      {
+        "answer": "meilleur",
+        "options": [
+          "mieux",
+          "meilleur",
+          "meilleure"
+        ]
+      },
+      {
+        "answer": "nettement mieux",
+        "options": [
+          "nettement meilleur",
+          "très mieux",
+          "nettement mieux"
+        ]
+      },
+      {
+        "answer": "Plus",
+        "options": [
+          "Plus",
+          "Plus de",
+          "De plus"
+        ]
+      },
+      {
+        "answer": "mieux",
+        "options": [
+          "meilleur",
+          "mieux",
+          "plus bien"
+        ]
+      },
+      {
+        "answer": "plus",
+        "options": [
+          "plus de",
+          "de plus",
+          "plus"
+        ]
+      },
+      {
+        "answer": "la meilleure",
+        "options": [
+          "la meilleure",
+          "le meilleur",
+          "la mieux"
+        ]
+      },
+      {
+        "answer": "de mieux en mieux",
+        "options": [
+          "de meilleur en meilleur",
+          "de mieux en mieux",
+          "mieux et mieux"
+        ]
+      }
+    ]
+  }
+}

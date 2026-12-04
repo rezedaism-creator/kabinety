@@ -1,0 +1,3049 @@
+{
+  "id": "l20261203",
+  "sortDate": "2026-12-03",
+  "date": "3 декабря",
+  "art": "street",
+  "title": "Письмо в мэрию",
+  "subtitle": "Вы потренируетесь описывать проблемы района и вежливо предлагать решения в официальном письме.",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 2 · с. 65–67",
+  "vocab": [
+    [
+      "au sujet du bruit",
+      "по поводу шума"
+    ],
+    [
+      "avoir du mal à se concentrer",
+      "с трудом сосредоточиться"
+    ],
+    [
+      "à cause du bruit",
+      "из-за шума"
+    ],
+    [
+      "à plusieurs reprises",
+      "несколько раз"
+    ],
+    [
+      "à l’étude",
+      "на рассмотрении"
+    ],
+    [
+      "défavorable",
+      "отрицательный"
+    ],
+    [
+      "à moyen terme",
+      "в среднесрочной перспективе"
+    ],
+    [
+      "un passage piéton",
+      "пешеходный переход"
+    ],
+    [
+      "le passage des camions",
+      "проезд грузовиков"
+    ],
+    [
+      "un ralentisseur",
+      "лежачий полицейский"
+    ],
+    [
+      "la limitation de vitesse",
+      "ограничение скорости"
+    ],
+    [
+      "en vigueur",
+      "действующий"
+    ],
+    [
+      "les nuisances sonores incessantes",
+      "непрекращающийся шум"
+    ],
+    [
+      "accélérer au feu",
+      "газовать у светофора"
+    ],
+    [
+      "se faire renverser",
+      "попасть под машину"
+    ],
+    [
+      "circuler en sécurité",
+      "безопасно передвигаться"
+    ],
+    [
+      "l’installation de ralentisseurs",
+      "установка лежачих полицейских"
+    ],
+    [
+      "l’élargissement des trottoirs",
+      "расширение тротуаров"
+    ],
+    [
+      "la création d’un parking",
+      "создание парковки"
+    ],
+    [
+      "la végétalisation de la place",
+      "озеленение площади"
+    ],
+    [
+      "une place piétonne",
+      "пешеходная площадь"
+    ],
+    [
+      "l’absence de stationnement",
+      "отсутствие парковки"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Письмо и ответ мэрии",
+      "size": 7
+    },
+    {
+      "title": "Движение и безопасность",
+      "size": 9
+    },
+    {
+      "title": "Обустройство улиц",
+      "size": 6
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "action-nouns",
+      "title": "Существительные действия",
+      "instruction": "Образуйте существительное от указанного глагола и впишите его с определённым артиклем.",
+      "items": [
+        {
+          "q": "limiter → ___",
+          "answers": [
+            "la limitation"
+          ]
+        },
+        {
+          "q": "installer → ___",
+          "answers": [
+            "l’installation"
+          ]
+        },
+        {
+          "q": "aménager → ___",
+          "answers": [
+            "l’aménagement"
+          ]
+        },
+        {
+          "q": "élargir → ___",
+          "answers": [
+            "l’élargissement"
+          ]
+        },
+        {
+          "q": "créer → ___",
+          "answers": [
+            "la création"
+          ]
+        },
+        {
+          "q": "piétonniser → ___",
+          "answers": [
+            "la piétonnisation"
+          ]
+        },
+        {
+          "q": "végétaliser → ___",
+          "answers": [
+            "la végétalisation"
+          ]
+        },
+        {
+          "q": "agrandir → ___",
+          "answers": [
+            "l’agrandissement"
+          ]
+        },
+        {
+          "q": "vérifier → ___",
+          "answers": [
+            "la vérification"
+          ]
+        },
+        {
+          "q": "répondre → ___",
+          "answers": [
+            "la réponse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-context",
+      "title": "Лексика письма и ответа",
+      "instruction": "Впишите слово или всё выражение по смыслу. Подсказка указана рядом с пропуском.",
+      "items": [
+        {
+          "q": "Je vous écris ___ (по поводу шума) dans notre rue.",
+          "answers": [
+            "au sujet du bruit"
+          ]
+        },
+        {
+          "q": "Nous avons signalé ce problème ___ (несколько раз), mais personne n’a réagi.",
+          "answers": [
+            "à plusieurs reprises"
+          ]
+        },
+        {
+          "q": "Les nuisances sonores ___ (непрекращающиеся) nous empêchent de dormir.",
+          "answers": [
+            "incessantes"
+          ]
+        },
+        {
+          "q": "Il faut installer des ___ (лежачие полицейские) devant l’école.",
+          "answers": [
+            "ralentisseurs"
+          ]
+        },
+        {
+          "q": "La réglementation ___ (действующая) limite la vitesse à 30 km/h.",
+          "answers": [
+            "en vigueur"
+          ]
+        },
+        {
+          "q": "Le projet de parking ___ (находится на рассмотрении) : la mairie examine le budget.",
+          "answers": [
+            "est à l’étude"
+          ]
+        },
+        {
+          "q": "Pour le moment, la réponse de la mairie est ___ (отрицательная).",
+          "answers": [
+            "défavorable"
+          ]
+        },
+        {
+          "q": "La végétalisation de la place est envisagée ___ (в среднесрочной перспективе).",
+          "answers": [
+            "à moyen terme"
+          ]
+        },
+        {
+          "q": "___ (мне трудно сосредоточиться) à cause du bruit. Используйте выражение avoir du mal à.",
+          "answers": [
+            "J’ai du mal à me concentrer"
+          ]
+        },
+        {
+          "q": "Les cyclistes pourraient ___ (безопасно передвигаться) dans cette rue.",
+          "answers": [
+            "circuler en sécurité",
+            "circuler en toute sécurité"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street-translation",
+      "title": "Перевод фраз для письма",
+      "instruction": "Переведите на французский. Используйте лексику урока.",
+      "items": [
+        {
+          "q": "Пишу вам по поводу шума на нашей улице.",
+          "answers": [
+            "Je vous écris au sujet du bruit dans notre rue.",
+            "Je vous écris à propos du bruit dans notre rue."
+          ]
+        },
+        {
+          "q": "Не хватает пешеходного перехода перед школой.",
+          "answers": [
+            "Il manque un passage piéton devant l’école.",
+            "Un passage piéton manque devant l’école."
+          ]
+        },
+        {
+          "q": "Мотоциклы газуют на светофоре и так шумят, что я не могу сосредоточиться.",
+          "answers": [
+            "Les motos accélèrent au feu et font tellement de bruit que je ne peux pas me concentrer.",
+            "Les motos accélèrent au feu et font tellement de bruit que je n’arrive pas à me concentrer.",
+            "Les motos accélèrent au feu et font tant de bruit que je ne peux pas me concentrer.",
+            "Les motos accélèrent au feu et font tant de bruit que je n’arrive pas à me concentrer."
+          ]
+        },
+        {
+          "q": "Мэрия рассматривает возможность установить лежачих полицейских.",
+          "answers": [
+            "La mairie étudie la possibilité d’installer des ralentisseurs.",
+            "La mairie envisage d’installer des ralentisseurs.",
+            "La municipalité étudie la possibilité d’installer des ralentisseurs.",
+            "La municipalité envisage d’installer des ralentisseurs."
+          ]
+        },
+        {
+          "q": "Благодарю вас за внимание к моей просьбе.",
+          "answers": [
+            "Je vous remercie de l’attention que vous porterez à ma demande.",
+            "Je vous remercie de l’attention portée à ma demande.",
+            "Je vous remercie pour l’attention que vous porterez à ma demande.",
+            "Je vous remercie pour l’attention portée à ma demande."
+          ]
+        },
+        {
+          "q": "Действующие правила ограничивают скорость до 30 км/ч.",
+          "answers": [
+            "La réglementation en vigueur limite la vitesse à 30 km/h.",
+            "Les règles en vigueur limitent la vitesse à 30 km/h."
+          ]
+        },
+        {
+          "q": "Из-за шума мне иногда трудно сосредоточиться.",
+          "answers": [
+            "J’ai parfois du mal à me concentrer à cause du bruit.",
+            "À cause du bruit, j’ai parfois du mal à me concentrer.",
+            "Il m’est parfois difficile de me concentrer à cause du bruit."
+          ]
+        },
+        {
+          "q": "Проект парковки на рассмотрении.",
+          "answers": [
+            "Le projet de parking est à l’étude.",
+            "Le projet de parking est en cours d’étude."
+          ]
+        },
+        {
+          "q": "Пока ответ мэрии отрицательный.",
+          "answers": [
+            "Pour le moment, la réponse de la mairie est défavorable.",
+            "La réponse de la mairie est défavorable pour le moment.",
+            "Pour l’instant, la réponse de la mairie est défavorable.",
+            "La réponse de la mairie est défavorable pour l’instant."
+          ]
+        },
+        {
+          "q": "Мы несколько раз сообщали об этой проблеме.",
+          "answers": [
+            "Nous avons signalé ce problème à plusieurs reprises.",
+            "Nous avons signalé ce problème plusieurs fois.",
+            "À plusieurs reprises, nous avons signalé ce problème.",
+            "Nous avons signalé à plusieurs reprises ce problème."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "letter",
+      "title": "Структура официального письма",
+      "rules": [
+        "В строке [[Objet]] обозначьте тему. После обращения поставьте запятую и начните письмо с новой строки. Представьтесь, опишите проблему и последствия, сформулируйте просьбу, поблагодарите и подпишитесь.",
+        "У должностей есть женские формы. В обращении должность обычно пишут с заглавной буквы. Если адресат неизвестен, используют формулу [[Madame, Monsieur,]]."
+      ],
+      "examples": [
+        [
+          "Objet : nuisances sonores rue …",
+          "Тема: шум на улице …"
+        ],
+        [
+          "Madame la Maire,",
+          "Госпожа мэр!"
+        ],
+        [
+          "J’habite dans le quartier … et je vous écris au sujet du bruit.",
+          "Я живу в квартале … и пишу вам по поводу шума."
+        ],
+        [
+          "Je vous remercie de l’attention que vous porterez à ma demande.",
+          "Благодарю вас за внимание к моей просьбе."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Структура официального письма",
+          "text": "В строке [[Objet]] обозначьте тему. После обращения поставьте запятую и начните письмо с новой строки. Представьтесь, опишите проблему и последствия, сформулируйте просьбу, поблагодарите и подпишитесь.",
+          "examples": [
+            [
+              "[[Objet :]] nuisances sonores rue …",
+              "Тема: шум на улице …"
+            ],
+            [
+              "[[Madame la Maire,]]",
+              "Госпожа мэр!"
+            ],
+            [
+              "J’habite dans le quartier … et [[je vous écris au sujet du bruit]].",
+              "Я живу в квартале … и пишу вам по поводу шума."
+            ],
+            [
+              "[[Je vous remercie de l’attention que vous porterez à ma demande]].",
+              "Благодарю вас за внимание к моей просьбе."
+            ],
+            [
+              "J’ai parfois [[du mal à me concentrer]] à cause du bruit.",
+              "Из-за шума мне иногда трудно сосредоточиться."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "kind": "note",
+          "text": "У должностей есть женские формы. В обращении должность обычно пишут с заглавной буквы. Если адресат неизвестен, используют формулу [[Madame, Monsieur,]].",
+          "examples": [
+            [
+              "[[Madame la Maire,]]",
+              "Госпожа мэр!"
+            ],
+            [
+              "[[Monsieur le Maire,]]",
+              "Господин мэр!"
+            ],
+            [
+              "[[Madame la Directrice,]]",
+              "Госпожа директор!"
+            ],
+            [
+              "[[Madame, Monsieur,]]",
+              "Уважаемые дамы и господа!"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "letter-order",
+          "title": "Части письма",
+          "instruction": "Выберите вариант, который подходит к ситуации.",
+          "items": [
+            {
+              "q": "Как обозначить тему письма о шуме?",
+              "answers": [
+                "Objet : nuisances sonores"
+              ],
+              "options": [
+                "Objet : nuisances sonores",
+                "Madame la Maire,",
+                "Je vous remercie."
+              ]
+            },
+            {
+              "q": "Как обратиться к женщине на посту мэра?",
+              "answers": [
+                "Madame la Maire,"
+              ],
+              "options": [
+                "Monsieur le Maire,",
+                "Madame la Maire,",
+                "Madame la Directrice,"
+              ]
+            },
+            {
+              "q": "Как обратиться, если вы не знаете, кто прочитает письмо?",
+              "answers": [
+                "Madame, Monsieur,"
+              ],
+              "options": [
+                "Monsieur le Maire,",
+                "Madame la Directrice,",
+                "Madame, Monsieur,"
+              ]
+            },
+            {
+              "q": "Какая фраза представляет автора письма?",
+              "answers": [
+                "J’habite dans le quartier."
+              ],
+              "options": [
+                "J’habite dans le quartier.",
+                "Les motos accélèrent au feu.",
+                "Je vous remercie."
+              ]
+            },
+            {
+              "q": "Как конкретизировать проблему шума?",
+              "answers": [
+                "Les scooters tournent la nuit."
+              ],
+              "options": [
+                "Je vous remercie de votre attention.",
+                "Les scooters tournent la nuit.",
+                "Serait-il possible d’élargir les trottoirs ?"
+              ]
+            },
+            {
+              "q": "Как описать последствия шума для автора?",
+              "answers": [
+                "J’ai du mal à me concentrer."
+              ],
+              "options": [
+                "Je vous écris au sujet du bruit.",
+                "Les motos accélèrent au feu.",
+                "J’ai du mal à me concentrer."
+              ]
+            },
+            {
+              "q": "Как вежливо попросить проверить скорость?",
+              "answers": [
+                "Pourriez-vous vérifier la vitesse ?"
+              ],
+              "options": [
+                "Pourriez-vous vérifier la vitesse ?",
+                "La réglementation est en vigueur.",
+                "Je vous remercie de votre attention."
+              ]
+            },
+            {
+              "q": "Как завершить письмо перед подписью?",
+              "answers": [
+                "Je vous remercie de l’attention que vous porterez à ma demande."
+              ],
+              "options": [
+                "Madame la Maire,",
+                "Je vous remercie de l’attention que vous porterez à ma demande.",
+                "Objet : limitation de vitesse"
+              ]
+            },
+            {
+              "q": "Что указать после заключительной формулы?",
+              "answers": [
+                "Имя и фамилию"
+              ],
+              "options": [
+                "Тему письма",
+                "Должность адресата",
+                "Имя и фамилию"
+              ]
+            },
+            {
+              "q": "Как обратиться к женщине-директору?",
+              "answers": [
+                "Madame la Directrice,"
+              ],
+              "options": [
+                "Madame la Directrice,",
+                "Monsieur le Directeur,",
+                "Madame le Directeur,"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditional",
+      "title": "Conditionnel présent в официальной речи",
+      "rules": [
+        "К основе futur simple добавьте окончания imparfait. В просьбах используйте [[Serait-il possible de]], [[Pourriez-vous]] или [[Je souhaiterais]]. В предполагаемом результате conditionnel передаёт смысл «это позволило бы»."
+      ],
+      "examples": [
+        [
+          "Serait-il possible de limiter le passage des camions ?",
+          "Нельзя ли было бы ограничить проезд грузовиков?"
+        ],
+        [
+          "Cela permettrait aux cyclistes de circuler en sécurité.",
+          "Это позволило бы велосипедистам безопасно передвигаться."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Conditionnel présent в официальной речи",
+          "text": "К основе futur simple добавьте окончания imparfait. В просьбах используйте [[Serait-il possible de]], [[Pourriez-vous]] или [[Je souhaiterais]]. В предполагаемом результате conditionnel передаёт смысл «это позволило бы».",
+          "examples": [
+            [
+              "[[Serait-il possible de]] limiter le passage des camions ?",
+              "Нельзя ли было бы ограничить проезд грузовиков?"
+            ],
+            [
+              "Cela [[permettrait]] aux cyclistes de circuler en sécurité.",
+              "Это позволило бы велосипедистам безопасно передвигаться."
+            ],
+            [
+              "[[Pourriez-vous]] répondre à notre pétition ?",
+              "Не могли бы вы ответить на нашу петицию?"
+            ],
+            [
+              "[[Il faudrait]] élargir les trottoirs.",
+              "Следовало бы расширить тротуары."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Основы и окончания",
+              "columns": [
+                {
+                  "label": "Что запомнить"
+                },
+                {
+                  "label": "Основа или окончания",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "être",
+                  "ser-",
+                  "il serait"
+                ],
+                [
+                  "pouvoir",
+                  "pourr-",
+                  "il pourrait"
+                ],
+                [
+                  "permettre",
+                  "permettr-",
+                  "cela permettrait"
+                ],
+                [
+                  "avoir",
+                  "aur-",
+                  "il y aurait"
+                ],
+                [
+                  "Окончания",
+                  "-ais, -ais, -ait, -ions, -iez, -aient",
+                  "je souhaiterais, vous pourriez"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "polite-requests",
+          "title": "Вежливые просьбы",
+          "instruction": "Переформулируйте каждую просьбу через Serait-il possible de… или Pourriez-vous… .",
+          "items": [
+            {
+              "q": "Installez un panneau de limitation de vitesse !",
+              "answers": [
+                "Serait-il possible d’installer un panneau de limitation de vitesse ?",
+                "Pourriez-vous installer un panneau de limitation de vitesse ?"
+              ]
+            },
+            {
+              "q": "Contrôlez les scooters la nuit !",
+              "answers": [
+                "Serait-il possible de contrôler les scooters la nuit ?",
+                "Pourriez-vous contrôler les scooters la nuit ?"
+              ]
+            },
+            {
+              "q": "Élargissez les trottoirs !",
+              "answers": [
+                "Serait-il possible d’élargir les trottoirs ?",
+                "Pourriez-vous élargir les trottoirs ?"
+              ]
+            },
+            {
+              "q": "Répondez à notre pétition !",
+              "answers": [
+                "Serait-il possible de répondre à notre pétition ?",
+                "Pourriez-vous répondre à notre pétition ?"
+              ]
+            },
+            {
+              "q": "Limitez le passage des camions !",
+              "answers": [
+                "Serait-il possible de limiter le passage des camions ?",
+                "Pourriez-vous limiter le passage des camions ?"
+              ]
+            },
+            {
+              "q": "Vérifiez la vitesse !",
+              "answers": [
+                "Serait-il possible de vérifier la vitesse ?",
+                "Pourriez-vous vérifier la vitesse ?"
+              ]
+            },
+            {
+              "q": "Créez un parking à l’entrée du quartier !",
+              "answers": [
+                "Serait-il possible de créer un parking à l’entrée du quartier ?",
+                "Pourriez-vous créer un parking à l’entrée du quartier ?"
+              ]
+            },
+            {
+              "q": "Aménagez la place !",
+              "answers": [
+                "Serait-il possible d’aménager la place ?",
+                "Pourriez-vous aménager la place ?"
+              ]
+            },
+            {
+              "q": "Végétalisez la place !",
+              "answers": [
+                "Serait-il possible de végétaliser la place ?",
+                "Pourriez-vous végétaliser la place ?"
+              ]
+            },
+            {
+              "q": "Faites respecter la limitation de vitesse !",
+              "answers": [
+                "Serait-il possible de faire respecter la limitation de vitesse ?",
+                "Pourriez-vous faire respecter la limitation de vitesse ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "title": "Гипотеза с si",
+      "rules": [
+        "В условии после [[si]] ставьте imparfait, в результате — conditionnel présent. Условие может стоять в начале или в конце фразы."
+      ],
+      "examples": [
+        [
+          "Il y aurait moins d’accidents si on limitait la vitesse.",
+          "Аварий было бы меньше, если бы ограничили скорость."
+        ],
+        [
+          "Si c’était une place piétonne, on n’aurait plus de problèmes avec les scooters.",
+          "Если бы площадь была пешеходной, проблем со скутерами больше не было бы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Гипотеза с si",
+          "text": "В условии после [[si]] ставьте imparfait, в результате — conditionnel présent. Условие может стоять в начале или в конце фразы.",
+          "examples": [
+            [
+              "Il y [[aurait]] moins d’accidents [[si on limitait]] la vitesse.",
+              "Аварий было бы меньше, если бы ограничили скорость."
+            ],
+            [
+              "[[Si c’était]] une place piétonne, on n’[[aurait]] plus de problèmes avec les scooters.",
+              "Если бы площадь была пешеходной, проблем со скутерами больше не было бы."
+            ],
+            [
+              "[[Si les trottoirs étaient]] plus larges, les poussettes [[passeraient]] facilement.",
+              "Если бы тротуары были шире, коляски легко проезжали бы."
+            ],
+            [
+              "Les riverains [[dormiraient]] mieux [[si vous vérifiiez]] la vitesse.",
+              "Жители лучше спали бы, если бы вы проверяли скорость."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Две части гипотезы",
+              "columns": [
+                {
+                  "label": "Часть фразы"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Условие",
+                  "si + imparfait",
+                  "si on limitait la vitesse"
+                ],
+                [
+                  "Результат",
+                  "conditionnel présent",
+                  "il y aurait moins d’accidents"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "si-practice",
+          "title": "Условие и результат",
+          "instruction": "Впишите два пропущенных фрагмента по порядку, через запятую.",
+          "items": [
+            {
+              "q": "Si la mairie (installer) ___ des caméras, on (pouvoir) ___ mieux contrôler la place.",
+              "answers": [
+                "installait, pourrait"
+              ]
+            },
+            {
+              "q": "Si les trottoirs (être) ___ plus larges, les poussettes (passer) ___ facilement.",
+              "answers": [
+                "étaient, passeraient"
+              ]
+            },
+            {
+              "q": "Si la place (devenir) ___ piétonne, les scooters ne (tourner) ___ plus la nuit.",
+              "answers": [
+                "devenait, tourneraient"
+              ]
+            },
+            {
+              "q": "Si on (créer) ___ un parking à l’entrée du quartier, les gens ne ___ (se garer) plus devant chez eux.",
+              "answers": [
+                "créait, se gareraient"
+              ]
+            },
+            {
+              "q": "Si vous (vérifier) ___ la vitesse, les riverains (dormir) ___ mieux.",
+              "answers": [
+                "vérifiiez, dormiraient"
+              ]
+            },
+            {
+              "q": "Il y (avoir) ___ moins de bruit si les camions (passer) ___ ailleurs.",
+              "answers": [
+                "aurait, passaient"
+              ]
+            },
+            {
+              "q": "Si on (aménager) ___ un passage piéton, les enfants (pouvoir) ___ traverser en sécurité.",
+              "answers": [
+                "aménageait, pourraient"
+              ]
+            },
+            {
+              "q": "Les voitures (rouler) ___ moins vite si la mairie (faire) ___ respecter la limitation.",
+              "answers": [
+                "rouleraient, faisait"
+              ]
+            },
+            {
+              "q": "Si tu (habiter) ___ dans une rue calme, tu (dormir) ___ mieux.",
+              "answers": [
+                "habitais, dormirais"
+              ]
+            },
+            {
+              "q": "Si les motos n’(accélérer) ___ pas au feu, je (pouvoir) ___ me concentrer.",
+              "answers": [
+                "accéléraient, pourrais"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "title": "Инверсия в вопросе",
+      "rules": [
+        "При инверсии соединяйте глагол и местоимение дефисом. В формах вроде [[a-t-il]] вставляйте -t- перед il, elle или on. В [[serait-il]] уже есть конечное t."
+      ],
+      "examples": [
+        [
+          "Serait-il possible de limiter le passage des camions ?",
+          "Нельзя ли было бы ограничить проезд грузовиков?"
+        ],
+        [
+          "A-t-il répondu ?",
+          "Он ответил?"
+        ],
+        [
+          "Va-t-elle venir ?",
+          "Она придёт?"
+        ],
+        [
+          "Peux-tu venir ?",
+          "Ты можешь прийти?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Инверсия в вопросе",
+          "text": "При инверсии соединяйте глагол и местоимение дефисом. В формах вроде [[a-t-il]] вставляйте -t- перед il, elle или on. В [[serait-il]] уже есть конечное t.",
+          "examples": [
+            [
+              "[[Serait-il]] possible de limiter le passage des camions ?",
+              "Нельзя ли было бы ограничить проезд грузовиков?"
+            ],
+            [
+              "[[A-t-il]] répondu ?",
+              "Он ответил?"
+            ],
+            [
+              "[[Va-t-elle]] venir ?",
+              "Она придёт?"
+            ],
+            [
+              "[[Peux-tu]] venir ?",
+              "Ты можешь прийти?"
+            ],
+            [
+              "[[Pouvez-vous]] répondre ?",
+              "Вы можете ответить?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "inversion-build",
+          "title": "Вопросы с инверсией",
+          "instruction": "Соберите фразу из предложенных фрагментов.",
+          "items": [
+            {
+              "q": "Спросите, нельзя ли установить лежачих полицейских.",
+              "pieces": [
+                "Serait-il",
+                "possible",
+                "d’installer",
+                "des ralentisseurs ?"
+              ],
+              "answers": [
+                "Serait-il possible d’installer des ralentisseurs ?"
+              ]
+            },
+            {
+              "q": "Попросите ответить на петицию.",
+              "pieces": [
+                "Pourriez-vous",
+                "répondre",
+                "à notre pétition ?"
+              ],
+              "answers": [
+                "Pourriez-vous répondre à notre pétition ?"
+              ]
+            },
+            {
+              "q": "Спросите, часто ли здесь останавливается эта машина. Используйте elle.",
+              "pieces": [
+                "S’arrête-t-elle",
+                "souvent",
+                "ici ?"
+              ],
+              "answers": [
+                "S’arrête-t-elle souvent ici ?"
+              ]
+            },
+            {
+              "q": "Спросите, заблокировал ли он улицу.",
+              "pieces": [
+                "A-t-il",
+                "bloqué",
+                "la rue ?"
+              ],
+              "answers": [
+                "A-t-il bloqué la rue ?"
+              ]
+            },
+            {
+              "q": "Спросите, можно ли установить переход. Используйте on и pouvoir в présent.",
+              "pieces": [
+                "Peut-on",
+                "aménager",
+                "un passage piéton ?"
+              ],
+              "answers": [
+                "Peut-on aménager un passage piéton ?"
+              ]
+            },
+            {
+              "q": "Спросите, живут ли они в квартале.",
+              "pieces": [
+                "Habitent-ils",
+                "dans",
+                "le quartier ?"
+              ],
+              "answers": [
+                "Habitent-ils dans le quartier ?"
+              ]
+            },
+            {
+              "q": "Спросите, сможет ли он проехать по другой улице. Используйте pouvoir в futur simple.",
+              "pieces": [
+                "Pourra-t-il",
+                "passer",
+                "par une autre rue ?"
+              ],
+              "answers": [
+                "Pourra-t-il passer par une autre rue ?"
+              ]
+            },
+            {
+              "q": "Спросите, можно ли будет лучше контролировать площадь. Используйте on и conditionnel.",
+              "pieces": [
+                "Pourrait-on",
+                "mieux contrôler",
+                "la place ?"
+              ],
+              "answers": [
+                "Pourrait-on mieux contrôler la place ?"
+              ]
+            },
+            {
+              "q": "Спросите, ограничивает ли она скорость до 30 км/ч. Используйте elle.",
+              "pieces": [
+                "Limite-t-elle",
+                "la vitesse",
+                "à 30 km/h ?"
+              ],
+              "answers": [
+                "Limite-t-elle la vitesse à 30 km/h ?"
+              ]
+            },
+            {
+              "q": "Спросите, можете ли вы проверить скорость. Обращайтесь на vous, используйте présent.",
+              "pieces": [
+                "Pouvez-vous",
+                "vérifier",
+                "la vitesse ?"
+              ],
+              "answers": [
+                "Pouvez-vous vérifier la vitesse ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "title": "Просьба и требование с subjonctif",
+      "rules": [
+        "После [[demander que]], [[exiger que]], [[souhaiter que]], [[vouloir que]] и [[il faut que]] используйте subjonctif. Сверяйте основу и окончание по лицу.",
+        "Обычно основа берётся от ils в présent. У некоторых глаголов у nous и vous другая основа, как в [[prenions]] и [[preniez]]. В письме мэру [[nous souhaiterions que]] звучит мягче, чем [[nous exigeons que]]."
+      ],
+      "examples": [
+        [
+          "Nous demandons que la municipalité prenne des dispositions.",
+          "Мы просим муниципалитет принять меры."
+        ],
+        [
+          "Nous exigeons qu’elle fasse respecter la limitation de vitesse.",
+          "Мы требуем, чтобы она обеспечила соблюдение ограничения скорости."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Просьба и требование с subjonctif",
+          "text": "После [[demander que]], [[exiger que]], [[souhaiter que]], [[vouloir que]] и [[il faut que]] используйте subjonctif. Сверяйте основу и окончание по лицу.",
+          "examples": [
+            [
+              "Nous demandons que la municipalité [[prenne]] des dispositions.",
+              "Мы просим муниципалитет принять меры."
+            ],
+            [
+              "Nous exigeons qu’elle [[fasse]] respecter la limitation de vitesse.",
+              "Мы требуем, чтобы она обеспечила соблюдение ограничения скорости."
+            ],
+            [
+              "Il faut que nous [[ayons]] une réponse rapide.",
+              "Нужно, чтобы мы быстро получили ответ."
+            ],
+            [
+              "Je souhaiterais que vous [[soyez]] attentifs à ce problème.",
+              "Мне бы хотелось, чтобы вы обратили внимание на эту проблему."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы subjonctif présent",
+              "columns": [
+                {
+                  "label": "Глагол"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "prendre",
+                  "que je prenne, que nous prenions"
+                ],
+                [
+                  "faire",
+                  "que je fasse"
+                ],
+                [
+                  "être",
+                  "que je sois"
+                ],
+                [
+                  "avoir",
+                  "que j’aie"
+                ],
+                [
+                  "aller",
+                  "que j’aille"
+                ],
+                [
+                  "pouvoir",
+                  "que je puisse"
+                ],
+                [
+                  "Окончания",
+                  "-e, -es, -e, -ions, -iez, -ent"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "kind": "note",
+          "text": "Обычно основа берётся от ils в présent. У некоторых глаголов у nous и vous другая основа, как в [[prenions]] и [[preniez]]. В письме мэру [[nous souhaiterions que]] звучит мягче, чем [[nous exigeons que]].",
+          "examples": [
+            [
+              "Ils prennent → que je [[prenne]].",
+              "Они принимают → чтобы я принял(а)."
+            ],
+            [
+              "Nous prenons → que nous [[prenions]].",
+              "Мы принимаем → чтобы мы приняли."
+            ],
+            [
+              "Nous [[souhaiterions que]] la mairie réponde.",
+              "Мы хотели бы, чтобы мэрия ответила."
+            ],
+            [
+              "Nous [[exigeons que]] la mairie réponde.",
+              "Мы требуем, чтобы мэрия ответила."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "subjunctive-fill",
+          "title": "Формы subjonctif présent",
+          "instruction": "Впишите форму, которая подходит по смыслу и грамматике.",
+          "items": [
+            {
+              "q": "Nous demandons que la mairie (prendre) ___ des mesures.",
+              "answers": [
+                "prenne"
+              ]
+            },
+            {
+              "q": "Les riverains exigent que la police (faire) ___ respecter la limitation de vitesse.",
+              "answers": [
+                "fasse"
+              ]
+            },
+            {
+              "q": "Je souhaiterais que vous (être) ___ attentifs à ce problème.",
+              "answers": [
+                "soyez"
+              ]
+            },
+            {
+              "q": "Il faut que les camions (pouvoir) ___ passer ailleurs.",
+              "answers": [
+                "puissent"
+              ]
+            },
+            {
+              "q": "Nous voulons que les enfants (aller) ___ à l’école en sécurité.",
+              "answers": [
+                "aillent"
+              ]
+            },
+            {
+              "q": "Les habitants demandent que la municipalité (installer) ___ des ralentisseurs.",
+              "answers": [
+                "installe"
+              ]
+            },
+            {
+              "q": "Il faut que nous (avoir) ___ une réponse rapide.",
+              "answers": [
+                "ayons"
+              ]
+            },
+            {
+              "q": "La mairie souhaite que nous (prendre) ___ des dispositions.",
+              "answers": [
+                "prenions"
+              ]
+            },
+            {
+              "q": "Les habitants voudraient que la place (devenir) ___ piétonne.",
+              "answers": [
+                "devienne"
+              ]
+            },
+            {
+              "q": "Il faut que vous (vérifier) ___ la vitesse.",
+              "answers": [
+                "vérifiiez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "request-complements",
+      "title": "Просьба с инфинитивом или существительным",
+      "rules": [
+        "В конструкции [[demander à quelqu’un de faire quelque chose]] действие выполняет адресат просьбы. С [[réclamer]] требуемую меру можно назвать существительным."
+      ],
+      "examples": [
+        [
+          "Nous demandons à la mairie d’installer des ralentisseurs.",
+          "Мы просим мэрию установить лежачих полицейских."
+        ],
+        [
+          "Nous réclamons l’installation de ralentisseurs.",
+          "Мы требуем установки лежачих полицейских."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Просьба с инфинитивом или существительным",
+          "text": "В конструкции [[demander à quelqu’un de faire quelque chose]] действие выполняет адресат просьбы. С [[réclamer]] требуемую меру можно назвать существительным.",
+          "examples": [
+            [
+              "Nous [[demandons à la mairie d’installer]] des ralentisseurs.",
+              "Мы просим мэрию установить лежачих полицейских."
+            ],
+            [
+              "Nous [[réclamons l’installation]] de ralentisseurs.",
+              "Мы требуем установки лежачих полицейских."
+            ],
+            [
+              "Nous [[demandons à la mairie de vérifier]] la vitesse.",
+              "Мы просим мэрию проверять скорость."
+            ],
+            [
+              "Les riverains [[réclament l’élargissement]] des trottoirs.",
+              "Жители требуют расширения тротуаров."
+            ]
+          ]
+        },
+        {
+          "title": "Кто выполняет действие",
+          "kind": "note",
+          "text": "В обороте [[demander à quelqu’un de]] исполнитель назван после à. Если у пожелания и действия один и тот же исполнитель, употребите инфинитив после [[souhaiter]] или [[vouloir]].",
+          "examples": [
+            [
+              "Nous [[demandons à la mairie d’installer]] des ralentisseurs.",
+              "Мы просим мэрию установить лежачих полицейских."
+            ],
+            [
+              "Nous [[demandons à la mairie de répondre]] à notre pétition.",
+              "Мы просим мэрию ответить на нашу петицию."
+            ],
+            [
+              "Nous [[souhaitons circuler]] en sécurité.",
+              "Мы хотим безопасно передвигаться."
+            ],
+            [
+              "Nous [[voulons dormir]] sans bruit.",
+              "Мы хотим спать в тишине."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "request-build",
+          "title": "Как назвать требуемую меру",
+          "instruction": "Соберите фразу из предложенных фрагментов.",
+          "items": [
+            {
+              "q": "Попросите мэрию установить камеры.",
+              "pieces": [
+                "Nous demandons",
+                "à la mairie",
+                "d’installer",
+                "des caméras."
+              ],
+              "answers": [
+                "Nous demandons à la mairie d’installer des caméras."
+              ]
+            },
+            {
+              "q": "Попросите мэрию создать парковку.",
+              "pieces": [
+                "Nous demandons",
+                "à la mairie",
+                "de créer",
+                "un parking."
+              ],
+              "answers": [
+                "Nous demandons à la mairie de créer un parking."
+              ]
+            },
+            {
+              "q": "Попросите полицию проверять скорость.",
+              "pieces": [
+                "Nous demandons",
+                "à la police",
+                "de vérifier",
+                "la vitesse."
+              ],
+              "answers": [
+                "Nous demandons à la police de vérifier la vitesse."
+              ]
+            },
+            {
+              "q": "Попросите мэрию ответить на петицию.",
+              "pieces": [
+                "Nous demandons",
+                "à la mairie",
+                "de répondre",
+                "à notre pétition."
+              ],
+              "answers": [
+                "Nous demandons à la mairie de répondre à notre pétition."
+              ]
+            },
+            {
+              "q": "Попросите мэрию расширить тротуары.",
+              "pieces": [
+                "Nous demandons",
+                "à la mairie",
+                "d’élargir",
+                "les trottoirs."
+              ],
+              "answers": [
+                "Nous demandons à la mairie d’élargir les trottoirs."
+              ]
+            },
+            {
+              "q": "Потребуйте установки лежачих полицейских.",
+              "pieces": [
+                "Nous réclamons",
+                "l’installation",
+                "de ralentisseurs."
+              ],
+              "answers": [
+                "Nous réclamons l’installation de ralentisseurs."
+              ]
+            },
+            {
+              "q": "Потребуйте озеленения площади.",
+              "pieces": [
+                "Nous réclamons",
+                "la végétalisation",
+                "de la place."
+              ],
+              "answers": [
+                "Nous réclamons la végétalisation de la place."
+              ]
+            },
+            {
+              "q": "Потребуйте расширения тротуаров.",
+              "pieces": [
+                "Nous réclamons",
+                "l’élargissement",
+                "des trottoirs."
+              ],
+              "answers": [
+                "Nous réclamons l’élargissement des trottoirs."
+              ]
+            },
+            {
+              "q": "Потребуйте создания парковки.",
+              "pieces": [
+                "Nous réclamons",
+                "la création",
+                "d’un parking."
+              ],
+              "answers": [
+                "Nous réclamons la création d’un parking."
+              ]
+            },
+            {
+              "q": "Потребуйте ограничения скорости.",
+              "pieces": [
+                "Nous réclamons",
+                "la limitation",
+                "de vitesse."
+              ],
+              "answers": [
+                "Nous réclamons la limitation de vitesse."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "title": "Passé composé и imparfait",
+      "rules": [
+        "Используйте [[passé composé]] для события или итога, [[imparfait]] — для фона, состояния и привычки без указанных границ."
+      ],
+      "examples": [
+        [
+          "Hier, il a plu.",
+          "Вчера прошёл дождь."
+        ],
+        [
+          "Nous avons été confrontés à ces problèmes à plusieurs reprises.",
+          "Мы несколько раз столкнулись с этими проблемами."
+        ],
+        [
+          "Hier, il pleuvait, il faisait froid, j’étais triste.",
+          "Вчера шёл дождь, было холодно, мне было грустно."
+        ],
+        [
+          "Chaque année, j’allais chez ma grand-mère.",
+          "Каждый год я ездила к бабушке."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Passé composé и imparfait",
+          "text": "Используйте [[passé composé]] для события или итога, [[imparfait]] — для фона, состояния и привычки без указанных границ.",
+          "examples": [
+            [
+              "Hier, il [[a plu]].",
+              "Вчера прошёл дождь."
+            ],
+            [
+              "Nous [[avons été confrontés]] à ces problèmes à plusieurs reprises.",
+              "Мы несколько раз столкнулись с этими проблемами."
+            ],
+            [
+              "Hier, il [[pleuvait]], il [[faisait]] froid, j’[[étais]] triste.",
+              "Вчера шёл дождь, было холодно, мне было грустно."
+            ],
+            [
+              "Chaque année, j’[[allais]] chez ma grand-mère.",
+              "Каждый год я ездила к бабушке."
+            ],
+            [
+              "Un camion [[a bloqué]] la rue pendant deux heures.",
+              "Грузовик перекрыл улицу на два часа."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как подано действие",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Время",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Фон или привычка",
+                  "imparfait",
+                  "avant, les voitures roulaient vite"
+                ],
+                [
+                  "Событие или итог",
+                  "passé composé",
+                  "un camion a bloqué la rue"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "past-fill",
+          "title": "Событие, фон или привычка",
+          "instruction": "Поставьте глаголы в passé composé или imparfait. Если пропусков несколько, перечислите ответы через запятую.",
+          "items": [
+            {
+              "q": "Hier, il (pleuvoir) ___, il (faire) ___ froid et les rues (être) ___ vides.",
+              "answers": [
+                "pleuvait, faisait, étaient"
+              ]
+            },
+            {
+              "q": "Le 5 mai, les riverains (se réunir) ___ à la mairie.",
+              "answers": [
+                "se sont réunis"
+              ]
+            },
+            {
+              "q": "Quand j’(être) ___ petite, nous (habiter) ___ dans une rue très calme.",
+              "answers": [
+                "étais, habitions"
+              ]
+            },
+            {
+              "q": "La semaine dernière, un camion (bloquer) ___ la rue pendant deux heures.",
+              "answers": [
+                "a bloqué"
+              ]
+            },
+            {
+              "q": "Avant, les voitures (rouler) ___ très vite devant l’école.",
+              "answers": [
+                "roulaient"
+              ]
+            },
+            {
+              "q": "Au moment de la réunion, les riverains (attendre) ___ encore une réponse.",
+              "answers": [
+                "attendaient"
+              ]
+            },
+            {
+              "q": "À la fin de la réunion, la mairie (répondre) ___ à la pétition.",
+              "answers": [
+                "a répondu"
+              ]
+            },
+            {
+              "q": "À cette époque, chaque nuit, les scooters (tourner) ___ sur la place.",
+              "answers": [
+                "tournaient"
+              ]
+            },
+            {
+              "q": "Le mois dernier, la mairie (installer) ___ deux ralentisseurs.",
+              "answers": [
+                "a installé"
+              ]
+            },
+            {
+              "q": "Pendant que les voitures (passer) ___ devant l’école, les enfants attendaient.",
+              "answers": [
+                "passaient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impersonal",
+      "title": "Безличные обороты для описания проблемы",
+      "rules": [
+        "Ставьте существительное прямо после [[il manque]]. Выражайте возможную опасность через [[il y a un risque de]] + инфинитив, нужное действие — через [[il faut]] + инфинитив.",
+        "[[Faillir]] с инфинитивом описывает то, что чуть не случилось. Для возможной опасности используйте [[risquer de]] или [[il y a un risque de]]."
+      ],
+      "examples": [
+        [
+          "Il manque un passage piéton.",
+          "Не хватает пешеходного перехода."
+        ],
+        [
+          "Il y a un risque de se faire renverser.",
+          "Есть риск попасть под машину."
+        ],
+        [
+          "Pour résoudre ce problème, il faut installer un ralentisseur.",
+          "Чтобы решить эту проблему, нужно установить лежачего полицейского."
+        ],
+        [
+          "Il a failli se faire renverser.",
+          "Он чуть не попал под машину."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Безличные обороты для описания проблемы",
+          "text": "Ставьте существительное прямо после [[il manque]]. Выражайте возможную опасность через [[il y a un risque de]] + инфинитив, нужное действие — через [[il faut]] + инфинитив.",
+          "examples": [
+            [
+              "[[Il manque]] un passage piéton.",
+              "Не хватает пешеходного перехода."
+            ],
+            [
+              "[[Il y a un risque de]] se faire renverser.",
+              "Есть риск попасть под машину."
+            ],
+            [
+              "Pour résoudre ce problème, [[il faut installer]] un ralentisseur.",
+              "Чтобы решить эту проблему, нужно установить лежачего полицейского."
+            ],
+            [
+              "Il [[a failli se faire renverser]].",
+              "Он чуть не попал под машину."
+            ],
+            [
+              "[[Il faut élargir]] les trottoirs.",
+              "Нужно расширить тротуары."
+            ]
+          ]
+        },
+        {
+          "title": "Нюанс",
+          "kind": "note",
+          "text": "[[Faillir]] с инфинитивом описывает то, что чуть не случилось. Для возможной опасности используйте [[risquer de]] или [[il y a un risque de]].",
+          "examples": [
+            [
+              "Il [[a failli se faire renverser]].",
+              "Он чуть не попал под машину."
+            ],
+            [
+              "Il [[risque de se faire renverser]].",
+              "Он рискует попасть под машину."
+            ],
+            [
+              "Il [[y a un risque de se faire renverser]].",
+              "Есть риск попасть под машину."
+            ],
+            [
+              "Un camion [[risque de bloquer]] la rue.",
+              "Грузовик может перекрыть улицу."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "impersonal-choice",
+          "title": "Недостающее, риск и решение",
+          "instruction": "Выберите вариант, который подходит к ситуации.",
+          "items": [
+            {
+              "q": "Перед школой нужен переход, которого пока нет.",
+              "answers": [
+                "Il manque un passage piéton devant l’école."
+              ],
+              "options": [
+                "Il manque un passage piéton devant l’école.",
+                "Il manque de passage piéton devant l’école.",
+                "Il faut vérifier le passage piéton devant l’école."
+              ]
+            },
+            {
+              "q": "Предупредите пешехода о возможной опасности.",
+              "answers": [
+                "Il y a un risque de se faire renverser."
+              ],
+              "options": [
+                "Il a failli se faire renverser.",
+                "Il y a un risque de se faire renverser.",
+                "Il manque un passage piéton."
+              ]
+            },
+            {
+              "q": "Сообщите, что прохожий чуть не попал под машину. Это уже произошло.",
+              "answers": [
+                "Il a failli se faire renverser."
+              ],
+              "options": [
+                "Il risque de se faire renverser.",
+                "Il y a un risque de se faire renverser.",
+                "Il a failli se faire renverser."
+              ]
+            },
+            {
+              "q": "Нужно установить лежачего полицейского.",
+              "answers": [
+                "Il faut installer un ralentisseur."
+              ],
+              "options": [
+                "Il faut installer un ralentisseur.",
+                "Il faut d’installer un ralentisseur.",
+                "Il manque d’installer un ralentisseur."
+              ]
+            },
+            {
+              "q": "Не хватает парковки у въезда в квартал.",
+              "answers": [
+                "Il manque un parking à l’entrée du quartier."
+              ],
+              "options": [
+                "Il faut un passage piéton à l’entrée du quartier.",
+                "Il manque un parking à l’entrée du quartier.",
+                "Il manque de parking à l’entrée du quartier."
+              ]
+            },
+            {
+              "q": "Сообщите, что необходимо проверить скорость.",
+              "answers": [
+                "Il faut vérifier la vitesse."
+              ],
+              "options": [
+                "Il y a un risque de vérifier la vitesse.",
+                "Il manque de vérifier la vitesse.",
+                "Il faut vérifier la vitesse."
+              ]
+            },
+            {
+              "q": "Предупредите водителя, что он рискует перекрыть улицу. Начните с Vous.",
+              "answers": [
+                "Vous risquez de bloquer la rue."
+              ],
+              "options": [
+                "Vous avez failli bloquer la rue.",
+                "Vous risquez de bloquer la rue.",
+                "Vous devez bloquer la rue."
+              ]
+            },
+            {
+              "q": "Не хватает знака ограничения скорости.",
+              "answers": [
+                "Il manque un panneau de limitation de vitesse."
+              ],
+              "options": [
+                "Il manque de panneau de limitation de vitesse.",
+                "Il manque un panneau de limitation de vitesse.",
+                "Il faut élargir les trottoirs."
+              ]
+            },
+            {
+              "q": "Нужно расширить тротуары ради удобства пешеходов.",
+              "answers": [
+                "Il faut élargir les trottoirs."
+              ],
+              "options": [
+                "Il faut à élargir les trottoirs.",
+                "Il y a un risque d’élargir les trottoirs.",
+                "Il faut élargir les trottoirs."
+              ]
+            },
+            {
+              "q": "Нужно обеспечить соблюдение ограничения скорости.",
+              "answers": [
+                "Il faut faire respecter la limitation de vitesse."
+              ],
+              "options": [
+                "Il faut faire respecter la limitation de vitesse.",
+                "Il manque faire respecter la limitation de vitesse.",
+                "Il faut de faire respecter la limitation de vitesse."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plural-verbs",
+      "title": "Окончание -ent во множественном числе",
+      "rules": [
+        "С подлежащим во множественном числе в третьем лице пишите [[-ent]] в формах вроде [[passent]] и [[accélèrent]]. Это окончание не произносится."
+      ],
+      "examples": [
+        [
+          "Certaines motos accélèrent.",
+          "Некоторые мотоциклы ускоряются."
+        ],
+        [
+          "De plus en plus de véhicules passent.",
+          "Проезжает всё больше транспортных средств."
+        ],
+        [
+          "Ils se plaignent.",
+          "Они жалуются."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Окончание -ent во множественном числе",
+          "text": "С подлежащим во множественном числе в третьем лице пишите [[-ent]] в формах вроде [[passent]] и [[accélèrent]]. Это окончание не произносится.",
+          "examples": [
+            [
+              "Certaines motos [[accélèrent]].",
+              "Некоторые мотоциклы ускоряются."
+            ],
+            [
+              "De plus en plus de véhicules [[passent]].",
+              "Проезжает всё больше транспортных средств."
+            ],
+            [
+              "Ils [[se plaignent]].",
+              "Они жалуются."
+            ],
+            [
+              "Les voitures [[roulent]] vite.",
+              "Машины едут быстро."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plural-spelling",
+          "title": "Глагол и подлежащее",
+          "instruction": "Впишите форму, которая подходит по смыслу и грамматике.",
+          "items": [
+            {
+              "q": "Certaines motos ___ au feu. (accélérer, présent)",
+              "answers": [
+                "accélèrent"
+              ],
+              "options": [
+                "accélèrent",
+                "accélère",
+                "accélérez"
+              ]
+            },
+            {
+              "q": "De plus en plus de véhicules ___ dans la rue. (passer, présent)",
+              "answers": [
+                "passent"
+              ],
+              "options": [
+                "passe",
+                "passent",
+                "passez"
+              ]
+            },
+            {
+              "q": "Les riverains ___. (жаловаться, présent)",
+              "answers": [
+                "se plaignent"
+              ],
+              "options": [
+                "se plaint",
+                "nous plaignons",
+                "se plaignent"
+              ]
+            },
+            {
+              "q": "Les voitures ___ vite devant l’école. (rouler, présent)",
+              "answers": [
+                "roulent"
+              ],
+              "options": [
+                "roulent",
+                "roule",
+                "roulez"
+              ]
+            },
+            {
+              "q": "Les habitants ___ la création d’un parking. (demander, présent)",
+              "answers": [
+                "demandent"
+              ],
+              "options": [
+                "demande",
+                "demandent",
+                "demandez"
+              ]
+            },
+            {
+              "q": "Les camions ___ la rue. (bloquer, présent)",
+              "answers": [
+                "bloquent"
+              ],
+              "options": [
+                "bloque",
+                "bloquez",
+                "bloquent"
+              ]
+            },
+            {
+              "q": "Les habitants ___ l’élargissement des trottoirs. (réclamer, présent)",
+              "answers": [
+                "réclament"
+              ],
+              "options": [
+                "réclament",
+                "réclame",
+                "réclamez"
+              ]
+            },
+            {
+              "q": "Les scooters ___ sur la place. (tourner, présent)",
+              "answers": [
+                "tournent"
+              ],
+              "options": [
+                "tourne",
+                "tournent",
+                "tournez"
+              ]
+            },
+            {
+              "q": "Les caméras ___ la place. (contrôler, présent)",
+              "answers": [
+                "contrôlent"
+              ],
+              "options": [
+                "contrôle",
+                "contrôlez",
+                "contrôlent"
+              ]
+            },
+            {
+              "q": "Les riverains ___ les problèmes de bruit. (signaler, présent)",
+              "answers": [
+                "signalent"
+              ],
+              "options": [
+                "signalent",
+                "signale",
+                "signalez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "homophones",
+      "title": "На письме a, à, et и est",
+      "rules": [
+        "[[a]] — форма avoir, [[à]] — предлог, [[et]] соединяет слова или действия, [[est]] — форма être."
+      ],
+      "examples": [
+        [
+          "Serait-il possible de limiter le passage des camions et de vérifier que la limitation de vitesse est respectée ?",
+          "Нельзя ли ограничить проезд грузовиков и проверить, соблюдается ли ограничение скорости?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "На письме a, à, et и est",
+          "text": "[[a]] — форма avoir, [[à]] — предлог, [[et]] соединяет слова или действия, [[est]] — форма être.",
+          "examples": [
+            [
+              "Serait-il possible de limiter le passage des camions [[et]] de vérifier que la limitation de vitesse [[est]] respectée ?",
+              "Нельзя ли ограничить проезд грузовиков и проверить, соблюдается ли ограничение скорости?"
+            ],
+            [
+              "Il [[a]] répondu [[à]] la pétition.",
+              "Он ответил на петицию."
+            ],
+            [
+              "Le projet [[est]] [[à]] l’étude.",
+              "Проект на рассмотрении."
+            ],
+            [
+              "Le maire [[a]] une demande [[et]] une pétition.",
+              "У мэра есть просьба и петиция."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "homophones-choice",
+          "title": "Выбор написания",
+          "instruction": "Выберите вариант, который подходит к ситуации.",
+          "items": [
+            {
+              "q": "Il ___ répondu à notre pétition.",
+              "answers": [
+                "a"
+              ],
+              "options": [
+                "a",
+                "à",
+                "est",
+                "et"
+              ]
+            },
+            {
+              "q": "Nous écrivons ___ la mairie.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "a",
+                "à",
+                "et",
+                "est"
+              ]
+            },
+            {
+              "q": "Le projet ___ à l’étude.",
+              "answers": [
+                "est"
+              ],
+              "options": [
+                "et",
+                "a",
+                "est",
+                "à"
+              ]
+            },
+            {
+              "q": "Il faut contrôler les scooters ___ vérifier la vitesse.",
+              "answers": [
+                "et"
+              ],
+              "options": [
+                "est",
+                "à",
+                "a",
+                "et"
+              ]
+            },
+            {
+              "q": "La réunion ___ lieu à la mairie.",
+              "answers": [
+                "a"
+              ],
+              "options": [
+                "a",
+                "à",
+                "et",
+                "est"
+              ]
+            },
+            {
+              "q": "C’est ___ cause du bruit.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "a",
+                "à",
+                "est",
+                "et"
+              ]
+            },
+            {
+              "q": "La réponse ___ défavorable.",
+              "answers": [
+                "est"
+              ],
+              "options": [
+                "et",
+                "a",
+                "est",
+                "à"
+              ]
+            },
+            {
+              "q": "Les voitures ___ les camions passent devant l’école.",
+              "answers": [
+                "et"
+              ],
+              "options": [
+                "est",
+                "a",
+                "à",
+                "et"
+              ]
+            },
+            {
+              "q": "La vitesse est limitée ___ 30 km/h.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "a",
+                "et",
+                "est"
+              ]
+            },
+            {
+              "q": "La rue ___ bloquée par un camion.",
+              "answers": [
+                "est"
+              ],
+              "options": [
+                "et",
+                "est",
+                "a",
+                "à"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "Согласование причастия с être",
+      "rules": [
+        "В формах с [[être]] согласуйте причастие с подлежащим: женский род добавляет -e, множественное число — -s. Сохраняйте é в формах [[respecté]] и [[vérifié]]."
+      ],
+      "examples": [
+        [
+          "La limitation est respectée.",
+          "Ограничение соблюдается."
+        ],
+        [
+          "Nous avons été confrontés à ces problèmes à plusieurs reprises.",
+          "Мы несколько раз столкнулись с этими проблемами."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование причастия с être",
+          "text": "В формах с [[être]] согласуйте причастие с подлежащим: женский род добавляет -e, множественное число — -s. Сохраняйте é в формах [[respecté]] и [[vérifié]].",
+          "examples": [
+            [
+              "La limitation [[est respectée]].",
+              "Ограничение соблюдается."
+            ],
+            [
+              "Nous [[avons été confrontés]] à ces problèmes à plusieurs reprises.",
+              "Мы несколько раз столкнулись с этими проблемами."
+            ],
+            [
+              "Le passage [[est bloqué]].",
+              "Проезд перекрыт."
+            ],
+            [
+              "Les rues [[sont bloquées]].",
+              "Улицы перекрыты."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Согласование на примере bloqué",
+              "columns": [
+                {
+                  "label": "Подлежащее"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской род, единственное число",
+                  "le passage est bloqué"
+                ],
+                [
+                  "Женский род, единственное число",
+                  "la rue est bloquée"
+                ],
+                [
+                  "Мужской род, множественное число",
+                  "les passages sont bloqués"
+                ],
+                [
+                  "Женский род, множественное число",
+                  "les rues sont bloquées"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "agreement-fill",
+          "title": "Род и число причастия",
+          "instruction": "Впишите форму, которая подходит по смыслу и грамматике.",
+          "items": [
+            {
+              "q": "La limitation de vitesse est ___ (respecter).",
+              "answers": [
+                "respectée"
+              ]
+            },
+            {
+              "q": "Le passage est ___ (bloquer).",
+              "answers": [
+                "bloqué"
+              ]
+            },
+            {
+              "q": "Les rues sont ___ (bloquer).",
+              "answers": [
+                "bloquées"
+              ]
+            },
+            {
+              "q": "Les caméras sont ___ (installer).",
+              "answers": [
+                "installées"
+              ]
+            },
+            {
+              "q": "Le panneau est ___ (installer).",
+              "answers": [
+                "installé"
+              ]
+            },
+            {
+              "q": "Les trottoirs sont ___ (élargir).",
+              "answers": [
+                "élargis"
+              ]
+            },
+            {
+              "q": "La vitesse est ___ (vérifier).",
+              "answers": [
+                "vérifiée"
+              ]
+            },
+            {
+              "q": "Les projets sont ___ (étudier).",
+              "answers": [
+                "étudiés"
+              ]
+            },
+            {
+              "q": "La place est ___ (végétaliser).",
+              "answers": [
+                "végétalisée"
+              ]
+            },
+            {
+              "q": "Les parkings sont ___ (aménager).",
+              "answers": [
+                "aménagés"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "De или des после существительного",
+      "rules": [
+        "В [[le passage des camions]] форма des объединяет de + les и указывает на грузовики как категорию или известную группу. [[Le passage de camions]] обозначает проезд неопределённых грузовиков. Слово [[camion]] пишется через i."
+      ],
+      "examples": [
+        [
+          "le passage des camions",
+          "проезд грузовиков как категории"
+        ],
+        [
+          "le passage de camions",
+          "проезд каких-то грузовиков"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De или des после существительного",
+          "text": "В [[le passage des camions]] форма des объединяет de + les и указывает на грузовики как категорию или известную группу. [[Le passage de camions]] обозначает проезд неопределённых грузовиков. Слово [[camion]] пишется через i.",
+          "examples": [
+            [
+              "le passage [[des camions]]",
+              "проезд грузовиков как категории"
+            ],
+            [
+              "le passage [[de camions]]",
+              "проезд каких-то грузовиков"
+            ],
+            [
+              "le bruit [[des scooters]] de la place",
+              "шум тех скутеров, которые ездят по площади"
+            ],
+            [
+              "l’installation [[de ralentisseurs]]",
+              "установка лежачих полицейских, количество и конкретные объекты не уточнены"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "articles-choice",
+          "title": "Уточните, о каких объектах речь",
+          "instruction": "Выберите вариант, который подходит к ситуации.",
+          "items": [
+            {
+              "q": "Речь обо всех грузовиках как категории. Limiter le passage ___.",
+              "answers": [
+                "des camions"
+              ],
+              "options": [
+                "des camions",
+                "de camions",
+                "des camons"
+              ]
+            },
+            {
+              "q": "Зафиксировали проезд нескольких неизвестных грузовиков. Le passage ___ a été signalé.",
+              "answers": [
+                "de camions"
+              ],
+              "options": [
+                "des camions",
+                "de camions",
+                "de camons"
+              ]
+            },
+            {
+              "q": "Нужно расширить конкретные тротуары у школы. L’élargissement ___ devant l’école.",
+              "answers": [
+                "des trottoirs"
+              ],
+              "options": [
+                "de trottoirs",
+                "de le trottoirs",
+                "des trottoirs"
+              ]
+            },
+            {
+              "q": "Просят установить лежачих полицейских, конкретных устройств пока нет. L’installation ___.",
+              "answers": [
+                "de ralentisseurs"
+              ],
+              "options": [
+                "de ralentisseurs",
+                "des ralentisseurs",
+                "de les ralentisseurs"
+              ]
+            },
+            {
+              "q": "Мэрия изучает установку камер, модели и количество пока неизвестны. L’installation ___.",
+              "answers": [
+                "de caméras"
+              ],
+              "options": [
+                "des caméras",
+                "de caméras",
+                "de les caméras"
+              ]
+            },
+            {
+              "q": "Проверяют именно уже установленные на площади камеры. La vérification ___ de la place.",
+              "answers": [
+                "des caméras"
+              ],
+              "options": [
+                "de caméras",
+                "de la caméras",
+                "des caméras"
+              ]
+            },
+            {
+              "q": "Речь о шуме именно тех скутеров, которые ездят по площади. Le bruit ___ qui tournent sur la place.",
+              "answers": [
+                "des scooters"
+              ],
+              "options": [
+                "des scooters",
+                "de scooters",
+                "de le scooters"
+              ]
+            },
+            {
+              "q": "Предложили создать парковки без уточнения, какие именно. La création ___.",
+              "answers": [
+                "de parkings"
+              ],
+              "options": [
+                "des parkings",
+                "de parkings",
+                "de les parkings"
+              ]
+            },
+            {
+              "q": "Речь об обустройстве парковок, уже существующих на въезде. L’aménagement ___ déjà présents à l’entrée.",
+              "answers": [
+                "des parkings"
+              ],
+              "options": [
+                "de parkings",
+                "de le parkings",
+                "des parkings"
+              ]
+            },
+            {
+              "q": "Требуют проверить лежачих полицейских, которые уже стоят у школы. La vérification ___ déjà installés devant l’école.",
+              "answers": [
+                "des ralentisseurs"
+              ],
+              "options": [
+                "des ralentisseurs",
+                "de ralentisseurs",
+                "de la ralentisseurs"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexive",
+      "title": "Accélérer и arrêter с se и без se",
+      "rules": [
+        "Для транспорта и водителей используйте [[accélérer]], для ускорения процесса или ритма — [[s’accélérer]]. [[Arrêter de]] означает «перестать что-то делать», [[s’arrêter]] — «остановиться»."
+      ],
+      "examples": [
+        [
+          "Les motos accélèrent au feu.",
+          "Мотоциклы газуют у светофора."
+        ],
+        [
+          "Le monde s’accélère.",
+          "Мир ускоряется."
+        ],
+        [
+          "Arrête !",
+          "Перестань!"
+        ],
+        [
+          "La voiture s’arrête au feu.",
+          "Машина останавливается у светофора."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Accélérer и arrêter с se и без se",
+          "text": "Для транспорта и водителей используйте [[accélérer]], для ускорения процесса или ритма — [[s’accélérer]]. [[Arrêter de]] означает «перестать что-то делать», [[s’arrêter]] — «остановиться».",
+          "examples": [
+            [
+              "Les motos [[accélèrent]] au feu.",
+              "Мотоциклы газуют у светофора."
+            ],
+            [
+              "Le monde [[s’accélère]].",
+              "Мир ускоряется."
+            ],
+            [
+              "[[Arrête]] !",
+              "Перестань!"
+            ],
+            [
+              "La voiture [[s’arrête]] au feu.",
+              "Машина останавливается у светофора."
+            ],
+            [
+              "Les scooters [[arrêtent de tourner]] sur la place.",
+              "Скутеры перестают ездить кругами по площади."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reflexive-choice",
+          "title": "Движение и прекращение действия",
+          "instruction": "Выберите вариант, который подходит к ситуации.",
+          "items": [
+            {
+              "q": "Мотоциклы набирают скорость у светофора. Les motos ___ au feu.",
+              "answers": [
+                "accélèrent"
+              ],
+              "options": [
+                "accélèrent",
+                "s’accélèrent",
+                "s’arrêtent"
+              ]
+            },
+            {
+              "q": "Мир ускоряется. Le monde ___.",
+              "answers": [
+                "s’accélère"
+              ],
+              "options": [
+                "accélèrent",
+                "s’accélère",
+                "s’arrête"
+              ]
+            },
+            {
+              "q": "Машина останавливается у светофора. La voiture ___ au feu.",
+              "answers": [
+                "s’arrête"
+              ],
+              "options": [
+                "arrête de",
+                "accélère",
+                "s’arrête"
+              ]
+            },
+            {
+              "q": "Вы просите собеседника прекратить действие. ___, s’il te plaît !",
+              "answers": [
+                "Arrête"
+              ],
+              "options": [
+                "Arrête",
+                "Accélère",
+                "Arrêtons"
+              ]
+            },
+            {
+              "q": "По ночам скутеры перестают ездить кругами по площади. La nuit, les scooters ___ (перестают ездить кругами) sur la place.",
+              "answers": [
+                "arrêtent de tourner"
+              ],
+              "options": [
+                "s’arrêtent de tourner",
+                "arrêtent de tourner",
+                "accélèrent"
+              ]
+            },
+            {
+              "q": "Грузовики набирают скорость после светофора. Les camions ___ après le feu.",
+              "answers": [
+                "accélèrent"
+              ],
+              "options": [
+                "s’accélèrent",
+                "s’arrêtent",
+                "accélèrent"
+              ]
+            },
+            {
+              "q": "Движение замирает, машины останавливаются перед школой. Les voitures ___ devant l’école.",
+              "answers": [
+                "s’arrêtent"
+              ],
+              "options": [
+                "s’arrêtent",
+                "accélèrent",
+                "arrêtent de"
+              ]
+            },
+            {
+              "q": "Темп жизни ускоряется. Le rythme de vie ___.",
+              "answers": [
+                "s’accélère"
+              ],
+              "options": [
+                "accélèrent",
+                "s’accélère",
+                "s’arrête"
+              ]
+            },
+            {
+              "q": "Грузовик перестал перекрывать улицу. Le camion ___ (перестал перекрывать) la rue.",
+              "answers": [
+                "a arrêté de bloquer"
+              ],
+              "options": [
+                "s’est arrêté de bloquer",
+                "a failli bloquer",
+                "a arrêté de bloquer"
+              ]
+            },
+            {
+              "q": "Попросите водителей остановиться у светофора. Il faut ___ (остановиться) au feu.",
+              "answers": [
+                "s’arrêter"
+              ],
+              "options": [
+                "s’arrêter",
+                "arrêter de rouler vite",
+                "accélérer"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second-group",
+      "title": "Глаголы élargir, agrandir и ralentir",
+      "rules": [
+        "Глаголы [[élargir]], [[agrandir]] и [[ralentir]] образованы от прилагательных. В présent у них с nous окончание [[-issons]], с vous — [[-issez]], с ils или elles — [[-issent]]."
+      ],
+      "examples": [
+        [
+          "large → élargir → nous élargissons",
+          "широкий → расширять → мы расширяем"
+        ],
+        [
+          "lent → ralentir → nous ralentissons",
+          "медленный → замедлять → мы замедляем"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Глаголы élargir, agrandir и ralentir",
+          "text": "Глаголы [[élargir]], [[agrandir]] и [[ralentir]] образованы от прилагательных. В présent у них с nous окончание [[-issons]], с vous — [[-issez]], с ils или elles — [[-issent]].",
+          "examples": [
+            [
+              "large → élargir → nous [[élargissons]]",
+              "широкий → расширять → мы расширяем"
+            ],
+            [
+              "lent → ralentir → nous [[ralentissons]]",
+              "медленный → замедлять → мы замедляем"
+            ],
+            [
+              "La mairie [[agrandit]] le parking.",
+              "Мэрия расширяет парковку."
+            ],
+            [
+              "Les voitures [[ralentissent]] devant l’école.",
+              "Машины снижают скорость перед школой."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Présent на примере ralentir",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Я",
+                  "je ralentis"
+                ],
+                [
+                  "Ты",
+                  "tu ralentis"
+                ],
+                [
+                  "Он / она",
+                  "il / elle ralentit"
+                ],
+                [
+                  "Мы",
+                  "nous ralentissons"
+                ],
+                [
+                  "Вы",
+                  "vous ralentissez"
+                ],
+                [
+                  "Они",
+                  "ils / elles ralentissent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "second-group-fill",
+          "title": "Формы в présent",
+          "instruction": "Впишите форму, которая подходит по смыслу и грамматике.",
+          "items": [
+            {
+              "q": "Nous (élargir) ___ les trottoirs.",
+              "answers": [
+                "élargissons"
+              ]
+            },
+            {
+              "q": "Vous (ralentir) ___ devant l’école.",
+              "answers": [
+                "ralentissez"
+              ]
+            },
+            {
+              "q": "La mairie (agrandir) ___ le parking.",
+              "answers": [
+                "agrandit"
+              ]
+            },
+            {
+              "q": "Les voitures (ralentir) ___ au feu.",
+              "answers": [
+                "ralentissent"
+              ]
+            },
+            {
+              "q": "Vous (élargir) ___ le trottoir devant la mairie.",
+              "answers": [
+                "élargissez"
+              ]
+            },
+            {
+              "q": "Je (ralentir) ___ devant le passage piéton.",
+              "answers": [
+                "ralentis"
+              ]
+            },
+            {
+              "q": "Nous (agrandir) ___ le parking à l’entrée du quartier.",
+              "answers": [
+                "agrandissons"
+              ]
+            },
+            {
+              "q": "Les habitants (élargir) ___ le passage.",
+              "answers": [
+                "élargissent"
+              ]
+            },
+            {
+              "q": "Tu (agrandir) ___ le parking près de la place.",
+              "answers": [
+                "agrandis"
+              ]
+            },
+            {
+              "q": "Le camion (ralentir) ___ à l’entrée du quartier.",
+              "answers": [
+                "ralentit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nominalisation",
+      "title": "Названия действий",
+      "rules": [
+        "В официальном письме и петиции можно назвать предлагаемое действие существительным. Запоминайте его вместе с артиклем, например [[limiter → la limitation]]."
+      ],
+      "examples": [
+        [
+          "limiter → la limitation",
+          "ограничение"
+        ],
+        [
+          "installer → l’installation",
+          "установка"
+        ],
+        [
+          "aménager → l’aménagement",
+          "обустройство"
+        ],
+        [
+          "élargir → l’élargissement",
+          "расширение в ширину"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Названия действий",
+          "text": "В официальном письме и петиции можно назвать предлагаемое действие существительным. Запоминайте его вместе с артиклем, например [[limiter → la limitation]].",
+          "examples": [
+            [
+              "limiter → [[la limitation]]",
+              "ограничение"
+            ],
+            [
+              "installer → [[l’installation]]",
+              "установка"
+            ],
+            [
+              "aménager → [[l’aménagement]]",
+              "обустройство"
+            ],
+            [
+              "élargir → [[l’élargissement]]",
+              "расширение в ширину"
+            ],
+            [
+              "créer → [[la création]]",
+              "создание"
+            ],
+            [
+              "piétonniser → [[la piétonnisation]]",
+              "превращение в пешеходную зону"
+            ],
+            [
+              "végétaliser → [[la végétalisation]]",
+              "озеленение"
+            ],
+            [
+              "agrandir → [[l’agrandissement]]",
+              "увеличение площади"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "От глагола к существительному",
+              "columns": [
+                {
+                  "label": "Глагол"
+                },
+                {
+                  "label": "Существительное",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "limiter",
+                  "la limitation"
+                ],
+                [
+                  "installer",
+                  "l’installation"
+                ],
+                [
+                  "aménager",
+                  "l’aménagement"
+                ],
+                [
+                  "élargir",
+                  "l’élargissement"
+                ],
+                [
+                  "créer",
+                  "la création"
+                ],
+                [
+                  "piétonniser",
+                  "la piétonnisation"
+                ],
+                [
+                  "végétaliser",
+                  "la végétalisation"
+                ],
+                [
+                  "agrandir",
+                  "l’agrandissement"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nominalisation-context",
+          "title": "Назовите действие в контексте",
+          "instruction": "Замените глагол существительным. Впишите весь оборот с артиклем.",
+          "items": [
+            {
+              "q": "Ограничить скорость → ___ (ограничение скорости).",
+              "answers": [
+                "la limitation de vitesse"
+              ]
+            },
+            {
+              "q": "Установить камеры → ___ (установка камер).",
+              "answers": [
+                "l’installation de caméras"
+              ]
+            },
+            {
+              "q": "Обустройство площади. Напишите со словом от aménager.",
+              "answers": [
+                "l’aménagement de la place"
+              ]
+            },
+            {
+              "q": "Расширить тротуары → ___ (расширение тротуаров).",
+              "answers": [
+                "l’élargissement des trottoirs"
+              ]
+            },
+            {
+              "q": "Создать парковку → ___ (создание парковки).",
+              "answers": [
+                "la création d’un parking"
+              ]
+            },
+            {
+              "q": "Сделать площадь пешеходной → ___ (превращение площади в пешеходную зону).",
+              "answers": [
+                "la piétonnisation de la place"
+              ]
+            },
+            {
+              "q": "Озеленить улицу → ___ (озеленение улицы).",
+              "answers": [
+                "la végétalisation de la rue"
+              ]
+            },
+            {
+              "q": "Увеличить площадь парковки → ___ (расширение парковки).",
+              "answers": [
+                "l’agrandissement du parking"
+              ]
+            },
+            {
+              "q": "Проверка скорости. Напишите со словом от vérifier.",
+              "answers": [
+                "la vérification de la vitesse"
+              ]
+            },
+            {
+              "q": "Обустройство пешеходного перехода. Напишите со словом от aménager.",
+              "answers": [
+                "l’aménagement d’un passage piéton"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [],
+  "homework": {
+    "title": "Официальное письмо мэру",
+    "instruction": "Напишите мэру своего города официальное письмо о проблеме в вашем районе (180–200 слов). Используйте conditionnel и хотя бы один глагол требования с que и subjonctif. Отправьте письмо преподавателю на проверку.",
+    "prompts": [
+      "Укажите тему письма в строке Objet.",
+      "Выберите обращение и поставьте после него запятую.",
+      "Представьтесь и объясните, по какому поводу пишете.",
+      "Опишите проблему и приведите конкретные примеры.",
+      "Объясните, как проблема влияет на вас или на жителей района.",
+      "Сформулируйте вежливую просьбу и предложите решение.",
+      "Поблагодарите адресата, затем укажите имя и фамилию."
+    ]
+  },
+  "final": {
+    "title": "Письмо о шуме и безопасности у школы",
+    "paragraphs": [
+      "Madame la Maire,\nJ’habite {{0}} (в квартале) et je vous écris {{1}} (по поводу шума). Les motos {{2}} (набирают скорость) au feu et {{3}} (так шумят) que j’ai {{4}} (трудности с концентрацией). Nous {{5}} (сообщили, passé composé) ce problème {{6}} (несколько раз).",
+      "Les riverains {{7}} (собрались, passé composé) à la mairie la semaine dernière. Ce jour-là, il {{8}} (было, фон) froid. Devant l’école, il {{9}} (не хватает) un passage piéton. Il y a un risque {{10}} (попасть под машину).",
+      "{{11}} (нельзя ли было бы, с инверсией) {{12}} (установить) des ralentisseurs ? Nous souhaiterions aussi que la place {{13}} (стала) piétonne. Si on {{14}} (ограничил) le passage des camions, les cyclistes {{15}} (могли бы) circuler en sécurité. Le projet de parking est {{16}} (на рассмотрении) et la végétalisation de la place est envisagée {{17}} (в среднесрочной перспективе). Je vous remercie de l’attention que vous {{18}} (уделите) {{19}} (моей просьбе)."
+    ],
+    "gaps": [
+      {
+        "answer": "dans le quartier",
+        "options": [
+          "dans le quartier",
+          "à l’étude",
+          "en vigueur"
+        ]
+      },
+      {
+        "answer": "au sujet du bruit",
+        "options": [
+          "à plusieurs reprises",
+          "au sujet du bruit",
+          "à moyen terme"
+        ]
+      },
+      {
+        "answer": "accélèrent",
+        "options": [
+          "s’accélèrent",
+          "accélère",
+          "accélèrent"
+        ]
+      },
+      {
+        "answer": "font tellement de bruit",
+        "options": [
+          "font tellement de bruit",
+          "élargissent les trottoirs",
+          "installent des caméras"
+        ]
+      },
+      {
+        "answer": "du mal à me concentrer",
+        "options": [
+          "un passage piéton",
+          "du mal à me concentrer",
+          "une réponse défavorable"
+        ]
+      },
+      {
+        "answer": "avons signalé",
+        "options": [
+          "avons végétalisé",
+          "avons élargi",
+          "avons signalé"
+        ]
+      },
+      {
+        "answer": "à plusieurs reprises",
+        "options": [
+          "à plusieurs reprises",
+          "en vigueur",
+          "à l’étude"
+        ]
+      },
+      {
+        "answer": "se sont réunis",
+        "options": [
+          "se réunissent",
+          "se sont réunis",
+          "se réunissait"
+        ]
+      },
+      {
+        "answer": "faisait",
+        "options": [
+          "fasse",
+          "ferait",
+          "faisait"
+        ]
+      },
+      {
+        "answer": "manque",
+        "options": [
+          "manque",
+          "étudie",
+          "accélère"
+        ]
+      },
+      {
+        "answer": "de se faire renverser",
+        "options": [
+          "d’agrandir la place",
+          "de se faire renverser",
+          "de répondre à la pétition"
+        ]
+      },
+      {
+        "answer": "Serait-il possible",
+        "options": [
+          "Serait-t-il possible",
+          "Serait il possible",
+          "Serait-il possible"
+        ]
+      },
+      {
+        "answer": "d’installer",
+        "options": [
+          "d’installer",
+          "à installer",
+          "de l’installation"
+        ]
+      },
+      {
+        "answer": "devienne",
+        "options": [
+          "devenait",
+          "devienne",
+          "deviendrait"
+        ]
+      },
+      {
+        "answer": "limitait",
+        "options": [
+          "limiterait",
+          "limitera",
+          "limitait"
+        ]
+      },
+      {
+        "answer": "pourraient",
+        "options": [
+          "pourraient",
+          "puisse",
+          "pourrait"
+        ]
+      },
+      {
+        "answer": "à l’étude",
+        "options": [
+          "au sujet du bruit",
+          "à l’étude",
+          "à plusieurs reprises"
+        ]
+      },
+      {
+        "answer": "à moyen terme",
+        "options": [
+          "en vigueur",
+          "au feu",
+          "à moyen terme"
+        ]
+      },
+      {
+        "answer": "porteriez",
+        "options": [
+          "porteriez",
+          "portiez",
+          "porterez"
+        ]
+      },
+      {
+        "answer": "à ma demande",
+        "options": [
+          "de ma demande",
+          "à ma demande",
+          "pour ma demande"
+        ]
+      }
+    ]
+  }
+}
