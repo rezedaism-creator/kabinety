@@ -1,0 +1,2524 @@
+{
+  "id": "l20261126",
+  "date": "26 ноября",
+  "sortDate": "2026-11-26",
+  "art": "street",
+  "title": "Здоровье и образ жизни",
+  "subtitle": "Вы потренируетесь говорить о самочувствии и формулировать обещания о здоровых привычках.",
+  "book": "Mon alter ego 3 · Dossier 1 · Leçon 1 · с. 18–23",
+  "vocab": [
+    [
+      "l’obésité",
+      "ожирение"
+    ],
+    [
+      "le surpoids",
+      "лишний вес"
+    ],
+    [
+      "le diabète",
+      "диабет"
+    ],
+    [
+      "une maladie cardiovasculaire",
+      "сердечно-сосудистое заболевание"
+    ],
+    [
+      "l’hypertension",
+      "повышенное давление"
+    ],
+    [
+      "l’hypotension",
+      "пониженное давление"
+    ],
+    [
+      "la pression artérielle",
+      "артериальное давление"
+    ],
+    [
+      "la tension",
+      "артериальное давление"
+    ],
+    [
+      "l’essoufflement",
+      "одышка"
+    ],
+    [
+      "être essoufflé(e)",
+      "задыхаться"
+    ],
+    [
+      "avoir du mal à respirer",
+      "с трудом дышать"
+    ],
+    [
+      "une blessure",
+      "травма, рана"
+    ],
+    [
+      "se couper",
+      "порезаться"
+    ],
+    [
+      "la dépression",
+      "депрессия"
+    ],
+    [
+      "déprimé(e)",
+      "подавленный"
+    ],
+    [
+      "craquer",
+      "не выдержать, сломаться"
+    ],
+    [
+      "faire un burn-out",
+      "выгореть"
+    ],
+    [
+      "un traitement",
+      "лечение"
+    ],
+    [
+      "un médicament",
+      "лекарство"
+    ],
+    [
+      "les aliments sucrés",
+      "сладкие продукты"
+    ],
+    [
+      "faire un régime",
+      "сидеть на диете"
+    ],
+    [
+      "prendre du poids",
+      "набрать вес"
+    ],
+    [
+      "perdre du poids",
+      "сбросить вес"
+    ],
+    [
+      "surveiller sa tension",
+      "следить за давлением"
+    ],
+    [
+      "surveiller son alimentation",
+      "следить за питанием"
+    ],
+    [
+      "une caméra de surveillance",
+      "камера видеонаблюдения"
+    ],
+    [
+      "le bien-être",
+      "благополучие, хорошее самочувствие"
+    ],
+    [
+      "manger mieux",
+      "лучше питаться"
+    ],
+    [
+      "bouger plus",
+      "больше двигаться"
+    ],
+    [
+      "penser différemment",
+      "думать иначе"
+    ],
+    [
+      "modifier son alimentation",
+      "изменить питание"
+    ],
+    [
+      "retrouver goût à l’activité physique",
+      "снова полюбить физическую активность"
+    ],
+    [
+      "gérer ses émotions",
+      "управлять эмоциями"
+    ],
+    [
+      "gérer son stress",
+      "справляться со стрессом"
+    ],
+    [
+      "lâcher prise",
+      "отпустить ситуацию"
+    ],
+    [
+      "le calme",
+      "спокойствие"
+    ],
+    [
+      "la sérénité",
+      "безмятежность"
+    ],
+    [
+      "la tranquillité d’esprit",
+      "душевный покой"
+    ],
+    [
+      "démarrer un sport",
+      "начать занятия спортом"
+    ],
+    [
+      "reprendre un sport",
+      "возобновить занятия спортом"
+    ],
+    [
+      "prévenir les risques liés au surpoids",
+      "предупреждать риски, связанные с лишним весом"
+    ],
+    [
+      "se rétablir après une maladie",
+      "восстановиться после болезни"
+    ],
+    [
+      "minimiser les effets de l’âge",
+      "уменьшить влияние возраста"
+    ],
+    [
+      "prendre soin de soi",
+      "заботиться о себе"
+    ],
+    [
+      "prendre soin de sa santé",
+      "заботиться о здоровье"
+    ],
+    [
+      "une mauvaise habitude",
+      "вредная привычка"
+    ],
+    [
+      "arrêter de fumer",
+      "бросить курить"
+    ],
+    [
+      "la médecine préventive",
+      "профилактическая медицина"
+    ],
+    [
+      "avoir une consultation",
+      "получить консультацию"
+    ],
+    [
+      "consulter un spécialiste",
+      "обратиться к специалисту"
+    ],
+    [
+      "prendre rendez-vous chez un médecin",
+      "записаться к врачу"
+    ],
+    [
+      "faire de la musculation",
+      "заниматься силовыми упражнениями"
+    ],
+    [
+      "mouillé(e)",
+      "мокрый"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Болезни и симптомы",
+      "size": 26
+    },
+    {
+      "title": "Здоровый образ жизни",
+      "size": 27
+    }
+  ],
+  "notes": [
+    [
+      "surveiller",
+      "следить, присматривать"
+    ],
+    [
+      "augmenter",
+      "увеличивать(ся)"
+    ],
+    [
+      "sain / saine",
+      "здоровый"
+    ],
+    [
+      "passer (du temps)",
+      "провести (время)"
+    ],
+    [
+      "gérer / diriger",
+      "справляться, управлять / руководить, возглавлять"
+    ],
+    [
+      "J’ai du mal à lâcher prise. / Il m’est difficile de lâcher prise.",
+      "Мне трудно отпустить ситуацию."
+    ],
+    [
+      "retrouver des amis",
+      "встретиться с друзьями"
+    ],
+    [
+      "une consultation",
+      "консультация (у врача)"
+    ]
+  ],
+  "errors": [],
+  "vocabularyExercises": [
+    {
+      "id": "symptoms",
+      "title": "Болезни и симптомы",
+      "instruction": "Подберите термин к реплике. В ситуациях с симптомами ориентируйтесь на словарь упражнения.",
+      "items": [
+        {
+          "q": "J’ai du mal à respirer quand je monte l’escalier. → ___",
+          "answers": [
+            "l’essoufflement"
+          ],
+          "options": [
+            "l’essoufflement",
+            "une blessure",
+            "le diabète"
+          ]
+        },
+        {
+          "q": "Je me suis coupé(e) en cuisinant. → ___",
+          "answers": [
+            "une blessure"
+          ],
+          "options": [
+            "l’essoufflement",
+            "une blessure",
+            "l’obésité"
+          ]
+        },
+        {
+          "q": "Je me sens triste et démoralisé(e) depuis plusieurs semaines. → ___",
+          "answers": [
+            "la dépression"
+          ],
+          "options": [
+            "l’hypertension",
+            "une blessure",
+            "la dépression"
+          ]
+        },
+        {
+          "q": "Mon médecin m’a demandé de surveiller ma pression artérielle. → ___",
+          "answers": [
+            "l’hypertension"
+          ],
+          "options": [
+            "l’hypertension",
+            "la dépression",
+            "l’essoufflement"
+          ]
+        },
+        {
+          "q": "J’ai dû arrêter les aliments sucrés. → ___",
+          "answers": [
+            "le diabète"
+          ],
+          "options": [
+            "une blessure",
+            "le diabète",
+            "l’essoufflement"
+          ]
+        },
+        {
+          "q": "J’ai pris trop de poids ces dernières années. → ___",
+          "answers": [
+            "l’obésité"
+          ],
+          "options": [
+            "l’hypertension",
+            "une blessure",
+            "l’obésité"
+          ]
+        },
+        {
+          "q": "Как сказать «пониженное давление»?",
+          "answers": [
+            "l’hypotension"
+          ],
+          "options": [
+            "l’hypotension",
+            "l’hypertension",
+            "l’essoufflement"
+          ]
+        },
+        {
+          "q": "Что означает «лекарство», которое принимают в ходе лечения?",
+          "answers": [
+            "un médicament"
+          ],
+          "options": [
+            "un traitement",
+            "un médicament",
+            "une blessure"
+          ]
+        },
+        {
+          "q": "Человек говорит, что выгорел на работе. Какое выражение он использует?",
+          "answers": [
+            "faire un burn-out"
+          ],
+          "options": [
+            "faire un régime",
+            "prendre du poids",
+            "faire un burn-out"
+          ]
+        },
+        {
+          "q": "Человек немного прибавил в весе и хочет сказать «лишний вес». Какой термин подойдёт?",
+          "answers": [
+            "le surpoids"
+          ],
+          "options": [
+            "le surpoids",
+            "l’essoufflement",
+            "la tension"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coach-vocabulary",
+      "title": "Рекомендации коуча",
+      "instruction": "Впишите подходящее выражение целиком. Используйте лексику урока.",
+      "items": [
+        {
+          "q": "Il faut ___ (следить за своим питанием) pour rester en bonne santé.",
+          "answers": [
+            "surveiller son alimentation"
+          ]
+        },
+        {
+          "q": "Le coach vous aide à ___ (управлять своими эмоциями).",
+          "answers": [
+            "gérer vos émotions"
+          ]
+        },
+        {
+          "q": "Parfois, il faut ___ (отпустить ситуацию) et ne plus penser au travail.",
+          "answers": [
+            "lâcher prise"
+          ]
+        },
+        {
+          "q": "Le sport aide à ___ (предупреждать риски сердечно-сосудистых заболеваний).",
+          "answers": [
+            "prévenir les risques de maladies cardiovasculaires"
+          ]
+        },
+        {
+          "q": "Après une blessure, il faut du temps pour ___ (восстановиться).",
+          "answers": [
+            "se rétablir"
+          ]
+        },
+        {
+          "q": "Je voudrais ___ (начать заниматься каким-нибудь видом спорта), mais je ne sais pas lequel.",
+          "answers": [
+            "démarrer un sport",
+            "commencer un sport"
+          ]
+        },
+        {
+          "q": "Après sa maladie, il veut ___ (возобновить занятия спортом).",
+          "answers": [
+            "reprendre le sport",
+            "reprendre un sport"
+          ]
+        },
+        {
+          "q": "Pour son bien-être, elle souhaite ___ (изменить своё питание).",
+          "answers": [
+            "modifier son alimentation"
+          ]
+        },
+        {
+          "q": "Pour sa santé, il veut ___ (бросить курить).",
+          "answers": [
+            "arrêter de fumer"
+          ]
+        },
+        {
+          "q": "À la salle de sport, elle préfère ___ (заниматься силовыми упражнениями).",
+          "answers": [
+            "faire de la musculation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-translation",
+      "title": "Здоровье в коротких фразах",
+      "instruction": "Переведите фразы с лексикой урока. Если даны фрагменты, соберите из них предложение.",
+      "items": [
+        {
+          "q": "Я слежу за своим питанием: здоровое питание важно для здоровья.",
+          "answers": [
+            "Je surveille mon alimentation : une alimentation saine est importante pour la santé."
+          ]
+        },
+        {
+          "q": "Когда я поднимаюсь по лестнице, у меня нет одышки.",
+          "answers": [
+            "Quand je monte l’escalier, je ne suis pas essoufflée.",
+            "Quand je monte l’escalier, je ne suis pas essoufflé.",
+            "Quand je monte l’escalier, je n’ai pas d’essoufflement.",
+            "Je ne suis pas essoufflée quand je monte l’escalier.",
+            "Je ne suis pas essoufflé quand je monte l’escalier.",
+            "Je n’ai pas d’essoufflement quand je monte l’escalier."
+          ]
+        },
+        {
+          "q": "Мне трудно отпустить ситуацию.",
+          "answers": [
+            "J’ai du mal à lâcher prise.",
+            "Il m’est difficile de lâcher prise."
+          ]
+        },
+        {
+          "q": "Я хочу возобновить занятия спортом.",
+          "answers": [
+            "Je voudrais reprendre le sport.",
+            "Je veux reprendre le sport.",
+            "Je voudrais reprendre un sport.",
+            "Je veux reprendre un sport."
+          ]
+        },
+        {
+          "q": "Это меня напрягает: уровень стресса растёт.",
+          "answers": [
+            "C’est stressant : mon niveau de stress augmente.",
+            "Ça me stresse : mon niveau de stress augmente.",
+            "Cela me stresse : le niveau de stress augmente.",
+            "C’est stressant : le niveau de stress augmente.",
+            "Ça me stresse : le niveau de stress augmente.",
+            "Cela me stresse : mon niveau de stress augmente."
+          ]
+        },
+        {
+          "q": "После болезни она хочет восстановиться.",
+          "answers": [
+            "Après sa maladie, elle veut se rétablir.",
+            "Elle veut se rétablir après sa maladie."
+          ],
+          "pieces": [
+            "Après sa maladie,",
+            "elle veut",
+            "se rétablir."
+          ]
+        },
+        {
+          "q": "Он хочет записаться к врачу.",
+          "answers": [
+            "Il veut prendre rendez-vous chez un médecin.",
+            "Il veut prendre rendez-vous avec un médecin."
+          ],
+          "pieces": [
+            "Il veut",
+            "prendre rendez-vous",
+            "chez un médecin."
+          ]
+        },
+        {
+          "q": "Мне трудно дышать, когда я поднимаюсь по лестнице.",
+          "answers": [
+            "J’ai du mal à respirer quand je monte l’escalier.",
+            "Quand je monte l’escalier, j’ai du mal à respirer."
+          ]
+        },
+        {
+          "q": "Она хочет обратиться к специалисту.",
+          "answers": [
+            "Elle veut consulter un spécialiste."
+          ],
+          "pieces": [
+            "Elle veut",
+            "consulter",
+            "un spécialiste."
+          ]
+        },
+        {
+          "q": "Я слежу за своим давлением.",
+          "answers": [
+            "Je surveille ma tension.",
+            "Je surveille ma pression artérielle."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "futur",
+      "title": "Futur simple в обещаниях",
+      "rules": [
+        "Для глаголов этого упражнения возьмите инфинитив и добавьте окончания -ai, -as, -a, -ons, -ez, -ont. У глаголов на -re сначала уберите конечную e."
+      ],
+      "examples": [
+        [
+          "Vous perdrez du poids.",
+          "Вы сбросите вес."
+        ],
+        [
+          "Vous réduirez votre stress.",
+          "Вы снизите уровень стресса."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Futur simple в обещаниях",
+          "text": "Для глаголов этого упражнения возьмите инфинитив и добавьте окончания -ai, -as, -a, -ons, -ez, -ont. У глаголов на -re сначала уберите конечную e.",
+          "examples": [
+            [
+              "Vous [[perdrez]] du poids.",
+              "Вы сбросите вес."
+            ],
+            [
+              "Vous [[réduirez]] votre stress.",
+              "Вы снизите уровень стресса."
+            ],
+            [
+              "Je [[perdrai]] du poids.",
+              "Я сброшу вес."
+            ],
+            [
+              "Vous [[mangerez]] mieux.",
+              "Вы будете лучше питаться."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Окончания futur simple",
+              "columns": [
+                {
+                  "label": "Местоимение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Окончание",
+                  "lang": "fr"
+                },
+                {
+                  "label": "manger",
+                  "lang": "fr"
+                },
+                {
+                  "label": "perdre",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "-ai",
+                  "mangerai",
+                  "perdrai"
+                ],
+                [
+                  "tu",
+                  "-as",
+                  "mangeras",
+                  "perdras"
+                ],
+                [
+                  "il / elle",
+                  "-a",
+                  "mangera",
+                  "perdra"
+                ],
+                [
+                  "nous",
+                  "-ons",
+                  "mangerons",
+                  "perdrons"
+                ],
+                [
+                  "vous",
+                  "-ez",
+                  "mangerez",
+                  "perdrez"
+                ],
+                [
+                  "ils / elles",
+                  "-ont",
+                  "mangeront",
+                  "perdront"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-futur",
+          "title": "Тренировка",
+          "instruction": "Поставьте глагол в futur simple. Если пропущено выражение, впишите его целиком. Из фрагментов соберите обещание.",
+          "items": [
+            {
+              "q": "En modifiant votre alimentation, vous (perdre) ___ du poids.",
+              "answers": [
+                "perdrez"
+              ]
+            },
+            {
+              "q": "Vous (réduire) ___ votre stress.",
+              "answers": [
+                "réduirez"
+              ]
+            },
+            {
+              "q": "Nous (bouger) ___ plus.",
+              "answers": [
+                "bougerons"
+              ]
+            },
+            {
+              "q": "Nous (manger) ___ mieux.",
+              "answers": [
+                "mangerons"
+              ]
+            },
+            {
+              "q": "Je te promets que je (arrêter) ___ (брошу курить).",
+              "answers": [
+                "arrêterai de fumer"
+              ]
+            },
+            {
+              "q": "Elle (reprendre) ___ (возобновит занятия спортом) en janvier.",
+              "answers": [
+                "reprendra le sport"
+              ]
+            },
+            {
+              "q": "Tu (retrouver) ___ (вновь обретёшь спокойствие).",
+              "answers": [
+                "retrouveras le calme"
+              ]
+            },
+            {
+              "q": "Ils (modifier) ___ (изменят своё питание).",
+              "answers": [
+                "modifieront leur alimentation"
+              ]
+            },
+            {
+              "q": "Я буду больше двигаться.",
+              "answers": [
+                "Je bougerai plus."
+              ],
+              "pieces": [
+                "Je",
+                "bougerai",
+                "plus."
+              ]
+            },
+            {
+              "q": "Завтра вы снова начнёте заниматься спортом.",
+              "answers": [
+                "Demain, vous reprendrez le sport.",
+                "Vous reprendrez le sport demain."
+              ],
+              "pieces": [
+                "Demain,",
+                "vous reprendrez",
+                "le sport."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promettre",
+      "title": "Обещание с promettre",
+      "rules": [
+        "Используйте je promets в настоящем и j’ai promis в прошедшем. Местоимения te и vous ставьте перед спрягаемой формой, в том числе перед ai в прошедшем времени."
+      ],
+      "examples": [
+        [
+          "Je te promets.",
+          "Я тебе обещаю."
+        ],
+        [
+          "Je vous promets.",
+          "Я вам обещаю."
+        ],
+        [
+          "Je t’ai promis.",
+          "Я тебе обещал(а)."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Обещание с promettre",
+          "text": "Используйте je promets в настоящем и j’ai promis в прошедшем. Местоимения te и vous ставьте перед спрягаемой формой, в том числе перед ai в прошедшем времени.",
+          "examples": [
+            [
+              "Je [[te promets]].",
+              "Я тебе обещаю."
+            ],
+            [
+              "Je [[vous promets]].",
+              "Я вам обещаю."
+            ],
+            [
+              "Je [[t’ai promis]].",
+              "Я тебе обещал(а)."
+            ],
+            [
+              "Je [[vous ai promis]] de reprendre le sport.",
+              "Я обещал(а) вам возобновить занятия спортом."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-promettre",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Обещаете сейчас и обращаетесь на «вы».",
+              "answers": [
+                "Je vous promets."
+              ],
+              "options": [
+                "Je vous promets.",
+                "Je te promets.",
+                "Je vous ai promis."
+              ]
+            },
+            {
+              "q": "Вы уже дали обещание человеку, с которым на «ты».",
+              "answers": [
+                "Je t’ai promis."
+              ],
+              "options": [
+                "Je vous ai promis.",
+                "Je t’ai promis.",
+                "Je te promets."
+              ]
+            },
+            {
+              "q": "Вы сейчас даёте обещание человеку, с которым на «ты».",
+              "answers": [
+                "Je te promets."
+              ],
+              "options": [
+                "Je t’ai promis.",
+                "Je vous promets.",
+                "Je te promets."
+              ]
+            },
+            {
+              "q": "Вы уже дали обещание человеку, с которым на «вы».",
+              "answers": [
+                "Je vous ai promis."
+              ],
+              "options": [
+                "Je vous ai promis.",
+                "Je vous promets.",
+                "Je t’ai promis."
+              ]
+            },
+            {
+              "q": "Я обещаю тебе, что брошу курить.",
+              "answers": [
+                "Je te promets que j’arrêterai de fumer.",
+                "Je te promets d’arrêter de fumer."
+              ],
+              "pieces": [
+                "Je te promets",
+                "que",
+                "j’arrêterai de fumer."
+              ]
+            },
+            {
+              "q": "Я обещал(а) вам лучше питаться.",
+              "answers": [
+                "Je vous ai promis de manger mieux."
+              ],
+              "pieces": [
+                "Je vous ai promis",
+                "de",
+                "manger mieux."
+              ]
+            },
+            {
+              "q": "Я обещал(а) тебе больше двигаться.",
+              "answers": [
+                "Je t’ai promis de bouger plus."
+              ],
+              "pieces": [
+                "Je t’ai promis",
+                "de",
+                "bouger plus."
+              ]
+            },
+            {
+              "q": "Je ___ (обещаю вам) de surveiller mon alimentation.",
+              "answers": [
+                "vous promets"
+              ]
+            },
+            {
+              "q": "Je ___ (обещал(а) тебе) de reprendre le sport.",
+              "answers": [
+                "t’ai promis"
+              ]
+            },
+            {
+              "q": "Я обещаю вам, что буду больше двигаться.",
+              "answers": [
+                "Je vous promets que je bougerai plus.",
+                "Je vous promets de bouger plus."
+              ],
+              "pieces": [
+                "Je vous promets",
+                "que",
+                "je bougerai plus."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "Согласие с moi aussi и moi non plus",
+      "rules": [
+        "На утвердительную реплику ответьте moi aussi, на отрицательную — moi non plus. Оба ответа показывают, что сказанное относится и к вам."
+      ],
+      "examples": [
+        [
+          "J’aime le fromage. — Moi aussi.",
+          "Я люблю сыр. — Я тоже."
+        ],
+        [
+          "Je n’aime pas le fromage. — Moi non plus.",
+          "Я не люблю сыр. — Я тоже не люблю."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласие с moi aussi и moi non plus",
+          "text": "На утвердительную реплику ответьте moi aussi, на отрицательную — moi non plus. Оба ответа показывают, что сказанное относится и к вам.",
+          "examples": [
+            [
+              "J’aime le fromage. — [[Moi aussi]].",
+              "Я люблю сыр. — Я тоже."
+            ],
+            [
+              "Je n’aime pas le fromage. — [[Moi non plus]].",
+              "Я не люблю сыр. — Я тоже не люблю."
+            ],
+            [
+              "Je surveille mon alimentation. — [[Moi aussi]].",
+              "Я слежу за питанием. — Я тоже."
+            ],
+            [
+              "Je ne fais pas de sport en hiver. — [[Moi non plus]].",
+              "Я не занимаюсь спортом зимой. — Я тоже не занимаюсь."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-agreement",
+          "title": "Тренировка",
+          "instruction": "Покажите, что сказанное относится и к вам. Выберите moi aussi или moi non plus.",
+          "items": [
+            {
+              "q": "Je surveille mon alimentation. — ___",
+              "answers": [
+                "Moi aussi."
+              ],
+              "options": [
+                "Moi aussi.",
+                "Moi non plus."
+              ]
+            },
+            {
+              "q": "Je ne fais pas de sport en hiver. — ___",
+              "answers": [
+                "Moi non plus."
+              ],
+              "options": [
+                "Moi aussi.",
+                "Moi non plus."
+              ]
+            },
+            {
+              "q": "J’ai plus d’énergie le soir. — ___",
+              "answers": [
+                "Moi aussi."
+              ],
+              "options": [
+                "Moi aussi.",
+                "Moi non plus."
+              ]
+            },
+            {
+              "q": "Je n’arrive pas à lâcher prise. — ___",
+              "answers": [
+                "Moi non plus."
+              ],
+              "options": [
+                "Moi aussi.",
+                "Moi non plus."
+              ]
+            },
+            {
+              "q": "Je ne prends pas de sucre. — ___",
+              "answers": [
+                "Moi non plus."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            },
+            {
+              "q": "Je voudrais reprendre le sport. — ___",
+              "answers": [
+                "Moi aussi."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            },
+            {
+              "q": "Je n’ai pas d’essoufflement. — ___",
+              "answers": [
+                "Moi non plus."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            },
+            {
+              "q": "J’ai du mal à respirer. — ___",
+              "answers": [
+                "Moi aussi."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            },
+            {
+              "q": "Je ne suis pas stressée. — ___",
+              "answers": [
+                "Moi non plus."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            },
+            {
+              "q": "Je consulte un spécialiste. — ___",
+              "answers": [
+                "Moi aussi."
+              ],
+              "options": [
+                "Moi non plus.",
+                "Moi aussi."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "title": "Произношение plus",
+      "rules": [
+        "В примерах со значением количества конечная s звучит [plys]. Перед прилагательным или наречием, начинающимся с согласной, при сравнении конечная s не звучит [ply]."
+      ],
+      "examples": [
+        [
+          "Je travaille plus.",
+          "Я больше работаю."
+        ],
+        [
+          "retrouver plus de calme",
+          "вновь обрести больше спокойствия"
+        ],
+        [
+          "Il est plus grand.",
+          "Он выше ростом."
+        ],
+        [
+          "Il parle plus lentement.",
+          "Он говорит медленнее."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Произношение plus",
+          "text": "В примерах со значением количества конечная s звучит [plys]. Перед прилагательным или наречием, начинающимся с согласной, при сравнении конечная s не звучит [ply].",
+          "examples": [
+            [
+              "Je travaille [[plus]].",
+              "Я больше работаю."
+            ],
+            [
+              "retrouver [[plus]] de calme",
+              "вновь обрести больше спокойствия"
+            ],
+            [
+              "Il est [[plus]] grand.",
+              "Он выше ростом."
+            ],
+            [
+              "Il parle [[plus]] lentement.",
+              "Он говорит медленнее."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-plus",
+          "title": "Тренировка",
+          "instruction": "Выберите, как произносится plus в каждой фразе.",
+          "items": [
+            {
+              "q": "Je travaille plus.",
+              "answers": [
+                "[plys]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            },
+            {
+              "q": "retrouver plus de calme",
+              "answers": [
+                "[plys]"
+              ],
+              "options": [
+                "[ply]",
+                "[plys]"
+              ]
+            },
+            {
+              "q": "Il est plus grand.",
+              "answers": [
+                "[ply]"
+              ],
+              "options": [
+                "[ply]",
+                "[plys]"
+              ]
+            },
+            {
+              "q": "Il parle plus lentement.",
+              "answers": [
+                "[ply]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            },
+            {
+              "q": "Elle veut bouger plus.",
+              "answers": [
+                "[plys]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            },
+            {
+              "q": "J’ai plus d’énergie le soir.",
+              "answers": [
+                "[plys]"
+              ],
+              "options": [
+                "[ply]",
+                "[plys]"
+              ]
+            },
+            {
+              "q": "Elle se sent plus calme.",
+              "answers": [
+                "[ply]"
+              ],
+              "options": [
+                "[ply]",
+                "[plys]"
+              ]
+            },
+            {
+              "q": "Je veux reprendre le sport plus régulièrement.",
+              "answers": [
+                "[ply]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            },
+            {
+              "q": "Vous retrouverez plus de sérénité.",
+              "answers": [
+                "[plys]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            },
+            {
+              "q": "Elle veut un mode de vie plus sain.",
+              "answers": [
+                "[ply]"
+              ],
+              "options": [
+                "[plys]",
+                "[ply]"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ir",
+      "title": "Maigrir, grossir и rougir",
+      "rules": [
+        "От maigre, gros и rouge образуются maigrir, grossir и rougir. В présent у формы с nous появляется -issons, а у форм je и il/elle окончания -is и -it."
+      ],
+      "examples": [
+        [
+          "Je maigris.",
+          "Я худею."
+        ],
+        [
+          "Nous maigrissons.",
+          "Мы худеем."
+        ],
+        [
+          "Il maigrit depuis qu’il fait du sport.",
+          "Он худеет с тех пор, как занимается спортом."
+        ],
+        [
+          "Quand il parle en public, il rougit.",
+          "Когда он выступает на публике, он краснеет."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Maigrir, grossir и rougir",
+          "text": "От maigre, gros и rouge образуются maigrir, grossir и rougir. В présent у формы с nous появляется -issons, а у форм je и il/elle окончания -is и -it.",
+          "examples": [
+            [
+              "Je [[maigris]].",
+              "Я худею."
+            ],
+            [
+              "Nous [[maigrissons]].",
+              "Мы худеем."
+            ],
+            [
+              "Il [[maigrit]] depuis qu’il fait du sport.",
+              "Он худеет с тех пор, как занимается спортом."
+            ],
+            [
+              "Quand il parle en public, il [[rougit]].",
+              "Когда он выступает на публике, он краснеет."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы в présent",
+              "columns": [
+                {
+                  "label": "Местоимение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "maigrir",
+                  "lang": "fr"
+                },
+                {
+                  "label": "grossir",
+                  "lang": "fr"
+                },
+                {
+                  "label": "rougir",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "maigris",
+                  "grossis",
+                  "rougis"
+                ],
+                [
+                  "tu",
+                  "maigris",
+                  "grossis",
+                  "rougis"
+                ],
+                [
+                  "il / elle",
+                  "maigrit",
+                  "grossit",
+                  "rougit"
+                ],
+                [
+                  "nous",
+                  "maigrissons",
+                  "grossissons",
+                  "rougissons"
+                ],
+                [
+                  "vous",
+                  "maigrissez",
+                  "grossissez",
+                  "rougissez"
+                ],
+                [
+                  "ils / elles",
+                  "maigrissent",
+                  "grossissent",
+                  "rougissent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-ir",
+          "title": "Тренировка",
+          "instruction": "Образуйте глагол от прилагательного и поставьте его в нужную форму. Из фрагментов соберите фразу.",
+          "items": [
+            {
+              "q": "(gros) Pendant les vacances, nous ___ toujours un peu.",
+              "answers": [
+                "grossissons"
+              ]
+            },
+            {
+              "q": "(maigre) Elle veut ___ de cinq kilos.",
+              "answers": [
+                "maigrir"
+              ]
+            },
+            {
+              "q": "(rouge) Quand il parle en public, il ___.",
+              "answers": [
+                "rougit"
+              ]
+            },
+            {
+              "q": "(maigre) Depuis que je fais du sport, je ___.",
+              "answers": [
+                "maigris"
+              ]
+            },
+            {
+              "q": "(rouge) Quand nous parlons en public, nous ___.",
+              "answers": [
+                "rougissons"
+              ]
+            },
+            {
+              "q": "(gros) Il surveille son alimentation parce qu’il ___.",
+              "answers": [
+                "grossit"
+              ]
+            },
+            {
+              "q": "(gros) Je ___ depuis quelques mois.",
+              "answers": [
+                "grossis"
+              ]
+            },
+            {
+              "q": "Она краснеет, когда говорит о своём стрессе.",
+              "answers": [
+                "Elle rougit quand elle parle de son stress.",
+                "Quand elle parle de son stress, elle rougit."
+              ],
+              "pieces": [
+                "Elle rougit",
+                "quand elle parle",
+                "de son stress."
+              ]
+            },
+            {
+              "q": "Мы худеем с тех пор, как снова начали заниматься спортом.",
+              "answers": [
+                "Nous maigrissons depuis que nous avons repris le sport."
+              ],
+              "pieces": [
+                "Nous maigrissons",
+                "depuis que",
+                "nous avons repris le sport."
+              ]
+            },
+            {
+              "q": "(maigre) Depuis qu’elle surveille son alimentation, elle ___.",
+              "answers": [
+                "maigrit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "title": "Приставка re-",
+      "rules": [
+        "В retrouver и reprendre приставка re- передаёт повторное действие или возобновление. Retrouver des amis может означать встречу по договорённости, а se retrouver — встретиться друг с другом."
+      ],
+      "examples": [
+        [
+          "retrouver goût à l’activité physique",
+          "снова полюбить физическую активность"
+        ],
+        [
+          "retrouver le calme",
+          "вновь обрести спокойствие"
+        ],
+        [
+          "reprendre un sport",
+          "возобновить занятия спортом"
+        ],
+        [
+          "On se retrouve au café ?",
+          "Встретимся в кафе?"
+        ],
+        [
+          "retrouver des amis",
+          "встретиться с друзьями"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Приставка re-",
+          "text": "В retrouver и reprendre приставка re- передаёт повторное действие или возобновление. Retrouver des amis может означать встречу по договорённости, а se retrouver — встретиться друг с другом.",
+          "examples": [
+            [
+              "[[retrouver]] goût à l’activité physique",
+              "снова полюбить физическую активность"
+            ],
+            [
+              "[[retrouver]] le calme",
+              "вновь обрести спокойствие"
+            ],
+            [
+              "[[reprendre]] un sport",
+              "возобновить занятия спортом"
+            ],
+            [
+              "On [[se retrouve]] au café ?",
+              "Встретимся в кафе?"
+            ],
+            [
+              "[[retrouver]] des amis",
+              "встретиться с друзьями"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-re",
+          "title": "Тренировка",
+          "instruction": "Впишите выражение, выберите реплику по ситуации или соберите её из фрагментов.",
+          "items": [
+            {
+              "q": "(trouver + re-) Grâce à ce coach, j’ai ___ (вновь обрёл / обрела вкус к спорту).",
+              "answers": [
+                "retrouvé le goût du sport"
+              ]
+            },
+            {
+              "q": "(prendre + re-) Je voudrais ___ (возобновить свои занятия английским).",
+              "answers": [
+                "reprendre mes cours d’anglais"
+              ]
+            },
+            {
+              "q": "Вы уже договорились встретиться с друзьями. Как сказать об этом?",
+              "answers": [
+                "Je vais retrouver mes amis."
+              ],
+              "options": [
+                "Je vais retrouver le calme.",
+                "Je vais reprendre le sport.",
+                "Je vais retrouver mes amis."
+              ]
+            },
+            {
+              "q": "Как предложить другу встретиться в кафе?",
+              "answers": [
+                "On se retrouve au café ?"
+              ],
+              "options": [
+                "On se retrouve au café ?",
+                "Tu retrouves le calme ?",
+                "Tu reprends le sport ?"
+              ]
+            },
+            {
+              "q": "После перерыва вы снова занимаетесь спортом. Что скажете?",
+              "answers": [
+                "Je reprends le sport."
+              ],
+              "options": [
+                "Je retrouve des amis.",
+                "Je reprends le sport.",
+                "Je démarre un sport."
+              ]
+            },
+            {
+              "q": "После напряжённого дня она вновь обретает спокойствие.",
+              "answers": [
+                "Après une journée stressante, elle retrouve le calme.",
+                "Elle retrouve le calme après une journée stressante."
+              ],
+              "pieces": [
+                "Après une journée stressante,",
+                "elle retrouve",
+                "le calme."
+              ]
+            },
+            {
+              "q": "Я хочу вновь полюбить физическую активность.",
+              "answers": [
+                "Je veux retrouver goût à l’activité physique."
+              ],
+              "pieces": [
+                "Je veux",
+                "retrouver goût",
+                "à l’activité physique."
+              ]
+            },
+            {
+              "q": "Après sa maladie, elle veut ___ (возобновить свои занятия английским).",
+              "answers": [
+                "reprendre ses cours d’anglais"
+              ]
+            },
+            {
+              "q": "Grâce au sport, il espère ___ (вновь обрести спокойствие).",
+              "answers": [
+                "retrouver le calme"
+              ]
+            },
+            {
+              "q": "Встретимся в кафе после тренировки?",
+              "answers": [
+                "On se retrouve au café après l’entraînement ?",
+                "Est-ce qu’on se retrouve au café après l’entraînement ?",
+                "Se retrouve-t-on au café après l’entraînement ?",
+                "Après l’entraînement, on se retrouve au café ?"
+              ],
+              "pieces": [
+                "On se retrouve",
+                "au café",
+                "après l’entraînement ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listen-hear",
+      "title": "Écouter и entendre",
+      "rules": [
+        "Écouter означает намеренно слушать, entendre — слышать. Entendre dire que вводит то, что вы слышали от других."
+      ],
+      "examples": [
+        [
+          "J’ai entendu.",
+          "Я услышал(а)."
+        ],
+        [
+          "entendre dire que",
+          "слышать, что говорят"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Écouter и entendre",
+          "text": "Écouter означает намеренно слушать, entendre — слышать. Entendre dire que вводит то, что вы слышали от других.",
+          "examples": [
+            [
+              "J’ai [[entendu]].",
+              "Я услышал(а)."
+            ],
+            [
+              "[[entendre dire que]]",
+              "слышать, что говорят"
+            ],
+            [
+              "J’[[écoute]] le coach.",
+              "Я слушаю коуча."
+            ],
+            [
+              "J’ai [[entendu dire que]] vous reprenez le sport.",
+              "Я слышал(а), что вы возобновляете занятия спортом."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-listen-hear",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Вы внимательно слушаете советы коуча. Какой глагол подойдёт?",
+              "answers": [
+                "écouter"
+              ],
+              "options": [
+                "écouter",
+                "entendre"
+              ]
+            },
+            {
+              "q": "Вы случайно услышали шум. Какой глагол подойдёт?",
+              "answers": [
+                "entendre"
+              ],
+              "options": [
+                "écouter",
+                "entendre"
+              ]
+            },
+            {
+              "q": "J’ai ___ (слышала от других, что) vous reprenez le sport.",
+              "answers": [
+                "entendu dire que"
+              ],
+              "options": [
+                "entendu dire que",
+                "écouté que"
+              ]
+            },
+            {
+              "q": "Она внимательно слушает специалиста.",
+              "answers": [
+                "Elle écoute attentivement le spécialiste.",
+                "Elle écoute le spécialiste attentivement."
+              ],
+              "pieces": [
+                "Elle écoute",
+                "attentivement",
+                "le spécialiste."
+              ]
+            },
+            {
+              "q": "Я слышу, как он говорит о своём питании.",
+              "answers": [
+                "Je l’entends parler de son alimentation.",
+                "Je l’entends qui parle de son alimentation."
+              ],
+              "pieces": [
+                "Je l’entends",
+                "parler",
+                "de son alimentation."
+              ]
+            },
+            {
+              "q": "Вы слушаете, что вам говорит специалист.",
+              "answers": [
+                "Vous écoutez ce que vous dit le spécialiste.",
+                "Vous écoutez ce que le spécialiste vous dit."
+              ],
+              "pieces": [
+                "Vous écoutez",
+                "ce que",
+                "vous dit le spécialiste."
+              ]
+            },
+            {
+              "q": "Vous ___ (слышите) la voix du coach, mais vous travaillez et vous ne prêtez pas attention à ses paroles.",
+              "answers": [
+                "entendez"
+              ],
+              "options": [
+                "entendez",
+                "écoutez"
+              ]
+            },
+            {
+              "q": "Я слышала, что вы хотите записаться к врачу.",
+              "answers": [
+                "J’ai entendu dire que vous voulez prendre rendez-vous chez un médecin.",
+                "J’ai entendu dire que vous voulez prendre rendez-vous avec un médecin."
+              ],
+              "pieces": [
+                "J’ai entendu dire que",
+                "vous voulez",
+                "prendre rendez-vous chez un médecin."
+              ]
+            },
+            {
+              "q": "Я слушаю коуча, когда он говорит о стрессе.",
+              "answers": [
+                "J’écoute le coach quand il parle du stress.",
+                "Quand il parle du stress, j’écoute le coach."
+              ],
+              "pieces": [
+                "J’écoute le coach",
+                "quand il parle",
+                "du stress."
+              ]
+            },
+            {
+              "q": "Она услышала шум во время тренировки.",
+              "answers": [
+                "Elle a entendu un bruit pendant l’entraînement.",
+                "Pendant l’entraînement, elle a entendu un bruit."
+              ],
+              "pieces": [
+                "Elle a entendu",
+                "un bruit",
+                "pendant l’entraînement."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "des-que",
+      "title": "Dès que в значении «как только»",
+      "rules": [
+        "Dès que связывает два действия. Второе происходит сразу, когда наступает событие, названное после dès que."
+      ],
+      "examples": [
+        [
+          "dès que je me réveille",
+          "как только я просыпаюсь"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Dès que в значении «как только»",
+          "text": "Dès que связывает два действия. Второе происходит сразу, когда наступает событие, названное после dès que.",
+          "examples": [
+            [
+              "[[dès que]] je me réveille",
+              "как только я просыпаюсь"
+            ],
+            [
+              "[[Dès que]] je me réveille, je pense au sport.",
+              "Как только просыпаюсь, я думаю о спорте."
+            ],
+            [
+              "Je rougis [[dès que]] je parle en public.",
+              "Я краснею, как только выступаю на публике."
+            ],
+            [
+              "[[Dès que]] j’entends la voix du coach, je l’écoute.",
+              "Как только слышу голос коуча, я начинаю его слушать."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-des-que",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "___ (Как только) je me réveille, je pense à ma journée.",
+              "answers": [
+                "Dès que"
+              ]
+            },
+            {
+              "q": "Je rougis ___ (как только) je prends la parole.",
+              "answers": [
+                "dès que"
+              ]
+            },
+            {
+              "q": "Как только я просыпаюсь, я думаю о спорте.",
+              "answers": [
+                "Dès que je me réveille, je pense au sport.",
+                "Je pense au sport dès que je me réveille."
+              ],
+              "pieces": [
+                "Dès que je me réveille,",
+                "je pense",
+                "au sport."
+              ]
+            },
+            {
+              "q": "Как только она поднимается по лестнице, она задыхается.",
+              "answers": [
+                "Dès qu’elle monte l’escalier, elle est essoufflée.",
+                "Elle est essoufflée dès qu’elle monte l’escalier."
+              ],
+              "pieces": [
+                "Dès qu’elle monte l’escalier,",
+                "elle est",
+                "essoufflée."
+              ]
+            },
+            {
+              "q": "Elle est stressée ___ (как только она думает) à son travail.",
+              "answers": [
+                "dès qu’elle pense"
+              ],
+              "options": [
+                "dès que elle pense",
+                "dès qu’elle pense",
+                "dès elle pense"
+              ]
+            },
+            {
+              "q": "___ (Как только он слышит) le coach, il l’écoute.",
+              "answers": [
+                "Dès qu’il entend"
+              ],
+              "options": [
+                "Dès que il entend",
+                "Dès il entend",
+                "Dès qu’il entend"
+              ]
+            },
+            {
+              "q": "Как только он думает о работе, уровень стресса растёт.",
+              "answers": [
+                "Dès qu’il pense au travail, son niveau de stress augmente.",
+                "Son niveau de stress augmente dès qu’il pense au travail."
+              ],
+              "pieces": [
+                "Dès qu’il pense au travail,",
+                "son niveau de stress",
+                "augmente."
+              ]
+            },
+            {
+              "q": "___ je parle en public, je rougis. (Как только.)",
+              "answers": [
+                "Dès que"
+              ],
+              "options": [
+                "Dès qu’",
+                "Dès que",
+                "Dès"
+              ]
+            },
+            {
+              "q": "Как только я начинаю двигаться, я чувствую себя лучше.",
+              "answers": [
+                "Dès que je commence à bouger, je me sens mieux.",
+                "Je me sens mieux dès que je commence à bouger."
+              ],
+              "pieces": [
+                "Dès que je commence à bouger,",
+                "je me sens",
+                "mieux."
+              ]
+            },
+            {
+              "q": "Как только она слышит голос коуча, она начинает его слушать.",
+              "answers": [
+                "Dès qu’elle entend la voix du coach, elle l’écoute.",
+                "Elle l’écoute dès qu’elle entend la voix du coach."
+              ],
+              "pieces": [
+                "Dès qu’elle entend la voix du coach,",
+                "elle",
+                "l’écoute."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "title": "Stressé или stressant",
+      "rules": [
+        "Stressé и stressée описывают состояние человека. Stressant и stressante описывают то, что вызывает стресс."
+      ],
+      "examples": [
+        [
+          "Je suis stressée.",
+          "Я в стрессе."
+        ],
+        [
+          "C’est stressant.",
+          "Это напрягает."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Stressé или stressant",
+          "text": "Stressé и stressée описывают состояние человека. Stressant и stressante описывают то, что вызывает стресс.",
+          "examples": [
+            [
+              "Je suis [[stressée]].",
+              "Я в стрессе."
+            ],
+            [
+              "C’est [[stressant]].",
+              "Это напрягает."
+            ],
+            [
+              "Il est [[stressé]].",
+              "Он в стрессе."
+            ],
+            [
+              "C’est une situation [[stressante]].",
+              "Это напряжённая ситуация."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-stress",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Elle est ___ avant la consultation. (Она волнуется.)",
+              "answers": [
+                "stressée"
+              ],
+              "options": [
+                "stressée",
+                "stressante",
+                "stressé"
+              ]
+            },
+            {
+              "q": "Pour lui, parler en public, c’est ___ (это напрягает).",
+              "answers": [
+                "stressant"
+              ],
+              "options": [
+                "stressé",
+                "stressant",
+                "stressante"
+              ]
+            },
+            {
+              "q": "Il est ___ avant de parler en public. (Он в стрессе.)",
+              "answers": [
+                "stressé"
+              ],
+              "options": [
+                "stressante",
+                "stressée",
+                "stressé"
+              ]
+            },
+            {
+              "q": "Elle trouve cette situation ___. (Ситуация вызывает стресс.)",
+              "answers": [
+                "stressante"
+              ],
+              "options": [
+                "stressante",
+                "stressant",
+                "stressée"
+              ]
+            },
+            {
+              "q": "Son travail est ___. (Работа вызывает стресс.)",
+              "answers": [
+                "stressant"
+              ],
+              "options": [
+                "stressé",
+                "stressant",
+                "stressante"
+              ]
+            },
+            {
+              "q": "Je me sens ___ au travail. (Говорит женщина в состоянии стресса.)",
+              "answers": [
+                "stressée"
+              ],
+              "options": [
+                "stressé",
+                "stressant",
+                "stressée"
+              ]
+            },
+            {
+              "q": "Она в стрессе перед консультацией.",
+              "answers": [
+                "Elle est stressée avant la consultation.",
+                "Avant la consultation, elle est stressée."
+              ],
+              "pieces": [
+                "Elle est",
+                "stressée",
+                "avant la consultation."
+              ]
+            },
+            {
+              "q": "Врачебная консультация вызывает у него стресс. (Используйте stressante.)",
+              "answers": [
+                "La consultation est stressante pour lui.",
+                "Pour lui, la consultation est stressante."
+              ],
+              "pieces": [
+                "La consultation",
+                "est stressante",
+                "pour lui."
+              ]
+            },
+            {
+              "q": "Il a eu une journée ___. (День вызвал стресс.)",
+              "answers": [
+                "stressante"
+              ],
+              "options": [
+                "stressée",
+                "stressant",
+                "stressante"
+              ]
+            },
+            {
+              "q": "Возобновить занятия спортом после болезни для неё непросто, это вызывает стресс. Как она скажет об этом?",
+              "answers": [
+                "Reprendre le sport après ma maladie, c’est stressant."
+              ],
+              "options": [
+                "Reprendre le sport après ma maladie, c’est stressant.",
+                "Reprendre le sport après ma maladie, c’est stressée.",
+                "Reprendre le sport après ma maladie, c’est stressé."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sain",
+      "title": "Согласование sain и saine",
+      "rules": [
+        "В сочетаниях урока ставьте прилагательное после существительного. С mode de vie используйте sain, с alimentation — saine."
+      ],
+      "examples": [
+        [
+          "un mode de vie sain",
+          "здоровый образ жизни"
+        ],
+        [
+          "une alimentation saine",
+          "здоровое питание"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование sain и saine",
+          "text": "В сочетаниях урока ставьте прилагательное после существительного. С mode de vie используйте sain, с alimentation — saine.",
+          "examples": [
+            [
+              "un mode de vie [[sain]]",
+              "здоровый образ жизни"
+            ],
+            [
+              "une alimentation [[saine]]",
+              "здоровое питание"
+            ],
+            [
+              "Elle veut une alimentation [[saine]].",
+              "Она хочет питаться здоровой пищей."
+            ],
+            [
+              "Il préfère un mode de vie [[sain]].",
+              "Он предпочитает здоровый образ жизни."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-sain",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Un mode de vie ___ aide à prendre soin de sa santé.",
+              "answers": [
+                "sain"
+              ],
+              "options": [
+                "sain",
+                "saine"
+              ]
+            },
+            {
+              "q": "Une alimentation ___ est importante pour la santé.",
+              "answers": [
+                "saine"
+              ],
+              "options": [
+                "sain",
+                "saine"
+              ]
+            },
+            {
+              "q": "Вы хотите перейти на здоровое питание. Как назвать цель?",
+              "answers": [
+                "adopter une alimentation saine"
+              ],
+              "options": [
+                "adopter une alimentation saine",
+                "adopter une alimentation sain"
+              ]
+            },
+            {
+              "q": "Вы говорите о здоровом образе жизни. Какой порядок слов был в выражении урока?",
+              "answers": [
+                "un mode de vie sain"
+              ],
+              "options": [
+                "un mode de vie sain",
+                "un sain mode de vie",
+                "un mode de vie saine"
+              ]
+            },
+            {
+              "q": "Он хочет вести здоровый образ жизни.",
+              "answers": [
+                "Il veut avoir un mode de vie sain.",
+                "Il veut adopter un mode de vie sain.",
+                "Il veut mener un mode de vie sain."
+              ],
+              "pieces": [
+                "Il veut",
+                "avoir",
+                "un mode de vie sain."
+              ]
+            },
+            {
+              "q": "Она хочет перейти на здоровое питание.",
+              "answers": [
+                "Elle veut adopter une alimentation saine."
+              ],
+              "pieces": [
+                "Elle veut",
+                "adopter",
+                "une alimentation saine."
+              ]
+            },
+            {
+              "q": "Elle trouve son alimentation ___. (Она считает своё питание здоровым.)",
+              "answers": [
+                "saine"
+              ],
+              "options": [
+                "saine",
+                "sain"
+              ]
+            },
+            {
+              "q": "Il trouve son mode de vie ___. (Он считает свой образ жизни здоровым.)",
+              "answers": [
+                "sain"
+              ],
+              "options": [
+                "saine",
+                "sain"
+              ]
+            },
+            {
+              "q": "Здоровое питание важно, даже если я не сижу на диете.",
+              "answers": [
+                "Une alimentation saine est importante, même si je ne fais pas de régime.",
+                "Même si je ne fais pas de régime, une alimentation saine est importante."
+              ],
+              "pieces": [
+                "Une alimentation saine",
+                "est importante,",
+                "même si je ne fais pas de régime."
+              ]
+            },
+            {
+              "q": "Я хочу изменить своё питание, чтобы оно было здоровым.",
+              "answers": [
+                "Je veux modifier mon alimentation pour qu’elle soit saine."
+              ],
+              "pieces": [
+                "Je veux modifier",
+                "mon alimentation",
+                "pour qu’elle soit saine."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "increase",
+      "title": "Глагол augmenter",
+      "rules": [
+        "Для роста уровня стресса употребляйте augmenter. Если названо то, что усиливает стресс, после augmenter поставьте дополнение. Для стресса в этих сочетаниях выбирайте augmenter вместо élever."
+      ],
+      "examples": [
+        [
+          "Le niveau de stress augmente.",
+          "Уровень стресса растёт."
+        ],
+        [
+          "Cela augmente mon stress.",
+          "Это усиливает мой стресс."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Глагол augmenter",
+          "text": "Для роста уровня стресса употребляйте augmenter. Если названо то, что усиливает стресс, после augmenter поставьте дополнение. Для стресса в этих сочетаниях выбирайте augmenter вместо élever.",
+          "examples": [
+            [
+              "Le niveau de stress [[augmente]].",
+              "Уровень стресса растёт."
+            ],
+            [
+              "Cela [[augmente]] mon stress.",
+              "Это усиливает мой стресс."
+            ],
+            [
+              "Mon stress [[augmente]] quand je parle en public.",
+              "Мой стресс усиливается, когда я выступаю на публике."
+            ],
+            [
+              "Le travail [[augmente]] son niveau de stress.",
+              "Работа повышает уровень его стресса."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-increase",
+          "title": "Тренировка",
+          "instruction": "Выберите подходящий вариант, заполните пропуск или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Le niveau de stress ___. (Растёт.)",
+              "answers": [
+                "augmente"
+              ],
+              "options": [
+                "augmente",
+                "augmentent",
+                "élève"
+              ]
+            },
+            {
+              "q": "Cela ___ (усиливает мой стресс).",
+              "answers": [
+                "augmente mon stress"
+              ]
+            },
+            {
+              "q": "Mon stress ___ quand je pense au travail. (Усиливается.)",
+              "answers": [
+                "augmente"
+              ],
+              "options": [
+                "augmentent",
+                "élève",
+                "augmente"
+              ]
+            },
+            {
+              "q": "Les situations stressantes ___ mon stress. (Усиливают.)",
+              "answers": [
+                "augmentent"
+              ],
+              "options": [
+                "augmentent",
+                "augmente",
+                "élèvent"
+              ]
+            },
+            {
+              "q": "По вечерам уровень стресса растёт.",
+              "answers": [
+                "Le soir, le niveau de stress augmente.",
+                "Le niveau de stress augmente le soir."
+              ],
+              "pieces": [
+                "Le soir,",
+                "le niveau de stress",
+                "augmente."
+              ]
+            },
+            {
+              "q": "Работа повышает уровень моего стресса.",
+              "answers": [
+                "Le travail augmente mon niveau de stress."
+              ],
+              "pieces": [
+                "Le travail",
+                "augmente",
+                "mon niveau de stress."
+              ]
+            },
+            {
+              "q": "Когда она думает о консультации, её стресс усиливается.",
+              "answers": [
+                "Quand elle pense à la consultation, son stress augmente.",
+                "Son stress augmente quand elle pense à la consultation."
+              ],
+              "pieces": [
+                "Quand elle pense à la consultation,",
+                "son stress",
+                "augmente."
+              ]
+            },
+            {
+              "q": "Что сказать, если нужно выразить рост стресса без указания причины?",
+              "answers": [
+                "Mon stress augmente."
+              ],
+              "options": [
+                "Cela augmente mon stress.",
+                "Mon stress augmente.",
+                "Mon stress diminue."
+              ]
+            },
+            {
+              "q": "Как сказать, что эта ситуация усиливает ваш стресс?",
+              "answers": [
+                "Cette situation augmente mon stress."
+              ],
+              "options": [
+                "Mon stress augmente.",
+                "Cette situation réduit mon stress.",
+                "Cette situation augmente mon stress."
+              ]
+            },
+            {
+              "q": "Это повышает уровень её стресса.",
+              "answers": [
+                "Cela augmente son niveau de stress.",
+                "Ça augmente son niveau de stress."
+              ],
+              "pieces": [
+                "Cela",
+                "augmente",
+                "son niveau de stress."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Страница коуча по здоровью",
+    "instruction": "Напишите от лица коуча пять обещаний в futur simple. Обращайтесь к читателю на vous и используйте лексику урока. Отправьте текст преподавателю.",
+    "prompts": [
+      "Что изменится в питании читателя?",
+      "Как он будет больше двигаться?",
+      "Что поможет ему снова полюбить физическую активность?",
+      "Как он будет справляться с эмоциями и стрессом?",
+      "Как изменится его самочувствие?"
+    ]
+  },
+  "final": {
+    "title": "Les promesses d’un coach",
+    "paragraphs": [
+      "Vous voulez adopter un {{0}} ? Je vous {{1}} que vous {{2}} mieux. Pour commencer, vous apprendrez à {{3}} et à reconnaître les {{4}}. Ensuite, vous {{5}} plus. Si vous avez arrêté le sport, vous pourrez {{6}} à votre rythme.",
+      "Vous avez une routine {{7}} et votre niveau de stress {{8}} ? Vous apprendrez à {{9}} et à {{10}}. Une lectrice m’écrit : « J’ai du mal à lâcher prise. » Je lui réponds : « {{11}}. » Un autre lecteur ajoute : « Je n’arrive pas à gérer mon stress. » Je lui réponds : « {{12}}. »",
+      "Chez moi, {{13}} je me réveille, j’essaie moi aussi de {{14}}. Quand j’{{15}} la voix d’un autre coach à la radio, j’{{16}} ses conseils. Peu à peu, vous aussi, vous {{17}} le calme et vous pourrez {{18}} à l’activité physique. Si vous avez besoin d’un avis médical, pensez à {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "mode de vie sain",
+        "options": [
+          "mode de vie sain",
+          "mode de vie saine",
+          "alimentation sain"
+        ]
+      },
+      {
+        "answer": "promets",
+        "options": [
+          "promis",
+          "promets",
+          "promet"
+        ]
+      },
+      {
+        "answer": "mangerez",
+        "options": [
+          "mangera",
+          "mangerai",
+          "mangerez"
+        ]
+      },
+      {
+        "answer": "surveiller votre alimentation",
+        "options": [
+          "surveiller votre alimentation",
+          "surveiller à votre alimentation",
+          "surveillerez votre alimentation"
+        ]
+      },
+      {
+        "answer": "aliments sucrés",
+        "options": [
+          "aliments sucrée",
+          "aliments sucrés",
+          "aliment sucré"
+        ]
+      },
+      {
+        "answer": "bougerez",
+        "options": [
+          "bougerai",
+          "bougera",
+          "bougerez"
+        ]
+      },
+      {
+        "answer": "reprendre le sport",
+        "options": [
+          "reprendre le sport",
+          "reprendre au sport",
+          "reprendre à le sport"
+        ]
+      },
+      {
+        "answer": "stressante",
+        "options": [
+          "stressant",
+          "stressante",
+          "stressé"
+        ]
+      },
+      {
+        "answer": "augmente",
+        "options": [
+          "augmentent",
+          "augmenter",
+          "augmente"
+        ]
+      },
+      {
+        "answer": "gérer vos émotions",
+        "options": [
+          "gérer vos émotions",
+          "gérer à vos émotions",
+          "gérez vos émotions"
+        ]
+      },
+      {
+        "answer": "lâcher prise",
+        "options": [
+          "lâcher de prise",
+          "lâcher prise",
+          "lâcherez prise"
+        ]
+      },
+      {
+        "answer": "Moi aussi",
+        "options": [
+          "Moi non plus",
+          "Moi aussi"
+        ]
+      },
+      {
+        "answer": "Moi non plus",
+        "options": [
+          "Moi non plus",
+          "Moi aussi"
+        ]
+      },
+      {
+        "answer": "Dès que",
+        "options": [
+          "Dès qu’",
+          "Dès que",
+          "Dès"
+        ]
+      },
+      {
+        "answer": "prendre soin de moi",
+        "options": [
+          "prendre soin à moi",
+          "prends soin de moi",
+          "prendre soin de moi"
+        ]
+      },
+      {
+        "answer": "entends",
+        "options": [
+          "entends",
+          "entend",
+          "entendre"
+        ]
+      },
+      {
+        "answer": "écoute",
+        "options": [
+          "écoutes",
+          "écoute",
+          "écouter"
+        ]
+      },
+      {
+        "answer": "retrouverez",
+        "options": [
+          "retrouvera",
+          "retrouverai",
+          "retrouverez"
+        ]
+      },
+      {
+        "answer": "retrouver goût",
+        "options": [
+          "retrouver goût",
+          "retrouver goût de",
+          "retrouver le goût de"
+        ]
+      },
+      {
+        "answer": "consulter un spécialiste",
+        "options": [
+          "consulter à un spécialiste",
+          "consulter un spécialiste",
+          "consulterez un spécialiste"
+        ]
+      }
+    ]
+  }
+}

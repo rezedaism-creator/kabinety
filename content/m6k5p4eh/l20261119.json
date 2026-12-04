@@ -1,0 +1,1226 @@
+{
+  "id": "l20261119",
+  "date": "19 ноября",
+  "title": "Дома: прямые дополнения",
+  "subtitle": "Потренируйтесь говорить о доме и заменять людей и предметы местоимениями.",
+  "book": "Édito A1 (2022) · unité 7 «Chez moi !»",
+  "art": "house",
+  "vocab": [
+    [
+      "visiter un appartement",
+      "осматривать квартиру"
+    ],
+    [
+      "connaître les voisins",
+      "знать соседей"
+    ],
+    [
+      "mettre la télévision en face du canapé",
+      "поставить телевизор напротив дивана"
+    ],
+    [
+      "réparer le lave-linge et la cuisinière",
+      "починить стиральную машину и плиту"
+    ],
+    [
+      "un endroit",
+      "место, уголок"
+    ],
+    [
+      "adorer",
+      "обожать"
+    ],
+    [
+      "trouver qqn / qqch marrant / drôle",
+      "находить кого-то / что-то забавным, смешным"
+    ],
+    [
+      "chercher",
+      "искать"
+    ],
+    [
+      "attendre qqn",
+      "ждать кого-то"
+    ],
+    [
+      "accepter une invitation",
+      "принять приглашение"
+    ],
+    [
+      "voir qqn rarement",
+      "редко видеть кого-то"
+    ],
+    [
+      "les courses (f. pl.)",
+      "покупки"
+    ],
+    [
+      "faire les courses",
+      "ходить за покупками"
+    ],
+    [
+      "ranger les courses",
+      "разложить покупки по местам"
+    ],
+    [
+      "ranger le salon",
+      "прибраться в гостиной"
+    ],
+    [
+      "la boîte à café",
+      "банка (коробка) для кофе"
+    ],
+    [
+      "la cafetière",
+      "кофеварка, кофейник"
+    ],
+    [
+      "mettre qqch dans la boîte rouge",
+      "положить что-то в красную коробку"
+    ],
+    [
+      "près de",
+      "рядом с, около"
+    ],
+    [
+      "faire des crêpes",
+      "печь блины"
+    ],
+    [
+      "venir manger des crêpes",
+      "прийти поесть блинов"
+    ],
+    [
+      "proposer à qqn de faire qqch",
+      "предложить кому-то что-то сделать"
+    ],
+    [
+      "Je ne crois pas.",
+      "Не думаю."
+    ],
+    [
+      "croire",
+      "думать, полагать, верить"
+    ],
+    [
+      "arriver dans une heure",
+      "приехать через час"
+    ],
+    [
+      "un cours",
+      "урок, занятие"
+    ],
+    [
+      "une cour",
+      "двор (дворик)"
+    ]
+  ],
+  "notes": [
+    [
+      "l’équipe (f.)",
+      "команда (рабочая)"
+    ],
+    [
+      "les employés",
+      "сотрудники"
+    ],
+    [
+      "pas assez d’employés / insuffisamment d’employés",
+      "недостаточно сотрудников"
+    ],
+    [
+      "beaucoup de tâches à réaliser",
+      "много задач"
+    ],
+    [
+      "un projet",
+      "проект"
+    ],
+    [
+      "le / la responsable",
+      "ответственный, руководитель (за проект)"
+    ],
+    [
+      "les vacances (f. pl.) / le congé",
+      "отпуск, каникулы"
+    ],
+    [
+      "célébrer / fêter son anniversaire",
+      "праздновать день рождения"
+    ],
+    [
+      "le Nouvel An",
+      "Новый год"
+    ],
+    [
+      "se déplacer",
+      "перемещаться, передвигаться"
+    ],
+    [
+      "simplifier la procédure",
+      "упростить процедуру"
+    ],
+    [
+      "un voyage de rêve",
+      "путешествие мечты"
+    ],
+    [
+      "traduire",
+      "переводить"
+    ],
+    [
+      "le raisin",
+      "виноград"
+    ],
+    [
+      "la betterave",
+      "свёкла"
+    ],
+    [
+      "ce n’est pas mangeable",
+      "это несъедобно"
+    ],
+    [
+      "Ce n’est pas habituel pour nous.",
+      "Для нас это непривычно."
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "cour-cours-courses",
+      "title": "Двор, занятие или покупки",
+      "instruction": "Выберите cour, cours или courses по смыслу фразы.",
+      "items": [
+        {
+          "q": "Après les ___, je les range.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "courses"
+          ]
+        },
+        {
+          "q": "J’ai un ___ de français le mardi.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cours"
+          ]
+        },
+        {
+          "q": "L’appartement a une ___.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cour"
+          ]
+        },
+        {
+          "q": "Tu ranges les ___ ?",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "courses"
+          ]
+        },
+        {
+          "q": "Elle a un ___ de français aujourd’hui.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cours"
+          ]
+        },
+        {
+          "q": "Près de la maison, il y a une petite ___.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cour"
+          ]
+        },
+        {
+          "q": "Mathis attend ses amis dans la ___.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cour"
+          ]
+        },
+        {
+          "q": "Mon ___ de français commence dans une heure.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cours"
+          ]
+        },
+        {
+          "q": "Vous passez au magasin pour faire les ___.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "courses"
+          ]
+        },
+        {
+          "q": "L’appartement donne sur la ___.",
+          "options": [
+            "cour",
+            "cours",
+            "courses"
+          ],
+          "answers": [
+            "cour"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-context",
+      "title": "У себя дома",
+      "instruction": "Дополните фразы. Введите слово или выражение вместе с артиклем, если его ещё нет в предложении.",
+      "items": [
+        {
+          "q": "Notre chat adore cet ___.",
+          "answers": [
+            "endroit"
+          ]
+        },
+        {
+          "q": "Où est ___ ? Je veux un café.",
+          "answers": [
+            "la cafetière"
+          ]
+        },
+        {
+          "q": "Le café est dans ___. (Банка для кофе.)",
+          "answers": [
+            "la boîte à café"
+          ]
+        },
+        {
+          "q": "Tu connais ___ ? (Речь о соседях.)",
+          "answers": [
+            "les voisins"
+          ]
+        },
+        {
+          "q": "Elle accepte ___. (Её пригласили в гости.)",
+          "answers": [
+            "une invitation",
+            "l’invitation",
+            "son invitation",
+            "leur invitation"
+          ]
+        },
+        {
+          "q": "Ils proposent à leurs amis de venir manger ___. (Они испекли блины.)",
+          "answers": [
+            "des crêpes",
+            "les crêpes",
+            "leurs crêpes"
+          ]
+        },
+        {
+          "q": "Mathis arrive ___. (Через час.)",
+          "answers": [
+            "dans une heure"
+          ]
+        },
+        {
+          "q": "Après les courses, je range ___. (Прибираюсь в гостиной.)",
+          "answers": [
+            "le salon"
+          ]
+        },
+        {
+          "q": "La télévision est ___ canapé. (Напротив дивана.)",
+          "answers": [
+            "en face du"
+          ]
+        },
+        {
+          "q": "La boîte rouge est ___ de la cafetière. (Рядом.)",
+          "answers": [
+            "près",
+            "à côté"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-translation",
+      "title": "Разговор о квартире и планах",
+      "instruction": "Переведите, используя выражения урока. Для действия без подлежащего используйте инфинитив.",
+      "items": [
+        {
+          "q": "Осматривать квартиру.",
+          "answers": [
+            "Visiter un appartement.",
+            "Visiter l’appartement."
+          ]
+        },
+        {
+          "q": "Разложить покупки по местам.",
+          "answers": [
+            "Ranger les courses.",
+            "Ranger ses courses."
+          ]
+        },
+        {
+          "q": "Починить стиральную машину и плиту.",
+          "answers": [
+            "Réparer le lave-linge et la cuisinière.",
+            "Réparer la machine à laver et la cuisinière."
+          ]
+        },
+        {
+          "q": "Предложить друзьям прийти поесть блинов.",
+          "answers": [
+            "Proposer à des amis de venir manger des crêpes.",
+            "Proposer à mes amis de venir manger des crêpes.",
+            "Proposer à ses amis de venir manger des crêpes.",
+            "Proposer à nos amis de venir manger des crêpes.",
+            "Proposer aux amis de venir manger des crêpes."
+          ]
+        },
+        {
+          "q": "Он приедет через час.",
+          "answers": [
+            "Il arrive dans une heure.",
+            "Il va arriver dans une heure."
+          ]
+        },
+        {
+          "q": "Не думаю.",
+          "answers": [
+            "Je ne crois pas.",
+            "Je ne pense pas.",
+            "Je ne le crois pas.",
+            "Je ne crois pas ça."
+          ]
+        },
+        {
+          "q": "Праздновать свой день рождения.",
+          "answers": [
+            "Célébrer son anniversaire.",
+            "Fêter son anniversaire."
+          ]
+        },
+        {
+          "q": "Путешествие мечты.",
+          "answers": [
+            "Un voyage de rêve.",
+            "Le voyage de rêve.",
+            "Le voyage de mes rêves."
+          ]
+        },
+        {
+          "q": "Поставьте телевизор напротив дивана. (Обращение на «вы».)",
+          "answers": [
+            "Mettez la télévision en face du canapé.",
+            "Placez la télévision en face du canapé.",
+            "Mettez la télé en face du canapé.",
+            "Mettez le téléviseur en face du canapé."
+          ]
+        },
+        {
+          "q": "Я редко вижу соседей.",
+          "answers": [
+            "Je vois rarement les voisins.",
+            "Je vois rarement mes voisins.",
+            "Je vois rarement nos voisins."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home-word-order",
+      "title": "Соберите фразы о доме",
+      "instruction": "Расположите фрагменты по порядку, чтобы передать смысл русской фразы.",
+      "items": [
+        {
+          "q": "Кофеварка рядом с красной коробкой.",
+          "pieces": [
+            "La cafetière",
+            "est près",
+            "de la boîte rouge."
+          ],
+          "answers": [
+            "La cafetière est près de la boîte rouge."
+          ]
+        },
+        {
+          "q": "Мы прибираемся в гостиной после покупок.",
+          "pieces": [
+            "Nous rangeons",
+            "le salon",
+            "après les courses."
+          ],
+          "answers": [
+            "Nous rangeons le salon après les courses."
+          ]
+        },
+        {
+          "q": "Они пекут блины дома.",
+          "pieces": [
+            "Ils",
+            "font des crêpes",
+            "à la maison."
+          ],
+          "answers": [
+            "Ils font des crêpes à la maison.",
+            "À la maison, ils font des crêpes."
+          ]
+        },
+        {
+          "q": "Она принимает приглашение соседей.",
+          "pieces": [
+            "Elle accepte",
+            "l’invitation",
+            "des voisins."
+          ],
+          "answers": [
+            "Elle accepte l’invitation des voisins."
+          ]
+        },
+        {
+          "q": "Мы ждём друзей во дворе.",
+          "pieces": [
+            "Nous attendons",
+            "nos amis",
+            "dans la cour."
+          ],
+          "answers": [
+            "Nous attendons nos amis dans la cour.",
+            "Dans la cour, nous attendons nos amis."
+          ]
+        },
+        {
+          "q": "Они кладут кофе в красную коробку.",
+          "pieces": [
+            "Ils mettent",
+            "le café",
+            "dans la boîte rouge."
+          ],
+          "answers": [
+            "Ils mettent le café dans la boîte rouge."
+          ]
+        },
+        {
+          "q": "Вы осматриваете квартиру в субботу.",
+          "pieces": [
+            "Vous visitez",
+            "l’appartement",
+            "samedi."
+          ],
+          "answers": [
+            "Vous visitez l’appartement samedi.",
+            "Samedi, vous visitez l’appartement."
+          ]
+        },
+        {
+          "q": "Ты ищешь банку для кофе?",
+          "pieces": [
+            "Tu cherches",
+            "la boîte",
+            "à café ?"
+          ],
+          "answers": [
+            "Tu cherches la boîte à café ?",
+            "Cherches-tu la boîte à café ?",
+            "Est-ce que tu cherches la boîte à café ?"
+          ]
+        },
+        {
+          "q": "Она находит этот уголок забавным.",
+          "pieces": [
+            "Elle trouve",
+            "cet endroit",
+            "marrant."
+          ],
+          "answers": [
+            "Elle trouve cet endroit marrant.",
+            "Elle trouve cet endroit drôle."
+          ]
+        },
+        {
+          "q": "Соседи предлагают нам прийти поесть блинов.",
+          "pieces": [
+            "Les voisins",
+            "nous proposent",
+            "de venir manger",
+            "des crêpes."
+          ],
+          "answers": [
+            "Les voisins nous proposent de venir manger des crêpes."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "cod-third-person",
+      "title": "Прямые дополнения le, la, l’ и les",
+      "rules": [
+        "Если глагол присоединяет существительное без предлога, спросите «кого?» или «что?». Это прямое дополнение. Его можно заменить местоимением.",
+        "В единственном числе выберите le для французского мужского рода, la для женского. Перед гласной или немым h используйте l’. Les подходит для обоих родов во множественном числе.",
+        "В обычной фразе местоимение стоит перед спрягаемым глаголом. В отрицании ne ставится перед местоимением, pas после глагола. В утвердительной команде местоимение следует за глаголом через дефис."
+      ],
+      "examples": [
+        [
+          "Il visite l’appartement. → Il [[le visite]].",
+          "Он осматривает квартиру. → Он её осматривает."
+        ],
+        [
+          "On attend Pauline. → On [[l’attend]].",
+          "Мы ждём Полин. → Мы её ждём."
+        ],
+        [
+          "Je range les courses. → Je [[les range]].",
+          "Я раскладываю покупки по местам. → Я их раскладываю."
+        ],
+        [
+          "Notre chat adore cet endroit. → Notre chat [[l’adore]].",
+          "Наша кошка обожает это место. → Наша кошка его обожает."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Что заменяем и по какому роду выбираем",
+          "text": "Найдите зависимое от глагола слово без предлога. Подлежащее, которое обозначает исполнителя действия, остаётся. Le заменяет существительное мужского рода в единственном числе, la — женского рода, les — слово любого рода во множественном числе. Смотрите на род во французском. Например, l’appartement мужского рода, поэтому перед visite нужна форма le, хотя «квартира» по-русски женского рода.",
+          "examples": [
+            [
+              "Il visite [[l’appartement]]. → Il [[le]] visite.",
+              "Он осматривает [[квартиру]]. → Он [[её]] осматривает."
+            ],
+            [
+              "Je connais [[Pauline]]. → Je [[la]] connais.",
+              "Я знаю [[Полин]]. → Я [[её]] знаю."
+            ],
+            [
+              "Je range [[les courses]]. → Je [[les]] range.",
+              "Я раскладываю [[покупки]] по местам. → Я [[их]] раскладываю."
+            ],
+            [
+              "Vous mettez [[la télévision]] en face du canapé. → Vous [[la]] mettez en face du canapé.",
+              "Вы ставите [[телевизор]] напротив дивана. → Вы ставите [[его]] напротив дивана."
+            ]
+          ]
+        },
+        {
+          "title": "Сокращение и порядок слов",
+          "kind": "note",
+          "text": "Перед гласной или немым h формы le и la сокращаются до l’, а les сохраняется. Ориентируйтесь на начало глагола после местоимения. В отрицании порядок такой: ne + местоимение + глагол + pas. В утвердительной команде порядок меняется: глагол и местоимение соединяются дефисом.",
+          "examples": [
+            [
+              "Notre chat [[l’adore]].",
+              "Наша кошка [[его обожает]]."
+            ],
+            [
+              "On [[l’attend]].",
+              "Мы [[её ждём]]."
+            ],
+            [
+              "Je [[ne les vois pas]] souvent.",
+              "Я [[не вижу их]] часто."
+            ],
+            [
+              "[[Visitez-le]] !",
+              "[[Осмотрите её]]! (Квартиру.)"
+            ],
+            [
+              "[[Range-les]] !",
+              "[[Разложи их]] по местам! (Покупки.)"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "replace-cod",
+          "title": "Замените дополнение",
+          "instruction": "Замените слова в кавычках местоимением le, la, l’ или les. Напишите фразу целиком.",
+          "items": [
+            {
+              "q": "Je cherche «la boîte à café».",
+              "answers": [
+                "Je la cherche."
+              ]
+            },
+            {
+              "q": "Nous attendons «Mathis».",
+              "answers": [
+                "Nous l’attendons."
+              ]
+            },
+            {
+              "q": "Tu connais «les nouveaux voisins» ?",
+              "answers": [
+                "Tu les connais ?",
+                "Les connais-tu ?",
+                "Est-ce que tu les connais ?"
+              ]
+            },
+            {
+              "q": "Elle met «la lampe» à côté du canapé.",
+              "answers": [
+                "Elle la met à côté du canapé."
+              ]
+            },
+            {
+              "q": "Ils visitent «l’appartement» samedi.",
+              "answers": [
+                "Ils le visitent samedi.",
+                "Samedi, ils le visitent."
+              ]
+            },
+            {
+              "q": "Je ne trouve pas «mes clés».",
+              "answers": [
+                "Je ne les trouve pas."
+              ]
+            },
+            {
+              "q": "Le plombier répare «la douche».",
+              "answers": [
+                "Le plombier la répare."
+              ]
+            },
+            {
+              "q": "Vous aimez «ce tableau» ?",
+              "answers": [
+                "Vous l’aimez ?",
+                "L’aimez-vous ?",
+                "Est-ce que vous l’aimez ?"
+              ]
+            },
+            {
+              "q": "Ne cherchez pas «la cafetière» !",
+              "answers": [
+                "Ne la cherchez pas !"
+              ]
+            },
+            {
+              "q": "Range «les courses» !",
+              "answers": [
+                "Range-les !"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reply-with-cod",
+          "title": "Короткие ответы в диалоге",
+          "instruction": "Ответьте полной фразой с местоимением. Сохраните указанные Oui или Non и детали вопроса.",
+          "items": [
+            {
+              "q": "Tu invites Pauline ? — Oui, …",
+              "answers": [
+                "Oui, je l’invite."
+              ]
+            },
+            {
+              "q": "Vous regardez la télévision le soir ? — Non, … (Ответьте от лица группы.)",
+              "answers": [
+                "Non, nous ne la regardons pas le soir.",
+                "Non, on ne la regarde pas le soir.",
+                "Non, le soir, nous ne la regardons pas.",
+                "Non, le soir, on ne la regarde pas."
+              ]
+            },
+            {
+              "q": "Il aide ses parents ? — Oui, …",
+              "answers": [
+                "Oui, il les aide."
+              ]
+            },
+            {
+              "q": "Tu trouves ce film drôle ? — Oui, …",
+              "answers": [
+                "Oui, je le trouve drôle.",
+                "Oui, je le trouve marrant."
+              ]
+            },
+            {
+              "q": "Elle accepte l’invitation ? — Non, …",
+              "answers": [
+                "Non, elle ne l’accepte pas."
+              ]
+            },
+            {
+              "q": "Vous m’entendez bien ? — Oui, … (Ответьте от своего лица, на «вы».)",
+              "answers": [
+                "Oui, je vous entends bien."
+              ]
+            },
+            {
+              "q": "Tu vois souvent les voisins ? — Non, …",
+              "answers": [
+                "Non, je ne les vois pas souvent.",
+                "Non, je les vois rarement."
+              ]
+            },
+            {
+              "q": "Vous réparez le lave-linge ? — Oui, … (Ответьте от своего лица.)",
+              "answers": [
+                "Oui, je le répare."
+              ]
+            },
+            {
+              "q": "Il attend Pauline dans la cour ? — Non, …",
+              "answers": [
+                "Non, il ne l’attend pas dans la cour.",
+                "Non, dans la cour, il ne l’attend pas."
+              ]
+            },
+            {
+              "q": "Vous mettez la cafetière près de la boîte ? — Oui, … (Ответьте от лица группы.)",
+              "answers": [
+                "Oui, nous la mettons près de la boîte.",
+                "Oui, on la met près de la boîte.",
+                "Oui, nous la mettons à côté de la boîte.",
+                "Oui, on la met à côté de la boîte."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cod-first-second-person",
+      "title": "Меня, тебя, нас и вас",
+      "rules": [
+        "Для прямого дополнения первого и второго лица используйте me (меня), te (тебя), nous (нас), vous (вас). Перед гласной или немым h me и te становятся m’ и t’.",
+        "После trouver прилагательное описывает того, кого вы так оцениваете, и согласуется с этим человеком по роду и числу."
+      ],
+      "examples": [
+        [
+          "Il [[nous attend]].",
+          "Он [[нас ждёт]]."
+        ],
+        [
+          "Je [[vous attends]].",
+          "Я [[вас жду]]."
+        ],
+        [
+          "Vous [[m’entendez]] ?",
+          "Вы [[меня слышите]]?"
+        ],
+        [
+          "Je [[t’aime]].",
+          "Я [[тебя люблю]]."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Личные формы перед глаголом",
+          "text": "Выберите me, если говорят обо мне, te — о собеседнике на «ты», nous — о группе, в которую я вхожу, vous — об одном собеседнике на «вы» или о нескольких собеседниках. Перед гласной или немым h me и te заменяются на m’ и t’. У nous и vous письменная форма сохраняется. В отрицании ставьте ne перед местоимением и pas после глагола.",
+          "examples": [
+            [
+              "Il [[m’attend]].",
+              "Он [[меня ждёт]]."
+            ],
+            [
+              "Je [[t’aime]].",
+              "Я [[тебя люблю]]."
+            ],
+            [
+              "Il [[nous attend]].",
+              "Он [[нас ждёт]]."
+            ],
+            [
+              "Je [[vous entends]] bien.",
+              "Я хорошо [[вас слышу]]."
+            ]
+          ]
+        },
+        {
+          "title": "Как согласовать прилагательное после trouver",
+          "kind": "note",
+          "text": "Определите, кого оценивают, по дополнению. Если me относится к женщине, нужна форма marrante, даже если говорит собеседник-мужчина. Для группы мужского рода или смешанной группы подходит marrants. У drôle формы мужского и женского рода в единственном числе совпадают. Во множественном числе пишите drôles.",
+          "examples": [
+            [
+              "Tu [[me]] trouves [[marrant]].",
+              "Ты находишь [[меня]] [[забавным]]."
+            ],
+            [
+              "Tu [[me]] trouves [[marrante]].",
+              "Ты находишь [[меня]] [[забавной]]."
+            ],
+            [
+              "Je [[la]] trouve [[drôle]].",
+              "Я нахожу [[её]] [[забавной]]."
+            ],
+            [
+              "Je [[les]] trouve [[marrants]].",
+              "Я нахожу [[их]] [[забавными]]."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "people-translation",
+          "title": "Переведите реплики с местоимениями",
+          "instruction": "Переведите на французский. Используйте перед глаголом местоимение прямого дополнения.",
+          "items": [
+            {
+              "q": "Я тебя жду.",
+              "answers": [
+                "Je t’attends."
+              ]
+            },
+            {
+              "q": "Он нас не видит.",
+              "answers": [
+                "Il ne nous voit pas."
+              ]
+            },
+            {
+              "q": "Вы меня слышите? — Да, я вас хорошо слышу.",
+              "answers": [
+                "Vous m’entendez ? — Oui, je vous entends bien.",
+                "M’entendez-vous ? — Oui, je vous entends bien.",
+                "Est-ce que vous m’entendez ? — Oui, je vous entends bien."
+              ]
+            },
+            {
+              "q": "Ты находишь меня забавной?",
+              "answers": [
+                "Tu me trouves marrante ?",
+                "Tu me trouves drôle ?",
+                "Me trouves-tu marrante ?",
+                "Me trouves-tu drôle ?",
+                "Est-ce que tu me trouves marrante ?",
+                "Est-ce que tu me trouves drôle ?"
+              ]
+            },
+            {
+              "q": "Я их редко вижу.",
+              "answers": [
+                "Je les vois rarement."
+              ]
+            },
+            {
+              "q": "Наша кошка обожает это место. Наша кошка его обожает.",
+              "answers": [
+                "Notre chat adore cet endroit. Notre chat l’adore.",
+                "Notre chatte adore cet endroit. Notre chatte l’adore."
+              ]
+            },
+            {
+              "q": "Я вас хорошо вижу.",
+              "answers": [
+                "Je vous vois bien."
+              ]
+            },
+            {
+              "q": "Вы ждёте нас во дворе?",
+              "answers": [
+                "Vous nous attendez dans la cour ?",
+                "Nous attendez-vous dans la cour ?",
+                "Est-ce que vous nous attendez dans la cour ?"
+              ]
+            },
+            {
+              "q": "Ты меня не слышишь?",
+              "answers": [
+                "Tu ne m’entends pas ?",
+                "Ne m’entends-tu pas ?",
+                "Est-ce que tu ne m’entends pas ?"
+              ]
+            },
+            {
+              "q": "Я нахожу тебя забавным.",
+              "answers": [
+                "Je te trouve marrant.",
+                "Je te trouve drôle."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Je me tendais, et je vous tendais.",
+      "answers": [
+        "Je vous entends."
+      ],
+      "rule": "«Слышать» — entendre. В настоящем времени с je пишите entends, а vous перед глаголом означает «вас»."
+    },
+    {
+      "from": "Je vas voyage à nouvelle pays.",
+      "answers": [
+        "Je vais voyager dans un nouveau pays."
+      ],
+      "rule": "С je используйте vais. В futur proche за aller идёт инфинитив voyager. Pays — мужского рода, поэтому un nouveau pays."
+    },
+    {
+      "from": "Je n’a pas voyagé.",
+      "answers": [
+        "Je n’ai pas voyagé."
+      ],
+      "rule": "В passé composé с je глагол avoir принимает форму ai."
+    },
+    {
+      "from": "Je n’ai pas comprenez.",
+      "answers": [
+        "Je n’ai pas compris."
+      ],
+      "rule": "Для passé composé используйте причастие compris от comprendre."
+    },
+    {
+      "from": "C’est très intéressante pour moi.",
+      "answers": [
+        "C’est très intéressant pour moi."
+      ],
+      "rule": "Если c’est даёт общую оценку, прилагательное стоит в мужском роде единственного числа."
+    },
+    {
+      "from": "dans cette cocktail",
+      "answers": [
+        "dans ce cocktail"
+      ],
+      "rule": "Cocktail — мужского рода. Перед согласной используйте ce."
+    },
+    {
+      "from": "Il visite le.",
+      "answers": [
+        "Il le visite."
+      ],
+      "rule": "Прямое дополнение le стоит перед спрягаемым глаголом visite."
+    },
+    {
+      "from": "Je me trouve marrant.",
+      "prompt": "Смысл: «Ты находишь меня забавной / забавным».",
+      "answers": [
+        "Tu me trouves marrante.",
+        "Tu me trouves marrant.",
+        "Tu me trouves drôle."
+      ],
+      "rule": "Подлежащее — tu, форма глагола — trouves. Me означает «меня». Прилагательное описывает того, к кому относится me."
+    },
+    {
+      "from": "Il nous attendre.",
+      "answers": [
+        "Il nous attend."
+      ],
+      "rule": "В настоящем времени с il нужна личная форма attend. Nous перед глаголом означает «нас»."
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправьте реплики",
+      "instruction": "Найдите ошибку и перепишите правильно. Учитывайте подсказки в скобках. Блок содержит реплики с урока и дополнительные фразы для тренировки.",
+      "items": [
+        {
+          "q": "Je me tendais, et je vous tendais. (Я вас слышу.)",
+          "answers": [
+            "Je vous entends."
+          ]
+        },
+        {
+          "q": "Je vas voyage à nouvelle pays. (Я собираюсь поехать в новую страну. Используйте futur proche с voyager.)",
+          "answers": [
+            "Je vais voyager dans un nouveau pays."
+          ]
+        },
+        {
+          "q": "Je n’a pas voyagé.",
+          "answers": [
+            "Je n’ai pas voyagé."
+          ]
+        },
+        {
+          "q": "Je n’ai pas comprenez.",
+          "answers": [
+            "Je n’ai pas compris."
+          ]
+        },
+        {
+          "q": "C’est très intéressante pour moi.",
+          "answers": [
+            "C’est très intéressant pour moi."
+          ]
+        },
+        {
+          "q": "dans cette cocktail",
+          "answers": [
+            "dans ce cocktail"
+          ]
+        },
+        {
+          "q": "Il visite le. (Он осматривает её, то есть квартиру.)",
+          "answers": [
+            "Il le visite."
+          ]
+        },
+        {
+          "q": "Je me trouve marrant. (Ты находишь меня забавной.)",
+          "answers": [
+            "Tu me trouves marrante.",
+            "Tu me trouves drôle."
+          ]
+        },
+        {
+          "q": "Il nous attendre.",
+          "answers": [
+            "Il nous attend."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза: Elle cherche la. (Она ищет её, то есть кофеварку.)",
+          "answers": [
+            "Elle la cherche."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза: Vous me entendez bien ? (Вы меня хорошо слышите?)",
+          "answers": [
+            "Vous m’entendez bien ?",
+            "M’entendez-vous bien ?",
+            "Est-ce que vous m’entendez bien ?"
+          ]
+        },
+        {
+          "q": "Дополнительная фраза: Je ne vois les pas souvent. (Я нечасто их вижу.)",
+          "answers": [
+            "Je ne les vois pas souvent.",
+            "Je les vois rarement.",
+            "Je les vois peu souvent."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза: Je la trouve marrant. (Я нахожу её забавной.)",
+          "answers": [
+            "Je la trouve marrante.",
+            "Je la trouve drôle."
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Des crêpes chez les voisins",
+    "paragraphs": [
+      "Ce matin, je fais les {{0}} au magasin. Puis je {{1}} range et je mets le café dans la {{2}} à café. La boîte est près de la {{3}} dans la cuisine. Dans le salon, la télévision est en face {{4}} canapé.",
+      "Pauline propose à ses amis de venir manger des {{5}}. Ils {{6}} l’invitation. Mathis arrive dans une {{7}}. Pauline {{8}} attend dans la cour et prépare le café. Quand les voisins arrivent, elle dit : « Je suis contente de vous voir ! Je ne {{9}} vois pas souvent. »"
+    ],
+    "gaps": [
+      {
+        "answer": "courses",
+        "options": [
+          "cours",
+          "cour",
+          "courses"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "les",
+          "la",
+          "le"
+        ]
+      },
+      {
+        "answer": "boîte",
+        "options": [
+          "cour",
+          "boîte",
+          "télévision"
+        ]
+      },
+      {
+        "answer": "cafetière",
+        "options": [
+          "cafetière",
+          "canapé",
+          "voisins"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "de la",
+          "des",
+          "du"
+        ]
+      },
+      {
+        "answer": "crêpes",
+        "options": [
+          "invitations",
+          "crêpes",
+          "courses"
+        ]
+      },
+      {
+        "answer": "acceptent",
+        "options": [
+          "acceptent",
+          "accepte",
+          "acceptez"
+        ]
+      },
+      {
+        "answer": "heure",
+        "options": [
+          "salon",
+          "endroit",
+          "heure"
+        ]
+      },
+      {
+        "answer": "l’",
+        "options": [
+          "la",
+          "l’",
+          "le"
+        ]
+      },
+      {
+        "answer": "vous",
+        "options": [
+          "m’",
+          "vous",
+          "l’"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-19"
+}

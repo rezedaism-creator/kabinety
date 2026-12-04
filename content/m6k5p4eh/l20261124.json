@@ -1,0 +1,2237 @@
+{
+  "id": "l20261124",
+  "date": "24 ноября",
+  "sortDate": "2026-11-24",
+  "art": "house",
+  "title": "Правила дома и поломки",
+  "subtitle": "Вы потренируетесь объяснять, что сломалось, и формулировать правила для жильцов.",
+  "book": "Édito A1 · Unité 7 «Chez moi !» · E «Vivre ensemble !» (с. 108), L’obligation et l’interdiction (1) (с. 109), L’immeuble, les réparations (с. 110–111)",
+  "vocab": [
+    [
+      "l’immeuble (m.)",
+      "многоквартирный дом"
+    ],
+    [
+      "la résidence",
+      "жилой комплекс"
+    ],
+    [
+      "l’appartement (m.)",
+      "квартира"
+    ],
+    [
+      "l’ascenseur (m.)",
+      "лифт"
+    ],
+    [
+      "prendre l’ascenseur",
+      "ехать на лифте"
+    ],
+    [
+      "le balcon",
+      "балкон"
+    ],
+    [
+      "le couloir",
+      "коридор"
+    ],
+    [
+      "l’escalier (m.) / les escaliers",
+      "лестница"
+    ],
+    [
+      "le hall",
+      "холл, вестибюль"
+    ],
+    [
+      "le local à poubelles",
+      "мусорное помещение"
+    ],
+    [
+      "le local à vélos",
+      "велосипедная (помещение для велосипедов)"
+    ],
+    [
+      "un local",
+      "помещение (для чего-либо)"
+    ],
+    [
+      "la poubelle",
+      "мусорный бак, мусорное ведро"
+    ],
+    [
+      "la pelouse / le gazon",
+      "газон"
+    ],
+    [
+      "la porte (d’entrée)",
+      "(входная) дверь"
+    ],
+    [
+      "la clé",
+      "ключ"
+    ],
+    [
+      "fermer la porte à clé",
+      "запереть дверь на ключ"
+    ],
+    [
+      "le voisin / la voisine",
+      "сосед / соседка"
+    ],
+    [
+      "les parties communes",
+      "места общего пользования (холл, коридор, лифт, лестница)"
+    ],
+    [
+      "l’étage (m.)",
+      "этаж"
+    ],
+    [
+      "la hauteur",
+      "высота"
+    ],
+    [
+      "une maison de plain-pied",
+      "одноэтажный дом"
+    ],
+    [
+      "la panne / être en panne",
+      "поломка / быть сломанным"
+    ],
+    [
+      "la fuite d’eau",
+      "протечка воды"
+    ],
+    [
+      "fonctionner / marcher",
+      "работать (о приборе)"
+    ],
+    [
+      "ne fonctionne pas / ne marche pas",
+      "не работает"
+    ],
+    [
+      "réparer",
+      "чинить"
+    ],
+    [
+      "un appareil",
+      "прибор"
+    ],
+    [
+      "régler un problème",
+      "решить проблему"
+    ],
+    [
+      "le peintre",
+      "маляр"
+    ],
+    [
+      "l’électricien / l’électricienne",
+      "электрик"
+    ],
+    [
+      "l’informaticien / l’informaticienne",
+      "программист, специалист по компьютерам"
+    ],
+    [
+      "appeler un professionnel",
+      "вызвать мастера"
+    ],
+    [
+      "le règlement intérieur",
+      "правила внутреннего распорядка"
+    ],
+    [
+      "une règle",
+      "правило"
+    ],
+    [
+      "respecter",
+      "соблюдать, уважать"
+    ],
+    [
+      "interdit(e)",
+      "запрещённый"
+    ],
+    [
+      "fumer / vapoter",
+      "курить / курить электронную сигарету"
+    ],
+    [
+      "la cigarette électronique",
+      "электронная сигарета"
+    ],
+    [
+      "faire un barbecue",
+      "жарить шашлыки, барбекю"
+    ],
+    [
+      "le bruit / faire du bruit",
+      "шум / шуметь"
+    ],
+    [
+      "Attention au bruit !",
+      "Не шумите! (осторожно с шумом)"
+    ],
+    [
+      "tenir les chiens en laisse",
+      "держать собак на поводке"
+    ],
+    [
+      "la laisse",
+      "поводок"
+    ],
+    [
+      "laisser",
+      "оставлять"
+    ],
+    [
+      "marcher sur la pelouse",
+      "ходить по газону"
+    ],
+    [
+      "trier ses déchets",
+      "сортировать мусор"
+    ],
+    [
+      "les déchets (m.)",
+      "отходы, мусор"
+    ],
+    [
+      "Merci de … / Prière de …",
+      "Просьба … (+ инфинитив)"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Дом и общие помещения",
+      "size": 22
+    },
+    {
+      "title": "Поломки и ремонт",
+      "size": 7
+    },
+    {
+      "title": "К кому обратиться",
+      "size": 4
+    },
+    {
+      "title": "Правила для жильцов",
+      "size": 16
+    }
+  ],
+  "notes": [
+    [
+      "le plombier",
+      "сантехник (не зубной врач)"
+    ],
+    [
+      "le serrurier",
+      "мастер по замкам (la serrure — замок)"
+    ],
+    [
+      "un arnaqueur / une arnaqueuse",
+      "мошенник / мошенница"
+    ],
+    [
+      "partager",
+      "делиться"
+    ],
+    [
+      "des écouteurs sans fil",
+      "беспроводные наушники"
+    ],
+    [
+      "une montre (connectée)",
+      "(умные) часы — от глагола montrer"
+    ],
+    [
+      "toujours",
+      "всё ещё"
+    ],
+    [
+      "le conférencier / la conférencière",
+      "докладчик, лектор"
+    ],
+    [
+      "Je n’ai pas aimé.",
+      "Мне не понравилось."
+    ],
+    [
+      "C’était horrible.",
+      "Это было ужасно."
+    ],
+    [
+      "le chaos",
+      "хаос"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "professionnels",
+      "title": "Кого вызвать",
+      "instruction": "Выберите мастера для каждой ситуации.",
+      "items": [
+        {
+          "q": "1. L’eau coule sous l’évier.",
+          "answers": [
+            "le plombier"
+          ],
+          "options": [
+            "le plombier",
+            "le serrurier",
+            "le peintre"
+          ]
+        },
+        {
+          "q": "2. Vous avez perdu vos clés et vous ne pouvez pas entrer.",
+          "answers": [
+            "le serrurier"
+          ],
+          "options": [
+            "le plombier",
+            "le serrurier",
+            "l’électricien"
+          ]
+        },
+        {
+          "q": "3. La lumière ne marche pas dans le hall.",
+          "answers": [
+            "l’électricien"
+          ],
+          "options": [
+            "le peintre",
+            "l’informaticien",
+            "l’électricien"
+          ]
+        },
+        {
+          "q": "4. Votre ordinateur ne fonctionne pas.",
+          "answers": [
+            "l’informaticien"
+          ],
+          "options": [
+            "l’informaticien",
+            "le peintre",
+            "le serrurier"
+          ]
+        },
+        {
+          "q": "5. Vous voulez changer la couleur du couloir.",
+          "answers": [
+            "le peintre"
+          ],
+          "options": [
+            "le plombier",
+            "le peintre",
+            "l’électricien"
+          ]
+        },
+        {
+          "q": "Le voisin a une fuite d’eau sous la douche. Qui peut la réparer ?",
+          "answers": [
+            "le plombier"
+          ],
+          "options": [
+            "le peintre",
+            "le serrurier",
+            "le plombier"
+          ]
+        },
+        {
+          "q": "7. Кто может открыть дверь, запертую на ключ, если ключ потерян?",
+          "answers": [
+            "le serrurier"
+          ],
+          "options": [
+            "le serrurier",
+            "l’électricien",
+            "le plombier"
+          ]
+        },
+        {
+          "q": "8. Кто может покрасить стены в холле?",
+          "answers": [
+            "le peintre"
+          ],
+          "options": [
+            "l’informaticien",
+            "le peintre",
+            "le serrurier"
+          ]
+        },
+        {
+          "q": "9. Кого вызовете, если на лестнице не работает свет?",
+          "answers": [
+            "l’électricien"
+          ],
+          "options": [
+            "le plombier",
+            "le peintre",
+            "l’électricien"
+          ]
+        },
+        {
+          "q": "10. К кому обратитесь, если на компьютере не работает звук?",
+          "answers": [
+            "l’informaticien"
+          ],
+          "options": [
+            "l’informaticien",
+            "le serrurier",
+            "le peintre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "immeuble",
+      "title": "Что где находится",
+      "instruction": "Вставьте слова из списка по смыслу. В первом задании напишите фразу целиком. Список: ascenseur, local à vélos, local à poubelles, pelouse, hall, escalier, voisins, en panne, balcon, clé, étage, résidence.",
+      "items": [
+        {
+          "q": "1. L’___ est ___, je prends l’___.",
+          "answers": [
+            "L’ascenseur est en panne, je prends l’escalier."
+          ]
+        },
+        {
+          "q": "2. Je mets mon vélo dans le ___.",
+          "answers": [
+            "local à vélos"
+          ]
+        },
+        {
+          "q": "3. On jette les déchets dans le ___.",
+          "answers": [
+            "local à poubelles"
+          ]
+        },
+        {
+          "q": "4. J’entre dans l’immeuble et je suis dans le ___.",
+          "answers": [
+            "hall"
+          ]
+        },
+        {
+          "q": "5. Défense de marcher sur la ___.",
+          "answers": [
+            "pelouse"
+          ]
+        },
+        {
+          "q": "6. Mes ___ font beaucoup de bruit.",
+          "answers": [
+            "voisins"
+          ]
+        },
+        {
+          "q": "7. La porte est fermée à ___.",
+          "answers": [
+            "clé"
+          ]
+        },
+        {
+          "q": "8. J’habite au troisième ___.",
+          "answers": [
+            "étage"
+          ]
+        },
+        {
+          "q": "9. Il est interdit de faire un barbecue sur le ___.",
+          "answers": [
+            "balcon"
+          ]
+        },
+        {
+          "q": "10. La porte de la ___ est fermée. (Дверь жилого комплекса закрыта.)",
+          "answers": [
+            "résidence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traduction-immeuble",
+      "title": "Фразы о вашем доме",
+      "instruction": "Переведите на французский. Учитывайте подсказки в скобках.",
+      "items": [
+        {
+          "q": "1. У меня на кухне протекает вода.",
+          "answers": [
+            "Il y a une fuite d’eau dans ma cuisine.",
+            "Dans ma cuisine, il y a une fuite d’eau."
+          ]
+        },
+        {
+          "q": "2. Лифт сломан.",
+          "answers": [
+            "L’ascenseur est en panne.",
+            "L’ascenseur ne marche pas.",
+            "L’ascenseur ne fonctionne pas."
+          ]
+        },
+        {
+          "q": "3. Мой компьютер плохо работает.",
+          "answers": [
+            "Mon ordinateur ne fonctionne pas très bien.",
+            "Mon ordinateur ne marche pas bien.",
+            "Mon ordinateur ne fonctionne pas bien.",
+            "Mon ordinateur ne marche pas très bien.",
+            "Mon ordinateur fonctionne mal.",
+            "Mon ordinateur marche mal."
+          ]
+        },
+        {
+          "q": "4. Я живу на третьем этаже.",
+          "answers": [
+            "J’habite au troisième étage."
+          ]
+        },
+        {
+          "q": "5. Просьба закрывать входную дверь.",
+          "answers": [
+            "Merci de fermer la porte d’entrée.",
+            "Prière de fermer la porte d’entrée."
+          ]
+        },
+        {
+          "q": "6. Запрещено курить в местах общего пользования.",
+          "answers": [
+            "Il est interdit de fumer dans les parties communes.",
+            "Interdiction de fumer dans les parties communes.",
+            "Défense de fumer dans les parties communes.",
+            "Ne pas fumer dans les parties communes."
+          ]
+        },
+        {
+          "q": "7. Всё ещё идёт снег.",
+          "answers": [
+            "Il neige toujours.",
+            "Il neige encore."
+          ]
+        },
+        {
+          "q": "8. Мы сортируем мусор. (Используйте on и déchets.)",
+          "answers": [
+            "On trie ses déchets.",
+            "On trie nos déchets.",
+            "On trie les déchets."
+          ]
+        },
+        {
+          "q": "9. Соседи шумят в коридоре. (Используйте faire du bruit.)",
+          "answers": [
+            "Les voisins font du bruit dans le couloir.",
+            "Dans le couloir, les voisins font du bruit."
+          ]
+        },
+        {
+          "q": "10. Я поднимаюсь на лифте. (Используйте prendre.)",
+          "answers": [
+            "Je prends l’ascenseur."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "reglement",
+      "title": "Запрет, обязанность, просьба и разрешение",
+      "rules": [
+        "Для запрета используйте Défense de, Interdiction de или Il est interdit de с инфинитивом. В кратком запрете ставьте ne pas перед инфинитивом.",
+        "Обязанность выражают повелительным наклонением или инфинитивом. Просьбу оформляют через Merci de или Prière de, разрешение — через Il est permis de или Il est autorisé de."
+      ],
+      "examples": [
+        [
+          "Défense de marcher sur la pelouse.",
+          "По газону ходить запрещено."
+        ],
+        [
+          "Respectez vos voisins !",
+          "Уважайте соседей!"
+        ],
+        [
+          "Merci de fermer la porte d’entrée.",
+          "Просьба закрывать входную дверь."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Запрет, обязанность, просьба и разрешение",
+          "text": "В объявлении после de ставьте инфинитив. Prière de звучит официальнее, чем Merci de. Отрицательную просьбу оформляйте как Merci de ne pas + инфинитив. Если запрет относится к существительному, согласуйте interdit с ним по роду и числу. После Attention à перед le пишите au.",
+          "examples": [
+            [
+              "[[Interdiction de fumer]] ou de vapoter dans l’ascenseur.",
+              "[[Запрещено курить]] или пользоваться электронной сигаретой в лифте."
+            ],
+            [
+              "[[Ne pas laisser]] votre vélo dans les couloirs.",
+              "[[Не оставляйте]] велосипед в коридорах."
+            ],
+            [
+              "Les animaux [[sont interdits]].",
+              "С животными [[нельзя]]."
+            ],
+            [
+              "[[Tenir]] les chiens en laisse.",
+              "[[Держать]] собак на поводке."
+            ],
+            [
+              "[[Merci de ne pas fumer]].",
+              "[[Просьба не курить]]."
+            ],
+            [
+              "[[Prière de trier]] vos déchets.",
+              "[[Просьба сортировать]] мусор."
+            ],
+            [
+              "[[Il est permis de prendre]] l’ascenseur.",
+              "[[Разрешено пользоваться]] лифтом."
+            ],
+            [
+              "[[Attention au bruit]] !",
+              "[[Не шумите]]!"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формулы для объявлений",
+              "columns": [
+                {
+                  "label": "Назначение"
+                },
+                {
+                  "label": "Конструкция",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Запрет",
+                  "Défense de / Interdiction de / Il est interdit de + infinitif"
+                ],
+                [
+                  "Краткий запрет",
+                  "Ne pas + infinitif"
+                ],
+                [
+                  "Обязанность",
+                  "Impératif ou infinitif"
+                ],
+                [
+                  "Просьба",
+                  "Merci de / Prière de + infinitif"
+                ],
+                [
+                  "Разрешение",
+                  "Il est permis de / Il est autorisé de + infinitif"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "composez-regle",
+          "title": "Составьте правило",
+          "instruction": "Напишите объявление целиком. Используйте указанную конструкцию.",
+          "items": [
+            {
+              "q": "1. vapoter dans le hall (Il est interdit de)",
+              "answers": [
+                "Il est interdit de vapoter dans le hall."
+              ]
+            },
+            {
+              "q": "2. marcher sur la pelouse (Défense de)",
+              "answers": [
+                "Défense de marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "3. fermer la porte d’entrée (Merci de)",
+              "answers": [
+                "Merci de fermer la porte d’entrée."
+              ]
+            },
+            {
+              "q": "4. trier vos déchets (Prière de)",
+              "answers": [
+                "Prière de trier vos déchets."
+              ]
+            },
+            {
+              "q": "5. laisser votre vélo dans le couloir (Ne pas)",
+              "answers": [
+                "Ne pas laisser votre vélo dans le couloir."
+              ]
+            },
+            {
+              "q": "6. faire du bruit après 22 heures (Merci de ne pas)",
+              "answers": [
+                "Merci de ne pas faire de bruit après 22 heures."
+              ]
+            },
+            {
+              "q": "7. respecter vos voisins (повелительное наклонение, vous)",
+              "answers": [
+                "Respectez vos voisins !"
+              ]
+            },
+            {
+              "q": "8. prendre l’ascenseur (Il est permis de)",
+              "answers": [
+                "Il est permis de prendre l’ascenseur."
+              ]
+            },
+            {
+              "q": "9. laisser votre vélo dans le local à vélos (Il est autorisé de)",
+              "answers": [
+                "Il est autorisé de laisser votre vélo dans le local à vélos."
+              ]
+            },
+            {
+              "q": "10. le bruit (Attention à)",
+              "answers": [
+                "Attention au bruit !"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "regle-intention",
+          "title": "Что сказано в объявлении",
+          "instruction": "Определите, что выражает объявление.",
+          "items": [
+            {
+              "q": "Prière de fermer la porte à clé.",
+              "answers": [
+                "просьба"
+              ],
+              "options": [
+                "просьба",
+                "обязанность",
+                "запрет"
+              ]
+            },
+            {
+              "q": "Défense de fumer.",
+              "answers": [
+                "запрет"
+              ],
+              "options": [
+                "просьба",
+                "запрет",
+                "разрешение"
+              ]
+            },
+            {
+              "q": "Tenir les chiens en laisse.",
+              "answers": [
+                "обязанность"
+              ],
+              "options": [
+                "запрет",
+                "разрешение",
+                "обязанность"
+              ]
+            },
+            {
+              "q": "Merci de ne pas laisser vos poubelles dans le couloir.",
+              "answers": [
+                "просьба"
+              ],
+              "options": [
+                "просьба",
+                "обязанность",
+                "запрет"
+              ]
+            },
+            {
+              "q": "Il est interdit de faire des barbecues sur les balcons.",
+              "answers": [
+                "запрет"
+              ],
+              "options": [
+                "разрешение",
+                "запрет",
+                "просьба"
+              ]
+            },
+            {
+              "q": "Respectez le règlement intérieur !",
+              "answers": [
+                "обязанность"
+              ],
+              "options": [
+                "просьба",
+                "разрешение",
+                "обязанность"
+              ]
+            },
+            {
+              "q": "Il est permis de prendre l’ascenseur.",
+              "answers": [
+                "разрешение"
+              ],
+              "options": [
+                "разрешение",
+                "запрет",
+                "просьба"
+              ]
+            },
+            {
+              "q": "Les cigarettes électroniques sont interdites dans le hall.",
+              "answers": [
+                "запрет"
+              ],
+              "options": [
+                "обязанность",
+                "запрет",
+                "разрешение"
+              ]
+            },
+            {
+              "q": "Attention au bruit !",
+              "answers": [
+                "предупреждение"
+              ],
+              "options": [
+                "разрешение",
+                "запрет",
+                "предупреждение"
+              ]
+            },
+            {
+              "q": "Il est autorisé de marcher sur la pelouse.",
+              "answers": [
+                "разрешение"
+              ],
+              "options": [
+                "разрешение",
+                "запрет",
+                "просьба"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pannes",
+      "title": "Как сообщить о поломке",
+      "rules": [
+        "О технике скажите être en panne или ne … pas с marcher либо fonctionner. О протечке можно сообщить через Il y a une fuite d’eau.",
+        "Savoir с инфинитивом означает «уметь». Connaître с существительным означает «знать кого-то или что-то»."
+      ],
+      "examples": [
+        [
+          "L’ascenseur est en panne.",
+          "Лифт сломан."
+        ],
+        [
+          "Le son ne marche pas.",
+          "Звук не работает."
+        ],
+        [
+          "Il y a une fuite d’eau dans ma cuisine.",
+          "У меня на кухне протекает вода."
+        ],
+        [
+          "Il sait réparer l’ordinateur.",
+          "Он умеет чинить компьютер."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сообщить о поломке",
+          "text": "В настоящем времени ne ставьте перед спрягаемым глаголом, pas — после него. Выражение en panne употребляйте с être. После savoir ставьте инфинитив действия, после connaître можно назвать знакомого мастера. В pour la réparer местоимение la заменяет la fuite d’eau.",
+          "examples": [
+            [
+              "Ma voiture [[est en panne]].",
+              "Моя машина [[сломалась]]."
+            ],
+            [
+              "Mon ordinateur [[ne fonctionne pas]] très bien.",
+              "Мой компьютер [[работает не очень хорошо]]."
+            ],
+            [
+              "Je [[connais un bon plombier]].",
+              "Я [[знаю хорошего сантехника]]."
+            ],
+            [
+              "Il [[sait réparer]] l’ordinateur.",
+              "Он [[умеет чинить]] компьютер."
+            ],
+            [
+              "Je cherche un plombier pour [[la réparer]].",
+              "Я ищу сантехника, чтобы [[устранить её]]."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "pannes-assemblage",
+          "title": "Сообщите о неисправности",
+          "instruction": "Соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "В жилом комплексе сломан лифт.",
+              "answers": [
+                "Dans la résidence, l’ascenseur est en panne."
+              ],
+              "pieces": [
+                "Dans la résidence,",
+                "l’ascenseur",
+                "est en panne."
+              ]
+            },
+            {
+              "q": "Звук не работает.",
+              "answers": [
+                "Le son ne marche pas."
+              ],
+              "pieces": [
+                "Le son",
+                "ne marche",
+                "pas."
+              ]
+            },
+            {
+              "q": "У меня протечка на кухне.",
+              "answers": [
+                "Il y a une fuite d’eau dans ma cuisine."
+              ],
+              "pieces": [
+                "Il y a",
+                "une fuite d’eau",
+                "dans ma cuisine."
+              ]
+            },
+            {
+              "q": "Я знаю хорошего сантехника.",
+              "answers": [
+                "Je connais un bon plombier."
+              ],
+              "pieces": [
+                "Je connais",
+                "un bon plombier."
+              ]
+            },
+            {
+              "q": "Он умеет чинить компьютер.",
+              "answers": [
+                "Il sait réparer l’ordinateur."
+              ],
+              "pieces": [
+                "Il sait",
+                "réparer",
+                "l’ordinateur."
+              ]
+            },
+            {
+              "q": "Компьютер работает не очень хорошо.",
+              "answers": [
+                "L’ordinateur ne fonctionne pas très bien."
+              ],
+              "pieces": [
+                "L’ordinateur",
+                "ne fonctionne",
+                "pas très bien."
+              ]
+            },
+            {
+              "q": "Мы вызываем мастера.",
+              "answers": [
+                "On appelle un professionnel."
+              ],
+              "pieces": [
+                "On appelle",
+                "un professionnel."
+              ]
+            },
+            {
+              "q": "Я ищу сантехника, чтобы устранить её (протечку).",
+              "answers": [
+                "Je cherche un plombier pour la réparer."
+              ],
+              "pieces": [
+                "Je cherche",
+                "un plombier",
+                "pour la réparer."
+              ]
+            },
+            {
+              "q": "Кто решил эту проблему?",
+              "answers": [
+                "Qui a réglé ce problème ?"
+              ],
+              "pieces": [
+                "Qui",
+                "a réglé",
+                "ce problème ?"
+              ]
+            },
+            {
+              "q": "Прибор не работает.",
+              "answers": [
+                "L’appareil ne fonctionne pas."
+              ],
+              "pieces": [
+                "L’appareil",
+                "ne fonctionne",
+                "pas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "on",
+      "title": "Местоимение on",
+      "rules": [
+        "После on ставьте глагол в третьем лице единственного числа, как после il или elle."
+      ],
+      "examples": [
+        [
+          "On a découvert un problème.",
+          "Мы обнаружили проблему."
+        ],
+        [
+          "On organise une fête.",
+          "Мы устраиваем праздник."
+        ],
+        [
+          "On prend l’ascenseur.",
+          "Мы едем на лифте."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимение on",
+          "text": "On может обозначать «мы». Согласуйте с ним глагол в единственном числе. В passé composé это относится к вспомогательному глаголу, поэтому пишите on a.",
+          "examples": [
+            [
+              "[[On a]] découvert un problème.",
+              "[[Мы]] обнаружили проблему."
+            ],
+            [
+              "[[On organise]] une fête.",
+              "[[Мы устраиваем]] праздник."
+            ],
+            [
+              "[[On prend]] l’ascenseur.",
+              "[[Мы едем]] на лифте."
+            ],
+            [
+              "[[On appelle]] un professionnel.",
+              "[[Мы вызываем]] мастера."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "on-verbes",
+          "title": "Поставьте глагол после on",
+          "instruction": "Впишите только форму глагола. Используйте настоящее время, если не указан passé composé.",
+          "items": [
+            {
+              "q": "On ___ l’ascenseur. (prendre)",
+              "answers": [
+                "prend"
+              ]
+            },
+            {
+              "q": "On ___ une fête. (organiser)",
+              "answers": [
+                "organise"
+              ]
+            },
+            {
+              "q": "On ___ une fuite d’eau. (découvrir, passé composé)",
+              "answers": [
+                "a découvert"
+              ]
+            },
+            {
+              "q": "On ___ un électricien. (appeler)",
+              "answers": [
+                "appelle"
+              ]
+            },
+            {
+              "q": "On ___ les chiens en laisse. (tenir)",
+              "answers": [
+                "tient"
+              ]
+            },
+            {
+              "q": "On ___ la porte à clé. (fermer)",
+              "answers": [
+                "ferme"
+              ]
+            },
+            {
+              "q": "On ___ un problème dans le hall. (avoir, passé composé)",
+              "answers": [
+                "a eu"
+              ]
+            },
+            {
+              "q": "On ___ le règlement intérieur. (respecter)",
+              "answers": [
+                "respecte"
+              ]
+            },
+            {
+              "q": "On ___ ses déchets. (trier)",
+              "answers": [
+                "trie"
+              ]
+            },
+            {
+              "q": "On ___ le problème. (régler)",
+              "answers": [
+                "règle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passe-compose",
+      "title": "Поломки и потерянные вещи в passé composé",
+      "rules": [
+        "Для изученных глаголов используйте форму avoir и причастие. Запомните eu, découvert, ouvert и perdu.",
+        "В отрицании ne … pas окружает вспомогательный глагол."
+      ],
+      "examples": [
+        [
+          "J’ai eu un problème.",
+          "У меня была проблема."
+        ],
+        [
+          "On a découvert une fuite d’eau.",
+          "Мы обнаружили протечку воды."
+        ],
+        [
+          "J’ai perdu mes clés.",
+          "Я потеряла ключи."
+        ],
+        [
+          "Je n’ai pas aimé.",
+          "Мне не понравилось."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Поломки и потерянные вещи в passé composé",
+          "text": "Причастия avoir и découvrir имеют формы eu и découvert. У ouvrir похожая форма ouvert, а у perdre — perdu. В отрицании перед ai, a и avons пишите n’. Ставьте pas сразу после вспомогательного глагола, перед причастием. В причастии eu буквы eu передают один звук [y].",
+          "examples": [
+            [
+              "J’[[ai eu]] un problème.",
+              "У меня [[была]] проблема."
+            ],
+            [
+              "On [[a découvert]] une fuite d’eau.",
+              "Мы [[обнаружили]] протечку воды."
+            ],
+            [
+              "Le serrurier [[a ouvert]] la porte.",
+              "Мастер по замкам [[открыл]] дверь."
+            ],
+            [
+              "J’[[ai perdu]] mes clés.",
+              "Я [[потеряла]] ключи."
+            ],
+            [
+              "Je [[n’ai pas aimé]].",
+              "Мне [[не понравилось]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Причастия из урока",
+              "columns": [
+                {
+                  "label": "Инфинитив",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Причастие",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "avoir",
+                  "eu"
+                ],
+                [
+                  "découvrir",
+                  "découvert"
+                ],
+                [
+                  "ouvrir",
+                  "ouvert"
+                ],
+                [
+                  "perdre",
+                  "perdu"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "passe-compose-formes",
+          "title": "События в прошлом",
+          "instruction": "Поставьте глагол в passé composé. Напишите подлежащее и форму глагола. Знак (–) означает отрицание.",
+          "items": [
+            {
+              "q": "1. J’(avoir) ___ un problème dans ma cuisine.",
+              "answers": [
+                "J’ai eu"
+              ]
+            },
+            {
+              "q": "2. On (découvrir) ___ une fuite d’eau.",
+              "answers": [
+                "On a découvert"
+              ]
+            },
+            {
+              "q": "3. J’(perdre) ___ mes clés.",
+              "answers": [
+                "J’ai perdu"
+              ]
+            },
+            {
+              "q": "4. Le serrurier (ouvrir) ___ la porte.",
+              "answers": [
+                "Le serrurier a ouvert"
+              ]
+            },
+            {
+              "q": "5. Mon mari (réparer) ___ l’ordinateur.",
+              "answers": [
+                "Mon mari a réparé"
+              ]
+            },
+            {
+              "q": "6. Nous (appeler) ___ un plombier.",
+              "answers": [
+                "Nous avons appelé"
+              ]
+            },
+            {
+              "q": "7. Je (aimer, –) ___.",
+              "answers": [
+                "Je n’ai pas aimé"
+              ]
+            },
+            {
+              "q": "8. On (régler) ___ le problème.",
+              "answers": [
+                "On a réglé"
+              ]
+            },
+            {
+              "q": "9. Vous (oublier) ___ vos clés.",
+              "answers": [
+                "Vous avez oublié"
+              ]
+            },
+            {
+              "q": "10. L’électricien (réparer, –) ___ l’appareil.",
+              "answers": [
+                "L’électricien n’a pas réparé"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toujours",
+      "title": "Два значения toujours",
+      "rules": [
+        "Toujours может означать «всегда» или «всё ещё». Выбирайте перевод по ситуации."
+      ],
+      "examples": [
+        [
+          "Il neige toujours.",
+          "Всё ещё идёт снег."
+        ],
+        [
+          "Vous êtes toujours au bureau ?",
+          "Вы всё ещё в офисе?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Два значения toujours",
+          "text": "Когда речь о привычке, toujours означает «всегда». Если действие началось раньше и продолжается сейчас, переведите его как «всё ещё». В коротких фразах урока toujours стоит после спрягаемого глагола.",
+          "examples": [
+            [
+              "Il neige [[toujours]].",
+              "Снег [[всё ещё]] идёт."
+            ],
+            [
+              "Vous êtes [[toujours]] au bureau ?",
+              "Вы [[всё ещё]] в офисе?"
+            ],
+            [
+              "L’ascenseur est [[toujours]] en panne.",
+              "Лифт [[всё ещё]] сломан."
+            ],
+            [
+              "On trie [[toujours]] ses déchets.",
+              "Мы [[всегда]] сортируем мусор."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "toujours-contexte",
+          "title": "Привычка или продолжающееся состояние",
+          "instruction": "Выберите перевод toujours с учётом контекста.",
+          "items": [
+            {
+              "q": "Il neige toujours. (Снег начался утром и пока не прекратился.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            },
+            {
+              "q": "Vous êtes toujours au bureau ? (Вы уже собирались уходить.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            },
+            {
+              "q": "On trie toujours ses déchets. (Мы делаем это каждый раз.)",
+              "answers": [
+                "всегда"
+              ],
+              "options": [
+                "всё ещё",
+                "всегда"
+              ]
+            },
+            {
+              "q": "L’ascenseur est toujours en panne. (Поломку пока не устранили.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            },
+            {
+              "q": "Je prends toujours l’escalier. (Это моя привычка.)",
+              "answers": [
+                "всегда"
+              ],
+              "options": [
+                "всё ещё",
+                "всегда"
+              ]
+            },
+            {
+              "q": "La porte est toujours fermée. (Её до сих пор не открыли.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            },
+            {
+              "q": "On tient toujours les chiens en laisse. (Это правило соблюдают каждый раз.)",
+              "answers": [
+                "всегда"
+              ],
+              "options": [
+                "всё ещё",
+                "всегда"
+              ]
+            },
+            {
+              "q": "Il y a toujours une fuite d’eau dans la cuisine. (Мастер ещё не устранил протечку.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            },
+            {
+              "q": "Je ferme toujours la porte à clé. (Я запираю её всякий раз, когда ухожу.)",
+              "answers": [
+                "всегда"
+              ],
+              "options": [
+                "всё ещё",
+                "всегда"
+              ]
+            },
+            {
+              "q": "Le serrurier est toujours dans le hall. (Он пришёл ранее и ещё не ушёл.)",
+              "answers": [
+                "всё ещё"
+              ],
+              "options": [
+                "всегда",
+                "всё ещё"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consequence",
+      "title": "Как сказать «поэтому»",
+      "rules": [
+        "Для следствия используйте donc, c’est pourquoi, c’est pour ça или du coup. Выражение выбирайте по ситуации общения."
+      ],
+      "examples": [
+        [
+          "Il y a beaucoup d’arnaqueurs, c’est pourquoi la porte de la résidence est fermée.",
+          "Много мошенников, поэтому дверь жилого комплекса закрыта."
+        ],
+        [
+          "L’ascenseur est en panne, du coup je prends l’escalier.",
+          "Лифт сломан, поэтому я иду по лестнице."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сказать «поэтому»",
+          "text": "Сначала назовите причину, затем следствие. Donc подходит для нейтральной речи, c’est pourquoi удобно в письменном объяснении. Du coup и c’est pour ça характерны для разговорной речи.",
+          "examples": [
+            [
+              "L’ascenseur est en panne, [[du coup]] je prends l’escalier.",
+              "Лифт сломан, [[поэтому]] я иду по лестнице."
+            ],
+            [
+              "Il y a beaucoup d’arnaqueurs, [[c’est pourquoi]] la porte de la résidence est fermée.",
+              "Много мошенников, [[поэтому]] дверь жилого комплекса закрыта."
+            ],
+            [
+              "J’ai perdu mes clés, [[donc]] j’appelle un serrurier.",
+              "Я потеряла ключи, [[поэтому]] вызываю мастера по замкам."
+            ],
+            [
+              "Il y a une fuite d’eau, [[c’est pour ça que]] j’appelle un plombier.",
+              "У меня протечка, [[поэтому]] я вызываю сантехника."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "consequence-assemblage",
+          "title": "Свяжите причину и следствие",
+          "instruction": "Соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Лифт сломан, поэтому я иду по лестнице. (du coup)",
+              "answers": [
+                "L’ascenseur est en panne, du coup je prends l’escalier."
+              ],
+              "pieces": [
+                "L’ascenseur est en panne,",
+                "du coup",
+                "je prends l’escalier."
+              ]
+            },
+            {
+              "q": "На кухне протечка, поэтому я вызываю сантехника. (donc)",
+              "answers": [
+                "Il y a une fuite d’eau dans la cuisine, donc j’appelle un plombier."
+              ],
+              "pieces": [
+                "Il y a une fuite d’eau dans la cuisine,",
+                "donc",
+                "j’appelle un plombier."
+              ]
+            },
+            {
+              "q": "Я потеряла ключи, поэтому вызываю мастера по замкам. (c’est pourquoi)",
+              "answers": [
+                "J’ai perdu mes clés, c’est pourquoi j’appelle un serrurier."
+              ],
+              "pieces": [
+                "J’ai perdu mes clés,",
+                "c’est pourquoi",
+                "j’appelle un serrurier."
+              ]
+            },
+            {
+              "q": "Свет в холле не работает, поэтому мы вызываем электрика. (du coup)",
+              "answers": [
+                "La lumière ne marche pas dans le hall, du coup on appelle un électricien."
+              ],
+              "pieces": [
+                "La lumière ne marche pas dans le hall,",
+                "du coup",
+                "on appelle un électricien."
+              ]
+            },
+            {
+              "q": "Компьютер сломан, поэтому мы вызываем специалиста по компьютерам. (donc)",
+              "answers": [
+                "L’ordinateur est en panne, donc on appelle un informaticien."
+              ],
+              "pieces": [
+                "L’ordinateur est en panne,",
+                "donc",
+                "on appelle un informaticien."
+              ]
+            },
+            {
+              "q": "Соседи шумят, поэтому мы закрываем дверь. (du coup)",
+              "answers": [
+                "Les voisins font du bruit, du coup on ferme la porte."
+              ],
+              "pieces": [
+                "Les voisins font du bruit,",
+                "du coup",
+                "on ferme la porte."
+              ]
+            },
+            {
+              "q": "Много мошенников, поэтому входная дверь закрыта. (c’est pourquoi)",
+              "answers": [
+                "Il y a beaucoup d’arnaqueurs, c’est pourquoi la porte d’entrée est fermée."
+              ],
+              "pieces": [
+                "Il y a beaucoup d’arnaqueurs,",
+                "c’est pourquoi",
+                "la porte d’entrée est fermée."
+              ]
+            },
+            {
+              "q": "На балконе запрещено жарить шашлыки, поэтому мы там их не жарим. (donc)",
+              "answers": [
+                "Il est interdit de faire un barbecue sur le balcon, donc on ne fait pas de barbecue sur le balcon."
+              ],
+              "pieces": [
+                "Il est interdit de faire un barbecue sur le balcon,",
+                "donc",
+                "on ne fait pas de barbecue sur le balcon."
+              ]
+            },
+            {
+              "q": "В коридоре нельзя оставлять велосипеды, поэтому я ставлю свой велосипед в велосипедную. (c’est pour ça que)",
+              "answers": [
+                "Il est interdit de laisser les vélos dans le couloir, c’est pour ça que je mets mon vélo dans le local à vélos."
+              ],
+              "pieces": [
+                "Il est interdit de laisser les vélos dans le couloir,",
+                "c’est pour ça que",
+                "je mets mon vélo dans le local à vélos."
+              ]
+            },
+            {
+              "q": "Лестницу ремонтируют, поэтому мы едем на лифте. (du coup)",
+              "answers": [
+                "On répare l’escalier, du coup on prend l’ascenseur."
+              ],
+              "pieces": [
+                "On répare l’escalier,",
+                "du coup",
+                "on prend l’ascenseur."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etages",
+      "title": "На каком этаже и сколько этажей",
+      "rules": [
+        "Называя этаж, используйте au, порядковое числительное и étage. Для количества используйте обычное числительное и étages, если этажей несколько."
+      ],
+      "examples": [
+        [
+          "J’habite au troisième étage.",
+          "Я живу на третьем этаже."
+        ],
+        [
+          "Il y a un musée au troisième étage.",
+          "На третьем этаже есть музей."
+        ],
+        [
+          "Il y a trois étages.",
+          "В доме три этажа."
+        ],
+        [
+          "Une maison de plain-pied.",
+          "Одноэтажный дом."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "На каком этаже и сколько этажей",
+          "text": "В сочетании au troisième étage форма au получается из à + le. На уровне земли находится le rez-de-chaussée. Французский premier étage расположен над ним и соответствует российскому второму этажу. Для уровня земли пишите au rez-de-chaussée.",
+          "examples": [
+            [
+              "J’habite [[au troisième étage]].",
+              "Я живу [[на третьем этаже]]."
+            ],
+            [
+              "Il y a [[trois étages]].",
+              "В доме [[три этажа]]."
+            ],
+            [
+              "Le hall est [[au rez-de-chaussée]].",
+              "Холл находится [[на уровне земли]]."
+            ],
+            [
+              "J’habite [[au premier étage]].",
+              "Я живу [[на втором этаже по российскому счёту]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Уровни дома",
+              "columns": [
+                {
+                  "label": "Где",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "au rez-de-chaussée",
+                  "на уровне земли"
+                ],
+                [
+                  "au premier étage",
+                  "на первом этаже над уровнем земли"
+                ],
+                [
+                  "au troisième étage",
+                  "на третьем этаже по французскому счёту"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "etages-en-contexte",
+          "title": "Этажи в описании дома",
+          "instruction": "Выберите продолжение, которое соответствует смыслу в скобках.",
+          "items": [
+            {
+              "q": "J’habite ___. (На третьем этаже по французскому счёту.)",
+              "answers": [
+                "au troisième étage"
+              ],
+              "options": [
+                "au troisième étage",
+                "trois étages",
+                "au premier étage"
+              ]
+            },
+            {
+              "q": "Il y a ___ dans l’immeuble. (Три этажа.)",
+              "answers": [
+                "trois étages"
+              ],
+              "options": [
+                "troisième étage",
+                "trois étages",
+                "au troisième étage"
+              ]
+            },
+            {
+              "q": "Le hall est ___. (На уровне земли.)",
+              "answers": [
+                "au rez-de-chaussée"
+              ],
+              "options": [
+                "au premier étage",
+                "le rez-de-chaussée",
+                "au rez-de-chaussée"
+              ]
+            },
+            {
+              "q": "Mon appartement est ___. (На один этаж выше уровня земли.)",
+              "answers": [
+                "au premier étage"
+              ],
+              "options": [
+                "au premier étage",
+                "au rez-de-chaussée",
+                "au troisième étage"
+              ]
+            },
+            {
+              "q": "C’est ___. (Одноэтажный дом.)",
+              "answers": [
+                "une maison de plain-pied"
+              ],
+              "options": [
+                "un troisième étage",
+                "une maison de plain-pied",
+                "un local à vélos"
+              ]
+            },
+            {
+              "q": "Il y a un musée ___. (На третьем этаже по французскому счёту.)",
+              "answers": [
+                "au troisième étage"
+              ],
+              "options": [
+                "trois étages",
+                "au troisième étages",
+                "au troisième étage"
+              ]
+            },
+            {
+              "q": "Dans mon immeuble, il y a ___. (Два этажа.)",
+              "answers": [
+                "deux étages"
+              ],
+              "options": [
+                "deux étages",
+                "deux étage",
+                "au deuxième étage"
+              ]
+            },
+            {
+              "q": "J’habite au ___. (На втором этаже по французскому счёту.)",
+              "answers": [
+                "deuxième étage"
+              ],
+              "options": [
+                "deux étages",
+                "deuxième étage",
+                "premier étage"
+              ]
+            },
+            {
+              "q": "L’appartement est au premier ___. (На первом этаже по французскому счёту.)",
+              "answers": [
+                "étage"
+              ],
+              "options": [
+                "étages",
+                "rez-de-chaussée",
+                "étage"
+              ]
+            },
+            {
+              "q": "Dans cette résidence, il y a un local à vélos ___. (На уровне земли.)",
+              "answers": [
+                "au rez-de-chaussée"
+              ],
+              "options": [
+                "au rez-de-chaussée",
+                "le rez-de-chaussée",
+                "au premier étage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hall",
+      "title": "Артикль и h aspiré в hall",
+      "rules": [
+        "Перед hall пишите le или les. При чтении les halls произносите слова раздельно, без связывания."
+      ],
+      "examples": [
+        [
+          "le hall",
+          "холл, вестибюль"
+        ],
+        [
+          "les halls",
+          "холлы, вестибюли"
+        ],
+        [
+          "les héros",
+          "герои"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикль и h aspiré в hall",
+          "text": "Hall начинается с h aspiré. В единственном числе артикль сохраняет форму le, а во множественном между les и halls не возникает звука [z]. Вертикальная черта в les │ halls показывает границу без связывания.",
+          "examples": [
+            [
+              "[[le hall]]",
+              "[[холл]]"
+            ],
+            [
+              "[[les │ halls]]",
+              "[[холлы]] (без связывания)"
+            ],
+            [
+              "[[les │ héros]]",
+              "[[герои]] (без связывания)"
+            ],
+            [
+              "La lumière ne marche pas [[dans le hall]].",
+              "Свет [[в холле]] не работает."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "hall-articles",
+          "title": "Как писать и читать hall",
+          "instruction": "Выберите подходящий вариант. Вертикальная черта показывает границу без связывания, знак ‿ обозначает связывание.",
+          "items": [
+            {
+              "q": "Как назвать один холл с определённым артиклем?",
+              "answers": [
+                "le hall"
+              ],
+              "options": [
+                "le hall",
+                "l’hall",
+                "la hall"
+              ]
+            },
+            {
+              "q": "Je suis ___. (Я в холле.)",
+              "answers": [
+                "dans le hall"
+              ],
+              "options": [
+                "dans l’hall",
+                "dans le hall",
+                "dans les halls"
+              ]
+            },
+            {
+              "q": "Как отметить чтение les halls?",
+              "answers": [
+                "les │ halls"
+              ],
+              "options": [
+                "les‿halls",
+                "les │ halls"
+              ]
+            },
+            {
+              "q": "Как по тому же правилу отметить чтение les héros?",
+              "answers": [
+                "les │ héros"
+              ],
+              "options": [
+                "les‿héros",
+                "les │ héros"
+              ]
+            },
+            {
+              "q": "La porte ___ est fermée. (Дверь холла закрыта.)",
+              "answers": [
+                "du hall"
+              ],
+              "options": [
+                "de l’hall",
+                "du hall",
+                "de la hall"
+              ]
+            },
+            {
+              "q": "Attention ___ ! (О шуме в холле.)",
+              "answers": [
+                "au bruit dans le hall"
+              ],
+              "options": [
+                "au bruit dans l’hall",
+                "au bruit dans la hall",
+                "au bruit dans le hall"
+              ]
+            },
+            {
+              "q": "Как написать определённый артикль в La lumière ne marche pas dans ___ hall ?",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "le",
+                "l’",
+                "la"
+              ]
+            },
+            {
+              "q": "Как написать «холлы» с определённым артиклем?",
+              "answers": [
+                "les halls"
+              ],
+              "options": [
+                "les hall",
+                "les halls",
+                "le halls"
+              ]
+            },
+            {
+              "q": "On a découvert une fuite d’eau ___. (В двух холлах.)",
+              "answers": [
+                "dans les deux halls"
+              ],
+              "options": [
+                "dans le deux halls",
+                "dans l’deux halls",
+                "dans les deux halls"
+              ]
+            },
+            {
+              "q": "Il est interdit de vapoter ___. (В холлах.)",
+              "answers": [
+                "dans les halls"
+              ],
+              "options": [
+                "dans les halls",
+                "dans les hall",
+                "dans l’halls"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "il y a trois floor",
+      "answers": [
+        "il y a trois étages"
+      ],
+      "rule": "По-французски «этаж» — étage. После trois нужна форма множественного числа étages."
+    },
+    {
+      "from": "dans le troisième étage",
+      "answers": [
+        "au troisième étage"
+      ],
+      "rule": "Чтобы назвать этаж, используйте au перед порядковым числительным."
+    },
+    {
+      "from": "il y a beaucoup de arnaqueurs",
+      "answers": [
+        "il y a beaucoup d’arnaqueurs"
+      ],
+      "rule": "Перед гласной в arnaqueurs сокращайте de до d’."
+    },
+    {
+      "from": "je ne pas …",
+      "prompt": "Мне не понравилось.",
+      "answers": [
+        "je n’ai pas aimé"
+      ],
+      "rule": "В passé composé ne … pas окружает вспомогательный глагол. Перед ai пишите n’."
+    },
+    {
+      "from": "les‿halls",
+      "prompt": "Запишите единственное число с артиклем и множественное число без связывания, через запятую. Используйте вертикальную черту, чтобы показать границу.",
+      "answers": [
+        "le hall, les | halls",
+        "le hall, les|halls"
+      ],
+      "rule": "Перед h aspiré сохраняйте артикль le и произносите les halls без связывания."
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправьте фразы",
+      "instruction": "Найдите ошибку и перепишите правильно. В подсказках указан нужный смысл или формат ответа.",
+      "items": [
+        {
+          "q": "il y a trois floor",
+          "answers": [
+            "Il y a trois étages."
+          ]
+        },
+        {
+          "q": "dans le troisième étage",
+          "answers": [
+            "au troisième étage"
+          ]
+        },
+        {
+          "q": "il y a beaucoup de arnaqueurs",
+          "answers": [
+            "Il y a beaucoup d’arnaqueurs."
+          ]
+        },
+        {
+          "q": "je ne pas … (Мне не понравилось.)",
+          "answers": [
+            "Je n’ai pas aimé."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. Il y a deux étage dans l’immeuble.",
+          "answers": [
+            "Il y a deux étages dans l’immeuble.",
+            "Dans l’immeuble, il y a deux étages."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. Le local à vélos est dans le premier étage.",
+          "answers": [
+            "Le local à vélos est au premier étage."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. Il y a beaucoup de appareils en panne.",
+          "answers": [
+            "Il y a beaucoup d’appareils en panne."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. Je n’ai réparé pas l’ordinateur.",
+          "answers": [
+            "Je n’ai pas réparé l’ordinateur."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. La lumière ne marche pas dans l’hall.",
+          "answers": [
+            "La lumière ne marche pas dans le hall."
+          ]
+        },
+        {
+          "q": "Дополнительная фраза. On n’a appelé pas le plombier.",
+          "answers": [
+            "On n’a pas appelé le plombier."
+          ]
+        },
+        {
+          "q": "les‿halls (Перепишите без связывания. Поставьте вертикальную черту между les и halls.)",
+          "answers": [
+            "les | halls",
+            "les|halls"
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Правила вашего дома",
+    "instruction": "Напишите règlement intérieur для вашего жилого комплекса. Составьте 6–8 правил, включая два запрета, две обязанности и две просьбы. Используйте разные выражения из урока и отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "Какой запрет нужен в лифте?",
+      "Какой запрет стоит указать для балконов?",
+      "Что жильцы обязаны делать с мусором?",
+      "Какое правило касается собак?",
+      "О чём стоит попросить жильцов у входной двери?",
+      "О чём можно попросить, чтобы в коридорах было тише?",
+      "Какое правило могло бы касаться велосипедов?",
+      "Что можно разрешить жильцам?",
+      "Какую просьбу уместно оформить через Prière de?",
+      "Где в правиле пригодится Merci de ne pas?"
+    ]
+  },
+  "final": {
+    "title": "Une matinée dans l’immeuble",
+    "paragraphs": [
+      "J’habite {{0}} étage. Ce matin, l’ascenseur est {{1}}, donc je prends {{2}}. Dans {{3}}, je lis le règlement intérieur. « {{4}} de vapoter dans les parties communes. Merci de {{5}} la porte d’entrée. {{6}} laisser votre vélo dans le couloir. Le {{7}} est au rez-de-chaussée. {{8}} les chiens en laisse et triez vos {{9}} ! »",
+      "Dans ma cuisine, on a {{10}} une fuite d’eau. J’appelle un {{11}} pour la {{12}}. Il arrive, mais j’ai {{13}} mes clés et je ne peux pas ouvrir la porte. {{14}}, j’appelle un {{15}}. Il {{16}} la porte et le plombier règle le problème. Le soir, il n’y a plus de fuite. L’ascenseur est {{17}} en panne et la lumière du couloir {{18}} pas. Demain, on appelle un {{19}} pour la lumière."
+    ],
+    "gaps": [
+      {
+        "answer": "au troisième",
+        "options": [
+          "au troisième",
+          "au trois",
+          "dans le troisième"
+        ]
+      },
+      {
+        "answer": "en panne",
+        "options": [
+          "une panne",
+          "en panne",
+          "une fuite"
+        ]
+      },
+      {
+        "answer": "l’escalier",
+        "options": [
+          "l’étage",
+          "le bruit",
+          "l’escalier"
+        ]
+      },
+      {
+        "answer": "le hall",
+        "options": [
+          "le hall",
+          "l’hall",
+          "les hall"
+        ]
+      },
+      {
+        "answer": "Interdiction",
+        "options": [
+          "Attention",
+          "Interdiction",
+          "Respectez"
+        ]
+      },
+      {
+        "answer": "fermer",
+        "options": [
+          "fermez",
+          "fermée",
+          "fermer"
+        ]
+      },
+      {
+        "answer": "Ne pas",
+        "options": [
+          "Ne pas",
+          "Ne",
+          "Pas ne"
+        ]
+      },
+      {
+        "answer": "local à vélos",
+        "options": [
+          "local à poubelles",
+          "local à vélos",
+          "bruit"
+        ]
+      },
+      {
+        "answer": "Tenez",
+        "options": [
+          "Tient",
+          "Tenons",
+          "Tenez"
+        ]
+      },
+      {
+        "answer": "déchets",
+        "options": [
+          "déchets",
+          "pelouses",
+          "pannes"
+        ]
+      },
+      {
+        "answer": "découvert",
+        "options": [
+          "découvrir",
+          "découvert",
+          "découverte"
+        ]
+      },
+      {
+        "answer": "plombier",
+        "options": [
+          "peintre",
+          "informaticien",
+          "plombier"
+        ]
+      },
+      {
+        "answer": "réparer",
+        "options": [
+          "réparer",
+          "réparé",
+          "répare"
+        ]
+      },
+      {
+        "answer": "perdu",
+        "options": [
+          "perdre",
+          "perdu",
+          "perds"
+        ]
+      },
+      {
+        "answer": "Du coup",
+        "options": [
+          "Prière de",
+          "Défense de",
+          "Du coup"
+        ]
+      },
+      {
+        "answer": "serrurier",
+        "options": [
+          "serrurier",
+          "peintre",
+          "informaticien"
+        ]
+      },
+      {
+        "answer": "a ouvert",
+        "options": [
+          "a ouvrir",
+          "a ouvert",
+          "a ouvri"
+        ]
+      },
+      {
+        "answer": "toujours",
+        "options": [
+          "beaucoup",
+          "très",
+          "toujours"
+        ]
+      },
+      {
+        "answer": "ne marche",
+        "options": [
+          "ne marche",
+          "marche ne",
+          "ne marcher"
+        ]
+      },
+      {
+        "answer": "électricien",
+        "options": [
+          "plombier",
+          "électricien",
+          "peintre"
+        ]
+      }
+    ]
+  }
+}

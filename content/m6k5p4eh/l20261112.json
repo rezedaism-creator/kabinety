@@ -1,0 +1,1517 @@
+{
+  "id": "l20261112",
+  "date": "12 ноября",
+  "title": "Unité 7, C « On bouge les meubles ! » — предлоги места",
+  "subtitle": "Предлоги места, мебель и техника, объявление о сдаче студии",
+  "book": "Édito A1, unité 7, учебник с. 104–105, тетрадь с. 81",
+  "art": "house",
+  "vocab": [
+    [
+      "le logement",
+      "жильё"
+    ],
+    [
+      "la location",
+      "аренда; съёмное жильё"
+    ],
+    [
+      "Loue studio",
+      "Сдаётся студия (в объявлении)"
+    ],
+    [
+      "un agent immobilier",
+      "агент по недвижимости"
+    ],
+    [
+      "un studio",
+      "студия (квартира из одной комнаты)"
+    ],
+    [
+      "le centre-ville",
+      "центр города"
+    ],
+    [
+      "la surface",
+      "площадь"
+    ],
+    [
+      "meublé",
+      "меблированный"
+    ],
+    [
+      "une cuisine équipée",
+      "оборудованная кухня"
+    ],
+    [
+      "un frigo (fam.) / un réfrigérateur",
+      "холодильник"
+    ],
+    [
+      "un lave-linge",
+      "стиральная машина"
+    ],
+    [
+      "une salle de bains avec douche",
+      "ванная комната с душем"
+    ],
+    [
+      "un canapé",
+      "диван"
+    ],
+    [
+      "une table basse",
+      "журнальный столик"
+    ],
+    [
+      "un fauteuil",
+      "кресло"
+    ],
+    [
+      "un tapis",
+      "ковёр"
+    ],
+    [
+      "la fenêtre",
+      "окно"
+    ],
+    [
+      "Rappelez-moi si vous êtes intéressée.",
+      "Перезвоните мне, если вам интересно."
+    ],
+    [
+      "sur / sous",
+      "на / под"
+    ],
+    [
+      "devant / derrière",
+      "перед / за (позади)"
+    ],
+    [
+      "entre … et …",
+      "между … и …"
+    ],
+    [
+      "à côté de / près de",
+      "рядом с / около"
+    ],
+    [
+      "en face de",
+      "напротив"
+    ],
+    [
+      "à gauche de / à droite de",
+      "слева от / справа от"
+    ],
+    [
+      "au-dessus de",
+      "над"
+    ],
+    [
+      "le salon / la salle à manger / le séjour",
+      "гостиная / столовая / гостиная со столовой"
+    ],
+    [
+      "un meuble",
+      "предмет мебели"
+    ],
+    [
+      "une lampe / une plante",
+      "лампа / растение"
+    ],
+    [
+      "une armoire",
+      "платяной шкаф"
+    ],
+    [
+      "un miroir",
+      "зеркало"
+    ],
+    [
+      "la vaisselle",
+      "посуда"
+    ],
+    [
+      "des fenêtres panoramiques",
+      "панорамные окна"
+    ],
+    [
+      "faire des travaux",
+      "делать ремонт"
+    ],
+    [
+      "choisir",
+      "выбирать"
+    ],
+    [
+      "je n’arrive pas à trouver",
+      "у меня не получается найти"
+    ],
+    [
+      "cher / pas cher / bon marché",
+      "дорогой / недорогой / дешёвый"
+    ],
+    [
+      "les prix sont plus élevés",
+      "цены выше"
+    ],
+    [
+      "le village natal",
+      "родная деревня"
+    ],
+    [
+      "le conseiller municipal",
+      "член муниципального совета"
+    ],
+    [
+      "un atlas",
+      "атлас"
+    ],
+    [
+      "le grenier",
+      "чердак"
+    ],
+    [
+      "annoté",
+      "с пометками"
+    ],
+    [
+      "partout",
+      "везде"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "l20261112-vocab",
+      "title": "Сопоставьте слова и переводы",
+      "instruction": "Выберите русский перевод каждого выражения.",
+      "items": [
+        {
+          "q": "le logement",
+          "answers": [
+            "жильё"
+          ],
+          "options": [
+            "жильё",
+            "аренда; съёмное жильё",
+            "студия (квартира из одной комнаты)",
+            "холодильник"
+          ]
+        },
+        {
+          "q": "la location",
+          "answers": [
+            "аренда; съёмное жильё"
+          ],
+          "options": [
+            "аренда; съёмное жильё",
+            "Сдаётся студия (в объявлении)",
+            "центр города",
+            "стиральная машина"
+          ]
+        },
+        {
+          "q": "Loue studio",
+          "answers": [
+            "Сдаётся студия (в объявлении)"
+          ],
+          "options": [
+            "Сдаётся студия (в объявлении)",
+            "агент по недвижимости",
+            "площадь",
+            "ванная комната с душем"
+          ]
+        },
+        {
+          "q": "un agent immobilier",
+          "answers": [
+            "агент по недвижимости"
+          ],
+          "options": [
+            "агент по недвижимости",
+            "студия (квартира из одной комнаты)",
+            "меблированный",
+            "диван"
+          ]
+        },
+        {
+          "q": "un studio",
+          "answers": [
+            "студия (квартира из одной комнаты)"
+          ],
+          "options": [
+            "студия (квартира из одной комнаты)",
+            "центр города",
+            "оборудованная кухня",
+            "журнальный столик"
+          ]
+        },
+        {
+          "q": "le centre-ville",
+          "answers": [
+            "центр города"
+          ],
+          "options": [
+            "центр города",
+            "площадь",
+            "холодильник",
+            "кресло"
+          ]
+        },
+        {
+          "q": "la surface",
+          "answers": [
+            "площадь"
+          ],
+          "options": [
+            "площадь",
+            "меблированный",
+            "стиральная машина",
+            "ковёр"
+          ]
+        },
+        {
+          "q": "meublé",
+          "answers": [
+            "меблированный"
+          ],
+          "options": [
+            "меблированный",
+            "оборудованная кухня",
+            "ванная комната с душем",
+            "окно"
+          ]
+        },
+        {
+          "q": "une cuisine équipée",
+          "answers": [
+            "оборудованная кухня"
+          ],
+          "options": [
+            "оборудованная кухня",
+            "холодильник",
+            "диван",
+            "Перезвоните мне, если вам интересно."
+          ]
+        },
+        {
+          "q": "un frigo (fam.) / un réfrigérateur",
+          "answers": [
+            "холодильник"
+          ],
+          "options": [
+            "холодильник",
+            "стиральная машина",
+            "журнальный столик",
+            "на / под"
+          ]
+        },
+        {
+          "q": "un lave-linge",
+          "answers": [
+            "стиральная машина"
+          ],
+          "options": [
+            "стиральная машина",
+            "ванная комната с душем",
+            "кресло",
+            "перед / за (позади)"
+          ]
+        },
+        {
+          "q": "une salle de bains avec douche",
+          "answers": [
+            "ванная комната с душем"
+          ],
+          "options": [
+            "ванная комната с душем",
+            "диван",
+            "ковёр",
+            "между … и …"
+          ]
+        },
+        {
+          "q": "un canapé",
+          "answers": [
+            "диван"
+          ],
+          "options": [
+            "диван",
+            "журнальный столик",
+            "окно",
+            "рядом с / около"
+          ]
+        },
+        {
+          "q": "une table basse",
+          "answers": [
+            "журнальный столик"
+          ],
+          "options": [
+            "журнальный столик",
+            "кресло",
+            "Перезвоните мне, если вам интересно.",
+            "напротив"
+          ]
+        },
+        {
+          "q": "un fauteuil",
+          "answers": [
+            "кресло"
+          ],
+          "options": [
+            "кресло",
+            "ковёр",
+            "на / под",
+            "слева от / справа от"
+          ]
+        },
+        {
+          "q": "un tapis",
+          "answers": [
+            "ковёр"
+          ],
+          "options": [
+            "ковёр",
+            "окно",
+            "перед / за (позади)",
+            "над"
+          ]
+        },
+        {
+          "q": "la fenêtre",
+          "answers": [
+            "окно"
+          ],
+          "options": [
+            "окно",
+            "Перезвоните мне, если вам интересно.",
+            "между … и …",
+            "гостиная / столовая / гостиная со столовой"
+          ]
+        },
+        {
+          "q": "Rappelez-moi si vous êtes intéressée.",
+          "answers": [
+            "Перезвоните мне, если вам интересно."
+          ],
+          "options": [
+            "Перезвоните мне, если вам интересно.",
+            "на / под",
+            "рядом с / около",
+            "предмет мебели"
+          ]
+        },
+        {
+          "q": "sur / sous",
+          "answers": [
+            "на / под"
+          ],
+          "options": [
+            "на / под",
+            "перед / за (позади)",
+            "напротив",
+            "лампа / растение"
+          ]
+        },
+        {
+          "q": "devant / derrière",
+          "answers": [
+            "перед / за (позади)"
+          ],
+          "options": [
+            "перед / за (позади)",
+            "между … и …",
+            "слева от / справа от",
+            "платяной шкаф"
+          ]
+        },
+        {
+          "q": "entre … et …",
+          "answers": [
+            "между … и …"
+          ],
+          "options": [
+            "между … и …",
+            "рядом с / около",
+            "над",
+            "зеркало"
+          ]
+        },
+        {
+          "q": "à côté de / près de",
+          "answers": [
+            "рядом с / около"
+          ],
+          "options": [
+            "рядом с / около",
+            "напротив",
+            "гостиная / столовая / гостиная со столовой",
+            "посуда"
+          ]
+        },
+        {
+          "q": "en face de",
+          "answers": [
+            "напротив"
+          ],
+          "options": [
+            "напротив",
+            "слева от / справа от",
+            "предмет мебели",
+            "панорамные окна"
+          ]
+        },
+        {
+          "q": "à gauche de / à droite de",
+          "answers": [
+            "слева от / справа от"
+          ],
+          "options": [
+            "слева от / справа от",
+            "над",
+            "лампа / растение",
+            "делать ремонт"
+          ]
+        },
+        {
+          "q": "au-dessus de",
+          "answers": [
+            "над"
+          ],
+          "options": [
+            "над",
+            "гостиная / столовая / гостиная со столовой",
+            "платяной шкаф",
+            "выбирать"
+          ]
+        },
+        {
+          "q": "le salon / la salle à manger / le séjour",
+          "answers": [
+            "гостиная / столовая / гостиная со столовой"
+          ],
+          "options": [
+            "гостиная / столовая / гостиная со столовой",
+            "предмет мебели",
+            "зеркало",
+            "у меня не получается найти"
+          ]
+        },
+        {
+          "q": "un meuble",
+          "answers": [
+            "предмет мебели"
+          ],
+          "options": [
+            "предмет мебели",
+            "лампа / растение",
+            "посуда",
+            "дорогой / недорогой / дешёвый"
+          ]
+        },
+        {
+          "q": "une lampe / une plante",
+          "answers": [
+            "лампа / растение"
+          ],
+          "options": [
+            "лампа / растение",
+            "платяной шкаф",
+            "панорамные окна",
+            "цены выше"
+          ]
+        },
+        {
+          "q": "une armoire",
+          "answers": [
+            "платяной шкаф"
+          ],
+          "options": [
+            "платяной шкаф",
+            "зеркало",
+            "делать ремонт",
+            "родная деревня"
+          ]
+        },
+        {
+          "q": "un miroir",
+          "answers": [
+            "зеркало"
+          ],
+          "options": [
+            "зеркало",
+            "посуда",
+            "выбирать",
+            "член муниципального совета"
+          ]
+        },
+        {
+          "q": "la vaisselle",
+          "answers": [
+            "посуда"
+          ],
+          "options": [
+            "посуда",
+            "панорамные окна",
+            "у меня не получается найти",
+            "атлас"
+          ]
+        },
+        {
+          "q": "des fenêtres panoramiques",
+          "answers": [
+            "панорамные окна"
+          ],
+          "options": [
+            "панорамные окна",
+            "делать ремонт",
+            "дорогой / недорогой / дешёвый",
+            "чердак"
+          ]
+        },
+        {
+          "q": "faire des travaux",
+          "answers": [
+            "делать ремонт"
+          ],
+          "options": [
+            "делать ремонт",
+            "выбирать",
+            "цены выше",
+            "с пометками"
+          ]
+        },
+        {
+          "q": "choisir",
+          "answers": [
+            "выбирать"
+          ],
+          "options": [
+            "выбирать",
+            "у меня не получается найти",
+            "родная деревня",
+            "везде"
+          ]
+        },
+        {
+          "q": "je n’arrive pas à trouver",
+          "answers": [
+            "у меня не получается найти"
+          ],
+          "options": [
+            "у меня не получается найти",
+            "дорогой / недорогой / дешёвый",
+            "член муниципального совета",
+            "жильё"
+          ]
+        },
+        {
+          "q": "cher / pas cher / bon marché",
+          "answers": [
+            "дорогой / недорогой / дешёвый"
+          ],
+          "options": [
+            "дорогой / недорогой / дешёвый",
+            "цены выше",
+            "атлас",
+            "аренда; съёмное жильё"
+          ]
+        },
+        {
+          "q": "les prix sont plus élevés",
+          "answers": [
+            "цены выше"
+          ],
+          "options": [
+            "цены выше",
+            "родная деревня",
+            "чердак",
+            "Сдаётся студия (в объявлении)"
+          ]
+        },
+        {
+          "q": "le village natal",
+          "answers": [
+            "родная деревня"
+          ],
+          "options": [
+            "родная деревня",
+            "член муниципального совета",
+            "с пометками",
+            "агент по недвижимости"
+          ]
+        },
+        {
+          "q": "le conseiller municipal",
+          "answers": [
+            "член муниципального совета"
+          ],
+          "options": [
+            "член муниципального совета",
+            "атлас",
+            "везде",
+            "студия (квартира из одной комнаты)"
+          ]
+        },
+        {
+          "q": "un atlas",
+          "answers": [
+            "атлас"
+          ],
+          "options": [
+            "атлас",
+            "чердак",
+            "жильё",
+            "центр города"
+          ]
+        },
+        {
+          "q": "le grenier",
+          "answers": [
+            "чердак"
+          ],
+          "options": [
+            "чердак",
+            "с пометками",
+            "аренда; съёмное жильё",
+            "площадь"
+          ]
+        },
+        {
+          "q": "annoté",
+          "answers": [
+            "с пометками"
+          ],
+          "options": [
+            "с пометками",
+            "везде",
+            "Сдаётся студия (в объявлении)",
+            "меблированный"
+          ]
+        },
+        {
+          "q": "partout",
+          "answers": [
+            "везде"
+          ],
+          "options": [
+            "везде",
+            "жильё",
+            "агент по недвижимости",
+            "оборудованная кухня"
+          ]
+        }
+      ],
+      "matching": true
+    },
+    {
+      "id": "nov12-annonce",
+      "title": "Заполните объявление «Loue studio»",
+      "instruction": "Прочитайте сообщение агента и впишите по одному слову в каждый пропуск. Одно слово лишнее: chaises, four, lave-linge, frigo, canapé, équipée, cuisinière, table, loyer, douche, surface.\n\nBonjour Madame Born, C'est Marc votre agent immobilier. Je vous propose un studio dans le centre-ville. La surface est de 22 m2. Il est meublé avec un canapé, une table, des chaises. Il a une cuisine équipée avec un four, une cuisinière et un frigo. Il y a une salle de bain avec douche. Le loyer est de 456 €. Rappelez-moi si vous êtes intéressée. Merci.",
+      "items": [
+        {
+          "q": "LOUE STUDIO — ___ : 456 €",
+          "answers": [
+            "loyer",
+            "le loyer"
+          ],
+          "hint": "Сдаётся студия — арендная плата: 456 €"
+        },
+        {
+          "q": "___ : 22 m²",
+          "answers": [
+            "surface",
+            "la surface"
+          ],
+          "hint": "Площадь: 22 м²"
+        },
+        {
+          "q": "Meublé avec un ___,",
+          "answers": [
+            "canapé"
+          ],
+          "hint": "Меблирована: диван,"
+        },
+        {
+          "q": "une ___,",
+          "answers": [
+            "table"
+          ],
+          "hint": "стол,"
+        },
+        {
+          "q": "des ___.",
+          "answers": [
+            "chaises"
+          ],
+          "hint": "стулья."
+        },
+        {
+          "q": "Cuisine ___",
+          "answers": [
+            "équipée"
+          ],
+          "hint": "Оборудованная кухня"
+        },
+        {
+          "q": "avec un ___,",
+          "answers": [
+            "four"
+          ],
+          "hint": "с духовкой,"
+        },
+        {
+          "q": "une ___,",
+          "answers": [
+            "cuisinière"
+          ],
+          "hint": "плитой,"
+        },
+        {
+          "q": "un ___.",
+          "answers": [
+            "frigo"
+          ],
+          "hint": "холодильником."
+        },
+        {
+          "q": "Salle de bains avec ___",
+          "answers": [
+            "douche"
+          ],
+          "hint": "Ванная с душем"
+        }
+      ]
+    },
+    {
+      "id": "nov12-location",
+      "title": "Слова об аренде и оборудовании",
+      "instruction": "Впишите пропущенное слово. Используйте лексику аренды и оборудования.",
+      "items": [
+        {
+          "q": "Je voudrais ___ un studio dans le centre-ville.",
+          "answers": [
+            "louer"
+          ]
+        },
+        {
+          "q": "La ___ du studio est de 22 m².",
+          "answers": [
+            "surface"
+          ]
+        },
+        {
+          "q": "Le studio est ___ avec un canapé, une table et des chaises.",
+          "answers": [
+            "meublé"
+          ]
+        },
+        {
+          "q": "La cuisine est ___ avec un four, une cuisinière et un frigo.",
+          "answers": [
+            "équipée"
+          ]
+        },
+        {
+          "q": "La cuisine est équipée avec un ___, une cuisinière et un frigo. (духовка)",
+          "answers": [
+            "four"
+          ]
+        },
+        {
+          "q": "Dans la salle de bains, il y a une ___.",
+          "answers": [
+            "douche"
+          ]
+        },
+        {
+          "q": "Le ___ est de 456 € par mois.",
+          "answers": [
+            "loyer"
+          ]
+        },
+        {
+          "q": "Elle ___ un appartement. (снимает)",
+          "answers": [
+            "loue"
+          ]
+        },
+        {
+          "q": "Je ___ une voiture. (беру напрокат)",
+          "answers": [
+            "loue"
+          ]
+        },
+        {
+          "q": "C’est Marc, votre ___ immobilier.",
+          "answers": [
+            "agent"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "prepositions",
+      "title": "Предлоги места",
+      "rules": [
+        "После [[sur, sous, devant, derrière, entre]] сразу называйте предмет. Составные предлоги [[à côté de, en face de, à gauche de, à droite de, près de, au-dessus de]] заканчиваются на de. С entre можно сказать entre les deux fenêtres или [[entre … et …]].",
+        "В составных предлогах [[de + le = du]], [[de + les = des]]. Формы [[de la]] и [[de l’]] сохраняются. Чтобы описать комнату, употребите [[il y a + предмет + место]] или начните с места. Для добавления детали подойдут de plus или разговорное en plus."
+      ],
+      "examples": [
+        [
+          "Je place la table basse [[devant]] le canapé.",
+          "Я ставлю журнальный столик перед диваном."
+        ],
+        [
+          "Je place la table [[derrière]] le canapé avec les chaises.",
+          "Я ставлю стол за диваном вместе со стульями."
+        ],
+        [
+          "Le tapis est [[sous]] la table basse.",
+          "Ковёр под журнальным столиком."
+        ],
+        [
+          "On place le tableau [[entre]] les deux fenêtres.",
+          "Мы вешаем картину между двумя окнами."
+        ],
+        [
+          "Il y a une petite table [[entre]] le fauteuil [[et]] le canapé.",
+          "Между креслом и диваном есть маленький столик."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Простые и составные предлоги места",
+          "text": "После [[sur, sous, devant, derrière, entre]] сразу называйте предмет. Составные предлоги [[à côté de, en face de, à gauche de, à droite de, près de, au-dessus de]] заканчиваются на de. С entre можно сказать entre les deux fenêtres или [[entre … et …]].",
+          "examples": [
+            [
+              "Je place la table basse [[devant]] le canapé.",
+              "Я ставлю журнальный столик перед диваном."
+            ],
+            [
+              "Je place la table [[derrière]] le canapé avec les chaises.",
+              "Я ставлю стол за диваном вместе со стульями."
+            ],
+            [
+              "Le tapis est [[sous]] la table basse.",
+              "Ковёр под журнальным столиком."
+            ],
+            [
+              "On place le tableau [[entre]] les deux fenêtres.",
+              "Мы вешаем картину между двумя окнами."
+            ],
+            [
+              "Il y a une petite table [[entre]] le fauteuil [[et]] le canapé.",
+              "Между креслом и диваном есть маленький столик."
+            ]
+          ]
+        },
+        {
+          "title": "De и артикль",
+          "text": "В составных предлогах [[de + le = du]], [[de + les = des]]. Формы [[de la]] и [[de l’]] сохраняются. Чтобы описать комнату, употребите [[il y a + предмет + место]] или начните с места. Для добавления детали подойдут de plus или разговорное en plus.",
+          "kind": "note",
+          "examples": [
+            [
+              "La télé est [[en face du]] canapé.",
+              "Телевизор напротив дивана."
+            ],
+            [
+              "Le fauteuil est [[en face des]] fenêtres.",
+              "Кресло напротив окон."
+            ],
+            [
+              "Le tableau est [[au-dessus de la]] cheminée.",
+              "Картина над камином."
+            ],
+            [
+              "La lampe est [[à côté de l’]]armoire.",
+              "Лампа рядом со шкафом."
+            ],
+            [
+              "Dans le salon, [[il y a]] un canapé.",
+              "В гостиной есть диван."
+            ],
+            [
+              "[[Il y a]] un canapé dans le salon.",
+              "В гостиной есть диван."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov12-place",
+          "title": "Предлоги места",
+          "instruction": "В первых четырёх фразах используйте à droite, à côté de, entre, sous, sur и запишите целое предложение. В остальных впишите только пропущенное выражение.",
+          "items": [
+            {
+              "q": "Je suis ___ le canapé ___ ma fille.",
+              "answers": [
+                "Je suis sur le canapé à côté de ma fille."
+              ],
+              "hint": "Я сижу на диване рядом с дочкой."
+            },
+            {
+              "q": "On met la lampe à gauche ou ___ du meuble ?",
+              "answers": [
+                "On met la lampe à gauche ou à droite du meuble ?"
+              ],
+              "hint": "Поставим лампу слева или справа от этого предмета мебели?"
+            },
+            {
+              "q": "On met un tapis ___ la table basse ?",
+              "answers": [
+                "On met un tapis sous la table basse ?"
+              ],
+              "hint": "Положим ковёр под журнальный столик?"
+            },
+            {
+              "q": "On place le tableau ___ les deux fenêtres ?",
+              "answers": [
+                "On place le tableau entre les deux fenêtres ?"
+              ],
+              "hint": "Повесим картину между двумя окнами?"
+            },
+            {
+              "q": "Le tapis est ___ la table basse. (под)",
+              "answers": [
+                "sous"
+              ]
+            },
+            {
+              "q": "La lampe est ___ canapé. (рядом с)",
+              "answers": [
+                "à côté du"
+              ]
+            },
+            {
+              "q": "Le tableau est ___ cheminée. (над)",
+              "answers": [
+                "au-dessus de la"
+              ]
+            },
+            {
+              "q": "Le fauteuil est ___ fenêtres. (напротив)",
+              "answers": [
+                "en face des"
+              ]
+            },
+            {
+              "q": "Il y a une petite table ___ le fauteuil et le canapé. (между)",
+              "answers": [
+                "entre"
+              ]
+            },
+            {
+              "q": "La vaisselle est ___ la table. (на)",
+              "answers": [
+                "sur"
+              ]
+            },
+            {
+              "q": "Je place la table basse ___ le canapé. (перед)",
+              "answers": [
+                "devant"
+              ]
+            },
+            {
+              "q": "Je place la table ___ le canapé, avec les chaises. (за)",
+              "answers": [
+                "derrière"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etre",
+      "title": "Passé composé с être",
+      "rules": [
+        "С [[être]] употребляйте глаголы движения и смены состояния из урока, в том числе формы с приставками: venir → devenir, revenir, intervenir; descendre → redescendre; monter → remonter. Причастие согласуется с подлежащим: [[-e]] в женском роде, [[-s]] во множественном числе, [[-es]] в женском роде множественного числа.",
+        "В passé composé [[ne … jamais]] окружает вспомогательный глагол. Jamais занимает место pas. Запомните позицию причастия: оно идёт после [[jamais]] или [[pas]]."
+      ],
+      "examples": [
+        [
+          "Ma grand-mère [[est née]] dans un petit village.",
+          "Моя бабушка родилась в маленькой деревне."
+        ],
+        [
+          "Mes grands-parents [[sont restés]] toute leur vie à la campagne.",
+          "Мои бабушка и дедушка всю жизнь прожили в сельской местности."
+        ],
+        [
+          "Mon oncle [[est devenu]] conseiller municipal.",
+          "Мой дядя стал членом муниципального совета."
+        ],
+        [
+          "Ma sœur et moi, nous [[sommes venues]] chez eux en été.",
+          "Мы с сестрой приехали к ним летом."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Движение и изменение состояния",
+          "text": "С [[être]] употребляйте глаголы движения и смены состояния из урока, в том числе формы с приставками: venir → devenir, revenir, intervenir; descendre → redescendre; monter → remonter. Причастие согласуется с подлежащим: [[-e]] в женском роде, [[-s]] во множественном числе, [[-es]] в женском роде множественного числа.",
+          "examples": [
+            [
+              "Ma grand-mère [[est née]] dans un petit village.",
+              "Моя бабушка родилась в маленькой деревне."
+            ],
+            [
+              "Mes grands-parents [[sont restés]] toute leur vie à la campagne.",
+              "Мои бабушка и дедушка всю жизнь прожили в сельской местности."
+            ],
+            [
+              "Mon oncle [[est devenu]] conseiller municipal.",
+              "Мой дядя стал членом муниципального совета."
+            ],
+            [
+              "Ma sœur et moi, nous [[sommes venues]] chez eux en été.",
+              "Мы с сестрой приехали к ним летом."
+            ]
+          ]
+        },
+        {
+          "title": "Место jamais в отрицании",
+          "text": "В passé composé [[ne … jamais]] окружает вспомогательный глагол. Jamais занимает место pas. Запомните позицию причастия: оно идёт после [[jamais]] или [[pas]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Il [[n’est jamais]] intervenu dans les affaires du village.",
+              "Он никогда не вмешивался в дела деревни."
+            ],
+            [
+              "Mon grand-père [[n’est jamais]] sorti de sa province.",
+              "Мой дедушка никогда не выезжал из своей провинции."
+            ],
+            [
+              "Mon grand-père [[n’est jamais]] sorti de son village.",
+              "Мой дедушка никогда не уезжал из своей деревни."
+            ],
+            [
+              "Ils [[ne sont pas]] sortis du village.",
+              "Они не выехали из деревни."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov12-etre",
+          "title": "Рассказ в passé composé",
+          "instruction": "Перепишите всё предложение в passé composé. Учитывайте согласование и отрицание.",
+          "items": [
+            {
+              "q": "Ma grand-mère (naître) ___ dans un petit village.",
+              "answers": [
+                "Ma grand-mère est née dans un petit village."
+              ]
+            },
+            {
+              "q": "Mes grands-parents (rester) ___ toute leur vie à la campagne.",
+              "answers": [
+                "Mes grands-parents sont restés toute leur vie à la campagne."
+              ]
+            },
+            {
+              "q": "Mon oncle (devenir) ___ conseiller municipal.",
+              "answers": [
+                "Mon oncle est devenu conseiller municipal."
+              ]
+            },
+            {
+              "q": "Les enfants (monter) ___ au grenier, puis ils (redescendre) ___.",
+              "answers": [
+                "Les enfants sont montés au grenier, puis ils sont redescendus."
+              ]
+            },
+            {
+              "q": "Ma sœur et moi, nous (venir) ___ chez eux en été. (говорит женщина)",
+              "answers": [
+                "Ma sœur et moi, nous sommes venues chez eux en été."
+              ]
+            },
+            {
+              "q": "Mon grand-père (ne jamais sortir) ___ de son village.",
+              "answers": [
+                "Mon grand-père n’est jamais sorti de son village."
+              ]
+            },
+            {
+              "q": "Ils (sortir) ___ du village.",
+              "answers": [
+                "Ils sont sortis du village."
+              ]
+            },
+            {
+              "q": "Ma grand-mère (rester) ___ à la maison.",
+              "answers": [
+                "Ma grand-mère est restée à la maison."
+              ]
+            },
+            {
+              "q": "Ils (devenir) ___ conseillers municipaux.",
+              "answers": [
+                "Ils sont devenus conseillers municipaux."
+              ]
+            },
+            {
+              "q": "Il (ne jamais intervenir) ___ dans les affaires du village.",
+              "answers": [
+                "Il n’est jamais intervenu dans les affaires du village."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utile",
+      "title": "Meilleur, mieux и местоимения с même",
+      "rules": [
+        "[[Meilleur]] — прилагательное. Оно относится к существительному и согласуется с ним. [[Mieux]] — наречие. Оно относится к действию и не изменяется.",
+        "Выбирайте форму с [[-même]] по подлежащему: moi-même, toi-même, lui-même, elle-même, nous-mêmes, vous-même(s), eux-mêmes, elles-mêmes. При обращении к одному человеку используйте [[vous-même]]."
+      ],
+      "examples": [
+        [
+          "C’est la [[meilleure]] photo.",
+          "Это лучшая фотография."
+        ],
+        [
+          "C’est le [[meilleur]] exemple.",
+          "Это лучший пример."
+        ],
+        [
+          "Je parle [[mieux]] français.",
+          "Я лучше говорю по-французски."
+        ],
+        [
+          "J’aime [[mieux]] la mer.",
+          "Я больше люблю море."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Meilleur или mieux",
+          "text": "[[Meilleur]] — прилагательное. Оно относится к существительному и согласуется с ним. [[Mieux]] — наречие. Оно относится к действию и не изменяется.",
+          "examples": [
+            [
+              "C’est la [[meilleure]] photo.",
+              "Это лучшая фотография."
+            ],
+            [
+              "C’est le [[meilleur]] exemple.",
+              "Это лучший пример."
+            ],
+            [
+              "Je parle [[mieux]] français.",
+              "Я лучше говорю по-французски."
+            ],
+            [
+              "J’aime [[mieux]] la mer.",
+              "Я больше люблю море."
+            ]
+          ]
+        },
+        {
+          "title": "Кто именно делает сам",
+          "text": "Выбирайте форму с [[-même]] по подлежащему: moi-même, toi-même, lui-même, elle-même, nous-mêmes, vous-même(s), eux-mêmes, elles-mêmes. При обращении к одному человеку используйте [[vous-même]].",
+          "examples": [
+            [
+              "Je vais le faire [[moi-même]].",
+              "Я собираюсь сделать это сама."
+            ],
+            [
+              "Vous allez le faire [[vous-même]] ?",
+              "Вы собираетесь сделать это сами?"
+            ],
+            [
+              "Elle va le faire [[elle-même]].",
+              "Она собирается сделать это сама."
+            ],
+            [
+              "Nous allons le faire [[nous-mêmes]].",
+              "Мы собираемся сделать это сами."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov12-formes",
+          "title": "Форма по контексту",
+          "instruction": "Выберите форму, которая подходит по смыслу и грамматике.",
+          "items": [
+            {
+              "q": "C’est la ___ photo.",
+              "answers": [
+                "meilleure"
+              ],
+              "options": [
+                "meilleure",
+                "mieux"
+              ]
+            },
+            {
+              "q": "C’est le ___ exemple.",
+              "answers": [
+                "meilleur"
+              ],
+              "options": [
+                "mieux",
+                "meilleur"
+              ]
+            },
+            {
+              "q": "Je parle ___ français.",
+              "answers": [
+                "mieux"
+              ],
+              "options": [
+                "mieux",
+                "meilleur"
+              ]
+            },
+            {
+              "q": "J’aime ___ la mer.",
+              "answers": [
+                "mieux"
+              ],
+              "options": [
+                "meilleure",
+                "mieux"
+              ]
+            },
+            {
+              "q": "Je vais le faire ___.",
+              "answers": [
+                "moi-même"
+              ],
+              "options": [
+                "moi-même",
+                "lui-même"
+              ]
+            },
+            {
+              "q": "Vous allez le faire ___ ? (обращение к одному человеку)",
+              "answers": [
+                "vous-même"
+              ],
+              "options": [
+                "vous-mêmes",
+                "vous-même"
+              ]
+            },
+            {
+              "q": "Elle va le faire ___.",
+              "answers": [
+                "elle-même"
+              ],
+              "options": [
+                "elle-même",
+                "lui-même"
+              ]
+            },
+            {
+              "q": "Nous allons le faire ___.",
+              "answers": [
+                "nous-mêmes"
+              ],
+              "options": [
+                "nous-même",
+                "nous-mêmes"
+              ]
+            },
+            {
+              "q": "Ils vont le faire ___.",
+              "answers": [
+                "eux-mêmes"
+              ],
+              "options": [
+                "eux-mêmes",
+                "elles-mêmes"
+              ]
+            },
+            {
+              "q": "Tu vas le faire ___ ?",
+              "answers": [
+                "toi-même"
+              ],
+              "options": [
+                "vous-même",
+                "toi-même"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    [
+      "là",
+      "там; в разговоре часто «здесь»: Il est là — он здесь"
+    ],
+    [
+      "le loyer",
+      "арендная плата"
+    ],
+    [
+      "louer",
+      "снимать, сдавать, брать напрокат"
+    ],
+    [
+      "une cuisinière / la cuisine",
+      "плита / кухня"
+    ],
+    [
+      "un four",
+      "духовка"
+    ],
+    [
+      "bien équipé(e)",
+      "хорошо оборудованный"
+    ],
+    [
+      "bas, basse",
+      "низкий, низкая (une table basse)"
+    ],
+    [
+      "haut, haute",
+      "высокий, высокая"
+    ],
+    [
+      "un tableau",
+      "картина; доска"
+    ],
+    [
+      "un bureau",
+      "письменный стол"
+    ],
+    [
+      "réfléchir",
+      "размышлять"
+    ],
+    [
+      "intervenir",
+      "вмешиваться"
+    ],
+    [
+      "devenir",
+      "становиться"
+    ],
+    [
+      "à l’écart de",
+      "в стороне от"
+    ],
+    [
+      "Bonjour Madame Born, C'est Marc votre agent immobilier. Je vous propose un studio dans le centre-ville. La surface est de 22 m2. Il est meublé avec un canapé, une table, des chaises. Il a une cuisine équipée avec un four, une cuisinière et un frigo. Il y a une salle de bain avec douche. Le loyer est de 456 €. Rappelez-moi si vous êtes intéressée. Merci.",
+      "Здравствуйте, мадам Борн! Это Марк, ваш агент по недвижимости. Предлагаю вам студию в центре города. Площадь — 22 м². Она меблирована: диван, стол, стулья. Есть оборудованная кухня с духовкой, плитой и холодильником. Есть ванная с душем. Арендная плата — 456 €. Перезвоните мне, если вам интересно. Спасибо."
+    ]
+  ],
+  "homework": {
+    "title": "Рабочая тетрадь, с. 81, задание 3",
+    "instruction": "Прочитайте сообщение агента в упражнении «Заполните объявление “Loue studio”». Перепишите объявление целиком, заполнив пропуски словами из сообщения.",
+    "prompts": [
+      "LOUE STUDIO — ___ : 456 €",
+      "___ : 22 m²",
+      "Meublé avec un ___, une ___, des ___.",
+      "Cuisine ___ avec un ___, une ___, un ___.",
+      "Salle de bains avec ___."
+    ]
+  },
+  "final": {
+    "title": "Un studio à louer",
+    "paragraphs": [
+      "Je vous propose un {{0}} dans le centre-ville. La {{1}} est de 22 m². Il est {{2}} avec un canapé, une {{3}} et des chaises. Il y a une cuisine {{4}} avec un four, une cuisinière et un {{5}}.",
+      "Dans le salon, on place la table basse {{6}} le canapé (перед диваном) et le tapis {{7}} la table (под столом). Il y a une salle de bains avec {{8}}. Le {{9}} est de 456 €."
+    ],
+    "gaps": [
+      {
+        "answer": "studio",
+        "options": [
+          "studio",
+          "canapé",
+          "four"
+        ]
+      },
+      {
+        "answer": "surface",
+        "options": [
+          "location",
+          "surface",
+          "salle de bains"
+        ]
+      },
+      {
+        "answer": "meublé",
+        "options": [
+          "équipé",
+          "équipée",
+          "meublé"
+        ]
+      },
+      {
+        "answer": "table",
+        "options": [
+          "table",
+          "canapé",
+          "tableaux"
+        ]
+      },
+      {
+        "answer": "équipée",
+        "options": [
+          "meublés",
+          "équipée",
+          "meublé"
+        ]
+      },
+      {
+        "answer": "frigo",
+        "options": [
+          "douche",
+          "tapis",
+          "frigo"
+        ]
+      },
+      {
+        "answer": "devant",
+        "options": [
+          "devant",
+          "derrière",
+          "sous"
+        ]
+      },
+      {
+        "answer": "sous",
+        "options": [
+          "sur",
+          "sous",
+          "devant"
+        ]
+      },
+      {
+        "answer": "douche",
+        "options": [
+          "loyer",
+          "surface",
+          "douche"
+        ]
+      },
+      {
+        "answer": "loyer",
+        "options": [
+          "loyer",
+          "four",
+          "agent immobilier"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-12"
+}

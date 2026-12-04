@@ -1,0 +1,1289 @@
+{
+  "id": "l20261118",
+  "date": "18 ноября",
+  "title": "Acheter, payer et donner son avis",
+  "subtitle": "Покупаем продукты, выбираем способ оплаты и говорим о привычках.",
+  "book": "Édito A1 · Unité 3 · Qu’est-ce qu’on mange ? · с. 46–49",
+  "art": "house",
+  "vocab": [
+    [
+      "acheter",
+      "покупать"
+    ],
+    [
+      "payer par carte",
+      "платить картой"
+    ],
+    [
+      "payer en espèces",
+      "платить наличными"
+    ],
+    [
+      "aller au marché",
+      "идти на рынок"
+    ],
+    [
+      "la carte bancaire",
+      "банковская карта"
+    ],
+    [
+      "une bouteille de jus de pomme",
+      "бутылка яблочного сока"
+    ],
+    [
+      "un paquet de riz",
+      "пачка риса"
+    ],
+    [
+      "une boîte de thon",
+      "банка тунца"
+    ],
+    [
+      "un pot de crème",
+      "баночка сливок"
+    ],
+    [
+      "les produits laitiers",
+      "молочные продукты"
+    ],
+    [
+      "pratique",
+      "удобный, практичный"
+    ],
+    [
+      "rapide",
+      "быстрый"
+    ],
+    [
+      "parfois",
+      "иногда"
+    ],
+    [
+      "souvent",
+      "часто"
+    ],
+    [
+      "rarement",
+      "редко"
+    ],
+    [
+      "Ça dépend.",
+      "Это зависит от обстоятельств."
+    ],
+    [
+      "Je pense que oui.",
+      "Думаю, да."
+    ],
+    [
+      "Je trouve que",
+      "я считаю, что"
+    ],
+    [
+      "pour les étrangers",
+      "для иностранцев"
+    ],
+    [
+      "une carte internationale",
+      "международная карта"
+    ],
+    [
+      "marié",
+      "женат"
+    ],
+    [
+      "célibataire",
+      "холост, не замужем"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я покупаю хлеб.",
+          "answers": [
+            "J'achète du pain."
+          ],
+          "hint": "Используйте: acheter"
+        },
+        {
+          "q": "Я плачу картой.",
+          "answers": [
+            "Je paie par carte.",
+            "Je paye par carte."
+          ],
+          "hint": "Используйте: payer par carte"
+        },
+        {
+          "q": "Мы платим наличными.",
+          "answers": [
+            "Nous payons en espèces."
+          ],
+          "hint": "Используйте: payer en espèces"
+        },
+        {
+          "q": "Они идут на рынок.",
+          "answers": [
+            "Ils vont au marché."
+          ],
+          "hint": "Используйте: aller au marché"
+        },
+        {
+          "q": "Вот моя банковская карта.",
+          "answers": [
+            "Voici ma carte bancaire."
+          ],
+          "hint": "Используйте: la carte bancaire"
+        },
+        {
+          "q": "Я беру бутылку яблочного сока.",
+          "answers": [
+            "Je prends une bouteille de jus de pomme."
+          ],
+          "hint": "Используйте: une bouteille de jus de pomme"
+        },
+        {
+          "q": "Мы покупаем пачку риса.",
+          "answers": [
+            "Nous achetons un paquet de riz."
+          ],
+          "hint": "Используйте: un paquet de riz"
+        },
+        {
+          "q": "Она берёт банку тунца.",
+          "answers": [
+            "Elle prend une boîte de thon."
+          ],
+          "hint": "Используйте: une boîte de thon"
+        },
+        {
+          "q": "Я хотел бы баночку сливок.",
+          "answers": [
+            "Je voudrais un pot de crème."
+          ],
+          "hint": "Используйте: un pot de crème"
+        },
+        {
+          "q": "Я люблю молочные продукты.",
+          "answers": [
+            "J'aime les produits laitiers."
+          ],
+          "hint": "Используйте: les produits laitiers"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "Я думаю, что это удобно.",
+          "answers": [
+            "Je pense que c'est pratique."
+          ],
+          "options": [
+            "Je pense que c'est pratique.",
+            "Elle va souvent au marché.",
+            "Je crois qu'il est ici.",
+            "Je paie par carte."
+          ]
+        },
+        {
+          "q": "Я считаю, что это быстро.",
+          "answers": [
+            "Je trouve que c'est rapide."
+          ],
+          "options": [
+            "Je trouve que c'est rapide.",
+            "Je téléphone rarement.",
+            "Pour les étrangers, c'est difficile.",
+            "Nous payons en espèces."
+          ]
+        },
+        {
+          "q": "Я иногда плачу наличными.",
+          "answers": [
+            "Je paie parfois en espèces."
+          ],
+          "options": [
+            "Je paie parfois en espèces.",
+            "Ça dépend des magasins.",
+            "C'est une carte internationale.",
+            "Ils vont au marché."
+          ]
+        },
+        {
+          "q": "Она часто ходит на рынок.",
+          "answers": [
+            "Elle va souvent au marché."
+          ],
+          "options": [
+            "Elle va souvent au marché.",
+            "Je pense que oui.",
+            "J'achète du pain.",
+            "Voici ma carte bancaire."
+          ]
+        },
+        {
+          "q": "Я редко звоню.",
+          "answers": [
+            "Je téléphone rarement."
+          ],
+          "options": [
+            "Je téléphone rarement.",
+            "Je crois qu'il est ici.",
+            "Je paie par carte.",
+            "Je prends une bouteille de jus de pomme."
+          ]
+        },
+        {
+          "q": "Это зависит от магазинов.",
+          "answers": [
+            "Ça dépend des magasins."
+          ],
+          "options": [
+            "Ça dépend des magasins.",
+            "Pour les étrangers, c'est difficile.",
+            "Nous payons en espèces.",
+            "Nous achetons un paquet de riz."
+          ]
+        },
+        {
+          "q": "Думаю, да.",
+          "answers": [
+            "Je pense que oui."
+          ],
+          "options": [
+            "Je pense que oui.",
+            "C'est une carte internationale.",
+            "Ils vont au marché.",
+            "Elle prend une boîte de thon."
+          ]
+        },
+        {
+          "q": "Я полагаю, что он здесь.",
+          "answers": [
+            "Je crois qu'il est ici."
+          ],
+          "options": [
+            "Je crois qu'il est ici.",
+            "J'achète du pain.",
+            "Voici ma carte bancaire.",
+            "Je voudrais un pot de crème."
+          ]
+        },
+        {
+          "q": "Для иностранцев это трудно.",
+          "answers": [
+            "Pour les étrangers, c'est difficile."
+          ],
+          "options": [
+            "Pour les étrangers, c'est difficile.",
+            "Je paie par carte.",
+            "Je prends une bouteille de jus de pomme.",
+            "J'aime les produits laitiers."
+          ]
+        },
+        {
+          "q": "Это международная карта.",
+          "answers": [
+            "C'est une carte internationale."
+          ],
+          "options": [
+            "C'est une carte internationale.",
+            "Nous payons en espèces.",
+            "Nous achetons un paquet de riz.",
+            "Je pense que c'est pratique."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "Я думаю, что это удобно.",
+          "answers": [
+            "Je pense que c'est pratique."
+          ],
+          "pieces": [
+            "Je",
+            "pense",
+            "que",
+            "c'est",
+            "pratique."
+          ]
+        },
+        {
+          "q": "Я считаю, что это быстро.",
+          "answers": [
+            "Je trouve que c'est rapide."
+          ],
+          "pieces": [
+            "Je",
+            "trouve",
+            "que",
+            "c'est",
+            "rapide."
+          ]
+        },
+        {
+          "q": "Я иногда плачу наличными.",
+          "answers": [
+            "Je paie parfois en espèces."
+          ],
+          "pieces": [
+            "Je",
+            "paie",
+            "parfois",
+            "en",
+            "espèces."
+          ]
+        },
+        {
+          "q": "Она часто ходит на рынок.",
+          "answers": [
+            "Elle va souvent au marché."
+          ],
+          "pieces": [
+            "Elle",
+            "va",
+            "souvent",
+            "au",
+            "marché."
+          ]
+        },
+        {
+          "q": "Я редко звоню.",
+          "answers": [
+            "Je téléphone rarement."
+          ],
+          "pieces": [
+            "Je",
+            "téléphone",
+            "rarement."
+          ]
+        },
+        {
+          "q": "Это зависит от магазинов.",
+          "answers": [
+            "Ça dépend des magasins."
+          ],
+          "pieces": [
+            "Ça",
+            "dépend",
+            "des",
+            "magasins."
+          ]
+        },
+        {
+          "q": "Думаю, да.",
+          "answers": [
+            "Je pense que oui."
+          ],
+          "pieces": [
+            "Je",
+            "pense",
+            "que",
+            "oui."
+          ]
+        },
+        {
+          "q": "Я полагаю, что он здесь.",
+          "answers": [
+            "Je crois qu'il est ici."
+          ],
+          "pieces": [
+            "Je",
+            "crois",
+            "qu'il",
+            "est",
+            "ici."
+          ]
+        },
+        {
+          "q": "Для иностранцев это трудно.",
+          "answers": [
+            "Pour les étrangers, c'est difficile."
+          ],
+          "pieces": [
+            "Pour",
+            "les",
+            "étrangers,",
+            "c'est",
+            "difficile."
+          ]
+        },
+        {
+          "q": "Это международная карта.",
+          "answers": [
+            "C'est une carte internationale."
+          ],
+          "pieces": [
+            "C'est",
+            "une",
+            "carte",
+            "internationale."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "acheter",
+          "answers": [
+            "покупать"
+          ],
+          "options": [
+            "покупать",
+            "идти на рынок",
+            "банка тунца",
+            "быстрый"
+          ]
+        },
+        {
+          "q": "payer par carte",
+          "answers": [
+            "платить картой"
+          ],
+          "options": [
+            "платить картой",
+            "банковская карта",
+            "баночка сливок",
+            "иногда"
+          ]
+        },
+        {
+          "q": "payer en espèces",
+          "answers": [
+            "платить наличными"
+          ],
+          "options": [
+            "платить наличными",
+            "бутылка яблочного сока",
+            "молочные продукты",
+            "часто"
+          ]
+        },
+        {
+          "q": "aller au marché",
+          "answers": [
+            "идти на рынок"
+          ],
+          "options": [
+            "идти на рынок",
+            "пачка риса",
+            "удобный, практичный",
+            "редко"
+          ]
+        },
+        {
+          "q": "la carte bancaire",
+          "answers": [
+            "банковская карта"
+          ],
+          "options": [
+            "банковская карта",
+            "банка тунца",
+            "быстрый",
+            "Это зависит от обстоятельств."
+          ]
+        },
+        {
+          "q": "une bouteille de jus de pomme",
+          "answers": [
+            "бутылка яблочного сока"
+          ],
+          "options": [
+            "бутылка яблочного сока",
+            "баночка сливок",
+            "иногда",
+            "Думаю, да."
+          ]
+        },
+        {
+          "q": "un paquet de riz",
+          "answers": [
+            "пачка риса"
+          ],
+          "options": [
+            "пачка риса",
+            "молочные продукты",
+            "часто",
+            "я считаю, что"
+          ]
+        },
+        {
+          "q": "une boîte de thon",
+          "answers": [
+            "банка тунца"
+          ],
+          "options": [
+            "банка тунца",
+            "удобный, практичный",
+            "редко",
+            "для иностранцев"
+          ]
+        },
+        {
+          "q": "un pot de crème",
+          "answers": [
+            "баночка сливок"
+          ],
+          "options": [
+            "баночка сливок",
+            "быстрый",
+            "Это зависит от обстоятельств.",
+            "международная карта"
+          ]
+        },
+        {
+          "q": "les produits laitiers",
+          "answers": [
+            "молочные продукты"
+          ],
+          "options": [
+            "молочные продукты",
+            "иногда",
+            "Думаю, да.",
+            "женат"
+          ]
+        },
+        {
+          "q": "pratique",
+          "answers": [
+            "удобный, практичный"
+          ],
+          "options": [
+            "удобный, практичный",
+            "часто",
+            "я считаю, что",
+            "холост, не замужем"
+          ]
+        },
+        {
+          "q": "rapide",
+          "answers": [
+            "быстрый"
+          ],
+          "options": [
+            "быстрый",
+            "редко",
+            "для иностранцев",
+            "покупать"
+          ]
+        },
+        {
+          "q": "parfois",
+          "answers": [
+            "иногда"
+          ],
+          "options": [
+            "иногда",
+            "Это зависит от обстоятельств.",
+            "международная карта",
+            "платить картой"
+          ]
+        },
+        {
+          "q": "souvent",
+          "answers": [
+            "часто"
+          ],
+          "options": [
+            "часто",
+            "Думаю, да.",
+            "женат",
+            "платить наличными"
+          ]
+        },
+        {
+          "q": "rarement",
+          "answers": [
+            "редко"
+          ],
+          "options": [
+            "редко",
+            "я считаю, что",
+            "холост, не замужем",
+            "идти на рынок"
+          ]
+        },
+        {
+          "q": "Ça dépend.",
+          "answers": [
+            "Это зависит от обстоятельств."
+          ],
+          "options": [
+            "Это зависит от обстоятельств.",
+            "для иностранцев",
+            "покупать",
+            "банковская карта"
+          ]
+        },
+        {
+          "q": "Je pense que oui.",
+          "answers": [
+            "Думаю, да."
+          ],
+          "options": [
+            "Думаю, да.",
+            "международная карта",
+            "платить картой",
+            "бутылка яблочного сока"
+          ]
+        },
+        {
+          "q": "Je trouve que",
+          "answers": [
+            "я считаю, что"
+          ],
+          "options": [
+            "я считаю, что",
+            "женат",
+            "платить наличными",
+            "пачка риса"
+          ]
+        },
+        {
+          "q": "pour les étrangers",
+          "answers": [
+            "для иностранцев"
+          ],
+          "options": [
+            "для иностранцев",
+            "холост, не замужем",
+            "идти на рынок",
+            "банка тунца"
+          ]
+        },
+        {
+          "q": "une carte internationale",
+          "answers": [
+            "международная карта"
+          ],
+          "options": [
+            "международная карта",
+            "покупать",
+            "банковская карта",
+            "баночка сливок"
+          ]
+        },
+        {
+          "q": "marié",
+          "answers": [
+            "женат"
+          ],
+          "options": [
+            "женат",
+            "платить картой",
+            "бутылка яблочного сока",
+            "молочные продукты"
+          ]
+        },
+        {
+          "q": "célibataire",
+          "answers": [
+            "холост, не замужем"
+          ],
+          "options": [
+            "холост, не замужем",
+            "платить наличными",
+            "пачка риса",
+            "удобный, практичный"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "verbs",
+      "title": "Acheter, payer, aller",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "[[Acheter]]: j’achète, tu achètes, il achète, nous achetons, vous achetez, ils achètent. È появляется перед немым окончанием; в nous/vous его нет. [[Payer]]: je paie/paye, tu paies/payes, il paie/paye, nous payons, vous payez, ils paient/payent. [[Aller]]: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+          "kind": "rule",
+          "examples": [
+            [
+              "J'achète du pain.",
+              "Я покупаю хлеб."
+            ],
+            [
+              "Nous achetons des fruits.",
+              "Мы покупаем фрукты."
+            ],
+            [
+              "Vous payez par carte.",
+              "Вы платите картой."
+            ],
+            [
+              "Ils vont au marché.",
+              "Они идут на рынок."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Оба варианта [[paie / paye]] правильны. У nous/vous сохраняется y: payons, payez. Перед acheter je превращается в [[j’]]. Aller оканчивается на -er, но не спрягается как обычный глагол первой группы. Оплата: [[par carte]], но [[en espèces]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Je paie en espèces.",
+              "Я плачу наличными."
+            ],
+            [
+              "Je paye en espèces.",
+              "Тот же смысл; второй вариант."
+            ],
+            [
+              "Nous payons ensemble.",
+              "Мы платим вместе."
+            ],
+            [
+              "Vous allez chez le boucher.",
+              "Вы идёте к мяснику."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "verbs-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "J'___ du pain. · acheter.",
+              "answers": [
+                "achète"
+              ],
+              "hint": "acheter."
+            },
+            {
+              "q": "Tu ___ du riz. · acheter.",
+              "answers": [
+                "achètes"
+              ],
+              "hint": "acheter."
+            },
+            {
+              "q": "Nous ___ des pommes. · acheter.",
+              "answers": [
+                "achetons"
+              ],
+              "hint": "acheter."
+            },
+            {
+              "q": "Vous ___ du lait. · acheter.",
+              "answers": [
+                "achetez"
+              ],
+              "hint": "acheter."
+            },
+            {
+              "q": "Elles ___ des pâtes. · acheter.",
+              "answers": [
+                "achètent"
+              ],
+              "hint": "acheter."
+            },
+            {
+              "q": "Nous ___ en espèces. · payer.",
+              "answers": [
+                "payons"
+              ],
+              "hint": "payer."
+            },
+            {
+              "q": "Vous ___ par carte. · payer.",
+              "answers": [
+                "payez"
+              ],
+              "hint": "payer."
+            },
+            {
+              "q": "Je ___ au marché. · aller.",
+              "answers": [
+                "vais"
+              ],
+              "hint": "aller."
+            },
+            {
+              "q": "Tu ___ chez le boucher. · aller.",
+              "answers": [
+                "vas"
+              ],
+              "hint": "aller."
+            },
+            {
+              "q": "Ils ___ à l'épicerie. · aller.",
+              "answers": [
+                "vont"
+              ],
+              "hint": "aller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "title": "Сказать своё мнение и как часто",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Мнение вводится через [[que]]: je pense que, je crois que, je trouve que. Перед гласной que → [[qu’]]. Наречия частоты [[souvent, parfois, rarement]] обычно стоят после простого личного глагола: je vais souvent au marché. Короткий ответ: je pense que oui / non.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je pense que c'est pratique.",
+              "Я думаю, что это удобно."
+            ],
+            [
+              "Je crois qu'il est ici.",
+              "Я полагаю, что он здесь."
+            ],
+            [
+              "Je vais souvent au marché.",
+              "Я часто хожу на рынок."
+            ],
+            [
+              "Je téléphone rarement.",
+              "Я редко звоню."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "В русском «что» иногда опускается, во французском после этих выражений [[que сохраняется]]. Parfois пишется слитно. Отрицание окружает глагол: [[je ne vais pas souvent…]]. Семейное положение выражается с être: [[je suis marié]], je ne suis pas marié.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je trouve que c'est rapide.",
+              "Я считаю, что это быстро."
+            ],
+            [
+              "Je pense que oui.",
+              "Думаю, да."
+            ],
+            [
+              "Je ne vais pas souvent au restaurant.",
+              "Я нечасто хожу в ресторан."
+            ],
+            [
+              "Je ne suis pas marié.",
+              "Я не женат."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "opinion-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Je pense ___ c'est pratique. · Союз.",
+              "answers": [
+                "que"
+              ],
+              "hint": "Союз."
+            },
+            {
+              "q": "Je crois ___il habite ici. · Перед гласной.",
+              "answers": [
+                "qu'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Je trouve ___ le marché est agréable. · Союз.",
+              "answers": [
+                "que"
+              ],
+              "hint": "Союз."
+            },
+            {
+              "q": "Je pense que ___. · Думаю, да.",
+              "answers": [
+                "oui"
+              ],
+              "hint": "Думаю, да."
+            },
+            {
+              "q": "Je pense que ___. · Думаю, нет.",
+              "answers": [
+                "non"
+              ],
+              "hint": "Думаю, нет."
+            },
+            {
+              "q": "Je vais ___ au supermarché. · Часто.",
+              "answers": [
+                "souvent"
+              ],
+              "hint": "Часто."
+            },
+            {
+              "q": "Elle téléphone ___. · Редко.",
+              "answers": [
+                "rarement"
+              ],
+              "hint": "Редко."
+            },
+            {
+              "q": "Nous payons ___ en espèces. · Иногда.",
+              "answers": [
+                "parfois"
+              ],
+              "hint": "Иногда."
+            },
+            {
+              "q": "Je ne vais ___ souvent au restaurant. · Отрицание.",
+              "answers": [
+                "pas"
+              ],
+              "hint": "Отрицание."
+            },
+            {
+              "q": "Je ne ___ pas marié. · Семейное положение.",
+              "answers": [
+                "suis"
+              ],
+              "hint": "Семейное положение."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Je n'ai pas marié.",
+      "answers": [
+        "Je ne suis pas marié."
+      ],
+      "rule": "Семейное положение выражается с être."
+    },
+    {
+      "from": "Étranger pour étrangers, c'est difficile.",
+      "answers": [
+        "Pour les étrangers, c'est difficile."
+      ],
+      "rule": "В значении «для иностранцев» нужен артикль les."
+    },
+    {
+      "from": "C'est Turkiye Internationale Carte.",
+      "answers": [
+        "C'est une carte internationale turque."
+      ],
+      "rule": "Нужен une; прилагательные согласуются с carte и стоят после него."
+    }
+  ],
+  "homework": {
+    "title": "Диалог в магазине",
+    "instruction": "Напишите диалог покупателя и продавца из 10–12 реплик. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Купите три продукта с количеством или упаковкой.",
+      "Спросите цену и выберите оплату.",
+      "Добавьте мнение о магазине и одну привычку."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Le matin, j'{{0}} des croissants.",
+      "Le samedi, nous {{1}} des légumes.",
+      "Vous {{2}} combien de bouteilles ?",
+      "Elles {{3}} du fromage.",
+      "Nous {{4}} à la caisse.",
+      "Vous {{5}} comment ?",
+      "Je vais {{6}} supermarché.",
+      "Nous {{7}} chez le boucher.",
+      "Ils {{8}} au marché ensemble.",
+      "Je pense {{9}} c'est facile.",
+      "Elle croit {{10}}il est ouvert.",
+      "Je trouve {{11}} la caisse est rapide.",
+      "Je fais {{12}} les courses ici.",
+      "Je paie {{13}} en espèces.",
+      "Nous achetons {{14}} du thon.",
+      "Je paie {{15}} carte bancaire.",
+      "Elle paie {{16}} espèces.",
+      "Je ne {{17}} pas marié.",
+      "Pour {{18}} étrangers, c'est pratique.",
+      "C'est {{19}} carte internationale turque."
+    ],
+    "gaps": [
+      {
+        "answer": "achète",
+        "options": [
+          "achète",
+          "achètent",
+          "allons",
+          "que"
+        ]
+      },
+      {
+        "answer": "achetons",
+        "options": [
+          "achetons",
+          "payons",
+          "vont",
+          "souvent"
+        ]
+      },
+      {
+        "answer": "achetez",
+        "options": [
+          "achetez",
+          "payez",
+          "que",
+          "rarement"
+        ]
+      },
+      {
+        "answer": "achètent",
+        "options": [
+          "achètent",
+          "au",
+          "qu'",
+          "parfois"
+        ]
+      },
+      {
+        "answer": "payons",
+        "options": [
+          "payons",
+          "allons",
+          "que",
+          "par"
+        ]
+      },
+      {
+        "answer": "payez",
+        "options": [
+          "payez",
+          "vont",
+          "souvent",
+          "en"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "que",
+          "rarement",
+          "suis"
+        ]
+      },
+      {
+        "answer": "allons",
+        "options": [
+          "allons",
+          "qu'",
+          "parfois",
+          "les"
+        ]
+      },
+      {
+        "answer": "vont",
+        "options": [
+          "vont",
+          "que",
+          "par",
+          "une"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "que",
+          "souvent",
+          "en",
+          "achète"
+        ]
+      },
+      {
+        "answer": "qu'",
+        "options": [
+          "qu'",
+          "rarement",
+          "suis",
+          "achetons"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "que",
+          "parfois",
+          "les",
+          "achetez"
+        ]
+      },
+      {
+        "answer": "souvent",
+        "options": [
+          "souvent",
+          "par",
+          "une",
+          "achètent"
+        ]
+      },
+      {
+        "answer": "rarement",
+        "options": [
+          "rarement",
+          "en",
+          "achète",
+          "payons"
+        ]
+      },
+      {
+        "answer": "parfois",
+        "options": [
+          "parfois",
+          "suis",
+          "achetons",
+          "payez"
+        ]
+      },
+      {
+        "answer": "par",
+        "options": [
+          "par",
+          "les",
+          "achetez",
+          "au"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "une",
+          "achètent",
+          "allons"
+        ]
+      },
+      {
+        "answer": "suis",
+        "options": [
+          "suis",
+          "achète",
+          "payons",
+          "vont"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "les",
+          "achetons",
+          "payez",
+          "que"
+        ]
+      },
+      {
+        "answer": "une",
+        "options": [
+          "une",
+          "achetez",
+          "au",
+          "qu'"
+        ]
+      }
+    ]
+  },
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправления и закрепление",
+      "instruction": "В репликах урока найдите ошибку и перепишите фразу правильно. Пункты «Тренировка по теме» — новые задания: заполните пропуск.",
+      "items": [
+        {
+          "q": "Реплика урока: Je n'ai pas marié.",
+          "answers": [
+            "Je ne suis pas marié."
+          ],
+          "explanation": "Семейное положение выражается с être."
+        },
+        {
+          "q": "Реплика урока: Étranger pour étrangers, c'est difficile.",
+          "answers": [
+            "Pour les étrangers, c'est difficile."
+          ],
+          "explanation": "В значении «для иностранцев» нужен артикль les."
+        },
+        {
+          "q": "Реплика урока: C'est Turkiye Internationale Carte.",
+          "answers": [
+            "C'est une carte internationale turque."
+          ],
+          "explanation": "Нужен une; прилагательные согласуются с carte и стоят после него."
+        },
+        {
+          "q": "Тренировка по теме: Le matin, j'___ des croissants. · acheter.",
+          "answers": [
+            "achète"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Le samedi, nous ___ des légumes. · acheter.",
+          "answers": [
+            "achetons"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Vous ___ combien de bouteilles ? · acheter.",
+          "answers": [
+            "achetez"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Elles ___ du fromage. · acheter.",
+          "answers": [
+            "achètent"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Nous ___ à la caisse. · payer.",
+          "answers": [
+            "payons"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Vous ___ comment ? · payer.",
+          "answers": [
+            "payez"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Je vais ___ supermarché. · à + le.",
+          "answers": [
+            "au"
+          ]
+        }
+      ]
+    }
+  ],
+  "sortDate": "2026-11-18"
+}

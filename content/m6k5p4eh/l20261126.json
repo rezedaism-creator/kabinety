@@ -1,0 +1,2167 @@
+{
+  "id": "l20261126",
+  "date": "26 ноября",
+  "sortDate": "2026-11-26",
+  "art": "house",
+  "title": "Правила дома и бытовые поломки",
+  "subtitle": "Вы потренируетесь формулировать правила для жильцов и объяснять мастеру, что случилось дома.",
+  "book": "Édito A1 · Unité 7 «Chez moi !» · Livre, с. 108–111 · Cahier, с. 84, упр. 1",
+  "vocab": [
+    [
+      "le règlement (intérieur)",
+      "правила внутреннего распорядка"
+    ],
+    [
+      "une règle",
+      "правило"
+    ],
+    [
+      "respecter le règlement",
+      "соблюдать правила"
+    ],
+    [
+      "le non-respect du règlement",
+      "несоблюдение правил"
+    ],
+    [
+      "une interdiction",
+      "запрет"
+    ],
+    [
+      "interdit(e)",
+      "запрещённый"
+    ],
+    [
+      "permis / autorisé(e)",
+      "разрешённый"
+    ],
+    [
+      "les parties communes",
+      "места общего пользования"
+    ],
+    [
+      "la porte d’entrée",
+      "входная дверь"
+    ],
+    [
+      "la résidence",
+      "жилой комплекс"
+    ],
+    [
+      "l’immeuble",
+      "многоквартирный дом"
+    ],
+    [
+      "la pelouse",
+      "газон"
+    ],
+    [
+      "marcher sur la pelouse",
+      "ходить по газону"
+    ],
+    [
+      "faire un barbecue",
+      "жарить барбекю"
+    ],
+    [
+      "faire du bruit",
+      "шуметь"
+    ],
+    [
+      "faire la fête",
+      "устраивать вечеринку"
+    ],
+    [
+      "fumer",
+      "курить"
+    ],
+    [
+      "vapoter",
+      "курить электронную сигарету"
+    ],
+    [
+      "se promener",
+      "гулять"
+    ],
+    [
+      "un(e) voisin(e)",
+      "сосед / соседка"
+    ],
+    [
+      "s’excuser",
+      "извиняться"
+    ],
+    [
+      "Merci pour votre compréhension",
+      "спасибо за понимание"
+    ],
+    [
+      "Au fait, …",
+      "кстати, …"
+    ],
+    [
+      "un plombier",
+      "сантехник"
+    ],
+    [
+      "un serrurier",
+      "слесарь (замки, двери)"
+    ],
+    [
+      "un électricien",
+      "электрик"
+    ],
+    [
+      "un informaticien",
+      "компьютерный мастер"
+    ],
+    [
+      "un peintre",
+      "маляр"
+    ],
+    [
+      "peindre les murs",
+      "красить стены"
+    ],
+    [
+      "une couleur claire",
+      "светлый цвет"
+    ],
+    [
+      "La porte ne ferme pas bien.",
+      "Дверь плохо закрывается."
+    ],
+    [
+      "réparer",
+      "чинить"
+    ],
+    [
+      "les appareils de la cuisine",
+      "кухонная техника"
+    ],
+    [
+      "perdre ses clés",
+      "потерять ключи"
+    ],
+    [
+      "rentrer chez soi",
+      "вернуться домой"
+    ],
+    [
+      "le réfrigérateur (le frigo)",
+      "холодильник"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Распорядок дома",
+      "size": 7
+    },
+    {
+      "title": "Дом и соседи",
+      "size": 16
+    },
+    {
+      "title": "Ремонт и мастера",
+      "size": 13
+    }
+  ],
+  "notes": [
+    [
+      "un endroit",
+      "место"
+    ],
+    [
+      "un gardien",
+      "охранник"
+    ],
+    [
+      "une concierge",
+      "консьерж"
+    ],
+    [
+      "un(e) propriétaire",
+      "владелец, собственник"
+    ],
+    [
+      "un permis de conduire",
+      "водительские права"
+    ],
+    [
+      "une fuite d’eau",
+      "протечка"
+    ],
+    [
+      "s’allumer",
+      "включаться (о приборе)"
+    ],
+    [
+      "participer à",
+      "участвовать в"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "metiers",
+      "title": "Кого вы вызовете?",
+      "instruction": "Выберите мастера для каждой ситуации.",
+      "items": [
+        {
+          "q": "J’ai une fuite d’eau dans la salle de bains. → ___",
+          "answers": [
+            "un plombier"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "La porte ne ferme pas bien. → ___",
+          "answers": [
+            "un serrurier"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Je ne peux pas allumer les lampes de la cuisine. → ___",
+          "answers": [
+            "un électricien"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Mon ordinateur ne s’allume plus. → ___",
+          "answers": [
+            "un informaticien"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Je voudrais peindre les murs du salon dans une couleur claire. → ___",
+          "answers": [
+            "un peintre"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Je perds mes clés et je ne peux pas rentrer chez moi. → ___",
+          "answers": [
+            "un serrurier"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Il y a une fuite d’eau sous le lavabo. → ___",
+          "answers": [
+            "un plombier"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Les murs de l’entrée sont trop sombres. Je voudrais une couleur claire. → ___",
+          "answers": [
+            "un peintre"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "L’ordinateur s’allume, mais rien ne fonctionne à l’écran. → ___",
+          "answers": [
+            "un informaticien"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        },
+        {
+          "q": "Il n’y a plus de lumière dans les parties communes. → ___",
+          "answers": [
+            "un électricien"
+          ],
+          "options": [
+            "un plombier",
+            "un serrurier",
+            "un électricien",
+            "un informaticien",
+            "un peintre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mots-immeuble",
+      "title": "Слова в правилах дома",
+      "instruction": "Впишите подходящее слово или выражение. Для первых шести фраз используйте parties communes, pelouse, bruit, porte d’entrée, voisins и règlement.",
+      "items": [
+        {
+          "q": "Il est interdit de fumer dans les ___ de l’immeuble.",
+          "answers": [
+            "parties communes"
+          ]
+        },
+        {
+          "q": "Merci de fermer la ___ de la résidence.",
+          "answers": [
+            "porte d’entrée"
+          ]
+        },
+        {
+          "q": "Défense de marcher sur la ___.",
+          "answers": [
+            "pelouse"
+          ]
+        },
+        {
+          "q": "Ils ne dorment pas à cause de leurs ___ : ils font la fête.",
+          "answers": [
+            "voisins"
+          ]
+        },
+        {
+          "q": "Attention au ___ après 22 heures !",
+          "answers": [
+            "bruit"
+          ]
+        },
+        {
+          "q": "Respectez le ___, s’il vous plaît.",
+          "answers": [
+            "règlement"
+          ]
+        },
+        {
+          "q": "Les voisins ___ (устраивают вечеринку) dans le jardin.",
+          "answers": [
+            "font la fête"
+          ],
+          "options": [
+            "font du bruit",
+            "font la fête",
+            "se promènent"
+          ]
+        },
+        {
+          "q": "Dans le jardin, on peut ___ (жарить барбекю).",
+          "answers": [
+            "faire un barbecue"
+          ],
+          "options": [
+            "faire la fête",
+            "marcher sur la pelouse",
+            "faire un barbecue"
+          ]
+        },
+        {
+          "q": "Les voisins aiment ___ (гулять) dans le jardin.",
+          "answers": [
+            "se promener"
+          ],
+          "options": [
+            "se promener",
+            "s’excuser",
+            "vapoter"
+          ]
+        },
+        {
+          "q": "Je voudrais ___ (покрасить стены) dans une couleur claire.",
+          "answers": [
+            "peindre les murs"
+          ],
+          "options": [
+            "réparer les appareils",
+            "peindre les murs",
+            "fermer la porte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traduction-logement",
+      "title": "Правила и поломки в разговоре",
+      "instruction": "Переведите фразы на французский. Там, где даны фрагменты, соберите из них фразу.",
+      "items": [
+        {
+          "q": "Курить в местах общего пользования запрещено.",
+          "answers": [
+            "Il est interdit de fumer dans les parties communes.",
+            "Interdiction de fumer dans les parties communes.",
+            "Défense de fumer dans les parties communes."
+          ]
+        },
+        {
+          "q": "У меня протечка. У вас есть номер хорошего сантехника?",
+          "answers": [
+            "J’ai une fuite d’eau. Vous avez le numéro d’un bon plombier ?",
+            "J’ai une fuite d’eau. Vous avez le numéro de téléphone d’un bon plombier ?",
+            "J’ai une fuite d’eau. Avez-vous le numéro d’un bon plombier ?",
+            "J’ai une fuite d’eau. Avez-vous le numéro de téléphone d’un bon plombier ?",
+            "J’ai une fuite d’eau. Est-ce que vous avez le numéro d’un bon plombier ?",
+            "J’ai une fuite d’eau. Est-ce que vous avez le numéro de téléphone d’un bon plombier ?"
+          ]
+        },
+        {
+          "q": "Мой телефон больше не включается.",
+          "answers": [
+            "Mon téléphone ne s’allume plus."
+          ]
+        },
+        {
+          "q": "Просьба не шуметь после 22 часов.",
+          "answers": [
+            "Merci de ne pas faire de bruit après 22 heures.",
+            "Prière de ne pas faire de bruit après 22 heures."
+          ]
+        },
+        {
+          "q": "Из-за соседей я не могу спать.",
+          "answers": [
+            "À cause des voisins, je ne peux pas dormir.",
+            "Je ne peux pas dormir à cause des voisins."
+          ]
+        },
+        {
+          "q": "Дверь плохо закрывается.",
+          "answers": [
+            "La porte ne ferme pas bien.",
+            "La porte ne se ferme pas bien."
+          ]
+        },
+        {
+          "q": "Я хочу покрасить стены в светлый цвет.",
+          "answers": [
+            "Je veux peindre les murs dans une couleur claire.",
+            "Je veux peindre les murs d’une couleur claire."
+          ]
+        },
+        {
+          "q": "Вызовите слесаря!",
+          "answers": [
+            "Appelez un serrurier !"
+          ],
+          "pieces": [
+            "Appelez",
+            "un serrurier !"
+          ]
+        },
+        {
+          "q": "Кстати, холодильник больше не включается.",
+          "answers": [
+            "Au fait, le réfrigérateur ne s’allume plus.",
+            "Au fait, le frigo ne s’allume plus."
+          ]
+        },
+        {
+          "q": "Спасибо за понимание.",
+          "answers": [
+            "Merci pour votre compréhension.",
+            "Merci de votre compréhension."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "interdiction",
+      "title": "Запрет",
+      "rules": [
+        "В полном правиле используйте Il est interdit de + инфинитив. На табличке подходят короткие формы Interdiction de и Défense de."
+      ],
+      "examples": [
+        [
+          "Il est interdit de fumer dans les parties communes.",
+          "Запрещено курить в местах общего пользования."
+        ],
+        [
+          "Est-ce qu’il est interdit de faire des barbecues sur les balcons ?",
+          "Запрещено ли жарить барбекю на балконах?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Запрет",
+          "text": "В полном правиле используйте Il est interdit de + инфинитив. На табличке подходят короткие формы Interdiction de и Défense de.",
+          "examples": [
+            [
+              "[[Il est interdit de fumer]] dans les parties communes.",
+              "[[Запрещено курить]] в местах общего пользования."
+            ],
+            [
+              "Est-ce qu’[[il est interdit de faire]] des barbecues sur les balcons ?",
+              "[[Запрещено ли жарить]] барбекю на балконах?"
+            ],
+            [
+              "[[Défense de fumer]].",
+              "[[Курить запрещено]]."
+            ],
+            [
+              "[[Interdiction de marcher]] sur la pelouse.",
+              "[[Ходить]] по газону [[запрещено]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы запрета",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "Il est interdit de + infinitif",
+                  "полная фраза"
+                ],
+                [
+                  "Interdiction de / Défense de + infinitif",
+                  "надпись на табличке"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reformuler-interdictions",
+          "title": "Запреты в правилах дома",
+          "instruction": "Первые пять запретов перепишите с Il est interdit de или Merci de ne pas. В остальных пунктах следуйте подсказке.",
+          "items": [
+            {
+              "q": "Ne marchez pas sur la pelouse.",
+              "answers": [
+                "Il est interdit de marcher sur la pelouse.",
+                "Merci de ne pas marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "Ne faites pas de bruit après 22 heures.",
+              "answers": [
+                "Il est interdit de faire du bruit après 22 heures.",
+                "Merci de ne pas faire de bruit après 22 heures."
+              ]
+            },
+            {
+              "q": "Ne laissez pas vos vélos dans l’escalier.",
+              "answers": [
+                "Il est interdit de laisser vos vélos dans l’escalier.",
+                "Il est interdit de laisser les vélos dans l’escalier.",
+                "Merci de ne pas laisser vos vélos dans l’escalier.",
+                "Merci de ne pas laisser les vélos dans l’escalier."
+              ]
+            },
+            {
+              "q": "Ne faites pas de barbecue sur le balcon.",
+              "answers": [
+                "Il est interdit de faire un barbecue sur le balcon.",
+                "Il est interdit de faire du barbecue sur le balcon.",
+                "Merci de ne pas faire de barbecue sur le balcon."
+              ]
+            },
+            {
+              "q": "Ne vapotez pas dans l’ascenseur.",
+              "answers": [
+                "Il est interdit de vapoter dans l’ascenseur.",
+                "Merci de ne pas vapoter dans l’ascenseur."
+              ]
+            },
+            {
+              "q": "Соберите полный запрет «В холле запрещено курить».",
+              "answers": [
+                "Il est interdit de fumer dans le hall."
+              ],
+              "pieces": [
+                "Il est interdit de",
+                "fumer",
+                "dans le hall."
+              ]
+            },
+            {
+              "q": "Выберите табличку с Défense de для газона.",
+              "answers": [
+                "Défense de marcher sur la pelouse."
+              ],
+              "options": [
+                "Défense de marcher sur la pelouse.",
+                "Défense de marchez sur la pelouse.",
+                "Défense marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "Соберите вопрос с Est-ce que о запрете на барбекю на балконах.",
+              "answers": [
+                "Est-ce qu’il est interdit de faire des barbecues sur les balcons ?"
+              ],
+              "pieces": [
+                "Est-ce qu’il est interdit de",
+                "faire des barbecues",
+                "sur les balcons ?"
+              ]
+            },
+            {
+              "q": "Переведите с Interdiction de «Запрещено курить в лифте».",
+              "answers": [
+                "Interdiction de fumer dans l’ascenseur."
+              ]
+            },
+            {
+              "q": "Выберите полный запрет на вечеринки в холле.",
+              "answers": [
+                "Il est interdit de faire la fête dans le hall."
+              ],
+              "options": [
+                "Il est interdit de faites la fête dans le hall.",
+                "Il est interdit de faire la fête dans le hall.",
+                "Il est interdit de faire du bruit dans le hall."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Разрешение",
+      "rules": [
+        "Чтобы разрешить действие, используйте Il est permis de + инфинитив. Если подлежащее выражено существительным, согласуйте permis или autorisé с ним."
+      ],
+      "examples": [
+        [
+          "Les barbecues sont autorisés dans le jardin.",
+          "Барбекю в саду разрешены."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Разрешение",
+          "text": "Чтобы разрешить действие, используйте Il est permis de + инфинитив. Если подлежащее выражено существительным, согласуйте permis или autorisé с ним.",
+          "examples": [
+            [
+              "Les barbecues [[sont autorisés]] dans le jardin.",
+              "Барбекю в саду [[разрешены]]."
+            ],
+            [
+              "[[Il est permis de]] faire un barbecue dans le jardin.",
+              "В саду [[разрешено]] жарить барбекю."
+            ],
+            [
+              "[[Il est permis de]] se promener dans le jardin.",
+              "В саду [[разрешено]] гулять."
+            ],
+            [
+              "La fête [[est autorisée]] dans le jardin.",
+              "Вечеринка в саду [[разрешена]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Разрешение действия и согласование",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "Il est permis de + infinitif",
+                  "действие разрешено"
+                ],
+                [
+                  "Le barbecue est permis.",
+                  "Барбекю разрешено."
+                ],
+                [
+                  "La fête est permise.",
+                  "Вечеринка разрешена."
+                ],
+                [
+                  "Les barbecues sont autorisés.",
+                  "Барбекю разрешены."
+                ],
+                [
+                  "Les fêtes sont autorisées.",
+                  "Вечеринки разрешены."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "permissions-contexte",
+          "title": "Что разрешено жильцам",
+          "instruction": "Соберите фразу, впишите указанную форму или выберите подходящий ответ.",
+          "items": [
+            {
+              "q": "В саду разрешено гулять. Соберите фразу с Il est permis de.",
+              "answers": [
+                "Il est permis de se promener dans le jardin."
+              ],
+              "pieces": [
+                "Il est permis de",
+                "se promener",
+                "dans le jardin."
+              ]
+            },
+            {
+              "q": "Разрешено жарить барбекю на балконе. Выберите фразу с безличным оборотом.",
+              "answers": [
+                "Il est permis de faire un barbecue sur le balcon."
+              ],
+              "options": [
+                "Il est permis de faire un barbecue sur le balcon.",
+                "Il est permis de faites un barbecue sur le balcon.",
+                "Il est interdit de faire un barbecue sur le balcon."
+              ]
+            },
+            {
+              "q": "Les barbecues ___ (разрешены) dans le jardin. Используйте autorisé.",
+              "answers": [
+                "sont autorisés"
+              ]
+            },
+            {
+              "q": "La fête ___ (разрешена) dans le jardin. Используйте autorisé.",
+              "answers": [
+                "est autorisée"
+              ]
+            },
+            {
+              "q": "Le barbecue ___ (разрешён) sur le balcon. Используйте permis.",
+              "answers": [
+                "est permis"
+              ]
+            },
+            {
+              "q": "Les fêtes ___ (разрешены) dans le jardin. Используйте permis.",
+              "answers": [
+                "sont permises"
+              ]
+            },
+            {
+              "q": "Напишите правило с Il est permis de «Ходить по газону разрешено».",
+              "answers": [
+                "Il est permis de marcher sur la pelouse.",
+                "Sur la pelouse, il est permis de marcher."
+              ]
+            },
+            {
+              "q": "Выберите согласованную форму. Les fêtes ___ dans la résidence.",
+              "answers": [
+                "sont autorisées"
+              ],
+              "options": [
+                "sont autorisés",
+                "sont autorisées",
+                "est autorisée"
+              ]
+            },
+            {
+              "q": "В холле разрешено курить электронную сигарету. Соберите фразу.",
+              "answers": [
+                "Il est permis de vapoter dans le hall."
+              ],
+              "pieces": [
+                "Il est permis de",
+                "vapoter",
+                "dans le hall."
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Разрешено ли курить на балконе?».",
+              "answers": [
+                "Est-ce qu’il est permis de fumer sur le balcon ?"
+              ],
+              "pieces": [
+                "Est-ce qu’il est permis de",
+                "fumer",
+                "sur le balcon ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demandes",
+      "title": "Вежливая просьба",
+      "rules": [
+        "В объявлении начните просьбу с Merci de или Prière de. После de поставьте инфинитив."
+      ],
+      "examples": [
+        [
+          "Merci de fermer la porte d’entrée.",
+          "Пожалуйста, закройте входную дверь."
+        ],
+        [
+          "Prière de trier vos déchets.",
+          "Просьба сортировать отходы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вежливая просьба",
+          "text": "В объявлении начните просьбу с Merci de или Prière de. После de поставьте инфинитив.",
+          "examples": [
+            [
+              "[[Merci de fermer]] la porte d’entrée.",
+              "[[Пожалуйста, закройте]] входную дверь."
+            ],
+            [
+              "[[Prière de trier]] vos déchets.",
+              "[[Просьба сортировать]] отходы."
+            ],
+            [
+              "[[Merci de respecter]] le règlement.",
+              "[[Пожалуйста, соблюдайте]] правила."
+            ],
+            [
+              "[[Prière de contacter]] le serrurier.",
+              "[[Просьба связаться]] со слесарем."
+            ]
+          ]
+        },
+        {
+          "title": "De перед гласной",
+          "kind": "note",
+          "text": "Перед инфинитивом, который начинается с гласной, пишите d’.",
+          "examples": [
+            [
+              "Merci [[d’appeler]] le plombier.",
+              "Пожалуйста, [[вызовите]] сантехника."
+            ],
+            [
+              "Prière [[d’allumer]] la lampe du hall.",
+              "Просьба [[включить]] лампу в холле."
+            ],
+            [
+              "Prière [[d’appeler]] le serrurier.",
+              "Просьба [[вызвать]] слесаря."
+            ],
+            [
+              "Merci [[d’allumer]] les lampes de la cuisine.",
+              "Пожалуйста, [[включите]] лампы на кухне."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "demandes-affiches",
+          "title": "Просьбы в объявлениях",
+          "instruction": "Используйте указанное начало или выберите грамматически правильную просьбу.",
+          "items": [
+            {
+              "q": "Попросите закрыть входную дверь. Начните с Merci de.",
+              "answers": [
+                "Merci de fermer la porte d’entrée."
+              ]
+            },
+            {
+              "q": "Попросите сортировать отходы. Начните с Prière de.",
+              "answers": [
+                "Prière de trier vos déchets."
+              ]
+            },
+            {
+              "q": "Попросите соблюдать правила. Соберите фразу.",
+              "answers": [
+                "Merci de respecter le règlement."
+              ],
+              "pieces": [
+                "Merci de",
+                "respecter",
+                "le règlement."
+              ]
+            },
+            {
+              "q": "Попросите вызвать сантехника. Начните с Prière de.",
+              "answers": [
+                "Prière d’appeler le plombier.",
+                "Prière d’appeler un plombier."
+              ]
+            },
+            {
+              "q": "Попросите связаться с электриком. Начните с Merci de.",
+              "answers": [
+                "Merci de contacter un électricien.",
+                "Merci de contacter l’électricien."
+              ]
+            },
+            {
+              "q": "Выберите просьбу «Почините входную дверь».",
+              "answers": [
+                "Prière de réparer la porte d’entrée."
+              ],
+              "options": [
+                "Prière de réparez la porte d’entrée.",
+                "Prière de réparer la porte d’entrée.",
+                "Prière de répare la porte d’entrée."
+              ]
+            },
+            {
+              "q": "Попросите покрасить стены в светлый цвет. Соберите фразу.",
+              "answers": [
+                "Merci de peindre les murs dans une couleur claire."
+              ],
+              "pieces": [
+                "Merci de",
+                "peindre les murs",
+                "dans une couleur claire."
+              ]
+            },
+            {
+              "q": "Попросите вызвать компьютерного мастера. Начните с Merci de.",
+              "answers": [
+                "Merci d’appeler un informaticien.",
+                "Merci d’appeler l’informaticien."
+              ]
+            },
+            {
+              "q": "Выберите просьбу «Свяжитесь со слесарем».",
+              "answers": [
+                "Prière de contacter le serrurier."
+              ],
+              "options": [
+                "Prière contactez le serrurier.",
+                "Prière de contactez le serrurier.",
+                "Prière de contacter le serrurier."
+              ]
+            },
+            {
+              "q": "Попросите починить холодильник. Начните с Merci de.",
+              "answers": [
+                "Merci de réparer le réfrigérateur.",
+                "Merci de réparer le frigo."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinitif-negatif",
+      "title": "Отрицание перед инфинитивом",
+      "rules": [
+        "Ставьте ne pas целиком перед инфинитивом. В конструкции Merci de ne pas предлог de остаётся перед отрицанием."
+      ],
+      "examples": [
+        [
+          "Merci de ne pas fumer.",
+          "Пожалуйста, не курите."
+        ],
+        [
+          "Prière de ne pas marcher sur la pelouse.",
+          "Просьба не ходить по газону."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицание перед инфинитивом",
+          "text": "Ставьте ne pas целиком перед инфинитивом. В конструкции Merci de ne pas предлог de остаётся перед отрицанием.",
+          "examples": [
+            [
+              "Merci de [[ne pas fumer]].",
+              "Пожалуйста, [[не курите]]."
+            ],
+            [
+              "Prière de [[ne pas marcher]] sur la pelouse.",
+              "Просьба [[не ходить]] по газону."
+            ],
+            [
+              "Merci de [[ne pas faire]] de bruit.",
+              "Пожалуйста, [[не шумите]]."
+            ],
+            [
+              "Prière de [[ne pas vapoter]] dans l’ascenseur.",
+              "Просьба [[не курить электронные сигареты]] в лифте."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ne-pas-infinitif",
+          "title": "Отрицательные просьбы",
+          "instruction": "Перепишите просьбы с отрицанием или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Merci de fumer dans les parties communes. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Merci de ne pas fumer dans les parties communes."
+              ]
+            },
+            {
+              "q": "Prière de marcher sur la pelouse. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Prière de ne pas marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "Merci de faire du bruit après 22 heures. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Merci de ne pas faire de bruit après 22 heures."
+              ]
+            },
+            {
+              "q": "Prière de laisser vos vélos dans l’escalier. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Prière de ne pas laisser vos vélos dans l’escalier."
+              ]
+            },
+            {
+              "q": "Просьба не курить электронные сигареты в лифте. Соберите фразу.",
+              "answers": [
+                "Prière de ne pas vapoter dans l’ascenseur."
+              ],
+              "pieces": [
+                "Prière de",
+                "ne pas",
+                "vapoter dans l’ascenseur."
+              ]
+            },
+            {
+              "q": "Выберите просьбу не устраивать вечеринку на балконе.",
+              "answers": [
+                "Merci de ne pas faire la fête sur le balcon."
+              ],
+              "options": [
+                "Merci de ne faire pas la fête sur le balcon.",
+                "Merci de ne pas faire la fête sur le balcon.",
+                "Merci de ne faites pas la fête sur le balcon."
+              ]
+            },
+            {
+              "q": "Merci de fermer la porte du jardin. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Merci de ne pas fermer la porte du jardin."
+              ]
+            },
+            {
+              "q": "Просьба не красить стены в холле. Начните с Prière de.",
+              "answers": [
+                "Prière de ne pas peindre les murs dans le hall.",
+                "Prière de ne pas peindre les murs du hall."
+              ]
+            },
+            {
+              "q": "Пожалуйста, не жарьте барбекю на балконе. Соберите фразу.",
+              "answers": [
+                "Merci de ne pas faire de barbecue sur le balcon."
+              ],
+              "pieces": [
+                "Merci de",
+                "ne pas faire de barbecue",
+                "sur le balcon."
+              ]
+            },
+            {
+              "q": "Prière d’allumer la lampe du hall. → Сделайте просьбу отрицательной.",
+              "answers": [
+                "Prière de ne pas allumer la lampe du hall."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperatif",
+      "title": "Повелительное наклонение",
+      "rules": [
+        "Для обращения на vous возьмите форму глагола на vous и уберите местоимение. В отрицательной команде ne и pas стоят по сторонам глагола."
+      ],
+      "examples": [
+        [
+          "Appelez le plombier !",
+          "Вызовите сантехника!"
+        ],
+        [
+          "Contactez un électricien !",
+          "Свяжитесь с электриком!"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Повелительное наклонение",
+          "text": "Для обращения на vous возьмите форму глагола на vous и уберите местоимение. В отрицательной команде ne и pas стоят по сторонам глагола.",
+          "examples": [
+            [
+              "[[Appelez]] le plombier !",
+              "[[Вызовите]] сантехника!"
+            ],
+            [
+              "[[Contactez]] un électricien !",
+              "[[Свяжитесь]] с электриком!"
+            ],
+            [
+              "[[Respectez]] le règlement !",
+              "[[Соблюдайте]] правила!"
+            ],
+            [
+              "[[Ne faites pas]] de bruit !",
+              "[[Не шумите]]!"
+            ],
+            [
+              "[[Ne fumez pas]] dans le hall !",
+              "[[Не курите]] в холле!"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "От формы на vous к указанию",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "vous appelez → Appelez !",
+                  "вызовите"
+                ],
+                [
+                  "vous ne faites pas de bruit → Ne faites pas de bruit !",
+                  "не шумите"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "consignes-vous",
+          "title": "Прямые указания жильцам",
+          "instruction": "Поставьте глагол в повелительное наклонение для обращения на vous.",
+          "items": [
+            {
+              "q": "Vous fermez la porte d’entrée.",
+              "answers": [
+                "Fermez la porte d’entrée !"
+              ]
+            },
+            {
+              "q": "Vous respectez le règlement.",
+              "answers": [
+                "Respectez le règlement !"
+              ]
+            },
+            {
+              "q": "Vous contactez le serrurier.",
+              "answers": [
+                "Contactez le serrurier !"
+              ]
+            },
+            {
+              "q": "Vous ne faites pas de bruit.",
+              "answers": [
+                "Ne faites pas de bruit !"
+              ]
+            },
+            {
+              "q": "Vous triez vos déchets.",
+              "answers": [
+                "Triez vos déchets !"
+              ]
+            },
+            {
+              "q": "Vous ne vapotez pas dans l’ascenseur.",
+              "answers": [
+                "Ne vapotez pas dans l’ascenseur !"
+              ]
+            },
+            {
+              "q": "Vous appelez un informaticien.",
+              "answers": [
+                "Appelez un informaticien !"
+              ]
+            },
+            {
+              "q": "Vous ne marchez pas sur la pelouse.",
+              "answers": [
+                "Ne marchez pas sur la pelouse !"
+              ]
+            },
+            {
+              "q": "Vous allumez la lampe du salon.",
+              "answers": [
+                "Allumez la lampe du salon !"
+              ]
+            },
+            {
+              "q": "Vous ne laissez pas vos vélos dans l’escalier.",
+              "answers": [
+                "Ne laissez pas vos vélos dans l’escalier !"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allumer",
+      "title": "Включать и включаться",
+      "rules": [
+        "Используйте allumer, когда кто-то включает прибор, и s’allumer, когда сам прибор включается. В ne … pas возвратное s’ остаётся перед глаголом."
+      ],
+      "examples": [
+        [
+          "J’allume la lampe.",
+          "Я включаю лампу."
+        ],
+        [
+          "Mon iPhone ne s’allume pas.",
+          "Мой айфон не включается."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Включать и включаться",
+          "text": "Используйте allumer, когда кто-то включает прибор, и s’allumer, когда сам прибор включается. В ne … pas возвратное s’ остаётся перед глаголом.",
+          "examples": [
+            [
+              "J’[[allume]] la lampe.",
+              "Я [[включаю]] лампу."
+            ],
+            [
+              "Mon iPhone [[ne s’allume pas]].",
+              "Мой айфон [[не включается]]."
+            ],
+            [
+              "La lumière [[s’allume]] toute seule.",
+              "Свет [[включается]] сам."
+            ],
+            [
+              "Le four [[ne s’allume pas]].",
+              "Духовка [[не включается]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Кто выполняет действие",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "J’allume la lampe.",
+                  "Я включаю лампу."
+                ],
+                [
+                  "La lampe s’allume.",
+                  "Лампа включается."
+                ],
+                [
+                  "La lampe ne s’allume pas.",
+                  "Лампа не включается."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "allumer-en-contexte",
+          "title": "Кто включает прибор?",
+          "instruction": "Впишите форму или соберите фразу по подсказке.",
+          "items": [
+            {
+              "q": "Le soir, j’ ___ la lampe du salon.",
+              "answers": [
+                "allume"
+              ]
+            },
+            {
+              "q": "Le four ___ : il faut appeler un électricien. (не включается)",
+              "answers": [
+                "ne s’allume pas"
+              ]
+            },
+            {
+              "q": "Quand j’entre dans la cuisine, la lumière ___ toute seule.",
+              "answers": [
+                "s’allume"
+              ]
+            },
+            {
+              "q": "Vous ___ la lampe du hall. (включаете)",
+              "answers": [
+                "allumez"
+              ]
+            },
+            {
+              "q": "Mon téléphone ___ quand j’appuie sur le bouton. (включается)",
+              "answers": [
+                "s’allume"
+              ]
+            },
+            {
+              "q": "J’___ la lumière de la cuisine. (включаю)",
+              "answers": [
+                "allume"
+              ]
+            },
+            {
+              "q": "Соберите «Компьютер не включается».",
+              "answers": [
+                "L’ordinateur ne s’allume pas."
+              ],
+              "pieces": [
+                "L’ordinateur",
+                "ne s’allume pas."
+              ]
+            },
+            {
+              "q": "Les lampes de la cuisine ___ toutes seules. (включаются)",
+              "answers": [
+                "s’allument"
+              ]
+            },
+            {
+              "q": "La lampe du salon ___ (не включается).",
+              "answers": [
+                "ne s’allume pas"
+              ],
+              "options": [
+                "s’allume",
+                "ne s’allume pas",
+                "n’allume pas"
+              ]
+            },
+            {
+              "q": "Соберите «Включите лампу в холле!».",
+              "answers": [
+                "Allumez la lampe du hall !"
+              ],
+              "pieces": [
+                "Allumez",
+                "la lampe du hall !"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ne-plus",
+      "title": "Больше не",
+      "rules": [
+        "Используйте ne … plus, если действие прекратилось или прибор перестал включаться. В il ne s’allume plus местоимение s’ стоит между ne и глаголом."
+      ],
+      "examples": [
+        [
+          "Mon ordinateur ne s’allume plus.",
+          "Мой компьютер больше не включается."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Больше не",
+          "text": "Используйте ne … plus, если действие прекратилось или прибор перестал включаться. В il ne s’allume plus местоимение s’ стоит между ne и глаголом.",
+          "examples": [
+            [
+              "Mon ordinateur [[ne s’allume plus]].",
+              "Мой компьютер [[больше не включается]]."
+            ],
+            [
+              "Mon téléphone [[ne s’allume plus]].",
+              "Мой телефон [[больше не включается]]."
+            ],
+            [
+              "Les lampes [[ne s’allument plus]].",
+              "Лампы [[больше не включаются]]."
+            ],
+            [
+              "Le réfrigérateur [[ne fonctionne plus]].",
+              "Холодильник [[больше не работает]]."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plus-en-contexte",
+          "title": "Что перестало работать",
+          "instruction": "Передайте значение «больше не» с помощью ne … plus.",
+          "items": [
+            {
+              "q": "Mon ordinateur ___ depuis hier. (больше не включается)",
+              "answers": [
+                "ne s’allume plus"
+              ]
+            },
+            {
+              "q": "Le four ___ (больше не работает).",
+              "answers": [
+                "ne fonctionne plus"
+              ]
+            },
+            {
+              "q": "Le réfrigérateur fonctionne. → Холодильник больше не работает.",
+              "answers": [
+                "Le réfrigérateur ne fonctionne plus."
+              ]
+            },
+            {
+              "q": "Соберите «Лампы на кухне больше не включаются».",
+              "answers": [
+                "Les lampes de la cuisine ne s’allument plus."
+              ],
+              "pieces": [
+                "Les lampes de la cuisine",
+                "ne s’allument plus."
+              ]
+            },
+            {
+              "q": "La lumière s’allume toute seule. → Свет больше не включается сам.",
+              "answers": [
+                "La lumière ne s’allume plus toute seule."
+              ]
+            },
+            {
+              "q": "J’allume la lampe du salon. → Я больше не включаю лампу в гостиной.",
+              "answers": [
+                "Je n’allume plus la lampe du salon."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Телефон больше не включается».",
+              "answers": [
+                "Le téléphone ne s’allume plus."
+              ],
+              "options": [
+                "Le téléphone ne s’allume pas.",
+                "Le téléphone ne s’allume plus.",
+                "Le téléphone s’allume."
+              ]
+            },
+            {
+              "q": "Les appareils de la cuisine ___ (больше не работают).",
+              "answers": [
+                "ne fonctionnent plus"
+              ]
+            },
+            {
+              "q": "Vous faites du bruit. → Вы больше не шумите.",
+              "answers": [
+                "Vous ne faites plus de bruit."
+              ]
+            },
+            {
+              "q": "Les voisins font la fête dans le jardin. → Соседи больше не устраивают вечеринок в саду.",
+              "answers": [
+                "Les voisins ne font plus la fête dans le jardin.",
+                "Dans le jardin, les voisins ne font plus la fête."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rien-ne",
+      "title": "Ничего не…",
+      "rules": [
+        "Если rien означает «ничего» и выступает подлежащим, поставьте его перед ne и глаголом. В этой конструкции rien уже выражает отрицание."
+      ],
+      "examples": [
+        [
+          "Rien ne fonctionne.",
+          "Ничего не работает."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ничего не…",
+          "text": "Если rien означает «ничего» и выступает подлежащим, поставьте его перед ne и глаголом. В этой конструкции rien уже выражает отрицание.",
+          "examples": [
+            [
+              "[[Rien ne fonctionne]].",
+              "[[Ничего не работает]]."
+            ],
+            [
+              "Dans la cuisine, [[rien ne fonctionne]].",
+              "На кухне [[ничего не работает]]."
+            ],
+            [
+              "[[Rien ne s’allume]] dans le hall.",
+              "В холле [[ничего не включается]]."
+            ],
+            [
+              "Au fait, [[rien ne s’allume]].",
+              "Кстати, [[ничего не включается]]."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rien-sujet",
+          "title": "Когда ничего не работает",
+          "instruction": "Используйте Rien ne или выберите грамматически правильную фразу.",
+          "items": [
+            {
+              "q": "Nouvel appartement, mais rien ___ fonctionne !",
+              "answers": [
+                "ne"
+              ]
+            },
+            {
+              "q": "Соберите «На кухне ничего не включается».",
+              "answers": [
+                "Rien ne s’allume dans la cuisine."
+              ],
+              "pieces": [
+                "Rien",
+                "ne s’allume",
+                "dans la cuisine."
+              ]
+            },
+            {
+              "q": "Кстати, ничего не работает. Начните с Au fait.",
+              "answers": [
+                "Au fait, rien ne fonctionne."
+              ]
+            },
+            {
+              "q": "Rien ___ dans le hall. (не включается)",
+              "answers": [
+                "ne s’allume"
+              ]
+            },
+            {
+              "q": "Выберите правильную фразу для сообщения о приборах на третьем этаже.",
+              "answers": [
+                "Au troisième étage, rien ne fonctionne."
+              ],
+              "options": [
+                "Au troisième étage, ne rien fonctionne.",
+                "Au troisième étage, rien ne fonctionne.",
+                "Au troisième étage, rien ne fonctionne pas."
+              ]
+            },
+            {
+              "q": "Соберите «На первом этаже ничего не включается».",
+              "answers": [
+                "Au premier étage, rien ne s’allume."
+              ],
+              "pieces": [
+                "Au premier étage,",
+                "rien",
+                "ne s’allume."
+              ]
+            },
+            {
+              "q": "Переведите «На уровне земли ничего не работает».",
+              "answers": [
+                "Au rez-de-chaussée, rien ne fonctionne.",
+                "Rien ne fonctionne au rez-de-chaussée."
+              ]
+            },
+            {
+              "q": "Dans les parties communes, ___ (ничего не включается).",
+              "answers": [
+                "rien ne s’allume"
+              ]
+            },
+            {
+              "q": "Замените la lampe на rien. La lampe ne s’allume pas sur le balcon.",
+              "answers": [
+                "Rien ne s’allume sur le balcon."
+              ]
+            },
+            {
+              "q": "Переведите «В гостиной ничего не работает».",
+              "answers": [
+                "Rien ne fonctionne dans le salon.",
+                "Dans le salon, rien ne fonctionne."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cause",
+      "title": "Причина с à cause de",
+      "rules": [
+        "Перед существительным в значении «из-за» используйте à cause de. С артиклем les используйте слитную форму des. Перед leurs сохраняйте de."
+      ],
+      "examples": [
+        [
+          "à cause de leurs voisins",
+          "из-за их соседей"
+        ],
+        [
+          "à cause des voisins",
+          "из-за соседей"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Причина с à cause de",
+          "text": "Перед существительным в значении «из-за» используйте à cause de. С артиклем les используйте слитную форму des. Перед leurs сохраняйте de.",
+          "examples": [
+            [
+              "[[à cause de leurs voisins]]",
+              "[[из-за их соседей]]"
+            ],
+            [
+              "[[à cause des voisins]]",
+              "[[из-за соседей]]"
+            ],
+            [
+              "[[À cause des voisins]], je ne peux pas dormir.",
+              "[[Из-за соседей]] я не могу спать."
+            ],
+            [
+              "Je ne dors pas [[à cause du bruit]].",
+              "Я не сплю [[из-за шума]]."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы оборота",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "à cause de leurs voisins",
+                  "из-за их соседей"
+                ],
+                [
+                  "à cause des voisins",
+                  "из-за соседей"
+                ],
+                [
+                  "à cause du bruit",
+                  "из-за шума"
+                ],
+                [
+                  "à cause de la fuite d’eau",
+                  "из-за протечки"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "cause-en-contexte",
+          "title": "Объясните причину",
+          "instruction": "Впишите оборот целиком, переведите фразу или соберите её из фрагментов.",
+          "items": [
+            {
+              "q": "Ils ne dorment pas ___ (из-за своих соседей).",
+              "answers": [
+                "à cause de leurs voisins"
+              ]
+            },
+            {
+              "q": "Je ne peux pas dormir ___ (из-за шума).",
+              "answers": [
+                "à cause du bruit"
+              ]
+            },
+            {
+              "q": "Переведите «Из-за протечки ничего не работает».",
+              "answers": [
+                "À cause de la fuite d’eau, rien ne fonctionne.",
+                "Rien ne fonctionne à cause de la fuite d’eau."
+              ]
+            },
+            {
+              "q": "Соберите «Я не сплю из-за соседей».",
+              "answers": [
+                "Je ne dors pas à cause des voisins."
+              ],
+              "pieces": [
+                "Je ne dors pas",
+                "à cause des voisins."
+              ]
+            },
+            {
+              "q": "Je ne peux pas rentrer chez moi ___ (из-за двери).",
+              "answers": [
+                "à cause de la porte"
+              ]
+            },
+            {
+              "q": "Выберите «из-за вечеринок». Les voisins ne dorment pas ___.",
+              "answers": [
+                "à cause des fêtes"
+              ],
+              "options": [
+                "à cause de les fêtes",
+                "à cause des fêtes",
+                "à cause du fêtes"
+              ]
+            },
+            {
+              "q": "On appelle un serrurier ___ (из-за входной двери).",
+              "answers": [
+                "à cause de la porte d’entrée"
+              ]
+            },
+            {
+              "q": "Je contacte un informaticien ___ (из-за компьютера).",
+              "answers": [
+                "à cause de l’ordinateur"
+              ]
+            },
+            {
+              "q": "Соберите «Они не спят из-за барбекю на балконе».",
+              "answers": [
+                "Ils ne dorment pas à cause du barbecue sur le balcon."
+              ],
+              "pieces": [
+                "Ils ne dorment pas",
+                "à cause du barbecue",
+                "sur le balcon."
+              ]
+            },
+            {
+              "q": "Je contacte un électricien ___ (из-за ламп на кухне).",
+              "answers": [
+                "à cause des lampes de la cuisine"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etages",
+      "title": "Как назвать этаж",
+      "rules": [
+        "Чтобы указать этаж, используйте au + порядковое числительное + étage. Слово étage мужского рода, поэтому «первый» имеет форму premier. Уровень земли обозначается оборотом au rez-de-chaussée."
+      ],
+      "examples": [
+        [
+          "au premier étage",
+          "на первом этаже над уровнем земли"
+        ],
+        [
+          "au troisième étage",
+          "на третьем этаже над уровнем земли"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как назвать этаж",
+          "text": "Чтобы указать этаж, используйте au + порядковое числительное + étage. Слово étage мужского рода, поэтому «первый» имеет форму premier. Уровень земли обозначается оборотом au rez-de-chaussée.",
+          "examples": [
+            [
+              "[[au premier étage]]",
+              "[[на первом этаже над уровнем земли]]"
+            ],
+            [
+              "[[au troisième étage]]",
+              "[[на третьем этаже над уровнем земли]]"
+            ],
+            [
+              "[[au rez-de-chaussée]]",
+              "[[на уровне земли]]"
+            ],
+            [
+              "[[le premier étage]]",
+              "[[первый этаж над уровнем земли]]"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Этаж и уровень земли",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "au rez-de-chaussée",
+                  "на уровне земли"
+                ],
+                [
+                  "au premier étage",
+                  "на первом этаже над уровнем земли"
+                ],
+                [
+                  "au troisième étage",
+                  "на третьем этаже над уровнем земли"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "situer-etages",
+          "title": "Где это находится?",
+          "instruction": "Выберите или впишите выражение для этажа по французскому счёту либо соберите фразу.",
+          "items": [
+            {
+              "q": "La concierge est ___ (на уровне земли).",
+              "answers": [
+                "au rez-de-chaussée"
+              ]
+            },
+            {
+              "q": "Les voisins font la fête ___ (на третьем этаже).",
+              "answers": [
+                "au troisième étage"
+              ]
+            },
+            {
+              "q": "Соберите «Сантехник на первом этаже».",
+              "answers": [
+                "Le plombier est au premier étage."
+              ],
+              "pieces": [
+                "Le plombier est",
+                "au premier étage."
+              ]
+            },
+            {
+              "q": "Соберите «Входная дверь находится на уровне земли».",
+              "answers": [
+                "La porte d’entrée est au rez-de-chaussée."
+              ],
+              "pieces": [
+                "La porte d’entrée est",
+                "au rez-de-chaussée."
+              ]
+            },
+            {
+              "q": "Выберите форму для «первый этаж» с определённым артиклем.",
+              "answers": [
+                "le premier étage"
+              ],
+              "options": [
+                "le première étage",
+                "le premier étage",
+                "la première étage"
+              ]
+            },
+            {
+              "q": "Il y a une fuite d’eau ___ (на первом этаже).",
+              "answers": [
+                "au premier étage"
+              ]
+            },
+            {
+              "q": "Выберите форму для «на третьем этаже». Le serrurier est ___.",
+              "answers": [
+                "au troisième étage"
+              ],
+              "options": [
+                "dans le troisième étage",
+                "au troisième étages",
+                "au troisième étage"
+              ]
+            },
+            {
+              "q": "Переведите «Маляр красит стены на третьем этаже».",
+              "answers": [
+                "Le peintre peint les murs au troisième étage.",
+                "Au troisième étage, le peintre peint les murs."
+              ]
+            },
+            {
+              "q": "Выберите «на уровне земли». La porte ne ferme pas bien ___.",
+              "answers": [
+                "au rez-de-chaussée"
+              ],
+              "options": [
+                "au rez-de-chaussée",
+                "le rez-de-chaussée",
+                "au premier étage"
+              ]
+            },
+            {
+              "q": "Соберите «На первом этаже свет не включается».",
+              "answers": [
+                "Au premier étage, la lumière ne s’allume pas."
+              ],
+              "pieces": [
+                "Au premier étage,",
+                "la lumière",
+                "ne s’allume pas."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Правила вашего жилого комплекса",
+    "instruction": "Напишите 5–6 правил вашего жилого комплекса по-французски. Выберите подходящие вопросы из плана и отправьте текст преподавателю.",
+    "prompts": [
+      "Что запрещено делать в местах общего пользования?",
+      "Где разрешено жарить барбекю?",
+      "Что вы попросите жильцов сделать с входной дверью?",
+      "Какую просьбу о шуме вы напишете для жильцов после 22 часов?",
+      "Что вы укажете на табличке у газона?",
+      "Можно ли оставлять велосипеды на лестнице?",
+      "Какое правило нужно для курения в холле?",
+      "Что вы напишете о курении электронных сигарет в лифте?",
+      "Как вы попросите жильцов сортировать отходы?",
+      "Какое правило о вечеринках вы добавите?"
+    ]
+  },
+  "final": {
+    "title": "Un matin dans la résidence",
+    "paragraphs": [
+      "J’habite {{0}}. Ce matin, je lis le {{1}} dans le hall. « {{2}} fumer dans les {{3}}. {{4}} fermer la {{5}}. Prière de {{6}} sur la pelouse. Les barbecues {{7}} dans le jardin. {{8}} vos déchets ! »",
+      "Quand je rentre chez moi, je vois de l’eau sous le lavabo. Il y a {{9}}. J’appelle un {{10}}. Au fait, la porte {{11}}. Pour la réparer, je contacte un {{12}}.",
+      "Le soir, j’{{13}} la lampe du salon. Dans la cuisine, rien {{14}}. Le four {{15}} depuis hier. J’appelle un {{16}} pour le four. Mon ordinateur ne s’allume plus non plus. Je contacte un {{17}}. Sur le balcon, les voisins {{18}}. Je ne peux pas dormir {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "au premier étage",
+        "options": [
+          "au premier étage",
+          "le premier étage",
+          "au premier étages"
+        ]
+      },
+      {
+        "answer": "règlement",
+        "options": [
+          "réfrigérateur",
+          "serrurier",
+          "règlement"
+        ]
+      },
+      {
+        "answer": "Il est interdit de",
+        "options": [
+          "Interdiction",
+          "Il est interdit de",
+          "Il est interdit"
+        ]
+      },
+      {
+        "answer": "parties communes",
+        "options": [
+          "porte d’entrée",
+          "parties communes",
+          "appareil de la cuisine"
+        ]
+      },
+      {
+        "answer": "Merci de",
+        "options": [
+          "Respectez",
+          "Prière",
+          "Merci de"
+        ]
+      },
+      {
+        "answer": "porte d’entrée",
+        "options": [
+          "appareils de la cuisine",
+          "porte d’entrée",
+          "bruit"
+        ]
+      },
+      {
+        "answer": "ne pas marcher",
+        "options": [
+          "ne pas marcher",
+          "ne marche pas",
+          "ne marchez pas"
+        ]
+      },
+      {
+        "answer": "sont autorisés",
+        "options": [
+          "est autorisé",
+          "sont autorisées",
+          "sont autorisés"
+        ]
+      },
+      {
+        "answer": "Triez",
+        "options": [
+          "Trier de",
+          "Triez",
+          "Trient"
+        ]
+      },
+      {
+        "answer": "une fuite d’eau",
+        "options": [
+          "une fuite d’eau",
+          "une couleur claire",
+          "un règlement"
+        ]
+      },
+      {
+        "answer": "plombier",
+        "options": [
+          "peintre",
+          "informaticien",
+          "plombier"
+        ]
+      },
+      {
+        "answer": "ne ferme pas bien",
+        "options": [
+          "ne pas fermer bien",
+          "ne ferme pas bien",
+          "ne fermez pas bien"
+        ]
+      },
+      {
+        "answer": "serrurier",
+        "options": [
+          "serrurier",
+          "électricien",
+          "peintre"
+        ]
+      },
+      {
+        "answer": "allume",
+        "options": [
+          "allumez",
+          "s’allume",
+          "allume"
+        ]
+      },
+      {
+        "answer": "ne fonctionne",
+        "options": [
+          "ne fonctionnent",
+          "ne fonctionne",
+          "fonctionner"
+        ]
+      },
+      {
+        "answer": "ne s’allume plus",
+        "options": [
+          "ne s’allume plus",
+          "ne s’allument plus",
+          "ne plus s’allumer"
+        ]
+      },
+      {
+        "answer": "électricien",
+        "options": [
+          "serrurier",
+          "informaticien",
+          "électricien"
+        ]
+      },
+      {
+        "answer": "informaticien",
+        "options": [
+          "peintre",
+          "informaticien",
+          "plombier"
+        ]
+      },
+      {
+        "answer": "font du bruit",
+        "options": [
+          "font du bruit",
+          "fait du bruit",
+          "font de bruit"
+        ]
+      },
+      {
+        "answer": "à cause du bruit",
+        "options": [
+          "à cause de le bruit",
+          "à cause du bruit",
+          "à cause bruit"
+        ]
+      }
+    ]
+  }
+}

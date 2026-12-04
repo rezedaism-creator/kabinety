@@ -1,0 +1,1729 @@
+{
+  "id": "l20261117",
+  "date": "17 ноября",
+  "title": "Choisir son logement",
+  "subtitle": "Читайте объявления и сравнивайте квартиры по площади, удобству и качеству.",
+  "book": "Mon alter ego 2 · Dossier 3 · Leçon 1 · с. 48–51",
+  "art": "house",
+  "vocab": [
+    [
+      "le logement",
+      "жильё"
+    ],
+    [
+      "spacieux",
+      "просторный"
+    ],
+    [
+      "lumineux",
+      "светлый"
+    ],
+    [
+      "sombre",
+      "тёмный"
+    ],
+    [
+      "bien situé",
+      "удачно расположенный"
+    ],
+    [
+      "excentré",
+      "далеко от центра"
+    ],
+    [
+      "un quartier animé",
+      "оживлённый район"
+    ],
+    [
+      "un quartier calme",
+      "тихий район"
+    ],
+    [
+      "bien agencé",
+      "с удачной планировкой"
+    ],
+    [
+      "sans vis-à-vis",
+      "без домов напротив"
+    ],
+    [
+      "avoir du cachet",
+      "иметь свой характер, шарм"
+    ],
+    [
+      "un balcon",
+      "балкон"
+    ],
+    [
+      "une terrasse",
+      "терраса"
+    ],
+    [
+      "une cour intérieure",
+      "внутренний двор"
+    ],
+    [
+      "le rez-de-chaussée",
+      "этаж на уровне земли"
+    ],
+    [
+      "un ascenseur",
+      "лифт"
+    ],
+    [
+      "une pièce",
+      "комната"
+    ],
+    [
+      "une chambre",
+      "спальня"
+    ],
+    [
+      "une cuisine équipée",
+      "оборудованная кухня"
+    ],
+    [
+      "la salle de bains",
+      "ванная комната"
+    ],
+    [
+      "le loyer",
+      "арендная плата"
+    ],
+    [
+      "les charges comprises",
+      "коммунальные платежи включены"
+    ],
+    [
+      "une cave privative",
+      "собственная кладовая в подвале"
+    ],
+    [
+      "le sous-sol",
+      "подвальный этаж"
+    ],
+    [
+      "meublé",
+      "меблированный"
+    ],
+    [
+      "refait à neuf",
+      "после полного ремонта"
+    ],
+    [
+      "bien isolé",
+      "хорошо утеплённый"
+    ],
+    [
+      "des fenêtres neuves",
+      "новые окна"
+    ],
+    [
+      "un avantage",
+      "преимущество"
+    ],
+    [
+      "un inconvénient",
+      "недостаток"
+    ],
+    [
+      "faire un compromis",
+      "пойти на компромисс"
+    ],
+    [
+      "visiter un appartement",
+      "осматривать квартиру"
+    ],
+    [
+      "le chauffage individuel",
+      "индивидуальное отопление"
+    ],
+    [
+      "une cheminée",
+      "камин"
+    ],
+    [
+      "un placard",
+      "встроенный шкаф"
+    ],
+    [
+      "le séjour",
+      "гостиная"
+    ],
+    [
+      "l'entrée",
+      "прихожая"
+    ],
+    [
+      "le parquet",
+      "паркет"
+    ],
+    [
+      "la surface",
+      "площадь"
+    ],
+    [
+      "l'emplacement",
+      "расположение"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я ищу жильё.",
+          "answers": [
+            "Je cherche un logement."
+          ],
+          "hint": "Используйте: le logement"
+        },
+        {
+          "q": "Эта квартира просторная.",
+          "answers": [
+            "Cet appartement est spacieux."
+          ],
+          "hint": "Используйте: spacieux"
+        },
+        {
+          "q": "Спальня светлая.",
+          "answers": [
+            "La chambre est lumineuse."
+          ],
+          "hint": "Используйте: lumineux"
+        },
+        {
+          "q": "Гостиная тёмная.",
+          "answers": [
+            "Le salon est sombre."
+          ],
+          "hint": "Используйте: sombre"
+        },
+        {
+          "q": "Студия удачно расположена.",
+          "answers": [
+            "Le studio est bien situé."
+          ],
+          "hint": "Используйте: bien situé"
+        },
+        {
+          "q": "Этот дом далеко от центра.",
+          "answers": [
+            "Cet immeuble est excentré."
+          ],
+          "hint": "Используйте: excentré"
+        },
+        {
+          "q": "Я живу в оживлённом районе.",
+          "answers": [
+            "J'habite dans un quartier animé."
+          ],
+          "hint": "Используйте: un quartier animé"
+        },
+        {
+          "q": "Я предпочитаю тихий район.",
+          "answers": [
+            "Je préfère un quartier calme."
+          ],
+          "hint": "Используйте: un quartier calme"
+        },
+        {
+          "q": "У квартиры удачная планировка.",
+          "answers": [
+            "L'appartement est bien agencé."
+          ],
+          "hint": "Используйте: bien agencé"
+        },
+        {
+          "q": "Я ищу дом без домов напротив.",
+          "answers": [
+            "Je cherche une maison sans vis-à-vis."
+          ],
+          "hint": "Используйте: sans vis-à-vis"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "У этой квартиры есть свой шарм.",
+          "answers": [
+            "Cet appartement a du cachet."
+          ],
+          "options": [
+            "Cet appartement a du cachet.",
+            "La cour intérieure est partagée.",
+            "La chambre est aussi grande que la tienne.",
+            "Cet appartement est spacieux."
+          ]
+        },
+        {
+          "q": "Есть балкон.",
+          "answers": [
+            "Il y a un balcon."
+          ],
+          "options": [
+            "Il y a un balcon.",
+            "Le magasin est au rez-de-chaussée.",
+            "La cuisine est mieux équipée.",
+            "La chambre est lumineuse."
+          ]
+        },
+        {
+          "q": "У дома есть терраса.",
+          "answers": [
+            "La maison a une terrasse."
+          ],
+          "options": [
+            "La maison a une terrasse.",
+            "L'immeuble est sans ascenseur.",
+            "La salle de bains est plus petite.",
+            "Le salon est sombre."
+          ]
+        },
+        {
+          "q": "Внутренний двор общий.",
+          "answers": [
+            "La cour intérieure est partagée."
+          ],
+          "options": [
+            "La cour intérieure est partagée.",
+            "Le premier appartement a plus de pièces.",
+            "Je cherche un logement.",
+            "Le studio est bien situé."
+          ]
+        },
+        {
+          "q": "Магазин находится на этаже на уровне земли.",
+          "answers": [
+            "Le magasin est au rez-de-chaussée."
+          ],
+          "options": [
+            "Le magasin est au rez-de-chaussée.",
+            "La chambre est aussi grande que la tienne.",
+            "Cet appartement est spacieux.",
+            "Cet immeuble est excentré."
+          ]
+        },
+        {
+          "q": "В доме нет лифта.",
+          "answers": [
+            "L'immeuble est sans ascenseur."
+          ],
+          "options": [
+            "L'immeuble est sans ascenseur.",
+            "La cuisine est mieux équipée.",
+            "La chambre est lumineuse.",
+            "J'habite dans un quartier animé."
+          ]
+        },
+        {
+          "q": "В первой квартире больше комнат.",
+          "answers": [
+            "Le premier appartement a plus de pièces."
+          ],
+          "options": [
+            "Le premier appartement a plus de pièces.",
+            "La salle de bains est plus petite.",
+            "Le salon est sombre.",
+            "Je préfère un quartier calme."
+          ]
+        },
+        {
+          "q": "Спальня такая же большая, как твоя.",
+          "answers": [
+            "La chambre est aussi grande que la tienne."
+          ],
+          "options": [
+            "La chambre est aussi grande que la tienne.",
+            "Je cherche un logement.",
+            "Le studio est bien situé.",
+            "L'appartement est bien agencé."
+          ]
+        },
+        {
+          "q": "Кухня лучше оборудована.",
+          "answers": [
+            "La cuisine est mieux équipée."
+          ],
+          "options": [
+            "La cuisine est mieux équipée.",
+            "Cet appartement est spacieux.",
+            "Cet immeuble est excentré.",
+            "Je cherche une maison sans vis-à-vis."
+          ]
+        },
+        {
+          "q": "Ванная комната меньше.",
+          "answers": [
+            "La salle de bains est plus petite."
+          ],
+          "options": [
+            "La salle de bains est plus petite.",
+            "La chambre est lumineuse.",
+            "J'habite dans un quartier animé.",
+            "Cet appartement a du cachet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "У этой квартиры есть свой шарм.",
+          "answers": [
+            "Cet appartement a du cachet."
+          ],
+          "pieces": [
+            "Cet",
+            "appartement",
+            "a",
+            "du",
+            "cachet."
+          ]
+        },
+        {
+          "q": "Есть балкон.",
+          "answers": [
+            "Il y a un balcon."
+          ],
+          "pieces": [
+            "Il",
+            "y",
+            "a",
+            "un",
+            "balcon."
+          ]
+        },
+        {
+          "q": "У дома есть терраса.",
+          "answers": [
+            "La maison a une terrasse."
+          ],
+          "pieces": [
+            "La",
+            "maison",
+            "a",
+            "une",
+            "terrasse."
+          ]
+        },
+        {
+          "q": "Внутренний двор общий.",
+          "answers": [
+            "La cour intérieure est partagée."
+          ],
+          "pieces": [
+            "La",
+            "cour",
+            "intérieure",
+            "est",
+            "partagée."
+          ]
+        },
+        {
+          "q": "Магазин находится на этаже на уровне земли.",
+          "answers": [
+            "Le magasin est au rez-de-chaussée."
+          ],
+          "pieces": [
+            "Le",
+            "magasin",
+            "est",
+            "au",
+            "rez-de-chaussée."
+          ]
+        },
+        {
+          "q": "В доме нет лифта.",
+          "answers": [
+            "L'immeuble est sans ascenseur."
+          ],
+          "pieces": [
+            "L'immeuble",
+            "est",
+            "sans",
+            "ascenseur."
+          ]
+        },
+        {
+          "q": "В первой квартире больше комнат.",
+          "answers": [
+            "Le premier appartement a plus de pièces."
+          ],
+          "pieces": [
+            "Le",
+            "premier",
+            "appartement",
+            "a",
+            "plus",
+            "de",
+            "pièces."
+          ]
+        },
+        {
+          "q": "Спальня такая же большая, как твоя.",
+          "answers": [
+            "La chambre est aussi grande que la tienne."
+          ],
+          "pieces": [
+            "La",
+            "chambre",
+            "est",
+            "aussi",
+            "grande",
+            "que",
+            "la",
+            "tienne."
+          ]
+        },
+        {
+          "q": "Кухня лучше оборудована.",
+          "answers": [
+            "La cuisine est mieux équipée."
+          ],
+          "pieces": [
+            "La",
+            "cuisine",
+            "est",
+            "mieux",
+            "équipée."
+          ]
+        },
+        {
+          "q": "Ванная комната меньше.",
+          "answers": [
+            "La salle de bains est plus petite."
+          ],
+          "pieces": [
+            "La",
+            "salle",
+            "de",
+            "bains",
+            "est",
+            "plus",
+            "petite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "le logement",
+          "answers": [
+            "жильё"
+          ],
+          "options": [
+            "жильё",
+            "тёмный",
+            "тихий район",
+            "балкон"
+          ]
+        },
+        {
+          "q": "spacieux",
+          "answers": [
+            "просторный"
+          ],
+          "options": [
+            "просторный",
+            "удачно расположенный",
+            "с удачной планировкой",
+            "терраса"
+          ]
+        },
+        {
+          "q": "lumineux",
+          "answers": [
+            "светлый"
+          ],
+          "options": [
+            "светлый",
+            "далеко от центра",
+            "без домов напротив",
+            "внутренний двор"
+          ]
+        },
+        {
+          "q": "sombre",
+          "answers": [
+            "тёмный"
+          ],
+          "options": [
+            "тёмный",
+            "оживлённый район",
+            "иметь свой характер, шарм",
+            "этаж на уровне земли"
+          ]
+        },
+        {
+          "q": "bien situé",
+          "answers": [
+            "удачно расположенный"
+          ],
+          "options": [
+            "удачно расположенный",
+            "тихий район",
+            "балкон",
+            "лифт"
+          ]
+        },
+        {
+          "q": "excentré",
+          "answers": [
+            "далеко от центра"
+          ],
+          "options": [
+            "далеко от центра",
+            "с удачной планировкой",
+            "терраса",
+            "комната"
+          ]
+        },
+        {
+          "q": "un quartier animé",
+          "answers": [
+            "оживлённый район"
+          ],
+          "options": [
+            "оживлённый район",
+            "без домов напротив",
+            "внутренний двор",
+            "спальня"
+          ]
+        },
+        {
+          "q": "un quartier calme",
+          "answers": [
+            "тихий район"
+          ],
+          "options": [
+            "тихий район",
+            "иметь свой характер, шарм",
+            "этаж на уровне земли",
+            "оборудованная кухня"
+          ]
+        },
+        {
+          "q": "bien agencé",
+          "answers": [
+            "с удачной планировкой"
+          ],
+          "options": [
+            "с удачной планировкой",
+            "балкон",
+            "лифт",
+            "ванная комната"
+          ]
+        },
+        {
+          "q": "sans vis-à-vis",
+          "answers": [
+            "без домов напротив"
+          ],
+          "options": [
+            "без домов напротив",
+            "терраса",
+            "комната",
+            "арендная плата"
+          ]
+        },
+        {
+          "q": "avoir du cachet",
+          "answers": [
+            "иметь свой характер, шарм"
+          ],
+          "options": [
+            "иметь свой характер, шарм",
+            "внутренний двор",
+            "спальня",
+            "коммунальные платежи включены"
+          ]
+        },
+        {
+          "q": "un balcon",
+          "answers": [
+            "балкон"
+          ],
+          "options": [
+            "балкон",
+            "этаж на уровне земли",
+            "оборудованная кухня",
+            "собственная кладовая в подвале"
+          ]
+        },
+        {
+          "q": "une terrasse",
+          "answers": [
+            "терраса"
+          ],
+          "options": [
+            "терраса",
+            "лифт",
+            "ванная комната",
+            "подвальный этаж"
+          ]
+        },
+        {
+          "q": "une cour intérieure",
+          "answers": [
+            "внутренний двор"
+          ],
+          "options": [
+            "внутренний двор",
+            "комната",
+            "арендная плата",
+            "меблированный"
+          ]
+        },
+        {
+          "q": "le rez-de-chaussée",
+          "answers": [
+            "этаж на уровне земли"
+          ],
+          "options": [
+            "этаж на уровне земли",
+            "спальня",
+            "коммунальные платежи включены",
+            "после полного ремонта"
+          ]
+        },
+        {
+          "q": "un ascenseur",
+          "answers": [
+            "лифт"
+          ],
+          "options": [
+            "лифт",
+            "оборудованная кухня",
+            "собственная кладовая в подвале",
+            "хорошо утеплённый"
+          ]
+        },
+        {
+          "q": "une pièce",
+          "answers": [
+            "комната"
+          ],
+          "options": [
+            "комната",
+            "ванная комната",
+            "подвальный этаж",
+            "новые окна"
+          ]
+        },
+        {
+          "q": "une chambre",
+          "answers": [
+            "спальня"
+          ],
+          "options": [
+            "спальня",
+            "арендная плата",
+            "меблированный",
+            "преимущество"
+          ]
+        },
+        {
+          "q": "une cuisine équipée",
+          "answers": [
+            "оборудованная кухня"
+          ],
+          "options": [
+            "оборудованная кухня",
+            "коммунальные платежи включены",
+            "после полного ремонта",
+            "недостаток"
+          ]
+        },
+        {
+          "q": "la salle de bains",
+          "answers": [
+            "ванная комната"
+          ],
+          "options": [
+            "ванная комната",
+            "собственная кладовая в подвале",
+            "хорошо утеплённый",
+            "пойти на компромисс"
+          ]
+        },
+        {
+          "q": "le loyer",
+          "answers": [
+            "арендная плата"
+          ],
+          "options": [
+            "арендная плата",
+            "подвальный этаж",
+            "новые окна",
+            "осматривать квартиру"
+          ]
+        },
+        {
+          "q": "les charges comprises",
+          "answers": [
+            "коммунальные платежи включены"
+          ],
+          "options": [
+            "коммунальные платежи включены",
+            "меблированный",
+            "преимущество",
+            "индивидуальное отопление"
+          ]
+        },
+        {
+          "q": "une cave privative",
+          "answers": [
+            "собственная кладовая в подвале"
+          ],
+          "options": [
+            "собственная кладовая в подвале",
+            "после полного ремонта",
+            "недостаток",
+            "камин"
+          ]
+        },
+        {
+          "q": "le sous-sol",
+          "answers": [
+            "подвальный этаж"
+          ],
+          "options": [
+            "подвальный этаж",
+            "хорошо утеплённый",
+            "пойти на компромисс",
+            "встроенный шкаф"
+          ]
+        },
+        {
+          "q": "meublé",
+          "answers": [
+            "меблированный"
+          ],
+          "options": [
+            "меблированный",
+            "новые окна",
+            "осматривать квартиру",
+            "гостиная"
+          ]
+        },
+        {
+          "q": "refait à neuf",
+          "answers": [
+            "после полного ремонта"
+          ],
+          "options": [
+            "после полного ремонта",
+            "преимущество",
+            "индивидуальное отопление",
+            "прихожая"
+          ]
+        },
+        {
+          "q": "bien isolé",
+          "answers": [
+            "хорошо утеплённый"
+          ],
+          "options": [
+            "хорошо утеплённый",
+            "недостаток",
+            "камин",
+            "паркет"
+          ]
+        },
+        {
+          "q": "des fenêtres neuves",
+          "answers": [
+            "новые окна"
+          ],
+          "options": [
+            "новые окна",
+            "пойти на компромисс",
+            "встроенный шкаф",
+            "площадь"
+          ]
+        },
+        {
+          "q": "un avantage",
+          "answers": [
+            "преимущество"
+          ],
+          "options": [
+            "преимущество",
+            "осматривать квартиру",
+            "гостиная",
+            "расположение"
+          ]
+        },
+        {
+          "q": "un inconvénient",
+          "answers": [
+            "недостаток"
+          ],
+          "options": [
+            "недостаток",
+            "индивидуальное отопление",
+            "прихожая",
+            "жильё"
+          ]
+        },
+        {
+          "q": "faire un compromis",
+          "answers": [
+            "пойти на компромисс"
+          ],
+          "options": [
+            "пойти на компромисс",
+            "камин",
+            "паркет",
+            "просторный"
+          ]
+        },
+        {
+          "q": "visiter un appartement",
+          "answers": [
+            "осматривать квартиру"
+          ],
+          "options": [
+            "осматривать квартиру",
+            "встроенный шкаф",
+            "площадь",
+            "светлый"
+          ]
+        },
+        {
+          "q": "le chauffage individuel",
+          "answers": [
+            "индивидуальное отопление"
+          ],
+          "options": [
+            "индивидуальное отопление",
+            "гостиная",
+            "расположение",
+            "тёмный"
+          ]
+        },
+        {
+          "q": "une cheminée",
+          "answers": [
+            "камин"
+          ],
+          "options": [
+            "камин",
+            "прихожая",
+            "жильё",
+            "удачно расположенный"
+          ]
+        },
+        {
+          "q": "un placard",
+          "answers": [
+            "встроенный шкаф"
+          ],
+          "options": [
+            "встроенный шкаф",
+            "паркет",
+            "просторный",
+            "далеко от центра"
+          ]
+        },
+        {
+          "q": "le séjour",
+          "answers": [
+            "гостиная"
+          ],
+          "options": [
+            "гостиная",
+            "площадь",
+            "светлый",
+            "оживлённый район"
+          ]
+        },
+        {
+          "q": "l'entrée",
+          "answers": [
+            "прихожая"
+          ],
+          "options": [
+            "прихожая",
+            "расположение",
+            "тёмный",
+            "тихий район"
+          ]
+        },
+        {
+          "q": "le parquet",
+          "answers": [
+            "паркет"
+          ],
+          "options": [
+            "паркет",
+            "жильё",
+            "удачно расположенный",
+            "с удачной планировкой"
+          ]
+        },
+        {
+          "q": "la surface",
+          "answers": [
+            "площадь"
+          ],
+          "options": [
+            "площадь",
+            "просторный",
+            "далеко от центра",
+            "без домов напротив"
+          ]
+        },
+        {
+          "q": "l'emplacement",
+          "answers": [
+            "расположение"
+          ],
+          "options": [
+            "расположение",
+            "светлый",
+            "оживлённый район",
+            "иметь свой характер, шарм"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "comparison",
+      "title": "Сравнить два жилья",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Качество: [[plus / moins / aussi + adjectif + que]] — более / менее / так же… чем. Прилагательное согласуется с предметом: une chambre plus [[petite]]. Количество: [[plus de / moins de / autant de + nom + que]]. Для равного качества — aussi, для равного количества — autant de.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Ce studio est plus lumineux que l'autre.",
+              "Эта студия светлее другой."
+            ],
+            [
+              "La chambre est moins grande que le salon.",
+              "Спальня меньше гостиной."
+            ],
+            [
+              "La maison est aussi calme que la nôtre.",
+              "Дом такой же тихий, как наш."
+            ],
+            [
+              "Cet appartement a plus de pièces que l'autre.",
+              "В этой квартире больше комнат, чем в другой."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Перед ударным местоимением после que: [[que moi, que toi, que lui]]. Перед гласной de → d’. Артикль после plus de обычно не нужен. [[Aussi de pièces]] неверно: говорят autant de pièces. Одинаковость можно выразить через [[le même prix, la même surface]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Elle a autant de chambres que moi.",
+              "У неё столько же спален, сколько у меня."
+            ],
+            [
+              "Il y a moins d'espace ici.",
+              "Здесь меньше места."
+            ],
+            [
+              "Les deux studios ont le même prix.",
+              "У двух студий одинаковая цена."
+            ],
+            [
+              "Les deux chambres ont la même surface.",
+              "У двух спален одинаковая площадь."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "comparison-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Ce logement est ___ grand : 70 m² contre 50 m². · Более большой.",
+              "answers": [
+                "plus"
+              ],
+              "hint": "Более большой."
+            },
+            {
+              "q": "La chambre est ___ lumineuse : elle donne au nord. · Менее светлая.",
+              "answers": [
+                "moins"
+              ],
+              "hint": "Менее светлая."
+            },
+            {
+              "q": "Les deux studios sont ___ calmes l'un que l'autre. · Одинаково тихие.",
+              "answers": [
+                "aussi"
+              ],
+              "hint": "Одинаково тихие."
+            },
+            {
+              "q": "Le premier a ___ pièces : quatre contre trois. · Больше комнат.",
+              "answers": [
+                "plus de"
+              ],
+              "hint": "Больше комнат."
+            },
+            {
+              "q": "Le second a ___ chambres : une contre deux. · Меньше спален.",
+              "answers": [
+                "moins de"
+              ],
+              "hint": "Меньше спален."
+            },
+            {
+              "q": "Les deux ont ___ fenêtres : quatre chacun. · Одинаковое количество.",
+              "answers": [
+                "autant de"
+              ],
+              "hint": "Одинаковое количество."
+            },
+            {
+              "q": "Cette salle de bains est plus ___. · petit: женский род.",
+              "answers": [
+                "petite"
+              ],
+              "hint": "petit: женский род."
+            },
+            {
+              "q": "Il y a moins ___espace dans le studio. · Перед гласной.",
+              "answers": [
+                "d'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Les deux appartements ont ___ prix. · Одинаковая цена.",
+              "answers": [
+                "le même"
+              ],
+              "hint": "Одинаковая цена."
+            },
+            {
+              "q": "Ma chambre est plus grande que ___. · Чем твоя комната.",
+              "answers": [
+                "la tienne"
+              ],
+              "hint": "Чем твоя комната."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "title": "Meilleur или mieux?",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "[[Bon → meilleur]] — прилагательное: un meilleur emplacement, une meilleure isolation, de meilleurs équipements, de meilleures fenêtres. Оно согласуется с существительным. [[Bien → mieux]] — наречие, не меняется: mieux situé, mieux équipée. Сравнительная форма уже содержит идею «более»: plus meilleur не нужно.",
+          "kind": "rule",
+          "examples": [
+            [
+              "C'est un meilleur emplacement.",
+              "Это лучшее расположение."
+            ],
+            [
+              "Cette maison a une meilleure isolation.",
+              "У этого дома лучше теплоизоляция."
+            ],
+            [
+              "Le studio est mieux situé.",
+              "Студия лучше расположена."
+            ],
+            [
+              "La cuisine est mieux équipée.",
+              "Кухня лучше оборудована."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "С [[moins]] и [[aussi]] остаются обычные bon и bien: moins bon, aussi bien. Mieux может быть оценкой ситуации: [[c’est mieux]]. Но для качества продукта: ce produit est meilleur. Для усиления сравнительной степени используйте [[beaucoup]], а не très: beaucoup mieux.",
+          "kind": "note",
+          "examples": [
+            [
+              "Le quartier est moins bien desservi.",
+              "В районе хуже транспортное сообщение."
+            ],
+            [
+              "Ce café est aussi bon que l'autre.",
+              "Этот кофе такой же хороший, как другой."
+            ],
+            [
+              "C'est beaucoup mieux.",
+              "Так гораздо лучше."
+            ],
+            [
+              "Ces fenêtres sont meilleures.",
+              "Эти окна лучше."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "better-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "C'est un ___ emplacement. · bon, мужской род.",
+              "answers": [
+                "meilleur"
+              ],
+              "hint": "bon, мужской род."
+            },
+            {
+              "q": "L'isolation est ___. · bon, женский род.",
+              "answers": [
+                "meilleure"
+              ],
+              "hint": "bon, женский род."
+            },
+            {
+              "q": "Les fenêtres sont ___. · bon, женский род, множественное число.",
+              "answers": [
+                "meilleures"
+              ],
+              "hint": "bon, женский род, множественное число."
+            },
+            {
+              "q": "Le studio est ___ situé. · bien → mieux.",
+              "answers": [
+                "mieux"
+              ],
+              "hint": "bien → mieux."
+            },
+            {
+              "q": "Les cuisines sont ___ équipées. · Наречие не меняется.",
+              "answers": [
+                "mieux"
+              ],
+              "hint": "Наречие не меняется."
+            },
+            {
+              "q": "Nous avons de ___ équipements. · bon, мужской род, множественное число.",
+              "answers": [
+                "meilleurs"
+              ],
+              "hint": "bon, мужской род, множественное число."
+            },
+            {
+              "q": "Ce logement est aussi ___ que l'autre. · После aussi.",
+              "answers": [
+                "bon"
+              ],
+              "hint": "После aussi."
+            },
+            {
+              "q": "Il est moins ___ isolé. · После moins.",
+              "answers": [
+                "bien"
+              ],
+              "hint": "После moins."
+            },
+            {
+              "q": "Avec ces travaux, c'est beaucoup ___. · Общая оценка ситуации.",
+              "answers": [
+                "mieux"
+              ],
+              "hint": "Общая оценка ситуации."
+            },
+            {
+              "q": "Cette chambre est de ___ qualité. · qualité, женский род.",
+              "answers": [
+                "meilleure"
+              ],
+              "hint": "qualité, женский род."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "title": "Понять объявление и назвать этаж",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Прилагательное согласуется с существительным: fenêtres [[neuves]], charges [[comprises]], peintures [[refaites]]. Близость: proche [[du]] centre (de + le), près [[des]] commerces (de + les), près de la gare. Этаж: [[au deuxième étage]]; le rez-de-chaussée — этаж на уровне земли.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Les fenêtres sont neuves.",
+              "Окна новые."
+            ],
+            [
+              "Les charges sont comprises.",
+              "Коммунальные платежи включены."
+            ],
+            [
+              "Il habite au troisième étage.",
+              "Он живёт на четвёртом этаже по российскому счёту."
+            ],
+            [
+              "L'immeuble est proche du centre-ville.",
+              "Дом рядом с центром."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "В обычном описании после [[sans]] название отсутствующего удобства идёт без артикля: sans ascenseur. Это не абсолютный запрет артиклей после sans: при уточнении они возможны (sans le balcon prévu). [[Neuf]] — неиспользованный, новый по состоянию; [[nouveau]] — новый для владельца. Un nouvel appartement может быть в старом доме.",
+          "kind": "note",
+          "examples": [
+            [
+              "Un studio sans balcon.",
+              "Студия без балкона."
+            ],
+            [
+              "Un immeuble sans ascenseur.",
+              "Дом без лифта."
+            ],
+            [
+              "Mon nouvel appartement est ancien.",
+              "Моя новая квартира находится в старом доме."
+            ],
+            [
+              "Ces fenêtres sont neuves.",
+              "Эти окна совсем новые."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "housing-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Les fenêtres sont ___. · neuf: женский род, множественное число.",
+              "answers": [
+                "neuves"
+              ],
+              "hint": "neuf: женский род, множественное число."
+            },
+            {
+              "q": "Le loyer est de 900 euros, charges ___. · compris: согласование.",
+              "answers": [
+                "comprises"
+              ],
+              "hint": "compris: согласование."
+            },
+            {
+              "q": "Les peintures sont ___. · refait: согласование.",
+              "answers": [
+                "refaites"
+              ],
+              "hint": "refait: согласование."
+            },
+            {
+              "q": "L'immeuble est proche ___ centre-ville. · de + le.",
+              "answers": [
+                "du"
+              ],
+              "hint": "de + le."
+            },
+            {
+              "q": "Le studio est près ___ commerces. · de + les.",
+              "answers": [
+                "des"
+              ],
+              "hint": "de + les."
+            },
+            {
+              "q": "La maison est près ___ gare. · Женский род.",
+              "answers": [
+                "de la"
+              ],
+              "hint": "Женский род."
+            },
+            {
+              "q": "J'habite ___ cinquième étage. · Предлог с этажом.",
+              "answers": [
+                "au"
+              ],
+              "hint": "Предлог с этажом."
+            },
+            {
+              "q": "La boutique est au ___. · Этаж на уровне земли.",
+              "answers": [
+                "rez-de-chaussée"
+              ],
+              "hint": "Этаж на уровне земли."
+            },
+            {
+              "q": "C'est un appartement sans ___. · Лифт, без артикля.",
+              "answers": [
+                "ascenseur"
+              ],
+              "hint": "Лифт, без артикля."
+            },
+            {
+              "q": "Voici mon ___ appartement. · nouveau перед гласной, мужской род.",
+              "answers": [
+                "nouvel"
+              ],
+              "hint": "nouveau перед гласной, мужской род."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Proche de le centre-ville.",
+      "answers": [
+        "Proche du centre-ville."
+      ],
+      "rule": "de + le = du."
+    },
+    {
+      "from": "La salle de bains est plus petit.",
+      "answers": [
+        "La salle de bains est plus petite."
+      ],
+      "rule": "La salle: женский род, petite."
+    },
+    {
+      "from": "Les fenêtres sont nouveau.",
+      "answers": [
+        "Les fenêtres sont neuves."
+      ],
+      "rule": "Новые по состоянию окна: neuves; женский род, множественное число."
+    },
+    {
+      "from": "Charge compromis.",
+      "answers": [
+        "Charges comprises."
+      ],
+      "rule": "Платежи включены: charges comprises."
+    }
+  ],
+  "homework": {
+    "title": "Моё идеальное жильё",
+    "instruction": "Напишите 10–12 предложений о жилье своей мечты и сравните его с другим вариантом. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Расположение, свет, комнаты, этаж, цена.",
+      "Два сравнения качества и два сравнения количества.",
+      "Одна фраза с meilleur и одна с mieux.",
+      "Укажите преимущество и недостаток."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Le premier appartement est {{0}} spacieux : 80 m² contre 50.",
+      "Le second est {{1}} cher : 700 euros contre 900.",
+      "Les deux chambres sont {{2}} lumineuses l'une que l'autre.",
+      "Le premier a {{3}} pièces : cinq contre trois.",
+      "Les deux ont {{4}} chambres : deux chacun.",
+      "Le studio a {{5}} fenêtres : une contre trois.",
+      "La salle de bains est plus {{6}}.",
+      "Cette maison est {{7}} isolée.",
+      "Le jardin offre une {{8}} vue.",
+      "Le loyer est de 800 euros, charges {{9}}.",
+      "Les peintures sont {{10}}.",
+      "Les fenêtres sont {{11}}.",
+      "Le logement est proche {{12}} centre.",
+      "Il est près {{13}} commerces.",
+      "La chambre est {{14}} deuxième étage.",
+      "La boutique est au {{15}}.",
+      "Je cherche un studio sans {{16}}.",
+      "Une {{17}} intérieure est partagée.",
+      "La cave se trouve au {{18}}.",
+      "Le studio est entièrement {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "plus",
+        "options": [
+          "plus",
+          "plus de",
+          "mieux",
+          "neuves"
+        ]
+      },
+      {
+        "answer": "moins",
+        "options": [
+          "moins",
+          "autant de",
+          "meilleure",
+          "du"
+        ]
+      },
+      {
+        "answer": "aussi",
+        "options": [
+          "aussi",
+          "moins de",
+          "comprises",
+          "des"
+        ]
+      },
+      {
+        "answer": "plus de",
+        "options": [
+          "plus de",
+          "petite",
+          "refaites",
+          "au"
+        ]
+      },
+      {
+        "answer": "autant de",
+        "options": [
+          "autant de",
+          "mieux",
+          "neuves",
+          "rez-de-chaussée"
+        ]
+      },
+      {
+        "answer": "moins de",
+        "options": [
+          "moins de",
+          "meilleure",
+          "du",
+          "balcon"
+        ]
+      },
+      {
+        "answer": "petite",
+        "options": [
+          "petite",
+          "comprises",
+          "des",
+          "cour"
+        ]
+      },
+      {
+        "answer": "mieux",
+        "options": [
+          "mieux",
+          "refaites",
+          "au",
+          "sous-sol"
+        ]
+      },
+      {
+        "answer": "meilleure",
+        "options": [
+          "meilleure",
+          "neuves",
+          "rez-de-chaussée",
+          "meublé"
+        ]
+      },
+      {
+        "answer": "comprises",
+        "options": [
+          "comprises",
+          "du",
+          "balcon",
+          "plus"
+        ]
+      },
+      {
+        "answer": "refaites",
+        "options": [
+          "refaites",
+          "des",
+          "cour",
+          "moins"
+        ]
+      },
+      {
+        "answer": "neuves",
+        "options": [
+          "neuves",
+          "au",
+          "sous-sol",
+          "aussi"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "rez-de-chaussée",
+          "meublé",
+          "plus de"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "balcon",
+          "plus",
+          "autant de"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "cour",
+          "moins",
+          "moins de"
+        ]
+      },
+      {
+        "answer": "rez-de-chaussée",
+        "options": [
+          "rez-de-chaussée",
+          "sous-sol",
+          "aussi",
+          "petite"
+        ]
+      },
+      {
+        "answer": "balcon",
+        "options": [
+          "balcon",
+          "meublé",
+          "plus de",
+          "mieux"
+        ]
+      },
+      {
+        "answer": "cour",
+        "options": [
+          "cour",
+          "plus",
+          "autant de",
+          "meilleure"
+        ]
+      },
+      {
+        "answer": "sous-sol",
+        "options": [
+          "sous-sol",
+          "moins",
+          "moins de",
+          "comprises"
+        ]
+      },
+      {
+        "answer": "meublé",
+        "options": [
+          "meublé",
+          "aussi",
+          "petite",
+          "refaites"
+        ]
+      }
+    ]
+  },
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправления и закрепление",
+      "instruction": "В репликах урока найдите ошибку и перепишите фразу правильно. Пункты «Тренировка по теме» — новые задания: заполните пропуск.",
+      "items": [
+        {
+          "q": "Реплика урока: Proche de le centre-ville.",
+          "answers": [
+            "Proche du centre-ville."
+          ],
+          "explanation": "de + le = du."
+        },
+        {
+          "q": "Реплика урока: La salle de bains est plus petit.",
+          "answers": [
+            "La salle de bains est plus petite."
+          ],
+          "explanation": "La salle: женский род, petite."
+        },
+        {
+          "q": "Реплика урока: Les fenêtres sont nouveau.",
+          "answers": [
+            "Les fenêtres sont neuves."
+          ],
+          "explanation": "Новые по состоянию окна: neuves; женский род, множественное число."
+        },
+        {
+          "q": "Реплика урока: Charge compromis.",
+          "answers": [
+            "Charges comprises."
+          ],
+          "explanation": "Платежи включены: charges comprises."
+        },
+        {
+          "q": "Тренировка по теме: Le premier appartement est ___ spacieux : 80 m² contre 50. · Более просторный.",
+          "answers": [
+            "plus"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Le second est ___ cher : 700 euros contre 900. · Менее дорогой.",
+          "answers": [
+            "moins"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Les deux chambres sont ___ lumineuses l'une que l'autre. · Равное качество.",
+          "answers": [
+            "aussi"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Le premier a ___ pièces : cinq contre trois. · Количество.",
+          "answers": [
+            "plus de"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Les deux ont ___ chambres : deux chacun. · Равное количество.",
+          "answers": [
+            "autant de"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Le studio a ___ fenêtres : une contre trois. · Меньше окон.",
+          "answers": [
+            "moins de"
+          ]
+        }
+      ]
+    }
+  ],
+  "sortDate": "2026-11-17"
+}

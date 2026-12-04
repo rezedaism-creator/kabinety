@@ -1,0 +1,1952 @@
+{
+  "id": "l0911",
+  "date": "9 ноября",
+  "title": "Ремонт с EcoConfiance",
+  "subtitle": "Обсудите проект ремонта и вежливо запросите сведения у прораба.",
+  "book": "Dossier 3 · Leçon 1 · с. 58–59",
+  "art": "renovation",
+  "vocab": [
+    [
+      "des travaux de rénovation",
+      "ремонтные работы"
+    ],
+    [
+      "agrandir",
+      "расширять, увеличивать площадь"
+    ],
+    [
+      "un agrandissement",
+      "расширение дома, пристройка"
+    ],
+    [
+      "moderniser",
+      "модернизировать"
+    ],
+    [
+      "la maîtrise d’œuvre",
+      "руководство строительными работами"
+    ],
+    [
+      "un maître d’œuvre",
+      "руководитель строительных работ"
+    ],
+    [
+      "le chantier",
+      "стройплощадка"
+    ],
+    [
+      "prendre en charge",
+      "брать на себя"
+    ],
+    [
+      "la maçonnerie",
+      "кладочные работы"
+    ],
+    [
+      "la plomberie",
+      "сантехнические работы"
+    ],
+    [
+      "l’isolation",
+      "изоляция, утепление"
+    ],
+    [
+      "des matériaux durables",
+      "долговечные материалы"
+    ],
+    [
+      "gagner en confort",
+      "сделать жильё удобнее"
+    ],
+    [
+      "les combles",
+      "чердачное помещение"
+    ],
+    [
+      "une chambre d’amis",
+      "гостевая спальня"
+    ],
+    [
+      "abattre une cloison",
+      "снести перегородку"
+    ],
+    [
+      "la toiture",
+      "кровля"
+    ],
+    [
+      "la pièce de vie",
+      "жилая комната, гостиная"
+    ],
+    [
+      "une fenêtre de toit",
+      "мансардное окно"
+    ],
+    [
+      "une chaudière à gaz",
+      "газовый котёл"
+    ],
+    [
+      "une pompe à chaleur",
+      "тепловой насос"
+    ],
+    [
+      "un volet roulant",
+      "рольставня"
+    ],
+    [
+      "un panneau solaire",
+      "солнечная панель"
+    ],
+    [
+      "le double vitrage",
+      "двойное остекление"
+    ],
+    [
+      "un système connecté",
+      "система с подключёнными устройствами"
+    ],
+    [
+      "la domotique",
+      "автоматизация управления домом"
+    ],
+    [
+      "contrôler à distance",
+      "управлять на расстоянии"
+    ],
+    [
+      "un bon investissement",
+      "удачное вложение"
+    ],
+    [
+      "convenir d’un rendez-vous",
+      "договориться о встрече"
+    ],
+    [
+      "économe en énergie",
+      "энергоэффективный"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "b3",
+      "title": "Слова для проекта ремонта",
+      "instruction": "Выберите слово, которое завершает фразу. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Nous voulons ___ la cloison entre la cuisine et le séjour.",
+          "answers": [
+            "abattre"
+          ],
+          "options": [
+            "abattre",
+            "volets",
+            "combles"
+          ],
+          "hint": "Мы хотим снести перегородку между кухней и гостиной."
+        },
+        {
+          "q": "Notre chaudière à gaz a plus de vingt ans : nous voudrions installer une ___.",
+          "answers": [
+            "pompe à chaleur"
+          ],
+          "options": [
+            "domotique",
+            "pompe à chaleur",
+            "plomberie"
+          ],
+          "hint": "Нашему газовому котлу больше 20 лет: мы хотели бы поставить тепловой насос."
+        },
+        {
+          "q": "Les fenêtres sont récentes, elles ont du ___.",
+          "answers": [
+            "double vitrage"
+          ],
+          "options": [
+            "double vitrage",
+            "combles",
+            "abattre"
+          ],
+          "hint": "Окна новые, с двойным стеклопакетом."
+        },
+        {
+          "q": "Nous aimerions aménager les ___ pour créer une chambre d'amis.",
+          "answers": [
+            "combles"
+          ],
+          "options": [
+            "volets",
+            "combles",
+            "maçonnerie"
+          ],
+          "hint": "Мы хотели бы обустроить мансарду под гостевую спальню."
+        },
+        {
+          "q": "Avec la ___, on peut contrôler plusieurs appareils à distance.",
+          "answers": [
+            "domotique"
+          ],
+          "options": [
+            "plomberie",
+            "domotique",
+            "maçonnerie"
+          ]
+        },
+        {
+          "q": "Les ___ protègent la maison de la chaleur en été et du froid en hiver.",
+          "answers": [
+            "volets"
+          ],
+          "options": [
+            "combles",
+            "abattre",
+            "volets"
+          ],
+          "hint": "Ставни защищают дом от жары летом и от холода зимой."
+        },
+        {
+          "q": "L'entreprise s'occupe de la ___, de l'électricité et de la plomberie.",
+          "answers": [
+            "maçonnerie"
+          ],
+          "options": [
+            "maçonnerie",
+            "domotique",
+            "volets"
+          ],
+          "hint": "Компания занимается каменными работами, электрикой и сантехникой."
+        },
+        {
+          "q": "Переведите фразу: Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ],
+          "pieces": [
+            "Nous",
+            "prévoyons",
+            "des",
+            "travaux",
+            "de",
+            "rénovation."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я хочу расширить дом.",
+          "answers": [
+            "Je veux agrandir la maison."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "agrandir",
+            "la",
+            "maison."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z1",
+      "title": "Работы и их цели",
+      "instruction": "Подберите цель каждого вида работ. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Faire des travaux de modernisation pour ___",
+          "answers": [
+            "installer des équipements actuels"
+          ],
+          "options": [
+            "avoir plus d'espace",
+            "installer des équipements actuels",
+            "installer l'eau et le gaz"
+          ],
+          "hint": "Модернизация — чтобы…"
+        },
+        {
+          "q": "Faire des travaux de rénovation énergétique pour ___",
+          "answers": [
+            "faire des économies d'énergie"
+          ],
+          "options": [
+            "faire des économies d'énergie",
+            "construire un bâtiment / des murs",
+            "avoir plus d'espace"
+          ],
+          "hint": "Энергосберегающий ремонт — чтобы…"
+        },
+        {
+          "q": "Faire des travaux d'agrandissement pour ___",
+          "answers": [
+            "avoir plus d'espace"
+          ],
+          "options": [
+            "refaire l'installation électrique",
+            "avoir plus d'espace",
+            "installer l'eau et le gaz"
+          ],
+          "hint": "Расширение — чтобы…"
+        },
+        {
+          "q": "Faire des travaux de maçonnerie pour ___",
+          "answers": [
+            "construire un bâtiment / des murs"
+          ],
+          "options": [
+            "construire un bâtiment / des murs",
+            "installer des équipements actuels",
+            "protéger de la chaleur et du froid"
+          ],
+          "hint": "Каменные работы — чтобы…"
+        },
+        {
+          "q": "Faire des travaux de plomberie pour ___",
+          "answers": [
+            "installer l'eau et le gaz"
+          ],
+          "options": [
+            "avoir plus d'espace",
+            "refaire l'installation électrique",
+            "installer l'eau et le gaz"
+          ],
+          "hint": "Сантехника — чтобы…"
+        },
+        {
+          "q": "Faire des travaux d'isolation pour ___",
+          "answers": [
+            "protéger de la chaleur et du froid"
+          ],
+          "options": [
+            "protéger de la chaleur et du froid",
+            "construire un bâtiment / des murs",
+            "installer l'eau et le gaz"
+          ],
+          "hint": "Утепление — чтобы…"
+        },
+        {
+          "q": "Faire des travaux d'électricité pour ___",
+          "answers": [
+            "refaire l'installation électrique"
+          ],
+          "options": [
+            "installer des équipements actuels",
+            "refaire l'installation électrique",
+            "avoir plus d'espace"
+          ],
+          "hint": "Электрика — чтобы…"
+        },
+        {
+          "q": "Переведите фразу: Пристройка даст нам больше места.",
+          "answers": [
+            "Un agrandissement nous donnera plus de place."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Пристройка даст нам больше места.",
+          "answers": [
+            "Un agrandissement nous donnera plus de place."
+          ],
+          "pieces": [
+            "Un",
+            "agrandissement",
+            "nous",
+            "donnera",
+            "plus",
+            "de",
+            "place."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Нужно модернизировать отопление.",
+          "answers": [
+            "Il faut moderniser le chauffage."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z2",
+      "title": "Части дома по описанию",
+      "instruction": "Назовите часть дома по-французски. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Partie qui couvre une maison → ___",
+          "answers": [
+            "le toit",
+            "la toiture",
+            "toit",
+            "toiture"
+          ],
+          "hint": "Часть, которая накрывает дом"
+        },
+        {
+          "q": "Pièce située sous les toits → ___",
+          "answers": [
+            "les combles",
+            "le grenier",
+            "combles",
+            "grenier"
+          ],
+          "hint": "Помещение под крышей"
+        },
+        {
+          "q": "Pièce principale de la maison → ___",
+          "answers": [
+            "la pièce de vie",
+            "le séjour",
+            "pièce de vie",
+            "séjour"
+          ],
+          "hint": "Главная комната дома"
+        },
+        {
+          "q": "Pièce pour recevoir des invités → ___",
+          "answers": [
+            "la chambre d'amis",
+            "chambre d'amis"
+          ],
+          "hint": "Комната для гостей"
+        },
+        {
+          "q": "Ouverture pour laisser entrer la lumière → ___",
+          "answers": [
+            "une fenêtre",
+            "une fenêtre de toit",
+            "fenêtre",
+            "fenêtre de toit"
+          ],
+          "hint": "Проём, чтобы впускать свет"
+        },
+        {
+          "q": "Соберите фразу: Нужно модернизировать отопление.",
+          "answers": [
+            "Il faut moderniser le chauffage."
+          ],
+          "pieces": [
+            "Il",
+            "faut",
+            "moderniser",
+            "le",
+            "chauffage."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Кто отвечает за руководство работами?",
+          "answers": [
+            "Qui assure la maîtrise d’œuvre ?"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Кто отвечает за руководство работами?",
+          "answers": [
+            "Qui assure la maîtrise d’œuvre ?"
+          ],
+          "pieces": [
+            "Qui",
+            "assure",
+            "la",
+            "maîtrise",
+            "d’œuvre",
+            "?"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Руководитель работ посетит стройплощадку.",
+          "answers": [
+            "Le maître d’œuvre visitera le chantier."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Руководитель работ посетит стройплощадку.",
+          "answers": [
+            "Le maître d’œuvre visitera le chantier."
+          ],
+          "pieces": [
+            "Le",
+            "maître",
+            "d’œuvre",
+            "visitera",
+            "le",
+            "chantier."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "z3",
+      "title": "Оборудование и его назначение",
+      "instruction": "Подберите функцию оборудования. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "une chaudière (à gaz), une pompe à chaleur, un radiateur → pour ___",
+          "answers": [
+            "chauffer le logement"
+          ],
+          "options": [
+            "chauffer le logement",
+            "contrôler un appareil à distance",
+            "produire de l'électricité ou de la chaleur"
+          ],
+          "hint": "котёл, тепловой насос, батарея"
+        },
+        {
+          "q": "un volet roulant → pour ___",
+          "answers": [
+            "protéger de la lumière du jour / isoler du froid et de la chaleur"
+          ],
+          "options": [
+            "chauffer le logement",
+            "protéger de la lumière du jour / isoler du froid et de la chaleur",
+            "contrôler un appareil à distance"
+          ],
+          "hint": "рольставень"
+        },
+        {
+          "q": "un panneau solaire → pour ___",
+          "answers": [
+            "produire de l'électricité ou de la chaleur"
+          ],
+          "options": [
+            "produire de l'électricité ou de la chaleur",
+            "isoler du froid et de la chaleur",
+            "chauffer le logement"
+          ],
+          "hint": "солнечная панель"
+        },
+        {
+          "q": "le double vitrage → pour ___",
+          "answers": [
+            "isoler du froid et de la chaleur"
+          ],
+          "options": [
+            "contrôler un appareil à distance",
+            "isoler du froid et de la chaleur",
+            "produire de l'électricité ou de la chaleur"
+          ],
+          "hint": "двойной стеклопакет"
+        },
+        {
+          "q": "un système connecté → pour ___",
+          "answers": [
+            "contrôler un appareil à distance"
+          ],
+          "options": [
+            "chauffer le logement",
+            "isoler du froid et de la chaleur",
+            "contrôler un appareil à distance"
+          ],
+          "hint": "умная система"
+        },
+        {
+          "q": "Переведите фразу: Компания берёт на себя сантехнические работы.",
+          "answers": [
+            "L’entreprise prend en charge la plomberie."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Компания берёт на себя сантехнические работы.",
+          "answers": [
+            "L’entreprise prend en charge la plomberie."
+          ],
+          "pieces": [
+            "L’entreprise",
+            "prend",
+            "en",
+            "charge",
+            "la",
+            "plomberie."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Кладочные работы уже закончены.",
+          "answers": [
+            "La maçonnerie est déjà terminée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Кладочные работы уже закончены.",
+          "answers": [
+            "La maçonnerie est déjà terminée."
+          ],
+          "pieces": [
+            "La",
+            "maçonnerie",
+            "est",
+            "déjà",
+            "terminée."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Утепление крыши важно.",
+          "answers": [
+            "L’isolation de la toiture est importante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов; возможны другие корректные формулировки.",
+      "items": [
+        {
+          "q": "Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ]
+        },
+        {
+          "q": "Я хочу расширить дом.",
+          "answers": [
+            "Je veux agrandir la maison."
+          ]
+        },
+        {
+          "q": "Пристройка даст нам больше места.",
+          "answers": [
+            "Un agrandissement nous donnera plus de place."
+          ]
+        },
+        {
+          "q": "Нужно модернизировать отопление.",
+          "answers": [
+            "Il faut moderniser le chauffage."
+          ]
+        },
+        {
+          "q": "Кто отвечает за руководство работами?",
+          "answers": [
+            "Qui assure la maîtrise d’œuvre ?"
+          ]
+        },
+        {
+          "q": "Руководитель работ посетит стройплощадку.",
+          "answers": [
+            "Le maître d’œuvre visitera le chantier."
+          ]
+        },
+        {
+          "q": "Компания берёт на себя сантехнические работы.",
+          "answers": [
+            "L’entreprise prend en charge la plomberie."
+          ]
+        },
+        {
+          "q": "Кладочные работы уже закончены.",
+          "answers": [
+            "La maçonnerie est déjà terminée."
+          ]
+        },
+        {
+          "q": "Утепление крыши важно.",
+          "answers": [
+            "L’isolation de la toiture est importante."
+          ]
+        },
+        {
+          "q": "Мы выбираем долговечные материалы.",
+          "answers": [
+            "Nous choisissons des matériaux durables."
+          ]
+        },
+        {
+          "q": "Эти работы сделают жильё удобнее.",
+          "answers": [
+            "Ces travaux nous permettront de gagner en confort."
+          ]
+        },
+        {
+          "q": "Мы хотим сделать гостевую спальню на чердаке.",
+          "answers": [
+            "Nous voulons aménager une chambre d’amis dans les combles."
+          ]
+        },
+        {
+          "q": "Нужно снести эту перегородку.",
+          "answers": [
+            "Il faut abattre cette cloison."
+          ]
+        },
+        {
+          "q": "Мансардное окно освещает комнату.",
+          "answers": [
+            "Une fenêtre de toit éclaire la pièce."
+          ]
+        },
+        {
+          "q": "Мы заменяем газовый котёл тепловым насосом.",
+          "answers": [
+            "Nous remplaçons la chaudière à gaz par une pompe à chaleur."
+          ]
+        },
+        {
+          "q": "Рольставни закрываются автоматически.",
+          "answers": [
+            "Les volets roulants se ferment automatiquement."
+          ]
+        },
+        {
+          "q": "На крыше установлен солнечный модуль.",
+          "answers": [
+            "Un panneau solaire est installé sur la toiture."
+          ]
+        },
+        {
+          "q": "Двойное остекление уменьшает шум.",
+          "answers": [
+            "Le double vitrage réduit le bruit."
+          ]
+        },
+        {
+          "q": "Автоматизация позволяет управлять домом на расстоянии.",
+          "answers": [
+            "La domotique permet de contrôler la maison à distance."
+          ]
+        },
+        {
+          "q": "Мы хотим договориться о встрече.",
+          "answers": [
+            "Nous voulons convenir d’un rendez-vous."
+          ]
+        },
+        {
+          "q": "Эта энергоэффективная система — удачное вложение.",
+          "answers": [
+            "Ce système économe en énergie est un bon investissement."
+          ]
+        },
+        {
+          "q": "Мы хотим увеличить жилую комнату.",
+          "answers": [
+            "Nous voulons agrandir la pièce de vie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ],
+          "pieces": [
+            "Nous",
+            "prévoyons",
+            "des",
+            "travaux",
+            "de",
+            "rénovation."
+          ]
+        },
+        {
+          "q": "Я хочу расширить дом.",
+          "answers": [
+            "Je veux agrandir la maison."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "agrandir",
+            "la",
+            "maison."
+          ]
+        },
+        {
+          "q": "Пристройка даст нам больше места.",
+          "answers": [
+            "Un agrandissement nous donnera plus de place."
+          ],
+          "pieces": [
+            "Un",
+            "agrandissement",
+            "nous",
+            "donnera",
+            "plus",
+            "de",
+            "place."
+          ]
+        },
+        {
+          "q": "Нужно модернизировать отопление.",
+          "answers": [
+            "Il faut moderniser le chauffage."
+          ],
+          "pieces": [
+            "Il",
+            "faut",
+            "moderniser",
+            "le",
+            "chauffage."
+          ]
+        },
+        {
+          "q": "Кто отвечает за руководство работами?",
+          "answers": [
+            "Qui assure la maîtrise d’œuvre ?"
+          ],
+          "pieces": [
+            "Qui",
+            "assure",
+            "la",
+            "maîtrise",
+            "d’œuvre",
+            "?"
+          ]
+        },
+        {
+          "q": "Руководитель работ посетит стройплощадку.",
+          "answers": [
+            "Le maître d’œuvre visitera le chantier."
+          ],
+          "pieces": [
+            "Le",
+            "maître",
+            "d’œuvre",
+            "visitera",
+            "le",
+            "chantier."
+          ]
+        },
+        {
+          "q": "Компания берёт на себя сантехнические работы.",
+          "answers": [
+            "L’entreprise prend en charge la plomberie."
+          ],
+          "pieces": [
+            "L’entreprise",
+            "prend",
+            "en",
+            "charge",
+            "la",
+            "plomberie."
+          ]
+        },
+        {
+          "q": "Кладочные работы уже закончены.",
+          "answers": [
+            "La maçonnerie est déjà terminée."
+          ],
+          "pieces": [
+            "La",
+            "maçonnerie",
+            "est",
+            "déjà",
+            "terminée."
+          ]
+        },
+        {
+          "q": "Утепление крыши важно.",
+          "answers": [
+            "L’isolation de la toiture est importante."
+          ],
+          "pieces": [
+            "L’isolation",
+            "de",
+            "la",
+            "toiture",
+            "est",
+            "importante."
+          ]
+        },
+        {
+          "q": "Мы выбираем долговечные материалы.",
+          "answers": [
+            "Nous choisissons des matériaux durables."
+          ],
+          "pieces": [
+            "Nous",
+            "choisissons",
+            "des",
+            "matériaux",
+            "durables."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "subjonctif",
+      "title": "Желание и цель: инфинитив или subjonctif",
+      "rules": [
+        "При одном действующем лице употребите инфинитив. После avoir besoin и avoir envie нужен de.",
+        "Если действие выполняет другой человек, используйте que + subjonctif. Цель выражается через pour + инфинитив или pour que + subjonctif.",
+        "Для je, tu, il и ils часто берут основу формы ils настоящего времени. Окончания subjonctif — -e, -es, -e, -ions, -iez, -ent. У venir основы различаются: qu’il vienne, que nous venions."
+      ],
+      "examples": [
+        [
+          "Nous avons besoin de refaire la cuisine.",
+          "Нам нужно переделать кухню."
+        ],
+        [
+          "J’ai envie qu’on mette des volets électriques.",
+          "Хочу, чтобы установили электрические ставни."
+        ],
+        [
+          "Ils font des travaux pour que la maison soit plus économe en énergie.",
+          "Они делают ремонт, чтобы дом расходовал меньше энергии."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "b1",
+          "title": "Выберите наклонение",
+          "instruction": "Поставьте глагол в скобках в нужную форму. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Nous souhaitons (réaliser) ___ des travaux d'agrandissement.",
+              "answers": [
+                "réaliser"
+              ],
+              "hint": "Мы хотим расширить дом."
+            },
+            {
+              "q": "On souhaite que la cuisine (être) ___ plus spacieuse.",
+              "answers": [
+                "soit"
+              ],
+              "hint": "Мы хотим, чтобы кухня была просторнее."
+            },
+            {
+              "q": "On aimerait bien que ce grenier (devenir) ___ une chambre d'amis.",
+              "answers": [
+                "devienne"
+              ],
+              "hint": "Нам бы хотелось, чтобы чердак стал гостевой спальней."
+            },
+            {
+              "q": "J'ai besoin qu'on (pouvoir) ___ contrôler les volets à distance.",
+              "answers": [
+                "puisse"
+              ],
+              "hint": "Мне нужно, чтобы ставнями можно было управлять на расстоянии."
+            },
+            {
+              "q": "Nous avons besoin de (refaire) ___ entièrement notre cuisine.",
+              "answers": [
+                "refaire"
+              ],
+              "hint": "Нам нужно полностью переделать кухню."
+            },
+            {
+              "q": "Aimerais-tu que je te (transmettre) ___ les coordonnées d'un bon maître d'œuvre ?",
+              "answers": [
+                "transmette"
+              ],
+              "hint": "Хочешь, чтобы я передала тебе контакты хорошего прораба?"
+            },
+            {
+              "q": "J'aimerais qu'un électricien (venir) ___ installer un système connecté.",
+              "answers": [
+                "vienne"
+              ],
+              "hint": "Мне бы хотелось, чтобы электрик пришёл установить умную систему."
+            },
+            {
+              "q": "Ils font ces travaux pour que la maison (être) ___ plus économe en énergie.",
+              "answers": [
+                "soit"
+              ],
+              "hint": "Они делают ремонт, чтобы дом расходовал меньше энергии."
+            },
+            {
+              "q": "Переведите фразу: Я хочу расширить дом.",
+              "answers": [
+                "Je veux agrandir la maison."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je veux ___ la maison.",
+              "answers": [
+                "agrandir"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "При одном исполнителе: vouloir + инфинитив; avoir envie/besoin [[de]] + инфинитив; pour + инфинитив. При разных исполнителях: [[que / pour que + subjonctif]].\n\nПри одном действующем лице употребите инфинитив. После avoir besoin и avoir envie нужен de. Если действие выполняет другой человек, используйте que + subjonctif. Цель выражается через pour + инфинитив или pour que + subjonctif. Для je, tu, il и ils часто берут основу формы ils настоящего времени. Окончания subjonctif — -e, -es, -e, -ions, -iez, -ent. У venir основы различаются: qu’il vienne, que nous venions.",
+          "examples": [
+            [
+              "Je veux [[agrandir]] la maison.",
+              "Я хочу расширить дом."
+            ],
+            [
+              "J’ai envie [[de changer]] la chaudière.",
+              "Мне хочется сменить котёл."
+            ],
+            [
+              "Je veux que l’architecte [[vienne]].",
+              "Я хочу, чтобы архитектор пришёл."
+            ],
+            [
+              "Nous isolons la maison pour que les enfants [[se sentent]] bien.",
+              "Мы утепляем дом, чтобы дети чувствовали себя хорошо."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "У subjonctif встречаются особые основы: soit, ait, puisse, fasse. У venir: qu’il vienne, que nous venions. Не ставьте de после vouloir и pour.",
+          "examples": [
+            [
+              "Il faut qu’il [[soit]] prêt.",
+              "Нужно, чтобы он был готов."
+            ],
+            [
+              "Nous voulons que vous [[ayez]] plus de place.",
+              "Мы хотим, чтобы у вас было больше места."
+            ],
+            [
+              "Je veux que nous [[venions]] ensemble.",
+              "Я хочу, чтобы мы пришли вместе."
+            ],
+            [
+              "Il travaille pour [[rénover]] la maison.",
+              "Он работает, чтобы сделать ремонт."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "politesse",
+      "title": "Conditionnel и вежливая просьба",
+      "rules": [
+        "Conditionnel смягчает просьбу. К основе futur добавьте окончания imparfait.",
+        "В официальном запросе можно использовать cela, il est possible de или il est envisageable de."
+      ],
+      "examples": [
+        [
+          "Vous auriez de la documentation à nous fournir ?",
+          "У вас найдётся документация для нас?"
+        ],
+        [
+          "On pourrait avoir une idée du coût ?",
+          "Можно узнать примерную стоимость?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "b2",
+          "title": "Вежливые запросы",
+          "instruction": "Переформулируйте вопрос в conditionnel. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Vous avez de la documentation à nous fournir ?",
+              "answers": [
+                "Vous auriez de la documentation à nous fournir ?",
+                "Auriez-vous de la documentation à nous fournir ?"
+              ],
+              "hint": "У вас есть для нас документация?"
+            },
+            {
+              "q": "Vous pouvez nous contacter pour convenir d'un rendez-vous ?",
+              "answers": [
+                "Vous pourriez nous contacter pour convenir d'un rendez-vous ?",
+                "Pourriez-vous nous contacter pour convenir d'un rendez-vous ?"
+              ],
+              "hint": "Вы можете связаться с нами, чтобы договориться о встрече?"
+            },
+            {
+              "q": "On peut avoir une idée du coût ?",
+              "answers": [
+                "On pourrait avoir une idée du coût ?",
+                "Pourrait-on avoir une idée du coût ?"
+              ],
+              "hint": "Можно узнать примерную стоимость?"
+            },
+            {
+              "q": "Tu peux me dire combien coûte le changement d'une fenêtre ?",
+              "answers": [
+                "Est-ce que tu pourrais me dire combien coûte le changement d'une fenêtre ?"
+              ],
+              "hint": "Можешь сказать, сколько стоит замена окна?"
+            },
+            {
+              "q": "Переведите фразу: Я хотел(а) бы получить смету.",
+              "answers": [
+                "Je voudrais obtenir un devis."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ obtenir un devis.",
+              "answers": [
+                "voudrais"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я хотел(а) бы получить смету.",
+              "answers": [
+                "Je voudrais obtenir un devis."
+              ],
+              "pieces": [
+                "Je",
+                "voudrais",
+                "obtenir",
+                "un",
+                "devis."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я хотел(а) бы поговорить с мастером.",
+              "answers": [
+                "Je souhaiterais parler au technicien."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ parler au technicien.",
+              "answers": [
+                "souhaiterais"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я хотел(а) бы поговорить с мастером.",
+              "answers": [
+                "Je souhaiterais parler au technicien."
+              ],
+              "pieces": [
+                "Je",
+                "souhaiterais",
+                "parler",
+                "au",
+                "technicien."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Вежливый conditionnel: [[je voudrais / je souhaiterais / j’aurais besoin de / pourriez-vous]]. После pouvoir и souhaiter — инфинитив, после avoir besoin — de + инфинитив.\n\nConditionnel смягчает просьбу. К основе futur добавьте окончания imparfait. В официальном запросе можно использовать cela, il est possible de или il est envisageable de.",
+          "examples": [
+            [
+              "Je [[voudrais]] obtenir un devis.",
+              "Я хотел(а) бы получить смету."
+            ],
+            [
+              "Je [[souhaiterais]] parler au technicien.",
+              "Я хотел(а) бы поговорить с мастером."
+            ],
+            [
+              "J’[[aurais besoin d’]]aide.",
+              "Мне нужна была бы помощь."
+            ],
+            [
+              "[[Pourriez-vous]] rappeler ?",
+              "Вы могли бы перезвонить?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Conditionnel смягчает просьбу, но не меняет управление глагола. Возможные неправильные основы: pourr-, voudr-, aur-, ser-.",
+          "examples": [
+            [
+              "[[Serait-il]] possible de convenir d’un rendez-vous ?",
+              "Можно было бы назначить встречу?"
+            ],
+            [
+              "Pourriez-vous [[envoyer]] la notice ?",
+              "Вы могли бы отправить инструкцию?"
+            ],
+            [
+              "J’aurais besoin [[de vérifier]] la prise.",
+              "Мне нужно было бы проверить розетку."
+            ],
+            [
+              "Nous [[voudrions]] isoler la toiture.",
+              "Мы хотели бы утеплить крышу."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "title": "Инверсия в вопросе",
+      "rules": [
+        "В официальном вопросе местоимение ставится после глагола через дефис.",
+        "Между двумя гласными вставляется -t-. В формах aurait и serait буква t уже есть."
+      ],
+      "examples": [
+        [
+          "Y a-t-il un maître d’œuvre dans la région ?",
+          "Есть ли в регионе прораб?"
+        ],
+        [
+          "Serait-il envisageable d’isoler les murs ?",
+          "Можно ли было бы утеплить стены?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "inversion-demande",
+          "title": "Вопрос с инверсией",
+          "instruction": "Перестройте вопрос в более вежливый, используя инверсию. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Il y a un maître d'œuvre dans la région pour gérer mes travaux ?",
+              "answers": [
+                "Y aurait-il un maître d'œuvre dans la région pour gérer mes travaux ?"
+              ],
+              "hint": "Есть ли в регионе прораб для моего ремонта?"
+            },
+            {
+              "q": "C'est possible d'isoler les murs sans refaire la façade ?",
+              "answers": [
+                "Serait-il possible d'isoler les murs sans refaire la façade ?",
+                "Serait-il envisageable d'isoler les murs sans refaire la façade ?"
+              ],
+              "hint": "Можно утеплить стены, не переделывая фасад?"
+            },
+            {
+              "q": "Переведите фразу: Вы можете прийти?",
+              "answers": [
+                "Pouvez-vous venir ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ venir ?",
+              "answers": [
+                "Pouvez-vous"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вы можете прийти?",
+              "answers": [
+                "Pouvez-vous venir ?"
+              ],
+              "pieces": [
+                "Pouvez-vous",
+                "venir",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Она хочет встретиться с архитектором?",
+              "answers": [
+                "Veut-elle rencontrer l’architecte ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ rencontrer l’architecte ?",
+              "answers": [
+                "Veut-elle"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Она хочет встретиться с архитектором?",
+              "answers": [
+                "Veut-elle rencontrer l’architecte ?"
+              ],
+              "pieces": [
+                "Veut-elle",
+                "rencontrer",
+                "l’architecte",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он работает здесь?",
+              "answers": [
+                "Travaille-t-il ici ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ ici ?",
+              "answers": [
+                "Travaille-t-il"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "При инверсии личное местоимение стоит после глагола и соединяется с ним дефисом: [[pouvez-vous]]. С существительным сохраняется и имя/существительное, и повторяющее его местоимение.\n\nВ официальном вопросе местоимение ставится после глагола через дефис. Между двумя гласными вставляется -t-. В формах aurait и serait буква t уже есть.",
+          "examples": [
+            [
+              "[[Pouvez-vous]] venir ?",
+              "Вы можете прийти?"
+            ],
+            [
+              "[[Veut-elle]] rencontrer l’architecte ?",
+              "Она хочет встретиться с архитектором?"
+            ],
+            [
+              "[[Travaille-t-il]] ici ?",
+              "Он работает здесь?"
+            ],
+            [
+              "[[A-t-elle]] la notice ?",
+              "Есть ли у неё инструкция?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Вставка [[-t-]] нужна после -e/-a перед il, elle, on. У est, peut, serait, aurait t уже есть — дополнительное -t- не ставится.",
+          "examples": [
+            [
+              "[[Est-il]] prêt ?",
+              "Он готов?"
+            ],
+            [
+              "[[Serait-il]] possible de venir ?",
+              "Это было бы возможно?"
+            ],
+            [
+              "L’architecte [[peut-il]] venir ?",
+              "Архитектор может прийти?"
+            ],
+            [
+              "La mairie [[a-t-elle]] répondu ?",
+              "Мэрия ответила?"
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "anterieur",
+      "title": "Plus-que-parfait",
+      "rules": [
+        "Более раннее из двух действий в прошлом можно передать через avoir или être в imparfait и причастие.",
+        "С avoir согласуйте причастие с прямым дополнением, если оно стоит перед глаголом."
+      ],
+      "examples": [
+        [
+          "Les anciens propriétaires avaient mis du double vitrage.",
+          "Прежние владельцы уже установили двойное остекление."
+        ],
+        [
+          "Les fenêtres, ils les avaient changées.",
+          "Окна они уже заменили."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "avant",
+          "title": "До начала ремонта",
+          "instruction": "Впишите форму глагола. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Les anciens propriétaires ___ mis du double vitrage. (avoir)",
+              "answers": [
+                "avaient"
+              ]
+            },
+            {
+              "q": "Les fenêtres ? Ils les avaient déjà (changer) ___.",
+              "answers": [
+                "changées"
+              ]
+            },
+            {
+              "q": "Переведите фразу: До ремонта мы уже купили материалы.",
+              "answers": [
+                "Avant les travaux, nous avions acheté les matériaux."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Avant les travaux, nous ___ les matériaux.",
+              "answers": [
+                "avions acheté"
+              ]
+            },
+            {
+              "q": "Соберите фразу: До ремонта мы уже купили материалы.",
+              "answers": [
+                "Avant les travaux, nous avions acheté les matériaux."
+              ],
+              "pieces": [
+                "Avant les",
+                "travaux, nous",
+                "avions acheté",
+                "les matériaux."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я уже отправил(а) письмо.",
+              "answers": [
+                "J’avais déjà envoyé la lettre."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’___ la lettre.",
+              "answers": [
+                "avais déjà envoyé"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я уже отправил(а) письмо.",
+              "answers": [
+                "J’avais déjà envoyé la lettre."
+              ],
+              "pieces": [
+                "J’avais",
+                "déjà",
+                "envoyé",
+                "la",
+                "lettre."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Когда мастер пришёл, она уже ушла.",
+              "answers": [
+                "Quand le technicien est arrivé, elle était déjà partie."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Quand le technicien est arrivé, elle ___.",
+              "answers": [
+                "était déjà partie"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Plus-que-parfait: [[avoir/être в imparfait + participe passé]]. Он обозначает действие, которое произошло раньше другого момента в прошлом.\n\nБолее раннее из двух действий в прошлом можно передать через avoir или être в imparfait и причастие. С avoir согласуйте причастие с прямым дополнением, если оно стоит перед глаголом.",
+          "examples": [
+            [
+              "Avant les travaux, nous [[avions acheté]] les matériaux.",
+              "До ремонта мы уже купили материалы."
+            ],
+            [
+              "J’[[avais déjà envoyé]] la lettre.",
+              "Я уже отправил(а) письмо."
+            ],
+            [
+              "Quand le technicien est arrivé, elle [[était déjà partie]].",
+              "Когда мастер пришёл, она уже ушла."
+            ],
+            [
+              "Ils [[avaient déjà terminé]] les travaux.",
+              "Они уже закончили ремонт."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Выбор вспомогательного глагола тот же, что в passé composé. С être причастие согласуется с подлежащим; с avoir — с предшествующим прямым дополнением, а не с подлежащим.",
+          "examples": [
+            [
+              "Elles [[étaient déjà arrivées]].",
+              "Женщины уже приехали."
+            ],
+            [
+              "La porte que j’avais [[ouverte]] était lourde.",
+              "Дверь, которую я открыл(а), была тяжёлой."
+            ],
+            [
+              "Nous n’[[avions pas encore reçu]] de réponse.",
+              "Мы ещё не получили ответ."
+            ],
+            [
+              "Il [[avait oublié]] la notice.",
+              "Он забыл инструкцию."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "dernier",
+      "title": "Место прилагательного dernier",
+      "rules": [
+        "Перед существительным dernier указывает на последнее в ряду или самое новое.",
+        "После обозначения времени dernier обычно означает «прошлый»."
+      ],
+      "examples": [
+        [
+          "les dernières innovations",
+          "новейшие разработки"
+        ],
+        [
+          "la semaine dernière",
+          "на прошлой неделе"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "place",
+          "title": "Соберите выражение",
+          "instruction": "Расставьте слова по порядку. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Новейшие разработки",
+              "answers": [
+                "les dernières innovations"
+              ],
+              "pieces": [
+                "les",
+                "dernières",
+                "innovations"
+              ]
+            },
+            {
+              "q": "На прошлой неделе",
+              "answers": [
+                "la semaine dernière"
+              ],
+              "pieces": [
+                "la",
+                "semaine",
+                "dernière"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы встречались на прошлой неделе.",
+              "answers": [
+                "Nous nous sommes rencontrés la semaine dernière."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous nous sommes rencontrés ___.",
+              "answers": [
+                "la semaine dernière"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы встречались на прошлой неделе.",
+              "answers": [
+                "Nous nous sommes rencontrés la semaine dernière."
+              ],
+              "pieces": [
+                "Nous",
+                "nous",
+                "sommes",
+                "rencontrés",
+                "la",
+                "semaine",
+                "dernière."
+              ]
+            },
+            {
+              "q": "Переведите фразу: В прошлом месяце начался ремонт.",
+              "answers": [
+                "Les travaux ont commencé le mois dernier."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les travaux ont commencé ___.",
+              "answers": [
+                "le mois dernier"
+              ]
+            },
+            {
+              "q": "Соберите фразу: В прошлом месяце начался ремонт.",
+              "answers": [
+                "Les travaux ont commencé le mois dernier."
+              ],
+              "pieces": [
+                "Les",
+                "travaux",
+                "ont",
+                "commencé",
+                "le",
+                "mois",
+                "dernier."
+              ]
+            },
+            {
+              "q": "Переведите фразу: В прошлом году мы переехали.",
+              "answers": [
+                "Nous avons déménagé l’année dernière."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous avons déménagé ___.",
+              "answers": [
+                "l’année dernière"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Перед существительным [[dernier]] обычно означает последний в ряду/самый новый. После обозначения периода времени — прошлый: la semaine dernière.\n\nПеред существительным dernier указывает на последнее в ряду или самое новое. После обозначения времени dernier обычно означает «прошлый».",
+          "examples": [
+            [
+              "Nous nous sommes rencontrés [[la semaine dernière]].",
+              "Мы встречались на прошлой неделе."
+            ],
+            [
+              "Les travaux ont commencé [[le mois dernier]].",
+              "В прошлом месяце начался ремонт."
+            ],
+            [
+              "Nous avons déménagé [[l’année dernière]].",
+              "В прошлом году мы переехали."
+            ],
+            [
+              "Je l’ai vu [[lundi dernier]].",
+              "Я видел(а) его в прошлый понедельник."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Место прилагательного меняет смысл: la dernière semaine — последняя неделя периода; la semaine dernière — прошлая неделя относительно момента речи. Dernier согласуется с существительным.",
+          "examples": [
+            [
+              "C’est [[la dernière semaine]] des travaux.",
+              "Это последняя неделя ремонта."
+            ],
+            [
+              "C’est [[la dernière fenêtre]] de la maison.",
+              "Это последнее окно в доме."
+            ],
+            [
+              "Nous discutons [[la dernière version]].",
+              "Мы обсуждаем последний вариант."
+            ],
+            [
+              "C’est [[sa dernière proposition]].",
+              "Это его последнее предложение."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "agrandissement"
+      ],
+      "rule": "Agrandissement обозначает расширение дома.",
+      "from": "arrondissement",
+      "prompt": "расширение дома"
+    },
+    {
+      "answers": [
+        "propriétaire"
+      ],
+      "rule": "Слово propriétaire начинается с pr-.",
+      "from": "appropriétaire"
+    },
+    {
+      "answers": [
+        "qu’il vienne"
+      ],
+      "rule": "В subjonctif présent у venir чередуются основы vienn- и ven-.",
+      "prompt": "Venir в subjonctif, с qu’il"
+    },
+    {
+      "answers": [
+        "que je mette"
+      ],
+      "rule": "У mettre и transmettre в этих формах основа оканчивается на -tt-.",
+      "prompt": "Mettre в subjonctif, с que je"
+    },
+    {
+      "answers": [
+        "que je te transmette"
+      ],
+      "rule": "У transmettre та же модель, что у mettre.",
+      "prompt": "Transmettre в subjonctif, с que je te"
+    },
+    {
+      "answers": [
+        "le séjour"
+      ],
+      "rule": "Séjour, vocabulaire и électricien мужского рода. У espace тот же род: certains espaces.",
+      "prompt": "Гостиная с определённым артиклем"
+    }
+  ],
+  "notes": [
+    [
+      "économe en énergie",
+      "Сочетание подходит для дома, прибора или системы."
+    ],
+    [
+      "un toit plat",
+      "Plat согласуется с существительным toit."
+    ]
+  ],
+  "final": {
+    "title": "Un message à EcoConfiance",
+    "paragraphs": [
+      "Bonjour, nous souhaitons {{0}} notre maison. Notre projet d’{{1}} concerne les combles. Nous aimerions y créer une {{2}} pour recevoir nos invités.",
+      "Les anciens propriétaires avaient déjà {{3}} du double vitrage. Maintenant, nous voudrions que la maison {{4}} plus économe en énergie. Une {{5}} pourrait remplacer notre chaudière.",
+      "{{6}} de la documentation à nous fournir ? Y {{7}} un maître d’œuvre disponible pour un premier rendez-vous ?",
+      "Il faut abattre cette {{8}}.",
+      "Une fenêtre de toit éclaire la {{9}}.",
+      "Nous remplaçons la chaudière à gaz par une pompe à {{10}}.",
+      "Les volets roulants se ferment {{11}}.",
+      "Un panneau solaire est installé sur la {{12}}.",
+      "Le double vitrage réduit le {{13}}.",
+      "La domotique permet de contrôler la maison à {{14}}.",
+      "Nous voulons convenir d’un {{15}}-vous.",
+      "Ce système économe en énergie est un bon {{16}}.",
+      "Nous voulons agrandir la {{17}} de vie."
+    ],
+    "gaps": [
+      {
+        "answer": "agrandir",
+        "options": [
+          "agrandit",
+          "agrandissons",
+          "agrandir"
+        ]
+      },
+      {
+        "answer": "agrandissement",
+        "options": [
+          "agrandissement",
+          "arrondissement",
+          "agencement électrique"
+        ]
+      },
+      {
+        "answer": "chambre d’amis",
+        "options": [
+          "chaudière à gaz",
+          "chambre d’amis",
+          "pompe à chaleur"
+        ]
+      },
+      {
+        "answer": "mis",
+        "options": [
+          "mettre",
+          "mettaient",
+          "mis"
+        ]
+      },
+      {
+        "answer": "soit",
+        "options": [
+          "soit",
+          "est",
+          "être"
+        ]
+      },
+      {
+        "answer": "pompe à chaleur",
+        "options": [
+          "toiture",
+          "pompe à chaleur",
+          "cloison"
+        ]
+      },
+      {
+        "answer": "Auriez-vous",
+        "options": [
+          "Avez-tu",
+          "Aurais-vous",
+          "Auriez-vous"
+        ]
+      },
+      {
+        "answer": "aurait-il",
+        "options": [
+          "aurait-il",
+          "aurait-t-il",
+          "avoir-il"
+        ]
+      },
+      {
+        "answer": "cloison",
+        "options": [
+          "travaux",
+          "cloison",
+          "prévoyons"
+        ]
+      },
+      {
+        "answer": "pièce",
+        "options": [
+          "pièce",
+          "prévoyons",
+          "travaux"
+        ]
+      },
+      {
+        "answer": "chaleur",
+        "options": [
+          "prévoyons",
+          "travaux",
+          "chaleur"
+        ]
+      },
+      {
+        "answer": "automatiquement",
+        "options": [
+          "travaux",
+          "automatiquement",
+          "prévoyons"
+        ]
+      },
+      {
+        "answer": "toiture",
+        "options": [
+          "toiture",
+          "prévoyons",
+          "travaux"
+        ]
+      },
+      {
+        "answer": "bruit",
+        "options": [
+          "prévoyons",
+          "travaux",
+          "bruit"
+        ]
+      },
+      {
+        "answer": "distance",
+        "options": [
+          "travaux",
+          "distance",
+          "prévoyons"
+        ]
+      },
+      {
+        "answer": "rendez",
+        "options": [
+          "rendez",
+          "prévoyons",
+          "travaux"
+        ]
+      },
+      {
+        "answer": "investissement",
+        "options": [
+          "prévoyons",
+          "travaux",
+          "investissement"
+        ]
+      },
+      {
+        "answer": "pièce",
+        "options": [
+          "travaux",
+          "pièce",
+          "prévoyons"
+        ]
+      }
+    ]
+  },
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В исходных репликах найдите ошибку и перепишите фразу правильно. В заданиях с пропуском закрепите нужную конструкцию. Дополнительные фразы не являются новыми ошибками ученика.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: arrondissement · расширение дома",
+          "answers": [
+            "agrandissement"
+          ],
+          "explanation": "Agrandissement обозначает расширение дома."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: appropriétaire",
+          "answers": [
+            "propriétaire"
+          ],
+          "explanation": "Слово propriétaire начинается с pr-."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Venir в subjonctif, с qu’il",
+          "answers": [
+            "qu’il vienne"
+          ],
+          "explanation": "В subjonctif présent у venir чередуются основы vienn- и ven-."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Mettre в subjonctif, с que je",
+          "answers": [
+            "que je mette"
+          ],
+          "explanation": "У mettre и transmettre в этих формах основа оканчивается на -tt-."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Transmettre в subjonctif, с que je te",
+          "answers": [
+            "que je te transmette"
+          ],
+          "explanation": "У transmettre та же модель, что у mettre."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Гостиная с определённым артиклем",
+          "answers": [
+            "le séjour"
+          ],
+          "explanation": "Séjour, vocabulaire и électricien мужского рода. У espace тот же род: certains espaces."
+        },
+        {
+          "q": "Переведите фразу: Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Мы планируем ремонтные работы.",
+          "answers": [
+            "Nous prévoyons des travaux de rénovation."
+          ],
+          "pieces": [
+            "Nous",
+            "prévoyons",
+            "des",
+            "travaux",
+            "de",
+            "rénovation."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я хочу расширить дом.",
+          "answers": [
+            "Je veux agrandir la maison."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я хочу расширить дом.",
+          "answers": [
+            "Je veux agrandir la maison."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "agrandir",
+            "la",
+            "maison."
+          ]
+        }
+      ]
+    }
+  ],
+  "sortDate": "2026-11-09"
+}

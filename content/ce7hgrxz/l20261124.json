@@ -1,0 +1,1921 @@
+{
+  "id": "l20261124",
+  "date": "24 ноября",
+  "title": "Здоровье и повседневные привычки",
+  "subtitle": "Вы потренируетесь говорить о самочувствии и привычках, выбирать артикли и формулировать просьбы.",
+  "book": "Mon alter ego 3 · Dossier 1 «Prendre soin de sa santé» · Leçon 1 «Parler de la santé et de l’hygiène de vie» · с. 23",
+  "art": "house",
+  "vocabGroups": [
+    {
+      "title": "Физическое и психологическое состояние",
+      "size": 18
+    },
+    {
+      "title": "Вопросы и ответы на уроке",
+      "size": 16
+    }
+  ],
+  "vocab": [
+    [
+      "être en (pleine) forme",
+      "быть в (отличной) форме"
+    ],
+    [
+      "être en bonne santé",
+      "быть здоровым"
+    ],
+    [
+      "être déprimé(e) / se sentir déprimé(e)",
+      "быть / чувствовать себя подавленным"
+    ],
+    [
+      "se sentir bien / se sentir en forme",
+      "чувствовать себя хорошо / в форме"
+    ],
+    [
+      "avoir le moral / garder le moral",
+      "быть в хорошем расположении духа / не падать духом"
+    ],
+    [
+      "perdre le moral",
+      "упасть духом"
+    ],
+    [
+      "avoir de l’énergie / manquer d’énergie",
+      "быть полным сил / не хватает энергии"
+    ],
+    [
+      "faire un burn-out",
+      "пережить выгорание (burn-out — англицизм)"
+    ],
+    [
+      "faire une dépression",
+      "впасть в депрессию"
+    ],
+    [
+      "tomber malade",
+      "заболеть"
+    ],
+    [
+      "gérer ses émotions / le stress / la pression",
+      "справляться с эмоциями / со стрессом / с давлением"
+    ],
+    [
+      "se mettre la pression",
+      "давить на себя, накручивать себя"
+    ],
+    [
+      "lâcher prise",
+      "отпустить ситуацию, не зацикливаться (устойчивое выражение, без артикля)"
+    ],
+    [
+      "entretenir sa forme",
+      "поддерживать форму (в хорошем состоянии)"
+    ],
+    [
+      "prendre du poids / perdre du poids",
+      "набрать вес / похудеть"
+    ],
+    [
+      "prendre soin de sa santé / prendre soin de soi",
+      "заботиться о здоровье / о себе"
+    ],
+    [
+      "garder la ligne",
+      "сохранять фигуру"
+    ],
+    [
+      "se remettre en forme",
+      "вернуть себе форму"
+    ],
+    [
+      "prendre du recul",
+      "взглянуть со стороны, отстраниться от ситуации"
+    ],
+    [
+      "une remarque qui vous touche",
+      "замечание, которое вас задевает"
+    ],
+    [
+      "sur le moment",
+      "в моменте, сразу"
+    ],
+    [
+      "quand les choses ne se passent pas comme prévu",
+      "когда всё идёт не так, как планировалось"
+    ],
+    [
+      "une routine quotidienne",
+      "распорядок дня"
+    ],
+    [
+      "de manière quotidienne / tous les jours",
+      "ежедневно"
+    ],
+    [
+      "de bonnes habitudes",
+      "хорошие привычки"
+    ],
+    [
+      "les habitudes alimentaires",
+      "пищевые привычки"
+    ],
+    [
+      "trois repas par jour",
+      "трёхразовое питание"
+    ],
+    [
+      "être au régime / suivre un régime",
+      "быть на диете / соблюдать диету"
+    ],
+    [
+      "des exercices de respiration",
+      "дыхательные упражнения"
+    ],
+    [
+      "s’endormir",
+      "засыпать"
+    ],
+    [
+      "faire de la musculation",
+      "заниматься силовыми тренировками"
+    ],
+    [
+      "la salle de sport",
+      "спортзал"
+    ],
+    [
+      "être accro (à)",
+      "быть зависимым (от). От accrocher — «зацепить»"
+    ],
+    [
+      "plus froid / plus chaud que d’habitude",
+      "холоднее / теплее, чем обычно"
+    ]
+  ],
+  "notes": [
+    [
+      "être en retard",
+      "опаздывать"
+    ],
+    [
+      "un burn-out",
+      "выгорание"
+    ],
+    [
+      "toucher (une remarque me touche)",
+      "задевать (замечание меня задевает)"
+    ],
+    [
+      "gérer",
+      "справляться, управлять (эмоциями, стрессом)"
+    ],
+    [
+      "m’adapter / m’habituer",
+      "адаптироваться / привыкнуть"
+    ],
+    [
+      "rester assis(e)",
+      "сидеть на месте"
+    ],
+    [
+      "quelqu’un de dynamique, d’actif",
+      "активный, динамичный человек"
+    ],
+    [
+      "les habitudes alimentaires françaises",
+      "французские пищевые привычки"
+    ],
+    [
+      "je me sens perdu(e)",
+      "я чувствую себя растерянной"
+    ],
+    [
+      "mon objectif, c’est de + infinitif",
+      "моя цель — …"
+    ],
+    [
+      "une astuce",
+      "хитрость, лайфхак"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "health-verbs",
+      "title": "Глаголы в выражениях о здоровье",
+      "instruction": "Вставьте глагол в нужной форме. Используйте gérer, lâcher, garder, prendre, tomber, faire, entretenir, remettre, perdre или manquer.",
+      "items": [
+        {
+          "q": "Je marche tous les jours pour ___ ma forme.",
+          "answers": [
+            "entretenir"
+          ]
+        },
+        {
+          "q": "Quand je suis stressée, je fais des exercices de respiration pour ___ mes émotions.",
+          "answers": [
+            "gérer"
+          ]
+        },
+        {
+          "q": "Il travaille trop, il risque de ___ un burn-out.",
+          "answers": [
+            "faire"
+          ]
+        },
+        {
+          "q": "Elle ne mange pas de sucre parce qu’elle veut ___ la ligne.",
+          "answers": [
+            "garder"
+          ]
+        },
+        {
+          "q": "En hiver, on ___ souvent malade.",
+          "answers": [
+            "tombe"
+          ]
+        },
+        {
+          "q": "Il faut savoir ___ prise quand les choses ne se passent pas comme prévu.",
+          "answers": [
+            "lâcher"
+          ]
+        },
+        {
+          "q": "Après sa maladie, il fait du sport pour se ___ en forme.",
+          "answers": [
+            "remettre"
+          ]
+        },
+        {
+          "q": "Pendant les vacances, je ___ soin de moi.",
+          "answers": [
+            "prends"
+          ]
+        },
+        {
+          "q": "Quand les choses ne se passent pas comme prévu, il ___ le moral. (Он падает духом.)",
+          "answers": [
+            "perd"
+          ]
+        },
+        {
+          "q": "En ce moment, nous ___ d’énergie. (Нам не хватает сил.)",
+          "answers": [
+            "manquons"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-translation",
+      "title": "Как вы себя чувствуете?",
+      "instruction": "Переведите фразы на французский, используя выражения урока.",
+      "items": [
+        {
+          "q": "Сейчас я в отличной форме.",
+          "answers": [
+            "En ce moment, je suis en pleine forme.",
+            "Je suis en pleine forme en ce moment.",
+            "Actuellement, je suis en pleine forme.",
+            "Je suis en pleine forme actuellement."
+          ]
+        },
+        {
+          "q": "Мне трудно отпускать ситуацию.",
+          "answers": [
+            "C’est difficile pour moi de lâcher prise.",
+            "J’ai du mal à lâcher prise.",
+            "Il m’est difficile de lâcher prise.",
+            "Pour moi, c’est difficile de lâcher prise."
+          ]
+        },
+        {
+          "q": "Мне не хватает энергии.",
+          "answers": [
+            "Je manque d’énergie.",
+            "Je n’ai pas assez d’énergie.",
+            "Il me manque de l’énergie."
+          ]
+        },
+        {
+          "q": "Иногда у меня проблема с засыпанием.",
+          "answers": [
+            "Parfois, j’ai un problème pour m’endormir.",
+            "Parfois, j’ai du mal à m’endormir.",
+            "J’ai parfois du mal à m’endormir.",
+            "J’ai du mal à m’endormir parfois.",
+            "J’ai parfois des difficultés à m’endormir."
+          ]
+        },
+        {
+          "q": "Я немного зависима от телефона.",
+          "answers": [
+            "Je suis un peu accro à mon téléphone.",
+            "Je suis un peu dépendante de mon téléphone."
+          ]
+        },
+        {
+          "q": "Я активный человек.",
+          "answers": [
+            "Je suis quelqu’un de dynamique.",
+            "Je suis quelqu’un d’actif.",
+            "Je suis une personne active.",
+            "Je suis une personne dynamique."
+          ]
+        },
+        {
+          "q": "Здесь холоднее, чем обычно.",
+          "answers": [
+            "Il fait plus froid que d’habitude.",
+            "Il fait plus froid que d’habitude ici.",
+            "Ici, il fait plus froid que d’habitude.",
+            "Il fait ici plus froid que d’habitude."
+          ]
+        },
+        {
+          "q": "Я забочусь о своём здоровье.",
+          "answers": [
+            "Je prends soin de ma santé."
+          ]
+        },
+        {
+          "q": "У меня трёхразовое питание.",
+          "answers": [
+            "Je prends trois repas par jour.",
+            "Je fais trois repas par jour.",
+            "Je mange trois fois par jour."
+          ]
+        },
+        {
+          "q": "Я занимаюсь силовыми тренировками каждый день.",
+          "answers": [
+            "Je fais de la musculation tous les jours.",
+            "Tous les jours, je fais de la musculation.",
+            "Je fais de la musculation de manière quotidienne.",
+            "Je fais de la musculation chaque jour.",
+            "Chaque jour, je fais de la musculation.",
+            "Je fais de la musculation quotidiennement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health-situations",
+      "title": "Выражение для каждой ситуации",
+      "instruction": "Выберите выражение, которое точнее всего передаёт описанную ситуацию.",
+      "items": [
+        {
+          "q": "Вы перестаёте зацикливаться на том, что пошло не по плану.",
+          "answers": [
+            "lâcher prise"
+          ],
+          "options": [
+            "se mettre la pression",
+            "lâcher prise",
+            "perdre le moral"
+          ]
+        },
+        {
+          "q": "Чтобы оценить ситуацию, вы мысленно отстраняетесь и смотрите на неё со стороны.",
+          "answers": [
+            "prendre du recul"
+          ],
+          "options": [
+            "prendre du recul",
+            "prendre du poids",
+            "prendre soin de soi"
+          ]
+        },
+        {
+          "q": "Несмотря на неприятное замечание, вы сохраняете хорошее расположение духа.",
+          "answers": [
+            "garder le moral"
+          ],
+          "options": [
+            "garder la ligne",
+            "perdre le moral",
+            "garder le moral"
+          ]
+        },
+        {
+          "q": "Привычки, связанные с тем, что и как вы едите.",
+          "answers": [
+            "les habitudes alimentaires"
+          ],
+          "options": [
+            "les habitudes alimentaires",
+            "une routine quotidienne",
+            "des exercices de respiration"
+          ]
+        },
+        {
+          "q": "После болезни вы постепенно возвращаете себе форму.",
+          "answers": [
+            "se remettre en forme"
+          ],
+          "options": [
+            "tomber malade",
+            "se remettre en forme",
+            "manquer d’énergie"
+          ]
+        },
+        {
+          "q": "Вы сами усиливаете давление на себя перед тренировкой.",
+          "answers": [
+            "se mettre la pression"
+          ],
+          "options": [
+            "gérer la pression",
+            "lâcher prise",
+            "se mettre la pression"
+          ]
+        },
+        {
+          "q": "Перед сном вы делаете упражнения на дыхание.",
+          "answers": [
+            "faire des exercices de respiration"
+          ],
+          "options": [
+            "faire de la musculation",
+            "faire des exercices de respiration",
+            "suivre un régime"
+          ]
+        },
+        {
+          "q": "Вы придерживаетесь диеты.",
+          "answers": [
+            "suivre un régime"
+          ],
+          "options": [
+            "perdre le moral",
+            "avoir de l’énergie",
+            "suivre un régime"
+          ]
+        },
+        {
+          "q": "Вы уже в хорошей форме и хотите её поддерживать.",
+          "answers": [
+            "entretenir sa forme"
+          ],
+          "options": [
+            "entretenir sa forme",
+            "se remettre en forme",
+            "prendre du poids"
+          ]
+        },
+        {
+          "q": "Comment vous sentez-vous ? Вы чувствуете себя хорошо.",
+          "answers": [
+            "Je me sens bien."
+          ],
+          "options": [
+            "Je me sens déprimé(e).",
+            "Je manque d’énergie.",
+            "Je me sens bien."
+          ]
+        },
+        {
+          "q": "Ça va mieux ? Вам стало лучше, и вы снова в хорошей форме.",
+          "answers": [
+            "Oui, je me sens en forme."
+          ],
+          "options": [
+            "Oui, je me sens en forme.",
+            "Je me sens déprimé(e).",
+            "Non, je manque encore d’énergie."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "article-forms",
+      "title": "Три вида артиклей",
+      "rules": [
+        "Определённые: le, la, l’, les.",
+        "Неопределённые: un, une, des.",
+        "Частичные: du, de la, de l’."
+      ],
+      "examples": [
+        [
+          "J’adore le café.",
+          "Я обожаю кофе."
+        ],
+        [
+          "J’ai un tapis de yoga.",
+          "У меня есть коврик для йоги."
+        ],
+        [
+          "Je bois de l’eau.",
+          "Я пью воду."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы артиклей",
+          "text": "Смотрите на род, число и начало слова. В единственном числе [[l’]] и [[de l’]] ставятся перед гласной или немой h у слов обоих родов. [[le]] и [[la]] перед такими словами меняют форму. [[un]] и [[une]] сохраняют её.",
+          "tables": [
+            {
+              "title": "Артикли по роду и числу",
+              "columns": [
+                {
+                  "label": "Вид"
+                },
+                {
+                  "label": "Мужской род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Женский род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перед гласной или немой h",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Множественное число",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Определённый",
+                  "[[le]]",
+                  "[[la]]",
+                  "[[l’]]",
+                  "[[les]]"
+                ],
+                [
+                  "Неопределённый",
+                  "[[un]]",
+                  "[[une]]",
+                  "[[un]] / [[une]]",
+                  "[[des]]"
+                ],
+                [
+                  "Частичный",
+                  "[[du]]",
+                  "[[de la]]",
+                  "[[de l’]]",
+                  ""
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            [
+              "Je déteste [[le]] sport.",
+              "Я терпеть не могу спорт."
+            ],
+            [
+              "J’aime [[la]] musique.",
+              "Я люблю музыку."
+            ],
+            [
+              "Je bois [[de l’]]eau.",
+              "Я пью воду."
+            ],
+            [
+              "J’ai [[une]] application de yoga.",
+              "У меня есть приложение для йоги."
+            ],
+            [
+              "Je mange [[des]] fruits.",
+              "Я ем фрукты."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "choose-article-form",
+          "title": "Выберите форму артикля",
+          "instruction": "Вид артикля указан в скобках. Выберите форму, которая подходит к существительному.",
+          "items": [
+            {
+              "q": "___ santé (определённый)",
+              "answers": [
+                "la"
+              ],
+              "options": [
+                "le",
+                "la",
+                "les"
+              ]
+            },
+            {
+              "q": "___ eau (определённый)",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "le",
+                "la",
+                "l’"
+              ]
+            },
+            {
+              "q": "___ habitudes alimentaires (определённый)",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "l’",
+                "les",
+                "des"
+              ]
+            },
+            {
+              "q": "___ sport (определённый)",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "le",
+                "la",
+                "l’"
+              ]
+            },
+            {
+              "q": "___ application de yoga (неопределённый)",
+              "answers": [
+                "une"
+              ],
+              "options": [
+                "un",
+                "une",
+                "l’"
+              ]
+            },
+            {
+              "q": "___ frère (неопределённый)",
+              "answers": [
+                "un"
+              ],
+              "options": [
+                "un",
+                "une",
+                "du"
+              ]
+            },
+            {
+              "q": "___ légumes (неопределённый)",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "de",
+                "les",
+                "des"
+              ]
+            },
+            {
+              "q": "___ pain (частичный)",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "de la",
+                "de l’"
+              ]
+            },
+            {
+              "q": "___ bière (частичный)",
+              "answers": [
+                "de la"
+              ],
+              "options": [
+                "du",
+                "de la",
+                "de l’"
+              ]
+            },
+            {
+              "q": "___ énergie (частичный)",
+              "answers": [
+                "de l’"
+              ],
+              "options": [
+                "du",
+                "de la",
+                "de l’"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "article-use",
+      "title": "Как выбрать артикль",
+      "rules": [
+        "Определённый артикль обозначает известный предмет, единственный в своём роде объект или категорию в целом.",
+        "Неопределённый артикль вводит один или несколько предметов, которые можно посчитать.",
+        "Частичный артикль обозначает неопределённое количество вещества или проявление явления."
+      ],
+      "examples": [
+        [
+          "J’adore le café.",
+          "Я обожаю кофе."
+        ],
+        [
+          "Je voudrais un croissant.",
+          "Я хотел(а) бы один круассан."
+        ],
+        [
+          "Il y a du soleil.",
+          "Солнечно."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Известный предмет, любой предмет или часть",
+          "text": "С [[aimer]], [[adorer]], [[préférer]] и [[détester]] употребляйте определённый артикль, когда речь идёт о категории в целом. После [[avoir]] новый исчисляемый предмет обычно вводят через [[un]], [[une]] или [[des]]. Частичный артикль возможен и с абстрактными существительными.",
+          "tables": [
+            {
+              "title": "Выбор по смыслу",
+              "columns": [
+                {
+                  "label": "Смысл"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Предмет уже уточнён",
+                  "[[le]] livre que vous avez"
+                ],
+                [
+                  "Объект единственный в своём роде",
+                  "[[la]] tour Eiffel"
+                ],
+                [
+                  "Отношение к категории в целом",
+                  "J’adore [[le]] café."
+                ],
+                [
+                  "Любая единица из нескольких",
+                  "Je voudrais [[un]] croissant."
+                ],
+                [
+                  "Некоторое количество",
+                  "Je bois [[du]] café."
+                ],
+                [
+                  "Абстрактное понятие в данном контексте",
+                  "Il y a [[du]] bonheur dans cette famille."
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            [
+              "[[La]] santé, c’est important.",
+              "Здоровье важно."
+            ],
+            [
+              "J’ai acheté [[un]] téléphone.",
+              "Я купил(а) телефон."
+            ],
+            [
+              "J’ai [[une]] sœur.",
+              "У меня есть сестра."
+            ],
+            [
+              "Il y a [[de la]] lumière.",
+              "Есть свет."
+            ]
+          ]
+        },
+        {
+          "title": "Порция и неопределённое количество",
+          "text": "С одним и тем же словом артикль может менять смысл. [[un café]] — одна чашка, [[du café]] — некоторое количество кофе. [[une baguette]] — целый багет, [[de la baguette]] — часть багета.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je bois [[un]] café.",
+              "Я выпиваю чашку кофе."
+            ],
+            [
+              "Je bois [[du]] café.",
+              "Я пью кофе."
+            ],
+            [
+              "Je voudrais [[une]] baguette.",
+              "Я хотел(а) бы один багет."
+            ],
+            [
+              "Je mange [[de la]] baguette.",
+              "Я ем багет (часть багета)."
+            ],
+            [
+              "Je voudrais [[le]] croissant.",
+              "Я хотел(а) бы тот круассан."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "articles-in-context",
+          "title": "Артикль по смыслу",
+          "instruction": "Вставьте артикль. В задании с двумя пропусками запишите оба через запятую.",
+          "items": [
+            {
+              "q": "Le matin, je bois ___ café. (Кофе как напиток.)",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "J’adore ___ musique.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "J’ai ___ tapis de yoga.",
+              "answers": [
+                "un"
+              ]
+            },
+            {
+              "q": "Je mange ___ fruits et ___ légumes. (Некоторое количество.)",
+              "answers": [
+                "des, des"
+              ]
+            },
+            {
+              "q": "___ lundi, je fais de la musculation. (Каждую неделю.)",
+              "answers": [
+                "Le"
+              ]
+            },
+            {
+              "q": "Je voudrais ___ baguette, s’il vous plaît. (Один целый багет.)",
+              "answers": [
+                "une"
+              ]
+            },
+            {
+              "q": "Aujourd’hui, il y a ___ soleil.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Je déteste ___ sport à la télévision.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Je voudrais ___ croissant. (Тот, на который я указываю.)",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "un",
+                "du",
+                "le"
+              ]
+            },
+            {
+              "q": "Je bois ___ café. (Одну чашку.)",
+              "answers": [
+                "un"
+              ],
+              "options": [
+                "du",
+                "un",
+                "le"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-articles",
+      "title": "Артикль при отрицании",
+      "rules": [
+        "При отрицании неопределённое или частичное дополнение обычно вводится через de / d’. Определённый артикль сохраняется."
+      ],
+      "examples": [
+        [
+          "Je ne bois pas de café.",
+          "Я не пью кофе."
+        ],
+        [
+          "Je n’aime pas la musique.",
+          "Я не люблю музыку."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Когда меняется артикль",
+          "text": "При полном отрицании количества [[un]], [[une]], [[des]], [[du]], [[de la]], [[de l’]] обычно заменяются на [[de]]. Перед гласной или немой h пишите [[d’]]. Определённые [[le]], [[la]], [[l’]], [[les]] сохраняются. После [[être]] артикль в именной части сохраняется: [[ce n’est pas un café]].",
+          "tables": [
+            {
+              "title": "Утверждение и отрицание",
+              "columns": [
+                {
+                  "label": "Утверждение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Отрицание",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Je bois [[du]] café.",
+                  "Je ne bois pas [[de]] café."
+                ],
+                [
+                  "J’ai [[un]] frère.",
+                  "Je n’ai pas [[de]] frère."
+                ],
+                [
+                  "J’ai [[de l’]]énergie.",
+                  "Je n’ai pas [[d’]]énergie."
+                ],
+                [
+                  "J’aime [[la]] musique.",
+                  "Je n’aime pas [[la]] musique."
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            [
+              "Je ne fais pas [[de]] musique.",
+              "Я не занимаюсь музыкой."
+            ],
+            [
+              "Je ne mange pas [[de]] poisson.",
+              "Я не ем рыбу."
+            ],
+            [
+              "Je ne bois pas [[d’]]eau.",
+              "Я не пью воду."
+            ],
+            [
+              "Je ne déteste pas [[le]] sport.",
+              "Я не испытываю неприязни к спорту."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "answer-in-negative",
+          "title": "Ответьте отрицательно",
+          "instruction": "Дайте полный ответ от первого лица в форме ne… pas. Можно начать с Non.",
+          "items": [
+            {
+              "q": "Vous buvez du café ?",
+              "answers": [
+                "Non, je ne bois pas de café.",
+                "Je ne bois pas de café."
+              ]
+            },
+            {
+              "q": "Vous faites de la musique ?",
+              "answers": [
+                "Non, je ne fais pas de musique.",
+                "Je ne fais pas de musique."
+              ]
+            },
+            {
+              "q": "Vous aimez la musique ?",
+              "answers": [
+                "Non, je n’aime pas la musique.",
+                "Je n’aime pas la musique."
+              ]
+            },
+            {
+              "q": "Vous avez un frère ?",
+              "answers": [
+                "Non, je n’ai pas de frère.",
+                "Je n’ai pas de frère."
+              ]
+            },
+            {
+              "q": "Vous mangez de la viande ?",
+              "answers": [
+                "Non, je ne mange pas de viande.",
+                "Je ne mange pas de viande."
+              ]
+            },
+            {
+              "q": "Vous faites du yoga ?",
+              "answers": [
+                "Non, je ne fais pas de yoga.",
+                "Je ne fais pas de yoga."
+              ]
+            },
+            {
+              "q": "Vous détestez le sport ?",
+              "answers": [
+                "Non, je ne déteste pas le sport.",
+                "Je ne déteste pas le sport."
+              ]
+            },
+            {
+              "q": "Vous mangez des biscuits ?",
+              "answers": [
+                "Non, je ne mange pas de biscuits.",
+                "Je ne mange pas de biscuits."
+              ]
+            },
+            {
+              "q": "Vous avez de l’énergie ?",
+              "answers": [
+                "Non, je n’ai pas d’énergie.",
+                "Je n’ai pas d’énergie."
+              ]
+            },
+            {
+              "q": "Vous préférez les légumes ?",
+              "answers": [
+                "Non, je ne préfère pas les légumes.",
+                "Je ne préfère pas les légumes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity",
+      "title": "Количество: de или d’",
+      "rules": [
+        "После выражения количества ставьте de, а перед гласной или немой h — d’."
+      ],
+      "examples": [
+        [
+          "un verre d’eau",
+          "стакан воды"
+        ],
+        [
+          "un paquet de biscuits",
+          "пачка печенья"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Мера, ёмкость и степень количества",
+          "text": "Если вы указываете количество продукта, вещества или людей, соединяйте меру с существительным через [[de]] или [[d’]]. Это работает и с множественным числом. С [[un peu de]] и [[beaucoup de]] выбирать артикль по роду слова не нужно.",
+          "tables": [
+            {
+              "title": "Как ответить на вопрос «Сколько?»",
+              "columns": [
+                {
+                  "label": "Количество"
+                },
+                {
+                  "label": "Выражения",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Степень",
+                  "beaucoup [[de]], peu [[de]], un peu [[de]], trop [[de]], assez [[de]]",
+                  "beaucoup [[d’]]étudiants"
+                ],
+                [
+                  "Вес или объём",
+                  "un kilo [[de]], un litre [[de]]",
+                  "un kilo [[de]] sucre"
+                ],
+                [
+                  "Ёмкость или упаковка",
+                  "une bouteille [[de]], un verre [[de]], un pot [[de]], un paquet [[de]]",
+                  "un verre [[d’]]eau"
+                ],
+                [
+                  "Группа",
+                  "un groupe [[de]]",
+                  "un groupe [[d’]]étudiants"
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            [
+              "un pot [[de]] miel",
+              "баночка мёда"
+            ],
+            [
+              "un peu [[de]] bière",
+              "немного пива"
+            ],
+            [
+              "deux litres [[d’]]eau par jour",
+              "два литра воды в день"
+            ],
+            [
+              "beaucoup [[de]] lait",
+              "много молока"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "make-quantity-phrase",
+          "title": "Составьте выражение количества",
+          "instruction": "Соедините количество и существительное. В двух последних заданиях соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "une bouteille / eau",
+              "answers": [
+                "une bouteille d’eau"
+              ]
+            },
+            {
+              "q": "un pot / miel",
+              "answers": [
+                "un pot de miel"
+              ]
+            },
+            {
+              "q": "un paquet / biscuits",
+              "answers": [
+                "un paquet de biscuits"
+              ]
+            },
+            {
+              "q": "un verre / jus d’orange",
+              "answers": [
+                "un verre de jus d’orange"
+              ]
+            },
+            {
+              "q": "beaucoup / étudiants",
+              "answers": [
+                "beaucoup d’étudiants"
+              ]
+            },
+            {
+              "q": "un peu / lait",
+              "answers": [
+                "un peu de lait"
+              ]
+            },
+            {
+              "q": "trop / stress",
+              "answers": [
+                "trop de stress"
+              ]
+            },
+            {
+              "q": "deux litres / eau",
+              "answers": [
+                "deux litres d’eau"
+              ]
+            },
+            {
+              "q": "Я хотел(а) бы килограмм сахара.",
+              "pieces": [
+                "Je voudrais",
+                "un kilo",
+                "de sucre."
+              ],
+              "answers": [
+                "Je voudrais un kilo de sucre."
+              ]
+            },
+            {
+              "q": "У меня достаточно энергии.",
+              "pieces": [
+                "J’ai",
+                "assez",
+                "d’énergie."
+              ],
+              "answers": [
+                "J’ai assez d’énergie."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "indefinite-pronouns",
+      "title": "Quelqu’un de / quelque chose de",
+      "rules": [
+        "После quelqu’un, quelque chose, rien и personne прилагательное присоединяется через de / d’ и стоит в мужском роде единственного числа."
+      ],
+      "examples": [
+        [
+          "Je suis quelqu’un de dynamique.",
+          "Я активный человек."
+        ],
+        [
+          "C’est quelque chose d’étonnant.",
+          "Это что-то удивительное."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как описать кого-то или что-то",
+          "text": "После [[quelqu’un]], [[quelque chose]], [[rien]] и местоимения [[personne]] поставьте [[de]], а перед гласной или немой h — [[d’]]. Прилагательное остаётся в мужском роде единственного числа, даже когда [[quelqu’un]] относится к женщине. В обычном сочетании с существительным [[une personne]] прилагательное согласуется с ним: [[une personne active]].",
+          "examples": [
+            [
+              "Je suis quelqu’un [[de dynamique]].",
+              "Я активный человек."
+            ],
+            [
+              "C’est quelque chose [[d’étonnant]].",
+              "Это что-то удивительное."
+            ],
+            [
+              "C’est quelqu’un [[d’intelligent]].",
+              "Это умный человек."
+            ],
+            [
+              "Il n’y a rien [[d’étonnant]].",
+              "В этом нет ничего удивительного."
+            ],
+            [
+              "Il n’y a personne [[de déprimé]] dans le groupe.",
+              "В группе никто не чувствует себя подавленным."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "pronoun-adjective",
+          "title": "Добавьте характеристику",
+          "instruction": "Выберите или соберите продолжение. Обратите внимание на форму de и род прилагательного.",
+          "items": [
+            {
+              "q": "Elle est quelqu’un ___ . (активный человек)",
+              "answers": [
+                "d’actif"
+              ],
+              "options": [
+                "d’active",
+                "de actif",
+                "d’actif"
+              ]
+            },
+            {
+              "q": "C’est quelque chose ___ . (что-то удивительное)",
+              "answers": [
+                "d’étonnant"
+              ],
+              "options": [
+                "d’étonnant",
+                "de étonnant",
+                "d’étonnante"
+              ]
+            },
+            {
+              "q": "C’est quelqu’un ___ . (умный человек)",
+              "answers": [
+                "d’intelligent"
+              ],
+              "options": [
+                "de intelligent",
+                "d’intelligente",
+                "d’intelligent"
+              ]
+            },
+            {
+              "q": "Je suis quelqu’un ___ . (динамичный человек)",
+              "answers": [
+                "de dynamique"
+              ],
+              "options": [
+                "du dynamique",
+                "de dynamique",
+                "dynamique"
+              ]
+            },
+            {
+              "q": "Il n’y a personne ___ dans le groupe. (никто не чувствует себя подавленным)",
+              "answers": [
+                "de déprimé"
+              ],
+              "options": [
+                "de déprimée",
+                "de déprimés",
+                "de déprimé"
+              ]
+            },
+            {
+              "q": "Il n’y a rien ___ . (ничего удивительного)",
+              "answers": [
+                "d’étonnant"
+              ],
+              "options": [
+                "d’étonnante",
+                "d’étonnant",
+                "de étonnant"
+              ]
+            },
+            {
+              "q": "Elle est une personne ___ . (активная)",
+              "answers": [
+                "active"
+              ],
+              "options": [
+                "d’actif",
+                "actif",
+                "active"
+              ]
+            },
+            {
+              "q": "В школе она встретила умного человека.",
+              "pieces": [
+                "À l’école,",
+                "elle a rencontré",
+                "quelqu’un",
+                "d’intelligent."
+              ],
+              "answers": [
+                "À l’école, elle a rencontré quelqu’un d’intelligent."
+              ]
+            },
+            {
+              "q": "Я хочу быть активным человеком.",
+              "pieces": [
+                "Je veux être",
+                "quelqu’un",
+                "d’actif."
+              ],
+              "answers": [
+                "Je veux être quelqu’un d’actif."
+              ]
+            },
+            {
+              "q": "В этом замечании есть что-то удивительное.",
+              "pieces": [
+                "Il y a",
+                "quelque chose",
+                "d’étonnant",
+                "dans cette remarque."
+              ],
+              "answers": [
+                "Il y a quelque chose d’étonnant dans cette remarque."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-conditions",
+      "title": "Условие и вежливая просьба с si",
+      "rules": [
+        "Si + présent: реальное условие. Si + imparfait → conditionnel présent: предполагаемая ситуация или смягчённая просьба."
+      ],
+      "examples": [
+        [
+          "Si vous pouvez, envoyez-moi un message.",
+          "Если можете, отправьте мне сообщение."
+        ],
+        [
+          "Si vous pouviez m’envoyer un message de rappel, ce serait bien.",
+          "Было бы хорошо, если бы вы могли прислать мне сообщение с напоминанием."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сформулировать условие",
+          "text": "При реальном условии после [[si]] используйте présent. Будущее может стоять в части с результатом, а в части с условием — présent. Для вежливой просьбы поставьте после [[si]] imparfait и выразите результат в conditionnel présent. Предложение [[Si vous pouviez…]] смягчает просьбу.",
+          "tables": [
+            {
+              "title": "Условие и результат",
+              "columns": [
+                {
+                  "label": "Ситуация"
+                },
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Результат"
+                }
+              ],
+              "rows": [
+                [
+                  "Реальное условие",
+                  "[[si]] + présent",
+                  "présent, futur simple или impératif"
+                ],
+                [
+                  "Гипотеза или вежливая просьба",
+                  "[[si]] + imparfait",
+                  "conditionnel présent"
+                ]
+              ]
+            }
+          ],
+          "examples": [
+            [
+              "Si vous [[pouvez]], [[envoyez-moi]] un message.",
+              "Если можете, отправьте мне сообщение."
+            ],
+            [
+              "Si vous [[pouviez]] m’envoyer un message de rappel, ce [[serait]] bien.",
+              "Было бы хорошо, если бы вы могли прислать мне сообщение с напоминанием."
+            ],
+            [
+              "Si je [[peux]], je vous [[enverrai]] un message.",
+              "Если смогу, я отправлю вам сообщение."
+            ],
+            [
+              "Si j’[[avais]] plus d’énergie, je [[ferais]] de la musculation.",
+              "Если бы у меня было больше энергии, я бы занимался(-ась) силовыми тренировками."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practise-si",
+          "title": "Подберите форму для условия",
+          "instruction": "Определите, реальное ли это условие или гипотеза. Выберите нужную форму либо соберите фразу.",
+          "items": [
+            {
+              "q": "Si vous ___, envoyez-moi un message. (Если можете.)",
+              "answers": [
+                "pouvez"
+              ],
+              "options": [
+                "pourrez",
+                "pouvez",
+                "pourriez"
+              ]
+            },
+            {
+              "q": "Si vous ___ m’envoyer un message de rappel, ce serait bien.",
+              "answers": [
+                "pouviez"
+              ],
+              "options": [
+                "pourriez",
+                "pourrez",
+                "pouviez"
+              ]
+            },
+            {
+              "q": "Si j’___ plus d’énergie, je ferais de la musculation.",
+              "answers": [
+                "avais"
+              ],
+              "options": [
+                "aurai",
+                "aurais",
+                "avais"
+              ]
+            },
+            {
+              "q": "Si je peux, je vous ___ un message demain. (Обещание на завтра.)",
+              "answers": [
+                "enverrai"
+              ],
+              "options": [
+                "enverrais",
+                "envoyais",
+                "enverrai"
+              ]
+            },
+            {
+              "q": "Si vous avez du temps, ___ des exercices de respiration. (Совет в повелительной форме.)",
+              "answers": [
+                "faites"
+              ],
+              "options": [
+                "faites",
+                "feriez",
+                "faisiez"
+              ]
+            },
+            {
+              "q": "Si vous pouviez m’envoyer un rappel, ce ___ bien.",
+              "answers": [
+                "serait"
+              ],
+              "options": [
+                "était",
+                "serait",
+                "soit"
+              ]
+            },
+            {
+              "q": "Si je ___ de l’eau maintenant, je me sentirai mieux.",
+              "answers": [
+                "bois"
+              ],
+              "options": [
+                "boirai",
+                "boirais",
+                "bois"
+              ]
+            },
+            {
+              "q": "Si elle pouvait prendre du recul, elle ___ mieux le stress.",
+              "answers": [
+                "gérerait"
+              ],
+              "options": [
+                "gérerait",
+                "gérait",
+                "gérer"
+              ]
+            },
+            {
+              "q": "Если завтра вы будете в форме, займитесь силовыми тренировками.",
+              "pieces": [
+                "Si vous êtes",
+                "en forme demain,",
+                "faites",
+                "de la musculation."
+              ],
+              "answers": [
+                "Si vous êtes en forme demain, faites de la musculation."
+              ]
+            },
+            {
+              "q": "Если бы я мог(ла) отпустить ситуацию, я бы чувствовал(а) себя лучше.",
+              "pieces": [
+                "Si je pouvais",
+                "lâcher prise,",
+                "je me sentirais",
+                "mieux."
+              ],
+              "answers": [
+                "Si je pouvais lâcher prise, je me sentirais mieux."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days-and-habits",
+      "title": "Дни недели и привычки",
+      "rules": [
+        "Дни недели пишите со строчной буквы внутри предложения.",
+        "lundi — один понедельник, le lundi — по понедельникам."
+      ],
+      "examples": [
+        [
+          "Je fais de la musculation lundi.",
+          "В понедельник я иду на силовую тренировку."
+        ],
+        [
+          "Le lundi, je fais de la musculation.",
+          "По понедельникам я занимаюсь силовыми тренировками."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Один день или каждую неделю",
+          "text": "Без артикля [[lundi]] обозначает конкретный понедельник, который понятен из контекста. С артиклем [[le lundi]] означает «по понедельникам». Уточнения [[prochain]] и [[dernier]] идут после дня недели и слов временного отрезка: [[lundi prochain]], [[la semaine dernière]]. В сочетании [[ce lundi]] указательное слово стоит перед днём.",
+          "examples": [
+            [
+              "Je fais de la musculation [[lundi]].",
+              "В этот понедельник я иду на силовую тренировку."
+            ],
+            [
+              "[[Le lundi]], je fais de la musculation.",
+              "По понедельникам я занимаюсь силовыми тренировками."
+            ],
+            [
+              "Je vais à la salle de sport [[lundi prochain]].",
+              "Я пойду в спортзал в следующий понедельник."
+            ],
+            [
+              "J’ai fait de la musculation [[lundi dernier]].",
+              "В прошлый понедельник я занимался(-ась) силовыми тренировками."
+            ],
+            [
+              "J’ai fait des exercices de respiration [[la semaine dernière]].",
+              "На прошлой неделе я делал(а) дыхательные упражнения."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "specific-day-or-habit",
+          "title": "Конкретный день или привычка?",
+          "instruction": "Ориентируйтесь на русскую подсказку, чтобы выбрать выражение. В последних заданиях соберите фразу.",
+          "items": [
+            {
+              "q": "Je vais à la salle de sport ___. (В этот понедельник.)",
+              "answers": [
+                "lundi"
+              ],
+              "options": [
+                "lundi",
+                "le lundi",
+                "lundi dernier"
+              ]
+            },
+            {
+              "q": "Je fais de la musculation ___. (Каждую неделю по понедельникам.)",
+              "answers": [
+                "le lundi"
+              ],
+              "options": [
+                "lundi",
+                "le lundi",
+                "lundi prochain"
+              ]
+            },
+            {
+              "q": "Je fais des exercices de respiration ___. (В этот вторник.)",
+              "answers": [
+                "mardi"
+              ],
+              "options": [
+                "mardi",
+                "le mardi",
+                "mardi dernier"
+              ]
+            },
+            {
+              "q": "Je prends soin de moi à la salle de sport ___. (По средам.)",
+              "answers": [
+                "le mercredi"
+              ],
+              "options": [
+                "mercredi",
+                "mercredi prochain",
+                "le mercredi"
+              ]
+            },
+            {
+              "q": "Je vais à la salle de sport ___. (В следующий четверг.)",
+              "answers": [
+                "jeudi prochain"
+              ],
+              "options": [
+                "jeudi dernier",
+                "jeudi prochain",
+                "le jeudi"
+              ]
+            },
+            {
+              "q": "J’ai fait de la musculation ___. (В прошлую пятницу.)",
+              "answers": [
+                "vendredi dernier"
+              ],
+              "options": [
+                "vendredi prochain",
+                "le vendredi",
+                "vendredi dernier"
+              ]
+            },
+            {
+              "q": "Je prends du recul ___. (По воскресеньям.)",
+              "answers": [
+                "le dimanche"
+              ],
+              "options": [
+                "dimanche",
+                "le dimanche",
+                "dimanche dernier"
+              ]
+            },
+            {
+              "q": "В субботу (в эту) я иду в спортзал.",
+              "pieces": [
+                "Je vais",
+                "à la salle de sport",
+                "samedi."
+              ],
+              "answers": [
+                "Je vais à la salle de sport samedi."
+              ]
+            },
+            {
+              "q": "По вторникам я делаю дыхательные упражнения.",
+              "pieces": [
+                "Le mardi,",
+                "je fais",
+                "des exercices de respiration."
+              ],
+              "answers": [
+                "Le mardi, je fais des exercices de respiration."
+              ]
+            },
+            {
+              "q": "На прошлой неделе я делал(а) дыхательные упражнения.",
+              "pieces": [
+                "J’ai fait",
+                "des exercices de respiration",
+                "la semaine dernière."
+              ],
+              "answers": [
+                "J’ai fait des exercices de respiration la semaine dernière.",
+                "La semaine dernière, j’ai fait des exercices de respiration."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Ваши привычки",
+    "instruction": "Напишите 6–8 предложений о том, как вы заботитесь о своём здоровье и что помогает вам справляться со стрессом. Используйте не меньше пяти выражений из урока и следите за артиклями.",
+    "prompts": [
+      "Как вы заботитесь о своём здоровье?",
+      "Что помогает вам справляться со стрессом?"
+    ]
+  },
+  "final": {
+    "title": "Une routine pour prendre soin de soi",
+    "paragraphs": [
+      "Pour {{0}} de ma santé, j’essaie de garder {{1}} habitudes. Je prends trois {{2}} par jour. Je commence la journée avec un verre {{3}} et je mange {{4}} fruits. J’adore {{5}} café, mais je ne bois pas {{6}} café le soir : parfois, j’ai du mal à {{7}}.",
+      "Tous les lundis, je vais à {{8}} salle de sport. {{9}} lundi, j’y fais de la {{10}}. Quand je manque {{11}}, je prends du {{12}} et je fais des exercices {{13}} respiration pour {{14}} mes émotions.",
+      "Les choses ne se passent pas toujours comme prévu. Si je {{15}}, je prends du recul. J’essaie de {{16}} prise et de garder le {{17}}. Si vous {{18}} m’envoyer un message de rappel pour la prochaine séance de musculation, ce {{19}} bien."
+    ],
+    "gaps": [
+      {
+        "answer": "prendre soin",
+        "options": [
+          "lâcher prise",
+          "prendre soin",
+          "garder le moral"
+        ]
+      },
+      {
+        "answer": "de bonnes",
+        "options": [
+          "du bon",
+          "de bonnes",
+          "de bons"
+        ]
+      },
+      {
+        "answer": "repas",
+        "options": [
+          "café",
+          "repas",
+          "santé"
+        ]
+      },
+      {
+        "answer": "d’eau",
+        "options": [
+          "de eau",
+          "d’eau",
+          "de l’eau"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "du",
+          "de la"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "de",
+          "la",
+          "le"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "du",
+          "de la",
+          "de"
+        ]
+      },
+      {
+        "answer": "m’endormir",
+        "options": [
+          "m’endormir",
+          "me sentir",
+          "lâcher"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "du",
+          "le",
+          "la"
+        ]
+      },
+      {
+        "answer": "Le",
+        "options": [
+          "Le",
+          "Du",
+          "Au"
+        ]
+      },
+      {
+        "answer": "musculation",
+        "options": [
+          "musculation",
+          "poids",
+          "recul"
+        ]
+      },
+      {
+        "answer": "d’énergie",
+        "options": [
+          "de énergie",
+          "d’énergie",
+          "de l’énergie"
+        ]
+      },
+      {
+        "answer": "recul",
+        "options": [
+          "recul",
+          "pression",
+          "habitudes"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "des",
+          "de",
+          "du"
+        ]
+      },
+      {
+        "answer": "gérer",
+        "options": [
+          "tomber",
+          "lâcher",
+          "gérer"
+        ]
+      },
+      {
+        "answer": "peux",
+        "options": [
+          "pourrai",
+          "peux",
+          "pourrais"
+        ]
+      },
+      {
+        "answer": "lâcher",
+        "options": [
+          "gérer",
+          "tomber",
+          "lâcher"
+        ]
+      },
+      {
+        "answer": "moral",
+        "options": [
+          "ligne",
+          "énergie",
+          "moral"
+        ]
+      },
+      {
+        "answer": "pouviez",
+        "options": [
+          "pourriez",
+          "pourrez",
+          "pouviez"
+        ]
+      },
+      {
+        "answer": "serait",
+        "options": [
+          "soit",
+          "serait",
+          "sont"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-24"
+}

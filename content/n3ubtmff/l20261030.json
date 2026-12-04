@@ -1,0 +1,1166 @@
+{
+  "id": "l20261030",
+  "date": "30 октября",
+  "title": "Les commerces du quartier",
+  "subtitle": "Магазины и продавцы: выбираем маршрут и называем покупки во множественном числе.",
+  "book": "Édito A1 · Unité 3 · с. 46–49",
+  "art": "street",
+  "vocab": [
+    [
+      "la boulangerie",
+      "булочная"
+    ],
+    [
+      "le boulanger",
+      "пекарь, булочник"
+    ],
+    [
+      "la boulangère",
+      "пекарь, булочница"
+    ],
+    [
+      "la boucherie",
+      "мясной магазин"
+    ],
+    [
+      "le boucher",
+      "мясник"
+    ],
+    [
+      "la fromagerie",
+      "сырный магазин"
+    ],
+    [
+      "le fromager",
+      "продавец сыра"
+    ],
+    [
+      "la poissonnerie",
+      "рыбный магазин"
+    ],
+    [
+      "le poissonnier",
+      "продавец рыбы"
+    ],
+    [
+      "l'épicerie",
+      "продуктовый магазин, бакалея"
+    ],
+    [
+      "l'épicier",
+      "бакалейщик"
+    ],
+    [
+      "la vendeuse",
+      "продавщица"
+    ],
+    [
+      "le marché",
+      "рынок"
+    ],
+    [
+      "le supermarché",
+      "супермаркет"
+    ],
+    [
+      "la caisse automatique",
+      "касса самообслуживания"
+    ],
+    [
+      "faire les courses",
+      "делать покупки продуктов"
+    ],
+    [
+      "le client",
+      "покупатель"
+    ],
+    [
+      "le panier",
+      "корзина"
+    ],
+    [
+      "Ce sera tout ?",
+      "Это всё?"
+    ],
+    [
+      "Vous payez comment ?",
+      "Как вы платите?"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я иду в булочную.",
+          "answers": [
+            "Je vais à la boulangerie."
+          ],
+          "hint": "Используйте: la boulangerie"
+        },
+        {
+          "q": "Я иду к булочнику.",
+          "answers": [
+            "Je vais chez le boulanger."
+          ],
+          "hint": "Используйте: le boulanger"
+        },
+        {
+          "q": "Она идёт к булочнице.",
+          "answers": [
+            "Elle va chez la boulangère."
+          ],
+          "hint": "Используйте: la boulangère"
+        },
+        {
+          "q": "Мы идём в мясной магазин.",
+          "answers": [
+            "Nous allons à la boucherie."
+          ],
+          "hint": "Используйте: la boucherie"
+        },
+        {
+          "q": "Ты идёшь к мяснику.",
+          "answers": [
+            "Tu vas chez le boucher."
+          ],
+          "hint": "Используйте: le boucher"
+        },
+        {
+          "q": "Она идёт в сырный магазин.",
+          "answers": [
+            "Elle va à la fromagerie."
+          ],
+          "hint": "Используйте: la fromagerie"
+        },
+        {
+          "q": "Мы идём к продавцу сыра.",
+          "answers": [
+            "Nous allons chez le fromager."
+          ],
+          "hint": "Используйте: le fromager"
+        },
+        {
+          "q": "Я иду в рыбный магазин.",
+          "answers": [
+            "Je vais à la poissonnerie."
+          ],
+          "hint": "Используйте: la poissonnerie"
+        },
+        {
+          "q": "Он идёт к продавцу рыбы.",
+          "answers": [
+            "Il va chez le poissonnier."
+          ],
+          "hint": "Используйте: le poissonnier"
+        },
+        {
+          "q": "Вы идёте в продуктовый магазин.",
+          "answers": [
+            "Vous allez à l'épicerie."
+          ],
+          "hint": "Используйте: l'épicerie"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "Они идут к бакалейщику.",
+          "answers": [
+            "Ils vont chez l'épicier."
+          ],
+          "options": [
+            "Ils vont chez l'épicier.",
+            "Nous allons au supermarché.",
+            "Il y a trois pommes dans le panier.",
+            "Je vais chez le boulanger."
+          ]
+        },
+        {
+          "q": "Продавщица предлагает три продукта.",
+          "answers": [
+            "La vendeuse propose trois produits."
+          ],
+          "options": [
+            "La vendeuse propose trois produits.",
+            "Elle va aux caisses automatiques.",
+            "Ce sera tout ?",
+            "Elle va chez la boulangère."
+          ]
+        },
+        {
+          "q": "Я иду на рынок.",
+          "answers": [
+            "Je vais au marché."
+          ],
+          "options": [
+            "Je vais au marché.",
+            "Je fais les courses le samedi.",
+            "Vous payez comment ?",
+            "Nous allons à la boucherie."
+          ]
+        },
+        {
+          "q": "Мы идём в супермаркет.",
+          "answers": [
+            "Nous allons au supermarché."
+          ],
+          "options": [
+            "Nous allons au supermarché.",
+            "Le client prend deux bouteilles.",
+            "Je vais à la boulangerie.",
+            "Tu vas chez le boucher."
+          ]
+        },
+        {
+          "q": "Она идёт к кассам самообслуживания.",
+          "answers": [
+            "Elle va aux caisses automatiques."
+          ],
+          "options": [
+            "Elle va aux caisses automatiques.",
+            "Il y a trois pommes dans le panier.",
+            "Je vais chez le boulanger.",
+            "Elle va à la fromagerie."
+          ]
+        },
+        {
+          "q": "Я делаю покупки продуктов по субботам.",
+          "answers": [
+            "Je fais les courses le samedi."
+          ],
+          "options": [
+            "Je fais les courses le samedi.",
+            "Ce sera tout ?",
+            "Elle va chez la boulangère.",
+            "Nous allons chez le fromager."
+          ]
+        },
+        {
+          "q": "Покупатель берёт две бутылки.",
+          "answers": [
+            "Le client prend deux bouteilles."
+          ],
+          "options": [
+            "Le client prend deux bouteilles.",
+            "Vous payez comment ?",
+            "Nous allons à la boucherie.",
+            "Je vais à la poissonnerie."
+          ]
+        },
+        {
+          "q": "В корзине три яблока.",
+          "answers": [
+            "Il y a trois pommes dans le panier."
+          ],
+          "options": [
+            "Il y a trois pommes dans le panier.",
+            "Je vais à la boulangerie.",
+            "Tu vas chez le boucher.",
+            "Il va chez le poissonnier."
+          ]
+        },
+        {
+          "q": "Это всё?",
+          "answers": [
+            "Ce sera tout ?"
+          ],
+          "options": [
+            "Ce sera tout ?",
+            "Je vais chez le boulanger.",
+            "Elle va à la fromagerie.",
+            "Vous allez à l'épicerie."
+          ]
+        },
+        {
+          "q": "Как вы платите?",
+          "answers": [
+            "Vous payez comment ?"
+          ],
+          "options": [
+            "Vous payez comment ?",
+            "Elle va chez la boulangère.",
+            "Nous allons chez le fromager.",
+            "Ils vont chez l'épicier."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "Они идут к бакалейщику.",
+          "answers": [
+            "Ils vont chez l'épicier."
+          ],
+          "pieces": [
+            "Ils",
+            "vont",
+            "chez",
+            "l'épicier."
+          ]
+        },
+        {
+          "q": "Продавщица предлагает три продукта.",
+          "answers": [
+            "La vendeuse propose trois produits."
+          ],
+          "pieces": [
+            "La",
+            "vendeuse",
+            "propose",
+            "trois",
+            "produits."
+          ]
+        },
+        {
+          "q": "Я иду на рынок.",
+          "answers": [
+            "Je vais au marché."
+          ],
+          "pieces": [
+            "Je",
+            "vais",
+            "au",
+            "marché."
+          ]
+        },
+        {
+          "q": "Мы идём в супермаркет.",
+          "answers": [
+            "Nous allons au supermarché."
+          ],
+          "pieces": [
+            "Nous",
+            "allons",
+            "au",
+            "supermarché."
+          ]
+        },
+        {
+          "q": "Она идёт к кассам самообслуживания.",
+          "answers": [
+            "Elle va aux caisses automatiques."
+          ],
+          "pieces": [
+            "Elle",
+            "va",
+            "aux",
+            "caisses",
+            "automatiques."
+          ]
+        },
+        {
+          "q": "Я делаю покупки продуктов по субботам.",
+          "answers": [
+            "Je fais les courses le samedi."
+          ],
+          "pieces": [
+            "Je",
+            "fais",
+            "les",
+            "courses",
+            "le",
+            "samedi."
+          ]
+        },
+        {
+          "q": "Покупатель берёт две бутылки.",
+          "answers": [
+            "Le client prend deux bouteilles."
+          ],
+          "pieces": [
+            "Le",
+            "client",
+            "prend",
+            "deux",
+            "bouteilles."
+          ]
+        },
+        {
+          "q": "В корзине три яблока.",
+          "answers": [
+            "Il y a trois pommes dans le panier."
+          ],
+          "pieces": [
+            "Il",
+            "y",
+            "a",
+            "trois",
+            "pommes",
+            "dans",
+            "le",
+            "panier."
+          ]
+        },
+        {
+          "q": "Это всё?",
+          "answers": [
+            "Ce sera tout ?"
+          ],
+          "pieces": [
+            "Ce",
+            "sera",
+            "tout",
+            "?"
+          ]
+        },
+        {
+          "q": "Как вы платите?",
+          "answers": [
+            "Vous payez comment ?"
+          ],
+          "pieces": [
+            "Vous",
+            "payez",
+            "comment",
+            "?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "la boulangerie",
+          "answers": [
+            "булочная"
+          ],
+          "options": [
+            "булочная",
+            "мясной магазин",
+            "рыбный магазин",
+            "продавщица"
+          ]
+        },
+        {
+          "q": "le boulanger",
+          "answers": [
+            "пекарь, булочник"
+          ],
+          "options": [
+            "пекарь, булочник",
+            "мясник",
+            "продавец рыбы",
+            "рынок"
+          ]
+        },
+        {
+          "q": "la boulangère",
+          "answers": [
+            "пекарь, булочница"
+          ],
+          "options": [
+            "пекарь, булочница",
+            "сырный магазин",
+            "продуктовый магазин, бакалея",
+            "супермаркет"
+          ]
+        },
+        {
+          "q": "la boucherie",
+          "answers": [
+            "мясной магазин"
+          ],
+          "options": [
+            "мясной магазин",
+            "продавец сыра",
+            "бакалейщик",
+            "касса самообслуживания"
+          ]
+        },
+        {
+          "q": "le boucher",
+          "answers": [
+            "мясник"
+          ],
+          "options": [
+            "мясник",
+            "рыбный магазин",
+            "продавщица",
+            "делать покупки продуктов"
+          ]
+        },
+        {
+          "q": "la fromagerie",
+          "answers": [
+            "сырный магазин"
+          ],
+          "options": [
+            "сырный магазин",
+            "продавец рыбы",
+            "рынок",
+            "покупатель"
+          ]
+        },
+        {
+          "q": "le fromager",
+          "answers": [
+            "продавец сыра"
+          ],
+          "options": [
+            "продавец сыра",
+            "продуктовый магазин, бакалея",
+            "супермаркет",
+            "корзина"
+          ]
+        },
+        {
+          "q": "la poissonnerie",
+          "answers": [
+            "рыбный магазин"
+          ],
+          "options": [
+            "рыбный магазин",
+            "бакалейщик",
+            "касса самообслуживания",
+            "Это всё?"
+          ]
+        },
+        {
+          "q": "le poissonnier",
+          "answers": [
+            "продавец рыбы"
+          ],
+          "options": [
+            "продавец рыбы",
+            "продавщица",
+            "делать покупки продуктов",
+            "Как вы платите?"
+          ]
+        },
+        {
+          "q": "l'épicerie",
+          "answers": [
+            "продуктовый магазин, бакалея"
+          ],
+          "options": [
+            "продуктовый магазин, бакалея",
+            "рынок",
+            "покупатель",
+            "булочная"
+          ]
+        },
+        {
+          "q": "l'épicier",
+          "answers": [
+            "бакалейщик"
+          ],
+          "options": [
+            "бакалейщик",
+            "супермаркет",
+            "корзина",
+            "пекарь, булочник"
+          ]
+        },
+        {
+          "q": "la vendeuse",
+          "answers": [
+            "продавщица"
+          ],
+          "options": [
+            "продавщица",
+            "касса самообслуживания",
+            "Это всё?",
+            "пекарь, булочница"
+          ]
+        },
+        {
+          "q": "le marché",
+          "answers": [
+            "рынок"
+          ],
+          "options": [
+            "рынок",
+            "делать покупки продуктов",
+            "Как вы платите?",
+            "мясной магазин"
+          ]
+        },
+        {
+          "q": "le supermarché",
+          "answers": [
+            "супермаркет"
+          ],
+          "options": [
+            "супермаркет",
+            "покупатель",
+            "булочная",
+            "мясник"
+          ]
+        },
+        {
+          "q": "la caisse automatique",
+          "answers": [
+            "касса самообслуживания"
+          ],
+          "options": [
+            "касса самообслуживания",
+            "корзина",
+            "пекарь, булочник",
+            "сырный магазин"
+          ]
+        },
+        {
+          "q": "faire les courses",
+          "answers": [
+            "делать покупки продуктов"
+          ],
+          "options": [
+            "делать покупки продуктов",
+            "Это всё?",
+            "пекарь, булочница",
+            "продавец сыра"
+          ]
+        },
+        {
+          "q": "le client",
+          "answers": [
+            "покупатель"
+          ],
+          "options": [
+            "покупатель",
+            "Как вы платите?",
+            "мясной магазин",
+            "рыбный магазин"
+          ]
+        },
+        {
+          "q": "le panier",
+          "answers": [
+            "корзина"
+          ],
+          "options": [
+            "корзина",
+            "булочная",
+            "мясник",
+            "продавец рыбы"
+          ]
+        },
+        {
+          "q": "Ce sera tout ?",
+          "answers": [
+            "Это всё?"
+          ],
+          "options": [
+            "Это всё?",
+            "пекарь, булочник",
+            "сырный магазин",
+            "продуктовый магазин, бакалея"
+          ]
+        },
+        {
+          "q": "Vous payez comment ?",
+          "answers": [
+            "Как вы платите?"
+          ],
+          "options": [
+            "Как вы платите?",
+            "пекарь, булочница",
+            "продавец сыра",
+            "бакалейщик"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "shops",
+      "title": "Куда идти: à или chez?",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "С названием места: [[à + article]]; à + le → [[au]], à + les → [[aux]]. Перед la и l’ слияния нет: à la boulangerie, à l’épicerie. С человеком: [[chez + человек]] — chez le boucher, chez ma mère. Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je vais au marché.",
+              "Я иду на рынок."
+            ],
+            [
+              "Nous allons à la boulangerie.",
+              "Мы идём в булочную."
+            ],
+            [
+              "Elle va à l'épicerie.",
+              "Она идёт в продуктовый магазин."
+            ],
+            [
+              "Il va chez le boucher.",
+              "Он идёт к мяснику."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Не путайте магазин и профессию: [[à la fromagerie / chez le fromager]]. С chez не возникает au: chez le médecin. [[Chez moi, chez vous]] — ко мне/у меня, к вам/у вас. В зависимости от глагола эти формы обозначают место или направление.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je suis chez moi.",
+              "Я у себя дома."
+            ],
+            [
+              "Venez chez nous.",
+              "Приходите к нам."
+            ],
+            [
+              "Tu vas chez la boulangère.",
+              "Ты идёшь к булочнице."
+            ],
+            [
+              "Nous allons aux caisses automatiques.",
+              "Мы идём к кассам самообслуживания."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "shops-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Je vais ___ marché. · le marché.",
+              "answers": [
+                "au"
+              ],
+              "hint": "le marché."
+            },
+            {
+              "q": "Tu vas ___ boulangerie. · la boulangerie.",
+              "answers": [
+                "à la"
+              ],
+              "hint": "la boulangerie."
+            },
+            {
+              "q": "Il va ___épicerie. · Перед гласной.",
+              "answers": [
+                "à l'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Elle va ___ boucher. · Человек.",
+              "answers": [
+                "chez le"
+              ],
+              "hint": "Человек."
+            },
+            {
+              "q": "Nous allons ___ caisses. · les caisses.",
+              "answers": [
+                "aux"
+              ],
+              "hint": "les caisses."
+            },
+            {
+              "q": "Vous allez ___ boulangère. · Женщина.",
+              "answers": [
+                "chez la"
+              ],
+              "hint": "Женщина."
+            },
+            {
+              "q": "Ils vont ___ poissonnerie. · Магазин.",
+              "answers": [
+                "à la"
+              ],
+              "hint": "Магазин."
+            },
+            {
+              "q": "Je vais ___. · К себе домой.",
+              "answers": [
+                "chez moi"
+              ],
+              "hint": "К себе домой."
+            },
+            {
+              "q": "Elle va ___ supermarché. · le supermarché.",
+              "answers": [
+                "au"
+              ],
+              "hint": "le supermarché."
+            },
+            {
+              "q": "Nous allons ___ fromager. · Продавец сыра.",
+              "answers": [
+                "chez le"
+              ],
+              "hint": "Продавец сыра."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plural",
+      "title": "Одна покупка и несколько",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Во множественном числе обычно добавляется [[-s]]: un paquet → des paquets, une bouteille → des bouteilles. Артикль un/une меняется на [[des]]; определённые le/la/l’ → [[les]]. Число проявляется и в глаголе: il propose → ils proposent.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Une pomme → des pommes.",
+              "Одно яблоко → яблоки."
+            ],
+            [
+              "Un pot → trois pots.",
+              "Одна баночка → три баночки."
+            ],
+            [
+              "La bouteille → les bouteilles.",
+              "Бутылка → бутылки."
+            ],
+            [
+              "Il propose → ils proposent.",
+              "Он предлагает → они предлагают."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Письменное [[-s]] существительного и [[-ent]] глагола обычно не произносятся. Не добавляйте -e для множественного числа: оно часто связано с женским родом прилагательных. Исключения: [[un animal → des animaux]], [[un cadeau → des cadeaux]]; слово prix не меняется.",
+          "kind": "note",
+          "examples": [
+            [
+              "Un animal → des animaux.",
+              "Животное → животные."
+            ],
+            [
+              "Un cadeau → des cadeaux.",
+              "Подарок → подарки."
+            ],
+            [
+              "Un prix → des prix.",
+              "Цена → цены."
+            ],
+            [
+              "Une formule → des formules.",
+              "Формула → формулы: число не добавляет произносимый звук."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plural-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Un paquet → deux ___. · Множественное число.",
+              "answers": [
+                "paquets"
+              ],
+              "hint": "Множественное число."
+            },
+            {
+              "q": "Une bouteille → trois ___. · Множественное число.",
+              "answers": [
+                "bouteilles"
+              ],
+              "hint": "Множественное число."
+            },
+            {
+              "q": "Une pomme → des ___. · Множественное число.",
+              "answers": [
+                "pommes"
+              ],
+              "hint": "Множественное число."
+            },
+            {
+              "q": "La tomate → ___ tomates. · Определённый артикль.",
+              "answers": [
+                "les"
+              ],
+              "hint": "Определённый артикль."
+            },
+            {
+              "q": "Un magasin → ___ magasins. · Неопределённый артикль.",
+              "answers": [
+                "des"
+              ],
+              "hint": "Неопределённый артикль."
+            },
+            {
+              "q": "Un pot → cinq ___. · Множественное число.",
+              "answers": [
+                "pots"
+              ],
+              "hint": "Множественное число."
+            },
+            {
+              "q": "Un cadeau → des ___. · Исключение на -eau.",
+              "answers": [
+                "cadeaux"
+              ],
+              "hint": "Исключение на -eau."
+            },
+            {
+              "q": "Un animal → des ___. · Исключение на -al.",
+              "answers": [
+                "animaux"
+              ],
+              "hint": "Исключение на -al."
+            },
+            {
+              "q": "Un prix → des ___. · Уже оканчивается на -x.",
+              "answers": [
+                "prix"
+              ],
+              "hint": "Уже оканчивается на -x."
+            },
+            {
+              "q": "Il propose → ils ___. · Глагол proposer.",
+              "answers": [
+                "proposent"
+              ],
+              "hint": "Глагол proposer."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Мои магазины",
+    "instruction": "Напишите 10 предложений: куда вы идёте за разными продуктами и что покупаете. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Используйте au, à la, à l’, aux.",
+      "Добавьте две фразы с chez.",
+      "Назовите несколько покупок во множественном числе."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Pour le pain, je vais {{0}} boulangerie.",
+      "Pour la viande, elle va {{1}} boucher.",
+      "Le samedi, nous allons {{2}} marché.",
+      "Pour le riz, vous allez {{3}}épicerie.",
+      "Après les courses, il va {{4}} caisses.",
+      "Je prends trois {{5}}.",
+      "Elle propose deux {{6}}.",
+      "Nous voulons quatre {{7}}.",
+      "Ils proposent trois {{8}}.",
+      "Tu regardes les {{9}}.",
+      "Le soir, je rentre {{10}}.",
+      "Nous {{11}} chez le fromager.",
+      "Vous {{12}} à la poissonnerie.",
+      "Ils {{13}} au supermarché.",
+      "La cliente parle à la {{14}}.",
+      "Je mets le lait dans le {{15}}.",
+      "Le {{16}} prépare le pain.",
+      "Le poissonnier vend du {{17}}.",
+      "Deux clients → deux {{18}}.",
+      "Une caisse → des {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "à la",
+        "options": [
+          "à la",
+          "à l'",
+          "bouteilles",
+          "allons"
+        ]
+      },
+      {
+        "answer": "chez le",
+        "options": [
+          "chez le",
+          "aux",
+          "produits",
+          "allez"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "pains",
+          "prix",
+          "vont"
+        ]
+      },
+      {
+        "answer": "à l'",
+        "options": [
+          "à l'",
+          "formules",
+          "chez moi",
+          "vendeuse"
+        ]
+      },
+      {
+        "answer": "aux",
+        "options": [
+          "aux",
+          "bouteilles",
+          "allons",
+          "panier"
+        ]
+      },
+      {
+        "answer": "pains",
+        "options": [
+          "pains",
+          "produits",
+          "allez",
+          "boulanger"
+        ]
+      },
+      {
+        "answer": "formules",
+        "options": [
+          "formules",
+          "prix",
+          "vont",
+          "poisson"
+        ]
+      },
+      {
+        "answer": "bouteilles",
+        "options": [
+          "bouteilles",
+          "chez moi",
+          "vendeuse",
+          "clients"
+        ]
+      },
+      {
+        "answer": "produits",
+        "options": [
+          "produits",
+          "allons",
+          "panier",
+          "caisses"
+        ]
+      },
+      {
+        "answer": "prix",
+        "options": [
+          "prix",
+          "allez",
+          "boulanger",
+          "à la"
+        ]
+      },
+      {
+        "answer": "chez moi",
+        "options": [
+          "chez moi",
+          "vont",
+          "poisson",
+          "chez le"
+        ]
+      },
+      {
+        "answer": "allons",
+        "options": [
+          "allons",
+          "vendeuse",
+          "clients",
+          "au"
+        ]
+      },
+      {
+        "answer": "allez",
+        "options": [
+          "allez",
+          "panier",
+          "caisses",
+          "à l'"
+        ]
+      },
+      {
+        "answer": "vont",
+        "options": [
+          "vont",
+          "boulanger",
+          "à la",
+          "aux"
+        ]
+      },
+      {
+        "answer": "vendeuse",
+        "options": [
+          "vendeuse",
+          "poisson",
+          "chez le",
+          "pains"
+        ]
+      },
+      {
+        "answer": "panier",
+        "options": [
+          "panier",
+          "clients",
+          "au",
+          "formules"
+        ]
+      },
+      {
+        "answer": "boulanger",
+        "options": [
+          "boulanger",
+          "caisses",
+          "à l'",
+          "bouteilles"
+        ]
+      },
+      {
+        "answer": "poisson",
+        "options": [
+          "poisson",
+          "à la",
+          "aux",
+          "produits"
+        ]
+      },
+      {
+        "answer": "clients",
+        "options": [
+          "clients",
+          "chez le",
+          "pains",
+          "prix"
+        ]
+      },
+      {
+        "answer": "caisses",
+        "options": [
+          "caisses",
+          "au",
+          "formules",
+          "chez moi"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-10-30"
+}

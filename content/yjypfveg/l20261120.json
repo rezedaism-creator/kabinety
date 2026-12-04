@@ -1,0 +1,1685 @@
+{
+  "id": "l20261120",
+  "date": "20 ноября",
+  "title": "Жильё и ремонт",
+  "subtitle": "Потренируйтесь описывать жильё, рассказывать о планах на ремонт и вежливо обращаться в строительную компанию.",
+  "book": "Mon alter ego 3 · Dossier 3, с. 56–57 · Leçon 1, с. 58–59",
+  "art": "painting",
+  "vocab": [
+    [
+      "le cadre de vie",
+      "условия жизни, среда обитания"
+    ],
+    [
+      "se révéler",
+      "оказываться"
+    ],
+    [
+      "lumineux, chaleureux, fonctionnel",
+      "светлый, уютный, функциональный"
+    ],
+    [
+      "une maison de plain-pied",
+      "одноэтажный дом"
+    ],
+    [
+      "en bord de mer / au bord de la mer",
+      "на берегу моря"
+    ],
+    [
+      "une façade en pierre",
+      "каменный фасад"
+    ],
+    [
+      "la luminosité dans toutes les pièces",
+      "свет во всех комнатах"
+    ],
+    [
+      "le potager",
+      "огород"
+    ],
+    [
+      "l’espace (m.) barbecue",
+      "зона барбекю"
+    ],
+    [
+      "la piscine",
+      "бассейн"
+    ],
+    [
+      "un style contemporain",
+      "современный стиль"
+    ],
+    [
+      "le parquet / le carrelage au sol",
+      "паркет / плитка на полу"
+    ],
+    [
+      "des couleurs neutres aux murs",
+      "нейтральные цвета на стенах"
+    ],
+    [
+      "le dressing",
+      "гардеробная"
+    ],
+    [
+      "une pièce bien-être type hammam",
+      "комната отдыха типа хаммама"
+    ],
+    [
+      "l’étiquette (f.) / la classe énergétique",
+      "класс энергоэффективности"
+    ],
+    [
+      "l’isolation (f.)",
+      "утепление, изоляция"
+    ],
+    [
+      "remplacer les fenêtres",
+      "заменить окна"
+    ],
+    [
+      "le chauffage, la ventilation",
+      "отопление, вентиляция"
+    ],
+    [
+      "une aide financière de l’État",
+      "финансовая помощь государства"
+    ],
+    [
+      "rembourser une partie des travaux",
+      "возместить часть расходов на ремонт"
+    ],
+    [
+      "le grenier",
+      "чердак"
+    ],
+    [
+      "moderniser, agrandir, rénover",
+      "модернизировать, расширить, отремонтировать"
+    ],
+    [
+      "intégralement / partiellement",
+      "полностью / частично"
+    ],
+    [
+      "l’agrandissement (m.)",
+      "расширение, пристройка"
+    ],
+    [
+      "la maîtrise d’œuvre",
+      "руководство строительными работами"
+    ],
+    [
+      "prendre en charge",
+      "взять на себя"
+    ],
+    [
+      "le chantier",
+      "стройка, ремонтные работы"
+    ],
+    [
+      "la maçonnerie, la plomberie",
+      "каменные работы, сантехника"
+    ],
+    [
+      "l’électricité, la peinture",
+      "электрика, покраска"
+    ],
+    [
+      "les matériaux durables",
+      "экологичные (долговечные) материалы"
+    ],
+    [
+      "la rénovation énergétique",
+      "ремонт для экономии энергии"
+    ],
+    [
+      "construite dans les années 1930",
+      "построенный в 1930-е годы"
+    ],
+    [
+      "les combles (m.)",
+      "мансарда, подкрышное пространство"
+    ],
+    [
+      "une pièce supplémentaire / en plus",
+      "дополнительная комната"
+    ],
+    [
+      "une chambre d’amis",
+      "гостевая комната"
+    ],
+    [
+      "la pièce de vie",
+      "гостиная, общая комната"
+    ],
+    [
+      "économe en énergie",
+      "экономичный по энергии"
+    ],
+    [
+      "convenir d’un rendez-vous",
+      "договориться о встрече"
+    ],
+    [
+      "avoir du cachet / du charme",
+      "иметь свой характер / очарование"
+    ],
+    [
+      "neuf, récent, ancien, rénové",
+      "новый, недавний, старый, отремонтированный"
+    ],
+    [
+      "la localisation",
+      "расположение"
+    ],
+    [
+      "un quartier calme",
+      "тихий район"
+    ],
+    [
+      "loin de tout",
+      "далеко от всего"
+    ],
+    [
+      "les commodités (f.)",
+      "удобства (магазины, транспорт и т. п.)"
+    ],
+    [
+      "en dehors de la ville / aux alentours",
+      "за городом / в окрестностях"
+    ],
+    [
+      "à l’écart",
+      "в стороне, на отшибе"
+    ],
+    [
+      "déménager",
+      "переезжать"
+    ],
+    [
+      "ça revient cher",
+      "это обходится дорого"
+    ],
+    [
+      "ça saute aux yeux",
+      "это бросается в глаза"
+    ],
+    [
+      "louer, le locataire, le propriétaire",
+      "снимать (сдавать), арендатор, владелец"
+    ],
+    [
+      "prévenir à l’avance",
+      "предупредить заранее"
+    ],
+    [
+      "un dossier de location",
+      "пакет документов для аренды"
+    ],
+    [
+      "prendre en considération",
+      "принимать во внимание"
+    ],
+    [
+      "il fait gris",
+      "пасмурно"
+    ],
+    [
+      "il a commencé à pleuvoir",
+      "пошёл дождь"
+    ],
+    [
+      "c’est courant",
+      "это обычное дело, так часто бывает"
+    ]
+  ],
+  "notes": [
+    [
+      "courant, fréquent",
+      "частый, обычный"
+    ],
+    [
+      "les commodités",
+      "удобства рядом с домом"
+    ],
+    [
+      "en dehors de la ville",
+      "за городом"
+    ],
+    [
+      "être retraité(e)",
+      "быть на пенсии"
+    ],
+    [
+      "le toit",
+      "крыша"
+    ],
+    [
+      "la demande",
+      "спрос"
+    ],
+    [
+      "faire quitter le logement à qqn",
+      "выселить кого-то"
+    ],
+    [
+      "une maison à un étage",
+      "дом с одним этажом над первым (по-русски — двухэтажный)"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "housing-words",
+      "title": "Слова для описания дома и ремонта",
+      "instruction": "Выберите выражение, которое подходит по смыслу.",
+      "items": [
+        {
+          "q": "Une maison … n’a pas d’étage.",
+          "answers": [
+            "de plain-pied"
+          ],
+          "options": [
+            "de plain-pied",
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités"
+          ]
+        },
+        {
+          "q": "Derrière la maison, nous avons un … avec des tomates et des courgettes.",
+          "answers": [
+            "potager"
+          ],
+          "options": [
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités",
+            "de plain-pied"
+          ]
+        },
+        {
+          "q": "Pour payer moins de chauffage, il faut améliorer l’… .",
+          "answers": [
+            "isolation"
+          ],
+          "options": [
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités",
+            "de plain-pied",
+            "potager"
+          ]
+        },
+        {
+          "q": "Ils veulent aménager les … pour créer une pièce supplémentaire.",
+          "answers": [
+            "combles"
+          ],
+          "options": [
+            "de plain-pied",
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités"
+          ]
+        },
+        {
+          "q": "Quand nos parents viennent, ils dorment dans la … .",
+          "answers": [
+            "chambre d’amis"
+          ],
+          "options": [
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités",
+            "de plain-pied"
+          ]
+        },
+        {
+          "q": "Le … a duré six mois.",
+          "answers": [
+            "chantier"
+          ],
+          "options": [
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités",
+            "de plain-pied",
+            "potager"
+          ]
+        },
+        {
+          "q": "Une maison … consomme peu d’électricité.",
+          "answers": [
+            "économe en énergie"
+          ],
+          "options": [
+            "de plain-pied",
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités"
+          ]
+        },
+        {
+          "q": "Ce village est joli, mais loin de toutes les … .",
+          "answers": [
+            "commodités"
+          ],
+          "options": [
+            "potager",
+            "isolation",
+            "combles",
+            "chambre d’amis",
+            "chantier",
+            "économe en énergie",
+            "commodités",
+            "de plain-pied"
+          ]
+        },
+        {
+          "q": "Pour renouveler l’air dans la maison, il faut améliorer la … .",
+          "answers": [
+            "ventilation"
+          ],
+          "options": [
+            "peinture",
+            "ventilation",
+            "luminosité"
+          ]
+        },
+        {
+          "q": "Pour cultiver des légumes, on veut aménager un … .",
+          "answers": [
+            "potager"
+          ],
+          "options": [
+            "dressing",
+            "grenier",
+            "potager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing-definitions",
+      "title": "Что это значит?",
+      "instruction": "Подберите к каждому определению или ситуации подходящее выражение.",
+      "items": [
+        {
+          "q": "La personne qui loue un logement et paie un loyer.",
+          "answers": [
+            "le locataire"
+          ],
+          "options": [
+            "le toit",
+            "le grenier",
+            "le locataire",
+            "le propriétaire",
+            "la maçonnerie",
+            "la plomberie"
+          ]
+        },
+        {
+          "q": "La partie supérieure de la maison qui la protège de la pluie.",
+          "answers": [
+            "le toit"
+          ],
+          "options": [
+            "le grenier",
+            "le locataire",
+            "le propriétaire",
+            "la maçonnerie",
+            "la plomberie",
+            "le toit"
+          ]
+        },
+        {
+          "q": "Les travaux sur l’eau : tuyaux, robinets, douche.",
+          "answers": [
+            "la plomberie"
+          ],
+          "options": [
+            "le locataire",
+            "le propriétaire",
+            "la maçonnerie",
+            "la plomberie",
+            "le toit",
+            "le grenier"
+          ]
+        },
+        {
+          "q": "La personne à qui appartient le logement.",
+          "answers": [
+            "le propriétaire"
+          ],
+          "options": [
+            "le propriétaire",
+            "la maçonnerie",
+            "la plomberie",
+            "le toit",
+            "le grenier",
+            "le locataire"
+          ]
+        },
+        {
+          "q": "L’espace sous le toit où on range des choses.",
+          "answers": [
+            "le grenier"
+          ],
+          "options": [
+            "la maçonnerie",
+            "la plomberie",
+            "le toit",
+            "le grenier",
+            "le locataire",
+            "le propriétaire"
+          ]
+        },
+        {
+          "q": "Les travaux de construction avec des pierres, des briques, du béton.",
+          "answers": [
+            "la maçonnerie"
+          ],
+          "options": [
+            "la plomberie",
+            "le toit",
+            "le grenier",
+            "le locataire",
+            "le propriétaire",
+            "la maçonnerie"
+          ]
+        },
+        {
+          "q": "On veut ajouter une pièce en construisant à côté de la maison.",
+          "answers": [
+            "l’agrandissement"
+          ],
+          "options": [
+            "la peinture",
+            "l’isolation",
+            "l’agrandissement"
+          ]
+        },
+        {
+          "q": "On veut poser des robinets et refaire les tuyaux.",
+          "answers": [
+            "la plomberie"
+          ],
+          "options": [
+            "la plomberie",
+            "l’électricité",
+            "la maçonnerie"
+          ]
+        },
+        {
+          "q": "On veut revoir les câbles et les prises.",
+          "answers": [
+            "l’électricité"
+          ],
+          "options": [
+            "la plomberie",
+            "l’électricité",
+            "la peinture"
+          ]
+        },
+        {
+          "q": "On veut décider avec l’entreprise quand se rencontrer.",
+          "answers": [
+            "convenir d’un rendez-vous"
+          ],
+          "options": [
+            "prendre en charge",
+            "prévenir à l’avance",
+            "convenir d’un rendez-vous"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing-translation",
+      "title": "Жильё и ремонт в контексте",
+      "instruction": "Переведите фразы на французский. В последних двух заданиях соберите фразу из фрагментов.",
+      "items": [
+        {
+          "q": "Мы хотим заменить окна.",
+          "answers": [
+            "Nous voulons remplacer les fenêtres.",
+            "On veut remplacer les fenêtres."
+          ]
+        },
+        {
+          "q": "Мы хотели бы утеплить чердак.",
+          "answers": [
+            "Nous aimerions isoler le grenier.",
+            "Nous voudrions isoler le grenier.",
+            "On aimerait isoler le grenier.",
+            "On voudrait isoler le grenier."
+          ]
+        },
+        {
+          "q": "Это обходится дорого. (О ремонте.)",
+          "answers": [
+            "Ça revient cher.",
+            "Cela revient cher."
+          ]
+        },
+        {
+          "q": "Владелец живёт в тихом районе.",
+          "answers": [
+            "Le propriétaire vit dans un quartier calme.",
+            "Le propriétaire habite dans un quartier calme."
+          ]
+        },
+        {
+          "q": "Мы снимаем одноэтажный дом.",
+          "answers": [
+            "Nous louons une maison de plain-pied.",
+            "On loue une maison de plain-pied."
+          ]
+        },
+        {
+          "q": "Нужно предупредить арендатора заранее.",
+          "answers": [
+            "Il faut prévenir le locataire à l’avance.",
+            "On doit prévenir le locataire à l’avance.",
+            "Nous devons prévenir le locataire à l’avance."
+          ]
+        },
+        {
+          "q": "Нам нужна дополнительная комната.",
+          "answers": [
+            "Nous avons besoin d’une pièce supplémentaire.",
+            "Nous avons besoin d’une pièce en plus.",
+            "On a besoin d’une pièce supplémentaire.",
+            "On a besoin d’une pièce en plus."
+          ]
+        },
+        {
+          "q": "Государство возместило часть расходов на ремонт.",
+          "answers": [
+            "L’État a remboursé une partie des travaux."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Мы хотели бы договориться о встрече».",
+          "answers": [
+            "Nous voudrions convenir d’un rendez-vous."
+          ],
+          "pieces": [
+            "Nous voudrions",
+            "convenir",
+            "d’un rendez-vous."
+          ]
+        },
+        {
+          "q": "Соберите фразу «У дома каменный фасад».",
+          "answers": [
+            "La maison a une façade en pierre."
+          ],
+          "pieces": [
+            "La maison",
+            "a",
+            "une façade en pierre."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "wish",
+      "title": "Желание и намерение",
+      "rules": [
+        "Если оба действия относятся к одному субъекту, используйте инфинитив.",
+        "После avoir envie, avoir besoin и avoir l’intention перед инфинитивом ставится de."
+      ],
+      "ruleCards": [
+        {
+          "title": "Инфинитив и que + subjonctif",
+          "text": "Если оба действия относятся к одному субъекту, используйте инфинитив. После vouloir, souhaiter, aimer, désirer и préférer он идёт сразу. Если у второго действия своё подлежащее, после этих глаголов употребляйте que и subjonctif.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Nous souhaitons [[réaliser]] des travaux.",
+              "Мы хотим провести ремонт."
+            ],
+            [
+              "On voudrait [[avoir]] une pièce en plus.",
+              "Хотелось бы иметь ещё одну комнату."
+            ],
+            [
+              "Nous voudrions [[que la maison soit]] plus économe en énergie.",
+              "Мы хотели бы, чтобы дом расходовал меньше энергии."
+            ],
+            [
+              "On aimerait bien [[que cette pièce devienne]] une chambre d’amis.",
+              "Хотелось бы, чтобы эта комната стала гостевой."
+            ]
+          ]
+        },
+        {
+          "title": "Обороты с de и глагол espérer",
+          "text": "После avoir envie, avoir besoin и avoir l’intention перед инфинитивом ставится de. При разных субъектах avoir envie и avoir besoin допускают que + subjonctif. После espérer que употребляйте indicatif, например futur simple для будущего действия.",
+          "kind": "note",
+          "examples": [
+            [
+              "On a besoin [[d’avoir]] une pièce en plus.",
+              "Нам нужна ещё одна комната."
+            ],
+            [
+              "J’ai besoin [[que vous veniez]] demain.",
+              "Мне нужно, чтобы вы пришли завтра."
+            ],
+            [
+              "Nous n’avions pas l’intention [[de la refaire]].",
+              "Мы не собирались её переделывать."
+            ],
+            [
+              "J’espère [[que les travaux seront finis]] en mai.",
+              "Надеюсь, что ремонт закончится в мае."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        [
+          "Nous souhaitons réaliser des travaux.",
+          "Мы хотим провести ремонт."
+        ],
+        [
+          "On souhaite que la cuisine soit plus spacieuse.",
+          "Хочется, чтобы кухня была просторнее."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "wish-practice",
+          "title": "Инфинитив или subjonctif",
+          "instruction": "Раскройте скобки и введите только форму глагола. В последних двух заданиях выберите форму и соберите фразу.",
+          "items": [
+            {
+              "q": "Nous souhaitons (refaire) la salle de bains.",
+              "answers": [
+                "refaire"
+              ]
+            },
+            {
+              "q": "Nous voudrions que l’entreprise (venir) la semaine prochaine.",
+              "answers": [
+                "vienne"
+              ]
+            },
+            {
+              "q": "J’aimerais que la cuisine (être) plus lumineuse.",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "On a envie de (transformer) le grenier en bureau.",
+              "answers": [
+                "transformer"
+              ]
+            },
+            {
+              "q": "Ils ont besoin que vous leur (faire) un devis.",
+              "answers": [
+                "fassiez"
+              ]
+            },
+            {
+              "q": "Je préfère que les travaux (finir) avant l’hiver.",
+              "answers": [
+                "finissent"
+              ]
+            },
+            {
+              "q": "Nous n’avons pas l’intention de (vendre) la maison.",
+              "answers": [
+                "vendre"
+              ]
+            },
+            {
+              "q": "Claire aimerait que son mari (prendre) un rendez-vous.",
+              "answers": [
+                "prenne"
+              ]
+            },
+            {
+              "q": "Nous souhaitons que la maison (être) plus économe en énergie.",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "J’espère que les travaux … finis en mai.",
+              "answers": [
+                "seront"
+              ],
+              "options": [
+                "soient",
+                "seront",
+                "serait"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы хотели бы, чтобы эта комната стала гостевой».",
+              "answers": [
+                "On aimerait bien que cette pièce devienne une chambre d’amis."
+              ],
+              "pieces": [
+                "On aimerait bien",
+                "que cette pièce",
+                "devienne",
+                "une chambre d’amis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "title": "Формы subjonctif présent",
+      "rules": [
+        "Для большинства глаголов уберите -ent у формы ils в présent.",
+        "У большинства глаголов формы nous и vous совпадают с imparfait."
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы je, tu, il и ils",
+          "text": "Для большинства глаголов уберите -ent у формы ils в présent. К оставшейся основе прибавьте -e, -es, -e или -ent.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il faut que tu [[écrives]] à l’entreprise.",
+              "Вам нужно написать в компанию."
+            ],
+            [
+              "Claire aimerait que son mari [[prenne]] un rendez-vous.",
+              "Клер хотела бы, чтобы её муж записался на встречу."
+            ],
+            [
+              "Je préfère que les travaux [[finissent]] avant l’hiver.",
+              "Я предпочитаю, чтобы ремонт закончился до зимы."
+            ],
+            [
+              "On voudrait que le salon [[devienne]] plus grand.",
+              "Хотелось бы, чтобы гостиная стала больше."
+            ]
+          ]
+        },
+        {
+          "title": "Формы nous, vous и особые основы",
+          "text": "У большинства глаголов формы nous и vous совпадают с imparfait. У ряда глаголов есть особые формы, например soit, ait, fassiez, puissiez, allions и saches.",
+          "kind": "note",
+          "examples": [
+            [
+              "Elle souhaite que vous [[preniez]] en charge tous les travaux.",
+              "Она хочет, чтобы вы взяли на себя весь ремонт."
+            ],
+            [
+              "Il faut que nous [[choisissions]] des matériaux durables.",
+              "Нам нужно выбрать долговечные материалы."
+            ],
+            [
+              "Nous souhaitons que la maison [[ait]] une pièce en plus.",
+              "Мы хотим, чтобы в доме была ещё одна комната."
+            ],
+            [
+              "Ils aimeraient que nous [[allions]] voir le chantier.",
+              "Они хотели бы, чтобы мы пошли посмотреть стройку."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        [
+          "J’ai besoin que vous veniez demain.",
+          "Мне нужно, чтобы вы пришли завтра."
+        ],
+        [
+          "Je veux que tu partes.",
+          "Я хочу, чтобы вы ушли."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "subjunctive-forms",
+          "title": "Формы subjonctif",
+          "instruction": "Поставьте глагол в subjonctif présent и введите только его форму.",
+          "items": [
+            {
+              "q": "Il faut que tu (écrire) à l’entreprise.",
+              "answers": [
+                "écrives"
+              ]
+            },
+            {
+              "q": "Je voudrais que vous (pouvoir) venir lundi.",
+              "answers": [
+                "puissiez"
+              ]
+            },
+            {
+              "q": "Nous souhaitons que la maison (avoir) une pièce en plus.",
+              "answers": [
+                "ait"
+              ]
+            },
+            {
+              "q": "Ils aimeraient que nous (aller) voir le chantier.",
+              "answers": [
+                "allions"
+              ]
+            },
+            {
+              "q": "Je veux que tu (savoir) la vérité.",
+              "answers": [
+                "saches"
+              ]
+            },
+            {
+              "q": "On voudrait que le salon (devenir) plus grand.",
+              "answers": [
+                "devienne"
+              ]
+            },
+            {
+              "q": "Il faut que nous (choisir) des matériaux durables.",
+              "answers": [
+                "choisissions"
+              ]
+            },
+            {
+              "q": "Elle souhaite que vous (prendre) en charge tous les travaux.",
+              "answers": [
+                "preniez"
+              ]
+            },
+            {
+              "q": "Il faut qu’il (faire) un devis.",
+              "answers": [
+                "fasse"
+              ]
+            },
+            {
+              "q": "Nous souhaitons que tu (venir) voir le chantier.",
+              "answers": [
+                "viennes"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politeness",
+      "title": "Вежливые просьбы",
+      "rules": [
+        "Чтобы смягчить просьбу или выразить желание, используйте conditionnel présent.",
+        "У форм futur simple и conditionnel одна основа, поэтому проверяйте окончание."
+      ],
+      "ruleCards": [
+        {
+          "title": "Conditionnel présent",
+          "text": "Чтобы смягчить просьбу или выразить желание, используйте conditionnel présent. К основе futur simple прибавьте окончания -ais, -ais, -ait, -ions, -iez, -aient.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Nous [[souhaiterions]] réaliser des travaux.",
+              "Мы хотели бы провести ремонт."
+            ],
+            [
+              "Nous [[aimerions]] réorganiser certains espaces.",
+              "Мы хотели бы изменить планировку некоторых помещений."
+            ],
+            [
+              "Nous [[voudrions]] que la maison soit plus économe.",
+              "Мы хотели бы, чтобы дом потреблял меньше энергии."
+            ],
+            [
+              "[[Pourriez-vous]] nous contacter ?",
+              "Не могли бы вы связаться с нами?"
+            ]
+          ]
+        },
+        {
+          "title": "Будущее время и вежливое желание",
+          "text": "У форм futur simple и conditionnel одна основа, поэтому проверяйте окончание. В первом лице множественного числа -ons указывает на будущее, а -ions передаёт вежливое желание в этих фразах.",
+          "kind": "note",
+          "examples": [
+            [
+              "Nous [[aimerons]] cette maison.",
+              "Нам понравится этот дом."
+            ],
+            [
+              "Nous [[aimerions]] agrandir cette maison.",
+              "Мы хотели бы расширить этот дом."
+            ],
+            [
+              "Nous [[voudrons]] un devis.",
+              "Нам понадобится смета."
+            ],
+            [
+              "Nous [[voudrions]] un devis.",
+              "Мы хотели бы получить смету."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        [
+          "Vous auriez un rendez-vous jeudi ?",
+          "У вас найдётся время для встречи в четверг?"
+        ],
+        [
+          "J’aimerais avoir plus d’informations.",
+          "Мне хотелось бы получить больше информации."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "polite-requests",
+          "title": "Просьбы и пожелания",
+          "instruction": "Перепишите фразы целиком. Поставьте глагол просьбы или желания в conditionnel présent.",
+          "items": [
+            {
+              "q": "Nous souhaitons rénover notre appartement.",
+              "answers": [
+                "Nous souhaiterions rénover notre appartement."
+              ]
+            },
+            {
+              "q": "Pouvez-vous nous envoyer un devis ?",
+              "answers": [
+                "Pourriez-vous nous envoyer un devis ?",
+                "Vous pourriez nous envoyer un devis ?",
+                "Est-ce que vous pourriez nous envoyer un devis ?"
+              ]
+            },
+            {
+              "q": "J’aime avoir plus d’informations.",
+              "answers": [
+                "J’aimerais avoir plus d’informations."
+              ]
+            },
+            {
+              "q": "Nous voulons que les travaux commencent en mars.",
+              "answers": [
+                "Nous voudrions que les travaux commencent en mars."
+              ]
+            },
+            {
+              "q": "Vous avez un rendez-vous jeudi ?",
+              "answers": [
+                "Vous auriez un rendez-vous jeudi ?",
+                "Auriez-vous un rendez-vous jeudi ?",
+                "Est-ce que vous auriez un rendez-vous jeudi ?"
+              ]
+            },
+            {
+              "q": "Nous voulons convenir d’un rendez-vous.",
+              "answers": [
+                "Nous voudrions convenir d’un rendez-vous."
+              ]
+            },
+            {
+              "q": "Nous souhaitons remplacer les fenêtres.",
+              "answers": [
+                "Nous souhaiterions remplacer les fenêtres."
+              ]
+            },
+            {
+              "q": "Je veux agrandir la maison.",
+              "answers": [
+                "Je voudrais agrandir la maison."
+              ]
+            },
+            {
+              "q": "Pouvez-vous nous contacter demain ?",
+              "answers": [
+                "Pourriez-vous nous contacter demain ?",
+                "Vous pourriez nous contacter demain ?",
+                "Est-ce que vous pourriez nous contacter demain ?"
+              ]
+            },
+            {
+              "q": "J’aime réorganiser cette pièce.",
+              "answers": [
+                "J’aimerais réorganiser cette pièce."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing-phrases",
+      "title": "Как описать жильё и район",
+      "rules": [
+        "Запоминайте устойчивые сочетания целиком.",
+        "Critère мужского рода."
+      ],
+      "ruleCards": [
+        {
+          "title": "Место и признаки жилья",
+          "text": "Запоминайте устойчивые сочетания целиком. У au bord de la mer и en bord de mer разная структура, а для города и деревни используются en ville и à la campagne.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Vivre [[au bord de la mer]].",
+              "Жить на берегу моря."
+            ],
+            [
+              "Une maison [[en bord de mer]].",
+              "Дом на берегу моря."
+            ],
+            [
+              "Vivre [[à la campagne]].",
+              "Жить за городом, в сельской местности."
+            ],
+            [
+              "Vivre [[en ville]].",
+              "Жить в городе."
+            ]
+          ]
+        },
+        {
+          "title": "Порядок слов и управление",
+          "text": "Critère мужского рода. При перечислении используйте le premier critère и le critère suivant. После quelqu’un перед прилагательным ставьте de. В être habitué à дополнение с à можно заменить на y, а «всё более» перед прилагательным передаётся через de plus en plus.",
+          "kind": "note",
+          "examples": [
+            [
+              "[[Le premier critère]], c’est la localisation.",
+              "Первый критерий — расположение."
+            ],
+            [
+              "Le propriétaire choisit [[quelqu’un de plus riche]].",
+              "Владелец выбирает кого-то побогаче."
+            ],
+            [
+              "Nous [[y]] sommes habitués.",
+              "Мы к этому привыкли."
+            ],
+            [
+              "Vivre à la campagne devient [[de plus en plus]] populaire.",
+              "Жить за городом становится всё популярнее."
+            ]
+          ]
+        }
+      ],
+      "examples": [
+        [
+          "Le propriétaire choisit quelqu’un de plus riche.",
+          "Владелец выбирает кого-то побогаче."
+        ],
+        [
+          "Nous y sommes habitués.",
+          "Мы к этому привыкли."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "housing-structures",
+          "title": "Место, критерии и привычки",
+          "instruction": "Дополните фразы. Там, где даны фрагменты, соберите целую фразу.",
+          "items": [
+            {
+              "q": "Il préfère vivre … (в городе).",
+              "answers": [
+                "en ville"
+              ],
+              "options": [
+                "à ville",
+                "en ville",
+                "à la ville"
+              ]
+            },
+            {
+              "q": "Elle habite … (в сельской местности).",
+              "answers": [
+                "à la campagne"
+              ],
+              "options": [
+                "en campagne",
+                "à campagne",
+                "à la campagne"
+              ]
+            },
+            {
+              "q": "Une maison en bord … (на берегу моря).",
+              "answers": [
+                "de mer"
+              ],
+              "options": [
+                "de la mer",
+                "des mers",
+                "de mer"
+              ]
+            },
+            {
+              "q": "Vivre au bord … (на берегу моря).",
+              "answers": [
+                "de la mer"
+              ],
+              "options": [
+                "de la mer",
+                "de mer",
+                "des mers"
+              ]
+            },
+            {
+              "q": "… critère, c’est la localisation.",
+              "answers": [
+                "Le premier"
+              ],
+              "options": [
+                "Le premier",
+                "La première",
+                "Le première"
+              ]
+            },
+            {
+              "q": "Le critère …, c’est l’isolation. Укажите следующий пункт списка.",
+              "answers": [
+                "suivant"
+              ],
+              "options": [
+                "suivante",
+                "suivant",
+                "premier"
+              ]
+            },
+            {
+              "q": "Le propriétaire choisit quelqu’un … plus riche. Введите предлог.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous sommes habitués à ce quartier. → Nous … sommes habitués. Введите местоимение.",
+              "answers": [
+                "y"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Жить в городе становится всё популярнее».",
+              "answers": [
+                "Vivre en ville devient de plus en plus populaire."
+              ],
+              "pieces": [
+                "Vivre en ville",
+                "devient",
+                "de plus en plus populaire."
+              ]
+            },
+            {
+              "q": "Соберите фразу «У владельца дом на берегу моря».",
+              "answers": [
+                "Le propriétaire a une maison en bord de mer."
+              ],
+              "pieces": [
+                "Le propriétaire",
+                "a une maison",
+                "en bord de mer."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "C’est habituel pendant tout l’hiver."
+      ],
+      "rule": "Состояние описывает прилагательное. Tout l’hiver означает «всю зиму».",
+      "from": "C’est habituer pendant tous les l’hiver."
+    },
+    {
+      "answers": [
+        "Le premier critère"
+      ],
+      "rule": "Critère мужского рода, поэтому le premier.",
+      "from": "Première critère"
+    },
+    {
+      "answers": [
+        "Le critère suivant"
+      ],
+      "rule": "При перечислении используйте le critère suivant.",
+      "from": "Le prochain critère"
+    },
+    {
+      "answers": [
+        "au bord de la mer",
+        "en bord de mer"
+      ],
+      "rule": "À + le даёт au. В en bord de mer артикля перед mer нет.",
+      "from": "à le bord des mers / en bord des mers"
+    },
+    {
+      "answers": [
+        "louer quelque chose"
+      ],
+      "rule": "Louer — глагол, le loyer — арендная плата.",
+      "from": "loyer quelque chose"
+    },
+    {
+      "answers": [
+        "Je fais toujours attention aux grandes fenêtres."
+      ],
+      "rule": "Faire attention à, с множественным числом aux. Fenêtre женского рода.",
+      "from": "J’ai toujours faire attention pour le grand fenêtre."
+    },
+    {
+      "answers": [
+        "quelque chose dans un quartier calme"
+      ],
+      "rule": "Место обозначается предлогом dans.",
+      "from": "quelque chose d’un quartier calme"
+    },
+    {
+      "answers": [
+        "une maison de plain-pied"
+      ],
+      "rule": "De plain-pied означает «одноэтажный».",
+      "from": "une maison de plombier"
+    },
+    {
+      "answers": [
+        "Nous avons passé beaucoup de temps…"
+      ],
+      "rule": "В выражении passer du temps используется avoir.",
+      "from": "Nous sommes passés beaucoup de temps…"
+    },
+    {
+      "answers": [
+        "Ils ont fait ces travaux."
+      ],
+      "rule": "Passé composé глагола faire строится с avoir.",
+      "from": "Ils sont faits ces travaux."
+    },
+    {
+      "answers": [
+        "l’État a remboursé"
+      ],
+      "rule": "Государство в этом значении обозначается словом l’État в единственном числе.",
+      "from": "les états a remboursé"
+    },
+    {
+      "answers": [
+        "Il est retraité."
+      ],
+      "rule": "Быть на пенсии — être retraité.",
+      "from": "Il est pensionnate."
+    },
+    {
+      "answers": [
+        "Il travaille toujours dans sa maison."
+      ],
+      "rule": "Toujours ставится после глагола. Место обозначается сочетанием dans sa maison.",
+      "from": "Il toujours travaille en maison."
+    },
+    {
+      "answers": [
+        "quand il travaillait"
+      ],
+      "rule": "Продолжительное действие в прошлом передаёт imparfait.",
+      "from": "quand il est travaillé"
+    },
+    {
+      "answers": [
+        "Ils ont déménagé de Moscou à Kazan."
+      ],
+      "rule": "Passé composé глагола déménager строится с avoir.",
+      "from": "Ils déménagé de Moscou à Kazan."
+    },
+    {
+      "answers": [
+        "Elle devient de plus en plus populaire."
+      ],
+      "rule": "«Всё более» перед прилагательным — de plus en plus.",
+      "from": "Elle devient plus and plus populaire."
+    },
+    {
+      "answers": [
+        "à un étage"
+      ],
+      "rule": "Étage мужского рода и означает «этаж», étape означает «этап».",
+      "from": "à une étape",
+      "prompt": "Речь об этаже."
+    },
+    {
+      "answers": [
+        "vivre à la campagne / en ville"
+      ],
+      "rule": "Употребляйте à la campagne и en ville.",
+      "from": "vivre à campagne / à ville"
+    },
+    {
+      "answers": [
+        "il est possible d’avoir…",
+        "on peut avoir…"
+      ],
+      "rule": "После il est possible перед инфинитивом ставится de. После on peut инфинитив идёт сразу.",
+      "from": "c’est possible avoir…"
+    },
+    {
+      "answers": [
+        "un immeuble avec beaucoup d’étages"
+      ],
+      "rule": "Immeuble — многоквартирный дом. После beaucoup ставится de или d’.",
+      "from": "un meuble avec beaucoup des étals"
+    },
+    {
+      "answers": [
+        "nous y sommes habitués"
+      ],
+      "rule": "В être habitué à дополнение с à можно заменить местоимением y.",
+      "from": "nous sommes habitués avec ça"
+    },
+    {
+      "answers": [
+        "De nouveaux immeubles apparaissent sans cesse."
+      ],
+      "rule": "Перед существительным во множественном числе употребляйте nouveaux. Перед таким прилагательным des обычно переходит в de.",
+      "from": "Il apparaît toujours de nouveau immeubles."
+    },
+    {
+      "answers": [
+        "ma copine"
+      ],
+      "rule": "Copine женского рода, поэтому ma.",
+      "from": "mon copine"
+    },
+    {
+      "answers": [
+        "nos amis ont acheté"
+      ],
+      "rule": "Перед amis во множественном числе употребляйте nos.",
+      "from": "notre amis ont acheté"
+    },
+    {
+      "answers": [
+        "beaucoup d’eau"
+      ],
+      "rule": "После beaucoup перед eau ставится d’.",
+      "from": "beaucoup de l’eau"
+    },
+    {
+      "answers": [
+        "choisit quelqu’un de plus riche"
+      ],
+      "rule": "В настоящем времени il choisit пишется с t. После quelqu’un перед прилагательным ставится de.",
+      "from": "choisi quelqu’un plus riche",
+      "prompt": "Речь о выборе в настоящем времени."
+    },
+    {
+      "answers": [
+        "si vous êtes étudiant"
+      ],
+      "rule": "Статус учащегося выражается глаголом être.",
+      "from": "si vous avez étudiant"
+    },
+    {
+      "answers": [
+        "je ne suis pas sûre"
+      ],
+      "rule": "В женском роде употребляйте sûre.",
+      "from": "je ne suis pas sûr",
+      "prompt": "Говорит женщина."
+    },
+    {
+      "answers": [
+        "nous aimerions / nous voudrions"
+      ],
+      "rule": "Вежливое желание передаётся conditionnel présent.",
+      "from": "nous aimerons / nous voudrons",
+      "prompt": "Вежливое желание в письме."
+    },
+    {
+      "answers": [
+        "on aimerait bien que ça devienne…"
+      ],
+      "rule": "После aimer que употребляется subjonctif.",
+      "from": "on aimerait bien que ça devient…"
+    },
+    {
+      "answers": [
+        "une cuisine spacieuse"
+      ],
+      "rule": "Просторная — spacieuse, форма женского рода.",
+      "from": "une cuisine spécieuse"
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Закрепление исправлений",
+      "instruction": "Найдите ошибку и перепишите правильно. Это новые фразы на конструкции, которые разбирались на уроке.",
+      "items": [
+        {
+          "q": "C’est habituer en hiver.",
+          "answers": [
+            "C’est habituel en hiver."
+          ],
+          "explanation": "Состояние описывает прилагательное. Tout l’hiver означает «всю зиму»."
+        },
+        {
+          "q": "La premier critère, c’est la localisation.",
+          "answers": [
+            "Le premier critère, c’est la localisation."
+          ],
+          "explanation": "Critère мужского рода, поэтому le premier."
+        },
+        {
+          "q": "Nous vivons à le bord de la mer.",
+          "answers": [
+            "Nous vivons au bord de la mer."
+          ],
+          "explanation": "À + le даёт au. В en bord de mer артикля перед mer нет."
+        },
+        {
+          "q": "Nous voulons loyer un appartement.",
+          "answers": [
+            "Nous voulons louer un appartement."
+          ],
+          "explanation": "Louer — глагол, le loyer — арендная плата."
+        },
+        {
+          "q": "Je fais attention à les grandes fenêtres.",
+          "answers": [
+            "Je fais attention aux grandes fenêtres."
+          ],
+          "explanation": "Faire attention à, с множественным числом aux. Fenêtre женского рода."
+        },
+        {
+          "q": "Ils sont passé du temps sur le chantier.",
+          "answers": [
+            "Ils ont passé du temps sur le chantier."
+          ],
+          "explanation": "В выражении passer du temps используется avoir."
+        },
+        {
+          "q": "Nous sommes fait ces travaux.",
+          "answers": [
+            "Nous avons fait ces travaux."
+          ],
+          "explanation": "Passé composé глагола faire строится с avoir."
+        },
+        {
+          "q": "Nous sommes déménagé en ville.",
+          "answers": [
+            "Nous avons déménagé en ville."
+          ],
+          "explanation": "Passé composé глагола déménager строится с avoir."
+        },
+        {
+          "q": "Le locataire vit à campagne.",
+          "answers": [
+            "Le locataire vit à la campagne."
+          ],
+          "explanation": "Употребляйте à la campagne и en ville."
+        },
+        {
+          "q": "Il est possible avoir une pièce en plus.",
+          "answers": [
+            "Il est possible d’avoir une pièce en plus.",
+            "On peut avoir une pièce en plus."
+          ],
+          "explanation": "После il est possible перед инфинитивом ставится de. После on peut инфинитив идёт сразу."
+        },
+        {
+          "q": "Nous aimerions que la cuisine devient plus lumineuse.",
+          "answers": [
+            "Nous aimerions que la cuisine devienne plus lumineuse."
+          ],
+          "explanation": "После aimer que употребляется subjonctif."
+        },
+        {
+          "q": "La pièce de vie est spécieuse.",
+          "answers": [
+            "La pièce de vie est spacieuse."
+          ],
+          "explanation": "Просторная — spacieuse, форма женского рода."
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Ваш проект",
+    "instruction": "Напишите письмо из 8–10 предложений в строительную компанию. Опишите своё жильё, объясните, что и почему вы хотели бы изменить, и попросите о встрече. Используйте инфинитив, que + subjonctif и conditionnel de politesse. Отправьте письмо преподавателю.",
+    "prompts": [
+      "Как вы поприветствуете адресата?",
+      "Какое у вас жильё?",
+      "Где оно находится?",
+      "Какую часть жилья вы хотите отремонтировать?",
+      "Почему эти работы нужны?",
+      "Что вы хотели бы сделать в первую очередь?",
+      "Каким вы хотите видеть помещение после ремонта?",
+      "Что вы хотели бы поручить компании?",
+      "Как вы вежливо попросите о встрече?",
+      "Как вы завершите письмо?"
+    ]
+  },
+  "final": {
+    "title": "Un projet de rénovation",
+    "paragraphs": [
+      "Nous habitons dans une maison {{0}} {{1}}. La pièce de vie est {{2}}, mais nous aimerions améliorer l’{{3}} pour que la maison soit plus {{4}}.",
+      "Nous voudrions aussi aménager les {{5}}. Nous aimerions que cet espace {{6}} une chambre d’amis et que votre entreprise {{7}} en charge les travaux. Pourriez-vous nous envoyer un {{8}} ? {{9}} aussi nous proposer un rendez-vous ?"
+    ],
+    "gaps": [
+      {
+        "answer": "de plain-pied",
+        "options": [
+          "de plain-pied",
+          "de plain pied",
+          "à plain-pied"
+        ]
+      },
+      {
+        "answer": "à la campagne",
+        "options": [
+          "en campagne",
+          "à la campagne",
+          "à campagne"
+        ]
+      },
+      {
+        "answer": "lumineuse",
+        "options": [
+          "lumineuse",
+          "lumineux",
+          "luminosité"
+        ]
+      },
+      {
+        "answer": "isolation",
+        "options": [
+          "isolations",
+          "isolation",
+          "étiquette"
+        ]
+      },
+      {
+        "answer": "économe en énergie",
+        "options": [
+          "énergie économe",
+          "économe en énergie",
+          "économes en énergie"
+        ]
+      },
+      {
+        "answer": "combles",
+        "options": [
+          "toit",
+          "grenier",
+          "combles"
+        ]
+      },
+      {
+        "answer": "devienne",
+        "options": [
+          "devient",
+          "devienne",
+          "devenir"
+        ]
+      },
+      {
+        "answer": "prenne",
+        "options": [
+          "prendre",
+          "prend",
+          "prenne"
+        ]
+      },
+      {
+        "answer": "devis",
+        "options": [
+          "devis",
+          "remboursement",
+          "chantier"
+        ]
+      },
+      {
+        "answer": "Pourriez-vous",
+        "options": [
+          "Pourriez-vous",
+          "Pourriez-nous",
+          "Pourrait-vous"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-20"
+}

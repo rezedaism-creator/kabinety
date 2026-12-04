@@ -1,0 +1,1445 @@
+{
+  "id": "l20261120",
+  "date": "20 ноября",
+  "art": "street",
+  "title": "Покупки и продукты",
+  "subtitle": "Вы потренируетесь говорить, куда и за чем идёте, и задавать вопросы о покупках.",
+  "book": "Édito A1 · Unité 3 · Qu’est-ce qu’on mange ? · с. 50 (L’essentiel)",
+  "vocab": [
+    [
+      "faire les courses",
+      "делать покупки (продукты)"
+    ],
+    [
+      "les achats (m.)",
+      "покупки"
+    ],
+    [
+      "acheter en ligne",
+      "покупать онлайн"
+    ],
+    [
+      "payer en ligne",
+      "платить онлайн"
+    ],
+    [
+      "un panier",
+      "корзина"
+    ],
+    [
+      "le marché",
+      "рынок"
+    ],
+    [
+      "le supermarché",
+      "супермаркет"
+    ],
+    [
+      "la boulangerie",
+      "булочная"
+    ],
+    [
+      "le fromager",
+      "продавец сыра"
+    ],
+    [
+      "le vendredi",
+      "по пятницам"
+    ],
+    [
+      "les fruits et légumes de saison",
+      "сезонные фрукты и овощи"
+    ],
+    [
+      "une salade",
+      "салат"
+    ],
+    [
+      "une pêche",
+      "персик"
+    ],
+    [
+      "une tomate",
+      "помидор"
+    ],
+    [
+      "un œuf — des œufs",
+      "яйцо — яйца"
+    ],
+    [
+      "le poisson",
+      "рыба"
+    ],
+    [
+      "le pain",
+      "хлеб"
+    ],
+    [
+      "le lait",
+      "молоко"
+    ],
+    [
+      "un paquet de biscuits",
+      "пачка печенья"
+    ],
+    [
+      "une fraise",
+      "клубника"
+    ],
+    [
+      "un abricot",
+      "абрикос"
+    ],
+    [
+      "les pommes de terre",
+      "картофель"
+    ],
+    [
+      "un croissant",
+      "круассан"
+    ],
+    [
+      "le matin",
+      "утром"
+    ]
+  ],
+  "notes": [
+    [
+      "Qu’est-ce que… ?",
+      "Что…?"
+    ],
+    [
+      "le boucher — la viande",
+      "мясник — мясо"
+    ],
+    [
+      "le fromage de chèvre",
+      "козий сыр"
+    ],
+    [
+      "les céréales",
+      "хлопья; крупы"
+    ],
+    [
+      "le poivron",
+      "болгарский перец"
+    ],
+    [
+      "les haricots verts",
+      "стручковая фасоль"
+    ],
+    [
+      "le pays",
+      "страна"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "shops-by-product",
+      "title": "Где это купить?",
+      "instruction": "Укажите, куда вы пойдёте за продуктом. Если даны варианты, выберите подходящий.",
+      "items": [
+        {
+          "q": "un fromage de chèvre →",
+          "answers": [
+            "chez le fromager",
+            "à la fromagerie"
+          ]
+        },
+        {
+          "q": "un steak (de la viande) →",
+          "answers": [
+            "chez le boucher",
+            "à la boucherie"
+          ]
+        },
+        {
+          "q": "des pêches et des tomates →",
+          "answers": [
+            "au marché",
+            "au supermarché"
+          ]
+        },
+        {
+          "q": "un paquet de biscuits →",
+          "answers": [
+            "au supermarché",
+            "à l’épicerie"
+          ]
+        },
+        {
+          "q": "des croissants →",
+          "answers": [
+            "à la boulangerie",
+            "chez le boulanger"
+          ]
+        },
+        {
+          "q": "du poisson →",
+          "answers": [
+            "au marché",
+            "à la poissonnerie",
+            "chez le poissonnier",
+            "au supermarché"
+          ]
+        },
+        {
+          "q": "За молоком и печеньем нужно зайти в один магазин.",
+          "options": [
+            "à la poissonnerie",
+            "au supermarché",
+            "chez le fromager"
+          ],
+          "answers": [
+            "au supermarché"
+          ]
+        },
+        {
+          "q": "Вы хотите купить хлеб прямо у пекаря.",
+          "options": [
+            "au marché",
+            "chez le boulanger",
+            "chez le boucher"
+          ],
+          "answers": [
+            "chez le boulanger"
+          ]
+        },
+        {
+          "q": "На рынке вы ищете сезонные фрукты и овощи.",
+          "options": [
+            "au marché",
+            "à la boucherie",
+            "à la boulangerie"
+          ],
+          "answers": [
+            "au marché"
+          ]
+        },
+        {
+          "q": "За козьим сыром вы идёте именно в сырный магазин.",
+          "options": [
+            "chez le boucher",
+            "à la fromagerie",
+            "à la poissonnerie"
+          ],
+          "answers": [
+            "à la fromagerie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-with-articles",
+      "title": "Продукты в списке покупок",
+      "instruction": "Переведите на французский с артиклем. В последних двух заданиях переведите всю фразу.",
+      "items": [
+        {
+          "q": "яйца",
+          "answers": [
+            "des œufs",
+            "les œufs"
+          ]
+        },
+        {
+          "q": "болгарский перец",
+          "answers": [
+            "un poivron",
+            "des poivrons",
+            "le poivron",
+            "les poivrons",
+            "du poivron"
+          ]
+        },
+        {
+          "q": "клубника",
+          "answers": [
+            "une fraise",
+            "des fraises",
+            "la fraise",
+            "les fraises",
+            "de la fraise"
+          ]
+        },
+        {
+          "q": "картофель",
+          "answers": [
+            "des pommes de terre",
+            "les pommes de terre",
+            "une pomme de terre",
+            "la pomme de terre"
+          ]
+        },
+        {
+          "q": "стручковая фасоль",
+          "answers": [
+            "des haricots verts",
+            "les haricots verts"
+          ]
+        },
+        {
+          "q": "молоко",
+          "answers": [
+            "du lait",
+            "le lait"
+          ]
+        },
+        {
+          "q": "козий сыр",
+          "answers": [
+            "un fromage de chèvre",
+            "du fromage de chèvre",
+            "le fromage de chèvre"
+          ]
+        },
+        {
+          "q": "сезонные фрукты",
+          "answers": [
+            "des fruits de saison",
+            "les fruits de saison"
+          ]
+        },
+        {
+          "q": "Я покупаю пачку печенья.",
+          "answers": [
+            "J’achète un paquet de biscuits."
+          ]
+        },
+        {
+          "q": "Утром я ем хлопья.",
+          "answers": [
+            "Le matin, je mange des céréales.",
+            "Je mange des céréales le matin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-phrases",
+      "title": "От покупки до завтрака",
+      "instruction": "Переведите фразы с русского. Если даны фрагменты, соберите из них предложение.",
+      "items": [
+        {
+          "q": "Я покупаю сезонные фрукты и овощи на рынке.",
+          "answers": [
+            "J’achète des fruits et légumes de saison au marché.",
+            "Au marché, j’achète des fruits et légumes de saison.",
+            "J’achète des fruits et des légumes de saison au marché.",
+            "Au marché, j’achète des fruits et des légumes de saison."
+          ]
+        },
+        {
+          "q": "По пятницам мы делаем покупки.",
+          "answers": [
+            "Le vendredi, nous faisons les courses.",
+            "Nous faisons les courses le vendredi.",
+            "Nous faisons les courses tous les vendredis.",
+            "Tous les vendredis, nous faisons les courses."
+          ]
+        },
+        {
+          "q": "Она покупает онлайн.",
+          "answers": [
+            "Elle achète en ligne."
+          ]
+        },
+        {
+          "q": "Он платит онлайн.",
+          "answers": [
+            "Il paie en ligne.",
+            "Il paye en ligne."
+          ]
+        },
+        {
+          "q": "У неё в корзине есть помидоры и персики.",
+          "answers": [
+            "Elle a des tomates et des pêches dans son panier.",
+            "Dans son panier, elle a des tomates et des pêches."
+          ]
+        },
+        {
+          "q": "Я предпочитаю абрикосы.",
+          "answers": [
+            "Je préfère les abricots."
+          ]
+        },
+        {
+          "q": "Она любит рыбу.",
+          "answers": [
+            "Elle aime le poisson."
+          ]
+        },
+        {
+          "q": "Соберите фразу о покупке салата на рынке.",
+          "pieces": [
+            "Au marché,",
+            "j’achète",
+            "une salade."
+          ],
+          "answers": [
+            "Au marché, j’achète une salade."
+          ]
+        },
+        {
+          "q": "Соберите фразу о том, что вы любите круассаны.",
+          "pieces": [
+            "Nous",
+            "aimons",
+            "les croissants."
+          ],
+          "answers": [
+            "Nous aimons les croissants."
+          ]
+        },
+        {
+          "q": "Соберите фразу о покупке хлеба в булочной.",
+          "pieces": [
+            "Elle",
+            "achète du pain",
+            "à la boulangerie."
+          ],
+          "answers": [
+            "Elle achète du pain à la boulangerie."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "places-and-people",
+      "title": "Куда идти за покупками",
+      "rules": [
+        "Перед названием места используйте [[à]], перед названием продавца или именем человека — [[chez]]."
+      ],
+      "examples": [
+        [
+          "Je vais au marché.",
+          "Я иду на рынок."
+        ],
+        [
+          "Pour le fromage, je vais chez le fromager.",
+          "За сыром я иду к продавцу сыра."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Место и продавец",
+          "kind": "rule",
+          "text": "Когда вы называете магазин или рынок, используйте [[à]] с артиклем. Когда вы называете человека, к которому идёте, используйте [[chez]]. Один и тот же поход можно описать через магазин или через продавца.",
+          "examples": [
+            [
+              "Je vais [[à la boulangerie]].",
+              "Я иду в булочную."
+            ],
+            [
+              "Je vais [[chez le boulanger]].",
+              "Я иду к пекарю."
+            ],
+            [
+              "Je vais [[à la fromagerie]].",
+              "Я иду в сырный магазин."
+            ],
+            [
+              "Je vais [[chez le fromager]].",
+              "Я иду к продавцу сыра."
+            ]
+          ]
+        },
+        {
+          "title": "Что происходит с артиклем",
+          "kind": "note",
+          "text": "С [[à]] артикли le и les образуют [[au]] и [[aux]]. Формы [[à la]] и [[à l’]] сохраняются. После [[chez]] артикль пишется отдельно, например chez le boucher.",
+          "examples": [
+            [
+              "Je vais [[au marché]].",
+              "Я иду на рынок."
+            ],
+            [
+              "Je vais [[aux Halles]].",
+              "Я иду на рынок «Ле-Аль»."
+            ],
+            [
+              "Je vais [[à l’épicerie]].",
+              "Я иду в продуктовый магазин."
+            ],
+            [
+              "Je vais [[chez le boucher]].",
+              "Я иду к мяснику."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "shopping-prepositions",
+          "title": "Выберите предлог и артикль",
+          "instruction": "Вставьте au, à la, à l’, aux или chez le / chez la.",
+          "items": [
+            {
+              "q": "Pour les fruits et les légumes, je vais … marché.",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "Pour la viande, je vais … boucher.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "Pour le lait et les biscuits, je vais … supermarché.",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "Pour le fromage, je vais … fromager.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "Pour le fromage, je vais aussi … fromagerie.",
+              "answers": [
+                "à la"
+              ]
+            },
+            {
+              "q": "Pour le riz et les pâtes, je vais … épicerie.",
+              "answers": [
+                "à l’"
+              ]
+            },
+            {
+              "q": "Le vendredi, Arnaud va chercher son panier … boucher.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "Pour le poisson, je vais … poissonnerie.",
+              "answers": [
+                "à la"
+              ]
+            },
+            {
+              "q": "Pour les fruits de saison, elle va … Halles.",
+              "options": [
+                "au",
+                "aux",
+                "à la"
+              ],
+              "answers": [
+                "aux"
+              ]
+            },
+            {
+              "q": "Pour les croissants, nous allons … boulangerie.",
+              "options": [
+                "à la",
+                "chez la",
+                "à l’"
+              ],
+              "answers": [
+                "à la"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "going-to-get",
+      "title": "Сходить или съездить за чем-то",
+      "rules": [
+        "Используйте [[aller chercher]], когда идёте или едете за человеком или предметом."
+      ],
+      "examples": [
+        [
+          "Le vendredi, je vais chercher mon panier chez le boucher.",
+          "По пятницам я хожу за своей корзиной к мяснику."
+        ],
+        [
+          "Je vais chercher ma mère à l’aéroport.",
+          "Я еду в аэропорт за мамой."
+        ],
+        [
+          "Je vais chercher un stylo.",
+          "Схожу за ручкой."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "За кем или за чем вы идёте",
+          "kind": "rule",
+          "text": "После [[aller chercher]] назовите человека или предмет, за которым идёте. Место добавьте отдельно, если важно сказать, куда вы направляетесь.",
+          "examples": [
+            [
+              "Je [[vais chercher]] ma mère à l’aéroport.",
+              "Я еду в аэропорт за мамой."
+            ],
+            [
+              "Je [[vais chercher]] un stylo.",
+              "Схожу за ручкой."
+            ],
+            [
+              "Il [[va chercher]] son panier.",
+              "Он идёт за своей корзиной."
+            ],
+            [
+              "Nous [[allons chercher]] du pain à la boulangerie.",
+              "Мы идём за хлебом в булочную."
+            ]
+          ]
+        },
+        {
+          "title": "Форма aller зависит от подлежащего",
+          "kind": "note",
+          "text": "Меняйте форму [[aller]] по лицам: je vais, tu vas, il va, nous allons, vous allez, ils vont. Второй глагол, [[chercher]], остаётся в инфинитиве.",
+          "examples": [
+            [
+              "Tu [[vas chercher]] du lait ?",
+              "Ты идёшь за молоком?"
+            ],
+            [
+              "Le vendredi, il [[va chercher]] son panier.",
+              "По пятницам он ходит за своей корзиной."
+            ],
+            [
+              "Vous [[allez chercher]] des œufs.",
+              "Вы идёте за яйцами."
+            ],
+            [
+              "Ils [[vont chercher]] les enfants à l’école.",
+              "Они едут за детьми в школу."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "get-something",
+          "title": "Используйте aller chercher",
+          "instruction": "Переведите с aller chercher или соберите фразу из предложенных фрагментов.",
+          "items": [
+            {
+              "q": "Я иду за хлебом.",
+              "answers": [
+                "Je vais chercher du pain."
+              ]
+            },
+            {
+              "q": "По пятницам он ходит за своей корзиной.",
+              "answers": [
+                "Le vendredi, il va chercher son panier.",
+                "Il va chercher son panier le vendredi.",
+                "Tous les vendredis, il va chercher son panier.",
+                "Il va chercher son panier tous les vendredis."
+              ]
+            },
+            {
+              "q": "Мы едем в аэропорт за мамой.",
+              "answers": [
+                "Nous allons chercher maman à l’aéroport.",
+                "Nous allons chercher notre maman à l’aéroport.",
+                "Nous allons chercher ma mère à l’aéroport.",
+                "Nous allons chercher notre mère à l’aéroport.",
+                "On va chercher maman à l’aéroport.",
+                "On va chercher notre maman à l’aéroport.",
+                "On va chercher ma mère à l’aéroport.",
+                "On va chercher notre mère à l’aéroport."
+              ]
+            },
+            {
+              "q": "Ты идёшь за молоком?",
+              "answers": [
+                "Tu vas chercher du lait ?",
+                "Vas-tu chercher du lait ?",
+                "Est-ce que tu vas chercher du lait ?"
+              ]
+            },
+            {
+              "q": "Они едут за детьми в школу.",
+              "answers": [
+                "Ils vont chercher les enfants à l’école.",
+                "Elles vont chercher les enfants à l’école."
+              ]
+            },
+            {
+              "q": "Вы идёте за яйцами.",
+              "answers": [
+                "Vous allez chercher des œufs."
+              ]
+            },
+            {
+              "q": "Она идёт за клубникой на рынок.",
+              "answers": [
+                "Elle va chercher des fraises au marché."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы идём за круассанами».",
+              "pieces": [
+                "Nous",
+                "allons chercher",
+                "des croissants."
+              ],
+              "answers": [
+                "Nous allons chercher des croissants."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я иду за своей корзиной к мяснику».",
+              "pieces": [
+                "Je vais",
+                "chercher mon panier",
+                "chez le boucher."
+              ],
+              "answers": [
+                "Je vais chercher mon panier chez le boucher."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Ты идёшь за сыром?».",
+              "pieces": [
+                "Tu vas",
+                "chercher",
+                "du fromage ?"
+              ],
+              "answers": [
+                "Tu vas chercher du fromage ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "having",
+      "title": "Что есть в корзине",
+      "rules": [
+        "Чтобы сказать, что у кого-то что-то есть, используйте [[avoir]]."
+      ],
+      "examples": [
+        [
+          "Quels fruits et légumes tu as cette semaine ?",
+          "Какие у тебя фрукты и овощи на этой неделе?"
+        ],
+        [
+          "Il a une salade, des tomates et des poivrons.",
+          "У него есть салат, помидоры и болгарский перец."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы avoir",
+          "kind": "rule",
+          "text": "Форма [[avoir]] зависит от подлежащего: j’ai, tu as, il ou elle a, nous avons, vous avez, ils ou elles ont. Во французской фразе глагол сохраняется, даже если по-русски «есть» можно опустить.",
+          "examples": [
+            [
+              "J’[[ai]] un panier.",
+              "У меня есть корзина."
+            ],
+            [
+              "Tu [[as]] des fruits.",
+              "У тебя есть фрукты."
+            ],
+            [
+              "Nous [[avons]] des tomates.",
+              "У нас есть помидоры."
+            ],
+            [
+              "Ils [[ont]] des œufs.",
+              "У них есть яйца."
+            ]
+          ]
+        },
+        {
+          "title": "На письме a и à различаются",
+          "kind": "note",
+          "text": "С il или elle используйте [[a]], если речь о том, что у кого-то есть. В сочетаниях с местом [[à]] — предлог, например à la boulangerie или à l’épicerie.",
+          "examples": [
+            [
+              "Il [[a]] un panier.",
+              "У него есть корзина."
+            ],
+            [
+              "Elle [[a]] un paquet de biscuits.",
+              "У неё есть пачка печенья."
+            ],
+            [
+              "Il va [[à la]] boulangerie.",
+              "Он идёт в булочную."
+            ],
+            [
+              "Elle va [[à l’]]épicerie.",
+              "Она идёт в продуктовый магазин."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "avoir-in-context",
+          "title": "Есть ли или куда?",
+          "instruction": "Вставьте пропущенную форму avoir или выберите между a и à. Последние две фразы переведите.",
+          "items": [
+            {
+              "q": "J’___ un panier.",
+              "answers": [
+                "ai"
+              ]
+            },
+            {
+              "q": "Tu ___ des abricots cette semaine ?",
+              "answers": [
+                "as"
+              ]
+            },
+            {
+              "q": "Elle ___ du lait dans son panier.",
+              "options": [
+                "à",
+                "a"
+              ],
+              "answers": [
+                "a"
+              ]
+            },
+            {
+              "q": "Nous ___ des fruits de saison.",
+              "answers": [
+                "avons"
+              ]
+            },
+            {
+              "q": "Vous ___ des haricots verts ?",
+              "answers": [
+                "avez"
+              ]
+            },
+            {
+              "q": "Ils ___ des pommes de terre.",
+              "answers": [
+                "ont"
+              ]
+            },
+            {
+              "q": "Il va ___ la boulangerie pour acheter du pain.",
+              "options": [
+                "a",
+                "à"
+              ],
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Elle va ___ l’épicerie pour acheter du riz.",
+              "options": [
+                "à",
+                "a"
+              ],
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "У него есть козий сыр.",
+              "answers": [
+                "Il a du fromage de chèvre.",
+                "Il a un fromage de chèvre."
+              ]
+            },
+            {
+              "q": "У них в корзине есть персики.",
+              "answers": [
+                "Ils ont des pêches dans leur panier.",
+                "Elles ont des pêches dans leur panier.",
+                "Dans leur panier, ils ont des pêches.",
+                "Dans leur panier, elles ont des pêches."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "asking-questions",
+      "title": "Вопросы о покупках",
+      "rules": [
+        "Для «что?» используйте [[qu’est-ce que]], для «какой?» — форму [[quel]], для вопроса с ответом «да» или «нет» — [[est-ce que]]."
+      ],
+      "examples": [
+        [
+          "Qu’est-ce qu’elle achète au supermarché ?",
+          "Что она покупает в супермаркете?"
+        ],
+        [
+          "Quels fruits et légumes Arnaud a dans son panier ?",
+          "Какие фрукты и овощи у Арно в корзине?"
+        ],
+        [
+          "Est-ce qu’il paie en ligne ?",
+          "Он платит онлайн?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Что? Какой? Да или нет?",
+          "kind": "rule",
+          "text": "После [[qu’est-ce que]] и [[est-ce que]] сохраняйте порядок слов «подлежащее + глагол». [[Quel]] ставьте перед существительным и согласуйте с ним по роду и числу.",
+          "examples": [
+            [
+              "[[Qu’est-ce que]] vous mangez le matin ?",
+              "Что вы едите утром?"
+            ],
+            [
+              "[[Quelle formule]] vous choisissez ?",
+              "Какой вариант вы выбираете?"
+            ],
+            [
+              "[[Quels légumes]] tu préfères ?",
+              "Какие овощи ты предпочитаешь?"
+            ],
+            [
+              "[[Est-ce que]] vous aimez les haricots verts ?",
+              "Вы любите стручковую фасоль?"
+            ]
+          ]
+        },
+        {
+          "title": "Сокращение que и формы quel",
+          "kind": "note",
+          "text": "Перед гласной que сокращается до [[qu’]]. Форму quel определяет существительное: quel panier, quelle formule, quels fruits, quelles fraises.",
+          "examples": [
+            [
+              "[[Qu’est-ce qu’]]elle achète au supermarché ?",
+              "Что она покупает в супермаркете?"
+            ],
+            [
+              "[[Est-ce qu’]]il paie en ligne ?",
+              "Он платит онлайн?"
+            ],
+            [
+              "[[Quel panier]] vous choisissez ?",
+              "Какую корзину вы выбираете?"
+            ],
+            [
+              "[[Quelles fraises]] vous achetez ?",
+              "Какую клубнику вы покупаете?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "question-starters",
+          "title": "Начните вопрос",
+          "instruction": "Вставьте qu’est-ce que (qu’), quel / quelle / quels / quelles или est-ce que (qu’). Ориентируйтесь на смысл в скобках.",
+          "items": [
+            {
+              "q": "… vous mangez le matin ? (Что вы едите?)",
+              "answers": [
+                "Qu’est-ce que"
+              ]
+            },
+            {
+              "q": "… fruits vous achetez cette semaine ?",
+              "answers": [
+                "Quels"
+              ]
+            },
+            {
+              "q": "… vous aimez les fraises ? (Да или нет?)",
+              "answers": [
+                "Est-ce que"
+              ]
+            },
+            {
+              "q": "… elle achète au supermarché ? (Что она покупает?)",
+              "answers": [
+                "Qu’est-ce qu’"
+              ]
+            },
+            {
+              "q": "… formule vous choisissez : le panier simple ou le panier complet ?",
+              "answers": [
+                "Quelle"
+              ]
+            },
+            {
+              "q": "… il paie en ligne ? (Да или нет?)",
+              "answers": [
+                "Est-ce qu’"
+              ]
+            },
+            {
+              "q": "… légumes tu préfères ?",
+              "answers": [
+                "Quels"
+              ]
+            },
+            {
+              "q": "… panier vous choisissez ?",
+              "options": [
+                "Quel",
+                "Quels",
+                "Quelle"
+              ],
+              "answers": [
+                "Quel"
+              ]
+            },
+            {
+              "q": "… pêches vous voulez acheter ?",
+              "options": [
+                "Quel",
+                "Quels",
+                "Quelles"
+              ],
+              "answers": [
+                "Quelles"
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Что ты покупаешь на рынке?».",
+              "pieces": [
+                "Qu’est-ce que",
+                "tu achètes",
+                "au marché ?"
+              ],
+              "answers": [
+                "Qu’est-ce que tu achètes au marché ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basket-preferences-purpose",
+      "title": "Что в корзине, что нравится и зачем идти",
+      "rules": [
+        "[[C’est]] вводит один предмет, [[ce sont]] — несколько. Для matin используйте [[ce]], для semaine — [[cette]].",
+        "После aimer и préférer в общем высказывании о вкусе ставьте определённый артикль. После [[pour]] в значении цели используйте инфинитив."
+      ],
+      "examples": [
+        [
+          "Ce sont des fruits et des légumes de saison.",
+          "Это сезонные фрукты и овощи."
+        ],
+        [
+          "Je préfère les fraises.",
+          "Я предпочитаю клубнику."
+        ],
+        [
+          "J’aime les croissants.",
+          "Я люблю круассаны."
+        ],
+        [
+          "Je vais au marché pour acheter des fraises.",
+          "Я иду на рынок, чтобы купить клубнику."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предметы и время",
+          "kind": "rule",
+          "text": "Чтобы представить один предмет, используйте [[c’est]], а для нескольких предметов — [[ce sont]]. В выражениях времени выбор указательного слова зависит от рода существительного: matin мужского рода, а semaine женского.",
+          "examples": [
+            [
+              "[[C’est]] un panier.",
+              "Это корзина."
+            ],
+            [
+              "[[Ce sont]] des fruits et des légumes de saison.",
+              "Это сезонные фрукты и овощи."
+            ],
+            [
+              "Je vais au marché [[ce matin]].",
+              "Я иду на рынок сегодня утром."
+            ],
+            [
+              "Elle fait les courses [[cette semaine]].",
+              "Она делает покупки на этой неделе."
+            ]
+          ]
+        },
+        {
+          "title": "Вкус и цель покупки",
+          "kind": "note",
+          "text": "Когда говорите, что любите или предпочитаете продукт вообще, употребляйте [[le, la, l’]] или [[les]]. В nous préférons и vous préférez сохраняется é в последнем слоге основы. Формы je préfère, tu préfères, il préfère и ils préfèrent пишутся с è. После [[pour]] в значении «чтобы» используйте инфинитив, например acheter.",
+          "examples": [
+            [
+              "Je [[préfère les]] fraises.",
+              "Я предпочитаю клубнику."
+            ],
+            [
+              "Nous [[préférons le]] poisson.",
+              "Мы предпочитаем рыбу."
+            ],
+            [
+              "J’[[aime les]] croissants.",
+              "Я люблю круассаны."
+            ],
+            [
+              "Je vais au marché [[pour acheter]] des fraises.",
+              "Я иду на рынок, чтобы купить клубнику."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "basket-and-breakfast",
+          "title": "Опишите покупки и привычки",
+          "instruction": "Заполните пропуски, переведите фразы с русского и соберите последнее предложение.",
+          "items": [
+            {
+              "q": "___ des œufs. (Это яйца.)",
+              "options": [
+                "C’est",
+                "Ce sont"
+              ],
+              "answers": [
+                "Ce sont"
+              ]
+            },
+            {
+              "q": "___ un fromage de chèvre. (Это козий сыр.)",
+              "options": [
+                "Ce sont",
+                "C’est"
+              ],
+              "answers": [
+                "C’est"
+              ]
+            },
+            {
+              "q": "Elle va au marché ___ matin.",
+              "options": [
+                "cette",
+                "ce"
+              ],
+              "answers": [
+                "ce"
+              ]
+            },
+            {
+              "q": "Nous faisons les courses ___ semaine.",
+              "options": [
+                "ce",
+                "cette"
+              ],
+              "answers": [
+                "cette"
+              ]
+            },
+            {
+              "q": "Vous ___ le poisson. (préférer)",
+              "answers": [
+                "préférez"
+              ]
+            },
+            {
+              "q": "Elles ___ les fraises. (préférer)",
+              "answers": [
+                "préfèrent"
+              ]
+            },
+            {
+              "q": "Я люблю круассаны.",
+              "answers": [
+                "J’aime les croissants."
+              ]
+            },
+            {
+              "q": "Мы предпочитаем молоко.",
+              "answers": [
+                "Nous préférons le lait.",
+                "On préfère le lait."
+              ]
+            },
+            {
+              "q": "Je vais au marché pour ___ des tomates.",
+              "options": [
+                "achète",
+                "acheter",
+                "achetez"
+              ],
+              "answers": [
+                "acheter"
+              ]
+            },
+            {
+              "q": "Соберите фразу о походе в булочную за хлебом.",
+              "pieces": [
+                "Je vais",
+                "à la boulangerie",
+                "pour acheter du pain."
+              ],
+              "answers": [
+                "Je vais à la boulangerie pour acheter du pain."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Je veux chercher mon panier.",
+      "answers": [
+        "Je vais chercher mon panier."
+      ],
+      "rule": "Чтобы сказать «иду за своей корзиной», используйте aller chercher."
+    },
+    {
+      "from": "Je vais en marcher pour de fraises.",
+      "answers": [
+        "Je vais au marché pour acheter des fraises."
+      ],
+      "rule": "À + le marché даёт au marché. После pour ставьте инфинитив acheter, перед fraises нужен артикль des."
+    },
+    {
+      "from": "…au marché pour achète.",
+      "answers": [
+        "…au marché pour acheter."
+      ],
+      "rule": "После pour в значении цели нужен инфинитив acheter."
+    },
+    {
+      "from": "je vais [шэз] le fromager",
+      "answers": [
+        "je vais chez le fromager [ʃe]"
+      ],
+      "rule": "Chez произносится [ʃe], конечная z здесь не читается."
+    },
+    {
+      "from": "[булингери]",
+      "answers": [
+        "la boulangerie [bulɑ̃ʒʁi]"
+      ],
+      "rule": "В boulangerie сочетание an передаёт носовой звук [ɑ̃]."
+    },
+    {
+      "from": "pain = страна",
+      "answers": [
+        "le pain [pɛ̃] — хлеб; le pays [pei] — страна"
+      ],
+      "rule": "Pain и pays различаются написанием, значением и произношением."
+    },
+    {
+      "from": "six œufs [сис эф]",
+      "answers": [
+        "six œufs [sizø]"
+      ],
+      "rule": "Во множественном числе f в œufs не читается, а при связывании x в six звучит как [z]."
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправьте фразы и закрепите правило",
+      "instruction": "Найдите ошибку и перепишите правильно. Пометка «Тренировка» обозначает новые фразы.",
+      "items": [
+        {
+          "q": "Je veux chercher mon panier. (Я иду за своей корзиной.)",
+          "answers": [
+            "Je vais chercher mon panier."
+          ]
+        },
+        {
+          "q": "Je vais en marcher pour de fraises. (Я иду на рынок, чтобы купить клубнику.)",
+          "answers": [
+            "Je vais au marché pour acheter des fraises."
+          ]
+        },
+        {
+          "q": "…au marché pour achète. (Перепишите отрывок.)",
+          "answers": [
+            "…au marché pour acheter.",
+            "au marché pour acheter."
+          ]
+        },
+        {
+          "q": "je vais [шэз] le fromager (Перепишите фразу, восстановив предлог.)",
+          "answers": [
+            "Je vais chez le fromager.",
+            "je vais chez le fromager [ʃe]"
+          ]
+        },
+        {
+          "q": "Тренировка. Nous allons cherchons du lait. (Мы идём за молоком.)",
+          "answers": [
+            "Nous allons chercher du lait."
+          ]
+        },
+        {
+          "q": "Тренировка. Elle va à le supermarché. (Она идёт в супермаркет.)",
+          "answers": [
+            "Elle va au supermarché."
+          ]
+        },
+        {
+          "q": "Тренировка. Il va à la boulangerie pour achète du pain. (Он идёт в булочную, чтобы купить хлеб.)",
+          "answers": [
+            "Il va à la boulangerie pour acheter du pain."
+          ]
+        },
+        {
+          "q": "Тренировка. J’achète de tomates. (Я покупаю помидоры.)",
+          "answers": [
+            "J’achète des tomates."
+          ]
+        },
+        {
+          "q": "Тренировка. J’achète du pays. (Я покупаю хлеб.)",
+          "answers": [
+            "J’achète du pain."
+          ]
+        },
+        {
+          "q": "Тренировка. Six œufs [sisœf]. Выберите верную запись произношения.",
+          "options": [
+            "six œufs [sizø]",
+            "six œufs [sisø]",
+            "six œufs [sizœf]"
+          ],
+          "answers": [
+            "six œufs [sizø]"
+          ]
+        },
+        {
+          "q": "Тренировка. La boulangerie [bulanʒʁi]. Выберите запись с носовым гласным.",
+          "options": [
+            "la boulangerie [bulɑ̃ʒʁi]",
+            "la boulangerie [bulanʒʁi]",
+            "la boulangerie [bulɛ̃ʒʁi]"
+          ],
+          "answers": [
+            "la boulangerie [bulɑ̃ʒʁi]"
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Мои покупки",
+    "instruction": "Напишите 5–6 предложений о том, где вы обычно покупаете продукты, что покупаете и что предпочитаете есть утром. Используйте вопросы как план и отправьте текст преподавателю.",
+    "prompts": [
+      "Когда вы обычно делаете покупки?",
+      "Куда вы идёте за фруктами и овощами?",
+      "Какие сезонные фрукты вы покупаете?",
+      "Какие овощи вы кладёте в корзину?",
+      "За чем вы идёте в булочную?",
+      "К кому вы идёте за сыром?",
+      "Что вы покупаете в супермаркете?",
+      "Покупаете ли вы продукты онлайн?",
+      "Что вы обычно едите утром?",
+      "Что вы предпочитаете утром и что покупаете для этого?"
+    ]
+  },
+  "final": {
+    "title": "Покупки на пятницу",
+    "paragraphs": [
+      "Le vendredi, je {{0}} les courses. Ce matin, je vais {{1}} marché pour {{2}} des fruits et des légumes de saison. Dans mon panier, j’{{3}} des tomates et des {{4}} de terre. Ensuite, je vais {{5}} le fromager pour acheter un fromage de chèvre.",
+      "À la boulangerie, je vais {{6}} du pain. Et pour le petit déjeuner, qu’est-ce que je prends ? Je {{7}} les croissants. {{8}} semaine, j’achète aussi du lait et six {{9}}. Ce {{10}} mes achats du vendredi."
+    ],
+    "gaps": [
+      {
+        "answer": "fais",
+        "options": [
+          "fait",
+          "fais",
+          "font"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "aux",
+          "à la"
+        ]
+      },
+      {
+        "answer": "acheter",
+        "options": [
+          "achète",
+          "achetez",
+          "acheter"
+        ]
+      },
+      {
+        "answer": "ai",
+        "options": [
+          "as",
+          "ai",
+          "a"
+        ]
+      },
+      {
+        "answer": "pommes",
+        "options": [
+          "œufs",
+          "pommes",
+          "haricots"
+        ]
+      },
+      {
+        "answer": "chez",
+        "options": [
+          "au",
+          "à la",
+          "chez"
+        ]
+      },
+      {
+        "answer": "chercher",
+        "options": [
+          "cherches",
+          "chercher",
+          "cherchez"
+        ]
+      },
+      {
+        "answer": "préfère",
+        "options": [
+          "préfère",
+          "préférez",
+          "préfèrent"
+        ]
+      },
+      {
+        "answer": "Cette",
+        "options": [
+          "Ce",
+          "Cet",
+          "Cette"
+        ]
+      },
+      {
+        "answer": "œufs",
+        "options": [
+          "œuf",
+          "œufs",
+          "lait"
+        ]
+      },
+      {
+        "answer": "sont",
+        "options": [
+          "est",
+          "ont",
+          "sont"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-20"
+}

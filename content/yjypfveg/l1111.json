@@ -1,0 +1,2769 @@
+{
+  "id": "l1111",
+  "date": "11 ноября",
+  "title": "Голоса об искусстве",
+  "subtitle": "Познакомьтесь с передачей «On se dit tout» и опишите свою встречу с произведением.",
+  "book": "Dossier 2 · Leçon 2 · с. 44–45",
+  "art": "radio",
+  "vocab": [
+    [
+      "une œuvre d’art",
+      "произведение искусства"
+    ],
+    [
+      "un tableau",
+      "картина"
+    ],
+    [
+      "une peinture",
+      "живопись, живописная работа"
+    ],
+    [
+      "une exposition",
+      "выставка"
+    ],
+    [
+      "un auditeur",
+      "слушатель"
+    ],
+    [
+      "une auditrice",
+      "слушательница"
+    ],
+    [
+      "un témoignage",
+      "личный рассказ, свидетельство"
+    ],
+    [
+      "une émission",
+      "передача"
+    ],
+    [
+      "une rencontre avec l’art",
+      "встреча с искусством"
+    ],
+    [
+      "avoir un coup de cœur",
+      "влюбиться с первого взгляда, прийти в восторг"
+    ],
+    [
+      "marquer quelqu’un",
+      "оставить у кого-то сильное впечатление"
+    ],
+    [
+      "toucher quelqu’un",
+      "тронуть кого-либо"
+    ],
+    [
+      "émouvoir quelqu’un",
+      "взволновать кого-либо"
+    ],
+    [
+      "bouleverser quelqu’un",
+      "потрясти кого-либо"
+    ],
+    [
+      "séduire quelqu’un",
+      "покорить кого-либо"
+    ],
+    [
+      "énerver quelqu’un",
+      "раздражать кого-либо"
+    ],
+    [
+      "laisser quelqu’un indifférent",
+      "оставить кого-либо равнодушным"
+    ],
+    [
+      "mettre quelqu’un mal à l’aise",
+      "вызвать у кого-либо неловкость"
+    ],
+    [
+      "faire de l’effet à quelqu’un",
+      "произвести на кого-либо впечатление"
+    ],
+    [
+      "décevant",
+      "разочаровывающий"
+    ],
+    [
+      "surprenant",
+      "удивительный"
+    ],
+    [
+      "l’impressionnisme",
+      "импрессионизм"
+    ],
+    [
+      "le surréalisme",
+      "сюрреализм"
+    ],
+    [
+      "l’art urbain",
+      "уличное искусство"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "pd1",
+      "title": "Передача «On se dit tout»",
+      "instruction": "Выберите ответ по описанию передачи на с. 44. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "L'émission s'appelle ___.",
+          "answers": [
+            "« On se dit tout »"
+          ],
+          "options": [
+            "« On se dit tout »",
+            "« Beaux Arts Magazine »",
+            "« La Nuit des musées »"
+          ],
+          "hint": "Передача называется «On se dit tout»."
+        },
+        {
+          "q": "Le thème de l'émission : ___.",
+          "answers": [
+            "l'art pour s'évader du quotidien"
+          ],
+          "options": [
+            "l'art pour s'évader du quotidien",
+            "les musées de Paris",
+            "la musique classique"
+          ],
+          "hint": "Тема передачи: искусство как способ вырваться из повседневности."
+        },
+        {
+          "q": "Qui accompagne la journaliste ? ___",
+          "answers": [
+            "une professeure d'histoire de l'art"
+          ],
+          "options": [
+            "une professeure d'histoire de l'art",
+            "un peintre",
+            "un guide du Louvre"
+          ],
+          "hint": "Кто будет с ведущей? Преподаватель истории искусства."
+        },
+        {
+          "q": "Les auditeurs vont parler ___.",
+          "answers": [
+            "des œuvres qui les ont marqués"
+          ],
+          "options": [
+            "des œuvres qui les ont marqués",
+            "de leurs voyages",
+            "de leur travail"
+          ],
+          "hint": "Слушатели будут рассказывать о произведениях, которые им запомнились."
+        },
+        {
+          "q": "Pour participer, il faut ___.",
+          "answers": [
+            "appeler l'émission"
+          ],
+          "options": [
+            "appeler l'émission",
+            "écrire un e-mail",
+            "aller au musée"
+          ],
+          "hint": "Чтобы участвовать, нужно позвонить в передачу («Appelez-nous…»)."
+        },
+        {
+          "q": "Переведите фразу: Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ],
+          "pieces": [
+            "Cette",
+            "œuvre",
+            "d’art",
+            "m’a",
+            "touchée."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я рассматриваю картину.",
+          "answers": [
+            "Je regarde un tableau."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я рассматриваю картину.",
+          "answers": [
+            "Je regarde un tableau."
+          ],
+          "pieces": [
+            "Je",
+            "regarde",
+            "un",
+            "tableau."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Живопись меня интересует.",
+          "answers": [
+            "La peinture m’intéresse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e5",
+      "title": "Картины и направления",
+      "instruction": "Вставьте слово о картине или художественном направлении. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "« La Persistance de la mémoire » est un ___ de Dalí.",
+          "answers": [
+            "tableau",
+            "chef-d'œuvre",
+            "chef d'œuvre"
+          ],
+          "hint": "«Постоянство памяти» — картина Дали."
+        },
+        {
+          "q": "Le courant artistique de Monet, c'est l'___.",
+          "answers": [
+            "impressionnisme"
+          ],
+          "hint": "Направление Моне — импрессионизм."
+        },
+        {
+          "q": "Dalí est le peintre le plus connu du ___.",
+          "answers": [
+            "surréalisme"
+          ],
+          "hint": "Дали — самый известный художник сюрреализма."
+        },
+        {
+          "q": "Соберите фразу: Живопись меня интересует.",
+          "answers": [
+            "La peinture m’intéresse."
+          ],
+          "pieces": [
+            "La",
+            "peinture",
+            "m’intéresse."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Выставка была разочаровывающей.",
+          "answers": [
+            "L’exposition était décevante."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Выставка была разочаровывающей.",
+          "answers": [
+            "L’exposition était décevante."
+          ],
+          "pieces": [
+            "L’exposition",
+            "était",
+            "décevante."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Один слушатель оставил личный рассказ.",
+          "answers": [
+            "Un auditeur a laissé un témoignage."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Один слушатель оставил личный рассказ.",
+          "answers": [
+            "Un auditeur a laissé un témoignage."
+          ],
+          "pieces": [
+            "Un",
+            "auditeur",
+            "a",
+            "laissé",
+            "un",
+            "témoignage."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Одна слушательница позвонила в передачу.",
+          "answers": [
+            "Une auditrice a appelé l’émission."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Одна слушательница позвонила в передачу.",
+          "answers": [
+            "Une auditrice a appelé l’émission."
+          ],
+          "pieces": [
+            "Une",
+            "auditrice",
+            "a",
+            "appelé",
+            "l’émission."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов; возможны другие корректные формулировки.",
+      "items": [
+        {
+          "q": "Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ]
+        },
+        {
+          "q": "Я рассматриваю картину.",
+          "answers": [
+            "Je regarde un tableau."
+          ]
+        },
+        {
+          "q": "Живопись меня интересует.",
+          "answers": [
+            "La peinture m’intéresse."
+          ]
+        },
+        {
+          "q": "Выставка была разочаровывающей.",
+          "answers": [
+            "L’exposition était décevante."
+          ]
+        },
+        {
+          "q": "Один слушатель оставил личный рассказ.",
+          "answers": [
+            "Un auditeur a laissé un témoignage."
+          ]
+        },
+        {
+          "q": "Одна слушательница позвонила в передачу.",
+          "answers": [
+            "Une auditrice a appelé l’émission."
+          ]
+        },
+        {
+          "q": "Эта встреча с искусством меня потрясла. (говорит женщина)",
+          "answers": [
+            "Cette rencontre avec l’art m’a bouleversée."
+          ]
+        },
+        {
+          "q": "Мне сразу очень понравилась эта скульптура.",
+          "answers": [
+            "J’ai eu un coup de cœur pour cette sculpture."
+          ]
+        },
+        {
+          "q": "Эта картина оставила у меня сильное впечатление. (говорит женщина)",
+          "answers": [
+            "Ce tableau m’a marquée."
+          ]
+        },
+        {
+          "q": "Эта музыка меня взволновала. (говорит женщина)",
+          "answers": [
+            "Cette musique m’a émue."
+          ]
+        },
+        {
+          "q": "Эта выставка меня покорила. (говорит женщина)",
+          "answers": [
+            "Cette exposition m’a séduite."
+          ]
+        },
+        {
+          "q": "Этот шум меня раздражает.",
+          "answers": [
+            "Ce bruit m’énerve."
+          ]
+        },
+        {
+          "q": "Эта работа оставляет меня равнодушной.",
+          "answers": [
+            "Cette œuvre me laisse indifférente."
+          ]
+        },
+        {
+          "q": "Эта сцена вызывает у меня неловкость.",
+          "answers": [
+            "Cette scène me met mal à l’aise."
+          ]
+        },
+        {
+          "q": "Эта скульптура произвела на меня впечатление.",
+          "answers": [
+            "Cette sculpture m’a fait de l’effet."
+          ]
+        },
+        {
+          "q": "Это было удивительно.",
+          "answers": [
+            "C’était surprenant."
+          ]
+        },
+        {
+          "q": "Я интересуюсь импрессионизмом.",
+          "answers": [
+            "Je m’intéresse à l’impressionnisme."
+          ]
+        },
+        {
+          "q": "Она увлекается сюрреализмом.",
+          "answers": [
+            "Elle se passionne pour le surréalisme."
+          ]
+        },
+        {
+          "q": "Уличное искусство занимает важное место.",
+          "answers": [
+            "L’art urbain occupe une place importante."
+          ]
+        },
+        {
+          "q": "Я хочу послушать эту передачу.",
+          "answers": [
+            "Je veux écouter cette émission."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coup-coeur",
+      "title": "Впечатление от выставки",
+      "instruction": "Переведите фразу, используя выражение coup de cœur. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Мне очень понравилась эта выставка: я в неё влюбилась с первого взгляда.",
+          "answers": [
+            "Cette exposition m'a beaucoup plu : j'ai eu un coup de cœur.",
+            "Cette expo m'a beaucoup plu : j'ai eu un coup de cœur.",
+            "J'ai beaucoup aimé cette exposition : j'ai eu un coup de cœur."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта встреча с искусством меня потрясла. (говорит женщина)",
+          "answers": [
+            "Cette rencontre avec l’art m’a bouleversée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта встреча с искусством меня потрясла. (говорит женщина)",
+          "answers": [
+            "Cette rencontre avec l’art m’a bouleversée."
+          ],
+          "pieces": [
+            "Cette",
+            "rencontre",
+            "avec",
+            "l’art",
+            "m’a",
+            "bouleversée."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Мне сразу очень понравилась эта скульптура.",
+          "answers": [
+            "J’ai eu un coup de cœur pour cette sculpture."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Мне сразу очень понравилась эта скульптура.",
+          "answers": [
+            "J’ai eu un coup de cœur pour cette sculpture."
+          ],
+          "pieces": [
+            "J’ai eu",
+            "un coup",
+            "de cœur",
+            "pour cette",
+            "sculpture."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта картина оставила у меня сильное впечатление. (говорит женщина)",
+          "answers": [
+            "Ce tableau m’a marquée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта картина оставила у меня сильное впечатление. (говорит женщина)",
+          "answers": [
+            "Ce tableau m’a marquée."
+          ],
+          "pieces": [
+            "Ce",
+            "tableau",
+            "m’a",
+            "marquée."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта музыка меня взволновала. (говорит женщина)",
+          "answers": [
+            "Cette musique m’a émue."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта музыка меня взволновала. (говорит женщина)",
+          "answers": [
+            "Cette musique m’a émue."
+          ],
+          "pieces": [
+            "Cette",
+            "musique",
+            "m’a",
+            "émue."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта выставка меня покорила. (говорит женщина)",
+          "answers": [
+            "Cette exposition m’a séduite."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ],
+          "pieces": [
+            "Cette",
+            "œuvre",
+            "d’art",
+            "m’a",
+            "touchée."
+          ]
+        },
+        {
+          "q": "Я рассматриваю картину.",
+          "answers": [
+            "Je regarde un tableau."
+          ],
+          "pieces": [
+            "Je",
+            "regarde",
+            "un",
+            "tableau."
+          ]
+        },
+        {
+          "q": "Живопись меня интересует.",
+          "answers": [
+            "La peinture m’intéresse."
+          ],
+          "pieces": [
+            "La",
+            "peinture",
+            "m’intéresse."
+          ]
+        },
+        {
+          "q": "Выставка была разочаровывающей.",
+          "answers": [
+            "L’exposition était décevante."
+          ],
+          "pieces": [
+            "L’exposition",
+            "était",
+            "décevante."
+          ]
+        },
+        {
+          "q": "Один слушатель оставил личный рассказ.",
+          "answers": [
+            "Un auditeur a laissé un témoignage."
+          ],
+          "pieces": [
+            "Un",
+            "auditeur",
+            "a",
+            "laissé",
+            "un",
+            "témoignage."
+          ]
+        },
+        {
+          "q": "Одна слушательница позвонила в передачу.",
+          "answers": [
+            "Une auditrice a appelé l’émission."
+          ],
+          "pieces": [
+            "Une",
+            "auditrice",
+            "a",
+            "appelé",
+            "l’émission."
+          ]
+        },
+        {
+          "q": "Эта встреча с искусством меня потрясла. (говорит женщина)",
+          "answers": [
+            "Cette rencontre avec l’art m’a bouleversée."
+          ],
+          "pieces": [
+            "Cette",
+            "rencontre",
+            "avec",
+            "l’art",
+            "m’a",
+            "bouleversée."
+          ]
+        },
+        {
+          "q": "Мне сразу очень понравилась эта скульптура.",
+          "answers": [
+            "J’ai eu un coup de cœur pour cette sculpture."
+          ],
+          "pieces": [
+            "J’ai eu",
+            "un coup",
+            "de cœur",
+            "pour cette",
+            "sculpture."
+          ]
+        },
+        {
+          "q": "Эта картина оставила у меня сильное впечатление. (говорит женщина)",
+          "answers": [
+            "Ce tableau m’a marquée."
+          ],
+          "pieces": [
+            "Ce",
+            "tableau",
+            "m’a",
+            "marquée."
+          ]
+        },
+        {
+          "q": "Эта музыка меня взволновала. (говорит женщина)",
+          "answers": [
+            "Cette musique m’a émue."
+          ],
+          "pieces": [
+            "Cette",
+            "musique",
+            "m’a",
+            "émue."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "impression",
+      "title": "Три способа выразить впечатление",
+      "rules": [
+        "Ça m’a + причастие передаёт воздействие произведения. C’était + прилагательное характеризует само произведение.",
+        "J’ai été + причастие описывает реакцию говорящего. Причину чувства можно добавить с помощью par."
+      ],
+      "examples": [
+        [
+          "Ça m’a bouleversée.",
+          "Это меня потрясло."
+        ],
+        [
+          "C’était bouleversant.",
+          "Это было потрясающе."
+        ],
+        [
+          "J’ai été bouleversée par ces tableaux.",
+          "Я была потрясена этими картинами."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "h1",
+          "title": "Прилагательное о произведении",
+          "instruction": "Образуйте прилагательное после c’était. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "ça m'a ému(e) → c'était ___",
+              "answers": [
+                "émouvant"
+              ],
+              "hint": "меня это взволновало → это было волнующе"
+            },
+            {
+              "q": "ça m'a déçu(e) → c'était ___",
+              "answers": [
+                "décevant"
+              ],
+              "hint": "меня это разочаровало → это было разочаровывающе"
+            },
+            {
+              "q": "ça m'a surpris(e) → c'était ___",
+              "answers": [
+                "surprenant"
+              ],
+              "hint": "меня это удивило → это было удивительно"
+            },
+            {
+              "q": "ça m'a énervé(e) → c'était ___",
+              "answers": [
+                "énervant"
+              ],
+              "hint": "меня это раздражало → это было раздражающе"
+            },
+            {
+              "q": "ça m'a passionné(e) → c'était ___",
+              "answers": [
+                "passionnant"
+              ],
+              "hint": "меня это увлекло → это было увлекательно"
+            },
+            {
+              "q": "ça m'a fasciné(e) → c'était ___",
+              "answers": [
+                "fascinant"
+              ],
+              "hint": "меня это заворожило → это было завораживающе"
+            },
+            {
+              "q": "ça m'a intéressé(e) → c'était ___",
+              "answers": [
+                "intéressant"
+              ],
+              "hint": "мне это было интересно → это было интересно"
+            },
+            {
+              "q": "ça m'a bouleversé(e) → c'était ___",
+              "answers": [
+                "bouleversant"
+              ],
+              "hint": "меня это потрясло → это было потрясающе"
+            },
+            {
+              "q": "Переведите фразу: Это меня тронуло. (говорит женщина)",
+              "answers": [
+                "Ça m’a touchée."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Ça m’a ___.",
+              "answers": [
+                "touchée"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e3",
+          "title": "Перефразируйте впечатление",
+          "instruction": "Запишите причастие или прилагательное. От первого лица говорит женщина.",
+          "items": [
+            {
+              "q": "Ça m'a passionnée. → C'était ___.",
+              "answers": [
+                "passionnant"
+              ],
+              "hint": "Меня это увлекло. → Это было увлекательно."
+            },
+            {
+              "q": "Ce tableau m'a émue. → J'ai été ___ par ce tableau.",
+              "answers": [
+                "émue"
+              ],
+              "hint": "Эта картина меня взволновала. → Я была взволнована этой картиной."
+            },
+            {
+              "q": "C'était décevant. → Ça m'a ___.",
+              "answers": [
+                "déçue"
+              ],
+              "hint": "Это было разочаровывающе. → Меня это разочаровало."
+            },
+            {
+              "q": "Le spectacle m'a surprise. → C'était ___.",
+              "answers": [
+                "surprenant"
+              ],
+              "hint": "Спектакль меня удивил. → Это было удивительно."
+            },
+            {
+              "q": "L'exposition m'a bouleversée. → J'ai trouvé l'exposition ___.",
+              "answers": [
+                "bouleversante"
+              ],
+              "hint": "Выставка меня потрясла. → Я нашла выставку потрясающей."
+            },
+            {
+              "q": "Cette installation m'a énervée. → J'ai trouvé cette installation ___.",
+              "answers": [
+                "énervante"
+              ],
+              "hint": "Эта инсталляция меня раздражала. → Я нашла её раздражающей."
+            },
+            {
+              "q": "Ces œuvres m'ont fascinée. → J'ai été ___ par ces œuvres.",
+              "answers": [
+                "fascinée"
+              ],
+              "hint": "Эти произведения меня заворожили. → Я была заворожена ими."
+            },
+            {
+              "q": "C'était très marquant. → Ça m'a beaucoup ___.",
+              "answers": [
+                "marquée"
+              ],
+              "hint": "Это было очень запоминающимся. → Это мне очень запомнилось."
+            },
+            {
+              "q": "J'ai été choquée par ce film. → Ce film était ___.",
+              "answers": [
+                "choquant"
+              ],
+              "hint": "Я была шокирована этим фильмом. → Этот фильм был шокирующим."
+            },
+            {
+              "q": "Ça m'a intéressée. → J'ai trouvé ça ___.",
+              "answers": [
+                "intéressant"
+              ],
+              "hint": "Мне это было интересно. → Я нашла это интересным."
+            }
+          ]
+        },
+        {
+          "id": "ressenti-trad",
+          "title": "Отзыв о картинах",
+          "instruction": "Переведите фразы от лица женщины. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Меня очень увлекли эти картины.",
+              "answers": [
+                "J'ai été passionnée par ces tableaux.",
+                "Ces tableaux m'ont passionnée."
+              ]
+            },
+            {
+              "q": "Эта картина мне ничего не говорит.",
+              "answers": [
+                "Ce tableau ne me dit rien."
+              ]
+            },
+            {
+              "q": "Эта выставка меня потрясла.",
+              "answers": [
+                "Cette exposition m'a bouleversée.",
+                "J'ai été bouleversée par cette exposition."
+              ]
+            },
+            {
+              "q": "Соберите фразу: Это меня тронуло. (говорит женщина)",
+              "answers": [
+                "Ça m’a touchée."
+              ],
+              "pieces": [
+                "Ça",
+                "m’a",
+                "touchée."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я была потрясена.",
+              "answers": [
+                "J’ai été bouleversée."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’ai été ___.",
+              "answers": [
+                "bouleversée"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я была потрясена.",
+              "answers": [
+                "J’ai été bouleversée."
+              ],
+              "pieces": [
+                "J’ai",
+                "été",
+                "bouleversée."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Это было удивительно.",
+              "answers": [
+                "C’était surprenant."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: C’était ___.",
+              "answers": [
+                "surprenant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Это было удивительно.",
+              "answers": [
+                "C’était surprenant."
+              ],
+              "pieces": [
+                "C’était",
+                "surprenant."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interet",
+          "title": "Выражения интереса",
+          "instruction": "Выберите предлог, глагол или его форму. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Je suis sensible ___ la musique classique.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "par",
+                "pour"
+              ],
+              "hint": "Мне близка классическая музыка."
+            },
+            {
+              "q": "Je me passionne ___ le théâtre.",
+              "answers": [
+                "pour"
+              ],
+              "options": [
+                "par",
+                "pour",
+                "à"
+              ],
+              "hint": "Я увлекаюсь театром."
+            },
+            {
+              "q": "Je suis fascinée ___ les surréalistes.",
+              "answers": [
+                "par"
+              ],
+              "options": [
+                "à",
+                "pour",
+                "par"
+              ],
+              "hint": "Меня завораживают сюрреалисты."
+            },
+            {
+              "q": "L'art contemporain, ça ne me ___ rien.",
+              "answers": [
+                "dit"
+              ],
+              "options": [
+                "plaît",
+                "dit",
+                "intéresse"
+              ],
+              "hint": "Современное искусство меня не привлекает."
+            },
+            {
+              "q": "J'___ beaucoup le travail de Rodin.",
+              "answers": [
+                "admire"
+              ],
+              "options": [
+                "admire",
+                "suis sensible",
+                "me passionne"
+              ],
+              "hint": "Я очень восхищаюсь работами Родена."
+            },
+            {
+              "q": "Les longues visites guidées m'___.",
+              "answers": [
+                "ennuient"
+              ],
+              "options": [
+                "ennuie",
+                "ennuient",
+                "ennuyées"
+              ],
+              "hint": "Длинные экскурсии меня утомляют."
+            },
+            {
+              "q": "Переведите фразу: Я нашла выставку интересной.",
+              "answers": [
+                "J’ai trouvé l’exposition intéressante."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’ai trouvé l’exposition ___.",
+              "answers": [
+                "intéressante"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я нашла выставку интересной.",
+              "answers": [
+                "J’ai trouvé l’exposition intéressante."
+              ],
+              "pieces": [
+                "J’ai",
+                "trouvé",
+                "l’exposition",
+                "intéressante."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я была тронута музыкой.",
+              "answers": [
+                "J’ai été touchée par la musique."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "impressions-trad",
+          "title": "Личная реакция",
+          "instruction": "Переведите фразы от лица женщины. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Эта выставка меня очень тронула.",
+              "answers": [
+                "Cette exposition m'a beaucoup touchée.",
+                "Cette expo m'a beaucoup touchée.",
+                "Cette exposition m'a beaucoup émue.",
+                "Cette expo m'a beaucoup émue.",
+                "J'ai été très touchée par cette exposition.",
+                "J'ai été très émue par cette exposition."
+              ]
+            },
+            {
+              "q": "Этот художник меня покорил.",
+              "answers": [
+                "Cet artiste m'a séduite.",
+                "J'ai été séduite par cet artiste.",
+                "Ce peintre m'a séduite.",
+                "J'ai été séduite par ce peintre."
+              ]
+            },
+            {
+              "q": "Эта скульптура оставила меня равнодушной.",
+              "answers": [
+                "Cette sculpture m'a laissée indifférente."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’ai été touchée ___ la musique.",
+              "answers": [
+                "par"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я была тронута музыкой.",
+              "answers": [
+                "J’ai été touchée par la musique."
+              ],
+              "pieces": [
+                "J’ai",
+                "été",
+                "touchée",
+                "par",
+                "la",
+                "musique."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я была удивлена.",
+              "answers": [
+                "J’ai été surprise."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’ai été ___.",
+              "answers": [
+                "surprise"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я была удивлена.",
+              "answers": [
+                "J’ai été surprise."
+              ],
+              "pieces": [
+                "J’ai",
+                "été",
+                "surprise."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Картина удивительная.",
+              "answers": [
+                "Le tableau est surprenant."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Le tableau est ___.",
+              "answers": [
+                "surprenant"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Воздействие на человека: [[ça m’a + participe passé]]. Его реакция: [[j’ai été + participe passé]]. Характеристика произведения: [[c’était + adjectif]].\n\nÇa m’a + причастие передаёт воздействие произведения. C’était + прилагательное характеризует само произведение. J’ai été + причастие описывает реакцию говорящего. Причину чувства можно добавить с помощью par.",
+          "examples": [
+            [
+              "Ça m’a [[touchée]].",
+              "Это меня тронуло. (говорит женщина)"
+            ],
+            [
+              "J’ai été [[bouleversée]].",
+              "Я была потрясена."
+            ],
+            [
+              "C’était [[surprenant]].",
+              "Это было удивительно."
+            ],
+            [
+              "J’ai trouvé l’exposition [[intéressante]].",
+              "Я нашла выставку интересной."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Прилагательное согласуется с произведением; причастие после j’ai été — с говорящим. После ému/touché можно назвать причину с par. Не путайте surprenant — удивительный и surpris — удивлённый.",
+          "examples": [
+            [
+              "J’ai été touchée [[par]] la musique.",
+              "Я была тронута музыкой."
+            ],
+            [
+              "J’ai été [[surprise]].",
+              "Я была удивлена."
+            ],
+            [
+              "Le tableau est [[surprenant]].",
+              "Картина удивительная."
+            ],
+            [
+              "Cette œuvre m’a laissée [[indifférente]].",
+              "Эта работа оставила меня равнодушной."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "accord",
+      "title": "Согласование причастия с avoir",
+      "rules": [
+        "Определите роль дополнения. Toucher quelqu’un и séduire quelqu’un присоединяют прямое дополнение.",
+        "Согласуйте причастие с прямым дополнением перед глаголом. С plaire à и faire de l’effet à согласования с дополнением нет."
+      ],
+      "examples": [
+        [
+          "La Joconde ? Je l’ai vue au Louvre.",
+          "Я видела её в Лувре. L’ заменяет La Joconde."
+        ],
+        [
+          "Cette peinture ne m’a pas plu.",
+          "Эта картина мне не понравилась."
+        ],
+        [
+          "Ces œuvres m’ont touchée.",
+          "Эти произведения меня тронули."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "h2",
+          "title": "Дополнение перед глаголом",
+          "instruction": "Запишите причастие в нужном роде и числе. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Cette exposition m'a (séduire) ___. (говорит женщина)",
+              "answers": [
+                "séduite"
+              ],
+              "hint": "Эта выставка меня покорила."
+            },
+            {
+              "q": "Les tableaux que nous avons (voir) ___ étaient magnifiques.",
+              "answers": [
+                "vus"
+              ],
+              "hint": "Картины, которые мы видели, были великолепны."
+            },
+            {
+              "q": "Cette sculpture ne m'a pas (plaire) ___.",
+              "answers": [
+                "plu"
+              ],
+              "hint": "Эта скульптура мне не понравилась."
+            },
+            {
+              "q": "La Joconde ? Je l'ai (voir) ___ au Louvre.",
+              "answers": [
+                "vue"
+              ],
+              "hint": "Джоконда? Я видела её в Лувре."
+            },
+            {
+              "q": "Les œuvres qui leur ont (plaire) ___ sont exposées ici.",
+              "answers": [
+                "plu"
+              ],
+              "hint": "Произведения, которые им понравились, выставлены здесь."
+            },
+            {
+              "q": "Ces photos les ont beaucoup (toucher) ___. (les = les visiteuses)",
+              "answers": [
+                "touchées"
+              ],
+              "hint": "Эти фотографии очень тронули посетительниц."
+            },
+            {
+              "q": "Cette peinture lui a (faire) ___ beaucoup d'effet.",
+              "answers": [
+                "fait"
+              ],
+              "hint": "Эта картина произвела на него (неё) большое впечатление."
+            },
+            {
+              "q": "Cette visite m'a (mettre) ___ mal à l'aise. (говорит женщина)",
+              "answers": [
+                "mise"
+              ],
+              "hint": "От этой экскурсии мне стало неловко."
+            },
+            {
+              "q": "Ces œuvres nous ont (laisser) ___ indifférents.",
+              "answers": [
+                "laissés"
+              ],
+              "hint": "Эти произведения оставили нас равнодушными."
+            },
+            {
+              "q": "Переведите фразу: Картина, которую я увидела, красивая.",
+              "answers": [
+                "La peinture que j’ai vue est belle."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "e2",
+          "title": "Согласуйте причастие",
+          "instruction": "Учитывайте глагол и место дополнения.",
+          "items": [
+            {
+              "q": "Ces sculptures, je les ai (admirer) ___ pendant une heure.",
+              "answers": [
+                "admirées"
+              ],
+              "hint": "Этими скульптурами я любовалась целый час."
+            },
+            {
+              "q": "L'exposition Chagall m'a beaucoup (toucher) ___. (говорит Мария)",
+              "answers": [
+                "touchée"
+              ],
+              "hint": "Выставка Шагала меня очень тронула."
+            },
+            {
+              "q": "Cette toile ne lui a pas (plaire) ___.",
+              "answers": [
+                "plu"
+              ],
+              "hint": "Эта картина ему (ей) не понравилась."
+            },
+            {
+              "q": "Les photos que tu as (prendre) ___ au musée sont superbes.",
+              "answers": [
+                "prises"
+              ],
+              "hint": "Фотографии, которые ты сделал в музее, великолепны."
+            },
+            {
+              "q": "La Joconde l'a (décevoir) ___. (l' = Nadine)",
+              "answers": [
+                "déçue"
+              ],
+              "hint": "Джоконда разочаровала Надин."
+            },
+            {
+              "q": "Les œuvres de Soulages ne leur ont (faire) ___ aucun effet.",
+              "answers": [
+                "fait"
+              ],
+              "hint": "Работы Сулажа не произвели на них никакого впечатления."
+            },
+            {
+              "q": "La foule m'a (énerver) ___. (говорит Мария)",
+              "answers": [
+                "énervée"
+              ],
+              "hint": "Толпа меня раздражала."
+            },
+            {
+              "q": "Cette exposition nous a (mettre) ___ mal à l'aise. (nous = Мария и её подруга)",
+              "answers": [
+                "mises"
+              ],
+              "hint": "От этой выставки нам стало неловко."
+            },
+            {
+              "q": "Les tableaux de Monet, Jules les a (voir) ___ au musée Marmottan.",
+              "answers": [
+                "vus"
+              ],
+              "hint": "Картины Моне Жюль видел в музее Мармоттан."
+            },
+            {
+              "q": "Cette œuvre m'a (laisser) ___ complètement indifférente.",
+              "answers": [
+                "laissée"
+              ],
+              "hint": "Это произведение оставило меня совершенно равнодушной."
+            },
+            {
+              "q": "Ces vidéos nous ont beaucoup (plaire) ___.",
+              "answers": [
+                "plu"
+              ],
+              "hint": "Эти видео нам очень понравились."
+            }
+          ]
+        },
+        {
+          "id": "plaire",
+          "title": "Переведите с plaire",
+          "instruction": "Передайте впечатление через plaire. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Эта картина мне не понравилась.",
+              "answers": [
+                "Ce tableau ne m'a pas plu.",
+                "Cette peinture ne m'a pas plu.",
+                "Cette toile ne m'a pas plu."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: La peinture que j’ai ___ est belle.",
+              "answers": [
+                "vue"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Картина, которую я увидела, красивая.",
+              "answers": [
+                "La peinture que j’ai vue est belle."
+              ],
+              "pieces": [
+                "La",
+                "peinture",
+                "que",
+                "j’ai",
+                "vue",
+                "est",
+                "belle."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Работы, которые я оценила, здесь.",
+              "answers": [
+                "Les œuvres que j’ai appréciées sont ici."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les œuvres que j’ai ___ sont ici.",
+              "answers": [
+                "appréciées"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Работы, которые я оценила, здесь.",
+              "answers": [
+                "Les œuvres que j’ai appréciées sont ici."
+              ],
+              "pieces": [
+                "Les",
+                "œuvres",
+                "que",
+                "j’ai",
+                "appréciées",
+                "sont",
+                "ici."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Выставка, которую я посетила, интересная.",
+              "answers": [
+                "L’exposition que j’ai visitée est intéressante."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: L’exposition que j’ai ___ est intéressante.",
+              "answers": [
+                "visitée"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Выставка, которую я посетила, интересная.",
+              "answers": [
+                "L’exposition que j’ai visitée est intéressante."
+              ],
+              "pieces": [
+                "L’exposition",
+                "que",
+                "j’ai",
+                "visitée",
+                "est",
+                "intéressante."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я их увидела. (картины)",
+              "answers": [
+                "Je les ai vues."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "С [[avoir]] причастие согласуется с прямым дополнением, если оно стоит перед ним: les œuvres que j’ai admirées. Если дополнение стоит после глагола, согласования с ним нет.\n\nОпределите роль дополнения. Toucher quelqu’un и séduire quelqu’un присоединяют прямое дополнение. Согласуйте причастие с прямым дополнением перед глаголом. С plaire à и faire de l’effet à согласования с дополнением нет.",
+          "examples": [
+            [
+              "La peinture que j’ai [[vue]] est belle.",
+              "Картина, которую я увидела, красивая."
+            ],
+            [
+              "Les œuvres que j’ai [[appréciées]] sont ici.",
+              "Работы, которые я оценила, здесь."
+            ],
+            [
+              "L’exposition que j’ai [[visitée]] est intéressante.",
+              "Выставка, которую я посетила, интересная."
+            ],
+            [
+              "Je les ai [[vues]].",
+              "Я их увидела. (картины)"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Plaire à и faire de l’effet à имеют косвенное дополнение — согласования с ним нет. [[Fait + infinitif]] неизменно. С глаголами восприятия перед инфинитивом учитывается, выполняет ли предшествующее прямое дополнение действие инфинитива.",
+          "examples": [
+            [
+              "Cette sculpture m’a [[plu]].",
+              "Эта скульптура мне понравилась. (говорит женщина)"
+            ],
+            [
+              "Elle m’a [[fait]] de l’effet.",
+              "Она произвела на меня впечатление. (говорит женщина)"
+            ],
+            [
+              "Elle s’est [[fait]] photographier.",
+              "Её сфотографировали."
+            ],
+            [
+              "J’ai [[vu]] les tableaux.",
+              "Я увидела картины."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "relief",
+      "title": "Выделение с ce qui, ce que, ce dont",
+      "rules": [
+        "Ce qui выделяет подлежащее, ce que — прямое дополнение.",
+        "С глаголом, требующим de, используйте ce dont. Назовите выделяемую часть после c’est."
+      ],
+      "examples": [
+        [
+          "Ce qui m’a plu, c’est la sensibilité de cet artiste.",
+          "Мне понравилась тонкость этого художника."
+        ],
+        [
+          "Ce qui m’a surprise, c’est la foule.",
+          "Что меня удивило, так это толпа."
+        ],
+        [
+          "Ce dont je rêve, c’est un voyage à Paris.",
+          "Я мечтаю о поездке в Париж."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "e1",
+          "title": "Роль выделяемого слова",
+          "instruction": "Выберите местоимение. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "___ me plaît chez Monet, c'est la lumière.",
+              "answers": [
+                "Ce qui"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что мне нравится у Моне, так это свет."
+            },
+            {
+              "q": "___ j'admire chez Gaudí, c'est son imagination.",
+              "answers": [
+                "Ce que"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Чем я восхищаюсь у Гауди, так это его воображением."
+            },
+            {
+              "q": "___ tout le monde parle en ce moment, c'est l'exposition Chagall.",
+              "answers": [
+                "Ce dont"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "О чём сейчас все говорят, так это о выставке Шагала."
+            },
+            {
+              "q": "___ m'ennuie dans les musées, c'est la foule.",
+              "answers": [
+                "Ce qui"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что меня утомляет в музеях, так это толпа."
+            },
+            {
+              "q": "___ je trouve intéressant, c'est l'aspect immersif de l'exposition.",
+              "answers": [
+                "Ce que"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что я нахожу интересным, так это иммерсивность выставки."
+            },
+            {
+              "q": "___ les artistes rêvent, c'est la reconnaissance de leur talent.",
+              "answers": [
+                "Ce dont"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "О чём мечтают художники, так это о признании своего таланта."
+            },
+            {
+              "q": "___ m'a surprise, c'est le prix des billets.",
+              "answers": [
+                "Ce qui"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что меня удивило, так это цена билетов."
+            },
+            {
+              "q": "___ j'ai besoin, c'est une nouvelle façon de découvrir l'art.",
+              "answers": [
+                "Ce dont"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что мне нужно, так это новый способ открывать для себя искусство."
+            },
+            {
+              "q": "___ Mélanie Lasalle explique, c'est l'histoire de l'œuvre.",
+              "answers": [
+                "Ce que"
+              ],
+              "options": [
+                "Ce qui",
+                "Ce que",
+                "Ce dont"
+              ],
+              "hint": "Что объясняет Мелани Ласаль, так это историю произведения."
+            },
+            {
+              "q": "Переведите фразу: Что меня трогает, так это музыка.",
+              "answers": [
+                "Ce qui me touche, c’est la musique."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "musique",
+          "title": "Что мне понравилось",
+          "instruction": "Переведите с помощью ce qui. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Что мне понравилось, так это музыка.",
+              "answers": [
+                "Ce qui m'a plu, c'est la musique."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ me touche, c’est la musique.",
+              "answers": [
+                "Ce qui"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Что меня трогает, так это музыка.",
+              "answers": [
+                "Ce qui me touche, c’est la musique."
+              ],
+              "pieces": [
+                "Ce",
+                "qui",
+                "me",
+                "touche,",
+                "c’est",
+                "la",
+                "musique."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Что я ценю, так это цвета.",
+              "answers": [
+                "Ce que j’apprécie, ce sont les couleurs."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ j’apprécie, ce sont les couleurs.",
+              "answers": [
+                "Ce que"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Что я ценю, так это цвета.",
+              "answers": [
+                "Ce que j’apprécie, ce sont les couleurs."
+              ],
+              "pieces": [
+                "Ce",
+                "que",
+                "j’apprécie,",
+                "ce",
+                "sont",
+                "les",
+                "couleurs."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Что мне нужно, так это спокойствие.",
+              "answers": [
+                "Ce dont j’ai besoin, c’est du calme."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ j’ai besoin, c’est du calme.",
+              "answers": [
+                "Ce dont"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Что мне нужно, так это спокойствие.",
+              "answers": [
+                "Ce dont j’ai besoin, c’est du calme."
+              ],
+              "pieces": [
+                "Ce",
+                "dont",
+                "j’ai",
+                "besoin,",
+                "c’est",
+                "du",
+                "calme."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Это именно эта картина меня удивляет.",
+              "answers": [
+                "C’est ce tableau qui me surprend."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "relief-trad",
+          "title": "Что меня привлекает",
+          "instruction": "Переведите фразы с выделением. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Что меня привлекает, так это уличное искусство.",
+              "answers": [
+                "Ce qui m'attire, c'est l'art urbain.",
+                "Ce qui m'attire, c'est le street art."
+              ]
+            },
+            {
+              "q": "О чём я мечтаю, так это о поездке в Париж.",
+              "answers": [
+                "Ce dont je rêve, c'est un voyage à Paris.",
+                "Ce dont je rêve, c'est d'un voyage à Paris."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: C’est ce tableau ___ me surprend.",
+              "answers": [
+                "qui"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Это именно эта картина меня удивляет.",
+              "answers": [
+                "C’est ce tableau qui me surprend."
+              ],
+              "pieces": [
+                "C’est",
+                "ce",
+                "tableau",
+                "qui",
+                "me",
+                "surprend."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я восхищаюсь именно этим художником.",
+              "answers": [
+                "C’est cet artiste que j’admire."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: C’est cet artiste ___ j’admire.",
+              "answers": [
+                "que"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я восхищаюсь именно этим художником.",
+              "answers": [
+                "C’est cet artiste que j’admire."
+              ],
+              "pieces": [
+                "C’est",
+                "cet",
+                "artiste",
+                "que",
+                "j’admire."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Вот дом, крыша которого красная.",
+              "answers": [
+                "Voici la maison dont le toit est rouge."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Voici la maison ___ le toit est rouge.",
+              "answers": [
+                "dont"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вот дом, крыша которого красная.",
+              "answers": [
+                "Voici la maison dont le toit est rouge."
+              ],
+              "pieces": [
+                "Voici la",
+                "maison dont",
+                "le toit",
+                "est rouge."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[Ce qui]] — подлежащее; [[ce que]] — прямое дополнение; [[ce dont]] — дополнение с de. В c’est… qui/que выделяется конкретная часть предложения.\n\nCe qui выделяет подлежащее, ce que — прямое дополнение. С глаголом, требующим de, используйте ce dont. Назовите выделяемую часть после c’est.",
+          "examples": [
+            [
+              "[[Ce qui]] me touche, c’est la musique.",
+              "Что меня трогает, так это музыка."
+            ],
+            [
+              "[[Ce que]] j’apprécie, ce sont les couleurs.",
+              "Что я ценю, так это цвета."
+            ],
+            [
+              "[[Ce dont]] j’ai besoin, c’est du calme.",
+              "Что мне нужно, так это спокойствие."
+            ],
+            [
+              "C’est ce tableau [[qui]] me surprend.",
+              "Это именно эта картина меня удивляет."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "После названного существительного dont может заменять de + существительное. Выбирайте местоимение по роли в придаточном, а не по русскому переводу «что».",
+          "examples": [
+            [
+              "C’est cet artiste [[que]] j’admire.",
+              "Я восхищаюсь именно этим художником."
+            ],
+            [
+              "Voici la maison [[dont]] le toit est rouge.",
+              "Вот дом, крыша которого красная."
+            ],
+            [
+              "[[Ce qui]] me plaît, c’est cette sculpture.",
+              "Что мне нравится, так это эта скульптура."
+            ],
+            [
+              "[[Ce que]] je trouve intéressant, c’est l’atelier.",
+              "Что я нахожу интересным, так это мастер-класс."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "attendre",
+      "title": "S’attendre à",
+      "rules": [
+        "Перед ожидаемым предметом или событием употребите à. В рассказе об ожидании в прошлом подходит imparfait.",
+        "После quelque chose прилагательное вводится через de и стоит в мужском роде единственного числа."
+      ],
+      "examples": [
+        [
+          "Je m’attendais à quelque chose de spécial.",
+          "Я ожидала чего-то особенного."
+        ],
+        [
+          "Elle s’attendait à autre chose.",
+          "Она ожидала другого."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "attente",
+          "title": "Ожидание и впечатление",
+          "instruction": "Переведите реплику от лица женщины. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Я была разочарована: я ожидала чего-то особенного.",
+              "answers": [
+                "J'ai été déçue : je m'attendais à quelque chose de spécial."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я ожидала чего-то особенного.",
+              "answers": [
+                "Je m’attendais à quelque chose de spécial."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je m’attendais à quelque chose ___.",
+              "answers": [
+                "de spécial"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я ожидала чего-то особенного.",
+              "answers": [
+                "Je m’attendais à quelque chose de spécial."
+              ],
+              "pieces": [
+                "Je",
+                "m’attendais",
+                "à",
+                "quelque",
+                "chose",
+                "de",
+                "spécial."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы ожидали более тихой выставки.",
+              "answers": [
+                "Nous nous attendions à une exposition plus calme."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous nous attendions ___ une exposition plus calme.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы ожидали более тихой выставки.",
+              "answers": [
+                "Nous nous attendions à une exposition plus calme."
+              ],
+              "pieces": [
+                "Nous nous",
+                "attendions à",
+                "une exposition",
+                "plus calme."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он ожидал увидеть скульптуру.",
+              "answers": [
+                "Il s’attendait à voir une sculpture."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il s’attendait ___ une sculpture.",
+              "answers": [
+                "à voir"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он ожидал увидеть скульптуру.",
+              "answers": [
+                "Il s’attendait à voir une sculpture."
+              ],
+              "pieces": [
+                "Il",
+                "s’attendait",
+                "à",
+                "voir",
+                "une",
+                "sculpture."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "attente-visite",
+          "title": "Ожидания перед визитом",
+          "instruction": "Переведите фразу. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Я ожидала чего-то более оригинального.",
+              "answers": [
+                "Je m'attendais à quelque chose de plus original."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я жду своего друга.",
+              "answers": [
+                "J’attends mon ami."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’___.",
+              "answers": [
+                "attends mon ami"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я жду своего друга.",
+              "answers": [
+                "J’attends mon ami."
+              ],
+              "pieces": [
+                "J’attends",
+                "mon",
+                "ami."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Она ждёт автобус.",
+              "answers": [
+                "Elle attend le bus."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Elle ___.",
+              "answers": [
+                "attend le bus"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Она ждёт автобус.",
+              "answers": [
+                "Elle attend le bus."
+              ],
+              "pieces": [
+                "Elle",
+                "attend",
+                "le",
+                "bus."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы ожидали чего-то другого.",
+              "answers": [
+                "Nous nous attendions à quelque chose de différent."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous nous attendions à quelque chose ___.",
+              "answers": [
+                "de différent"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы ожидали чего-то другого.",
+              "answers": [
+                "Nous nous attendions à quelque chose de différent."
+              ],
+              "pieces": [
+                "Nous nous",
+                "attendions à",
+                "quelque chose",
+                "de différent."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "special",
+          "title": "Форма прилагательного",
+          "instruction": "Выберите окончание прилагательного. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Je m'attendais à quelque chose de ___.",
+              "answers": [
+                "spécial"
+              ],
+              "options": [
+                "spéciale",
+                "spécial",
+                "spéciaux"
+              ],
+              "hint": "Я ожидала чего-то особенного."
+            },
+            {
+              "q": "Переведите фразу: Она не ожидала ничего особенного.",
+              "answers": [
+                "Elle ne s’attendait à rien de spécial."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Elle ne s’attendait à rien ___.",
+              "answers": [
+                "de spécial"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Она не ожидала ничего особенного.",
+              "answers": [
+                "Elle ne s’attendait à rien de spécial."
+              ],
+              "pieces": [
+                "Elle",
+                "ne",
+                "s’attendait",
+                "à",
+                "rien",
+                "de",
+                "spécial."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я ожидал(а) более длинной экскурсии.",
+              "answers": [
+                "Je m’attendais à une visite plus longue."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je m’attendais ___ une visite plus longue.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я ожидал(а) более длинной экскурсии.",
+              "answers": [
+                "Je m’attendais à une visite plus longue."
+              ],
+              "pieces": [
+                "Je",
+                "m’attendais",
+                "à",
+                "une",
+                "visite",
+                "plus",
+                "longue."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Они ожидали увидеть толпу.",
+              "answers": [
+                "Ils s’attendaient à voir une foule."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Ils s’attendaient ___ une foule.",
+              "answers": [
+                "à voir"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Они ожидали увидеть толпу.",
+              "answers": [
+                "Ils s’attendaient à voir une foule."
+              ],
+              "pieces": [
+                "Ils",
+                "s’attendaient",
+                "à",
+                "voir",
+                "une",
+                "foule."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[S’attendre à]] означает ожидать чего-либо/предполагать. Это не то же, что attendre quelqu’un — ждать кого-либо. В рассказе о прежнем ожидании: je m’attendais à.\n\nПеред ожидаемым предметом или событием употребите à. В рассказе об ожидании в прошлом подходит imparfait. После quelque chose прилагательное вводится через de и стоит в мужском роде единственного числа.",
+          "examples": [
+            [
+              "Je m’attendais à quelque chose [[de spécial]].",
+              "Я ожидала чего-то особенного."
+            ],
+            [
+              "Nous nous attendions [[à]] une exposition plus calme.",
+              "Мы ожидали более тихой выставки."
+            ],
+            [
+              "Il s’attendait [[à voir]] une sculpture.",
+              "Он ожидал увидеть скульптуру."
+            ],
+            [
+              "J’[[attends mon ami]].",
+              "Я жду своего друга."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "После quelque chose, rien, quelqu’un прилагательное вводится de и здесь имеет мужской род единственного числа: quelque chose de spécial. Для инфинитива после s’attendre сохраняется à.",
+          "examples": [
+            [
+              "Elle [[attend le bus]].",
+              "Она ждёт автобус."
+            ],
+            [
+              "Nous nous attendions à quelque chose [[de différent]].",
+              "Мы ожидали чего-то другого."
+            ],
+            [
+              "Elle ne s’attendait à rien [[de spécial]].",
+              "Она не ожидала ничего особенного."
+            ],
+            [
+              "Je m’attendais [[à]] une visite plus longue.",
+              "Я ожидал(а) более длинной экскурсии."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "j’ai été choquée, bouleversée",
+        "j’ai été choquée, j’ai été bouleversée"
+      ],
+      "rule": "О чувстве — причастие.",
+      "from": "j'ai été choquante, bouleversante"
+    },
+    {
+      "answers": [
+        "Ces œuvres m’ont plu. Ces œuvres m’ont touchée."
+      ],
+      "rule": "Plaire à присоединяет косвенное дополнение. У toucher дополнение прямое.",
+      "prompt": "Эти произведения мне понравились. Эти произведения меня тронули. (говорит женщина)"
+    },
+    {
+      "answers": [
+        "Je m’attendais à quelque chose de spécial."
+      ],
+      "rule": "Нужна спрягаемая форма.",
+      "from": "je m’attendre",
+      "prompt": "я ожидала чего-то особенного"
+    },
+    {
+      "answers": [
+        "ce musée"
+      ],
+      "rule": "Мужской род.",
+      "from": "cette musée"
+    },
+    {
+      "answers": [
+        "Je me suis sentie mal à l’aise.",
+        "J’étais mal à l’aise."
+      ],
+      "rule": "se sentir / être.",
+      "from": "je me suis mal à l’aise"
+    },
+    {
+      "answers": [
+        "Je ne suis pas attirée."
+      ],
+      "rule": "Говорит женщина.",
+      "from": "je ne suis pas attire"
+    },
+    {
+      "answers": [
+        "encourager"
+      ],
+      "rule": "«Поощрять» передаётся глаголом encourager.",
+      "from": "courager"
+    },
+    {
+      "answers": [
+        "la sensibilité"
+      ],
+      "rule": "Название качества — существительное sensibilité.",
+      "from": "la sensible"
+    }
+  ],
+  "notes": [
+    [
+      "ce magnifique musée",
+      "Musée мужского рода, в том числе с прилагательным."
+    ],
+    [
+      "Je ne suis pas attirée par le surréalisme.",
+      "В форме женского рода у attirée появляется окончание -e."
+    ],
+    [
+      "Ça m’a mise mal à l’aise.",
+      "С прямым дополнением m’ в этом контексте используется mise."
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "e4",
+      "title": "Интерес и типичные ошибки",
+      "instruction": "Выберите форму для каждой фразы. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Je suis ___ par la peinture de Monet. (говорит Мария)",
+          "answers": [
+            "attirée"
+          ],
+          "options": [
+            "attirante",
+            "attire",
+            "attirée"
+          ],
+          "hint": "Меня привлекает живопись Моне."
+        },
+        {
+          "q": "___ musée est magnifique.",
+          "answers": [
+            "Ce"
+          ],
+          "options": [
+            "Cette",
+            "Ce"
+          ],
+          "hint": "Этот музей великолепен."
+        },
+        {
+          "q": "Pendant la visite, je ___ mal à l'aise.",
+          "answers": [
+            "me suis sentie"
+          ],
+          "options": [
+            "me suis",
+            "me suis sentie",
+            "suis sentie"
+          ],
+          "hint": "Во время экскурсии мне было неловко."
+        },
+        {
+          "q": "Je m'___ à quelque chose de plus original.",
+          "answers": [
+            "attendais"
+          ],
+          "options": [
+            "attendre",
+            "attendu",
+            "attendais"
+          ],
+          "hint": "Я ожидала чего-то более оригинального."
+        },
+        {
+          "q": "Cette exposition, j'ai été ___ !",
+          "answers": [
+            "choquée"
+          ],
+          "options": [
+            "choquante",
+            "choquée",
+            "choquant"
+          ],
+          "hint": "Эта выставка — я была шокирована!"
+        },
+        {
+          "q": "Соберите фразу: Эта выставка меня покорила. (говорит женщина)",
+          "answers": [
+            "Cette exposition m’a séduite."
+          ],
+          "pieces": [
+            "Cette",
+            "exposition",
+            "m’a",
+            "séduite."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Этот шум меня раздражает.",
+          "answers": [
+            "Ce bruit m’énerve."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Этот шум меня раздражает.",
+          "answers": [
+            "Ce bruit m’énerve."
+          ],
+          "pieces": [
+            "Ce",
+            "bruit",
+            "m’énerve."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта работа оставляет меня равнодушной.",
+          "answers": [
+            "Cette œuvre me laisse indifférente."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта работа оставляет меня равнодушной.",
+          "answers": [
+            "Cette œuvre me laisse indifférente."
+          ],
+          "pieces": [
+            "Cette",
+            "œuvre",
+            "me",
+            "laisse",
+            "indifférente."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "malaise",
+      "title": "Как выразить неловкость",
+      "instruction": "Переведите фразу от лица женщины. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Мне было неловко.",
+          "answers": [
+            "Je me suis sentie mal à l'aise.",
+            "J'étais mal à l'aise.",
+            "Ça m'a mise mal à l'aise."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта сцена вызывает у меня неловкость.",
+          "answers": [
+            "Cette scène me met mal à l’aise."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта сцена вызывает у меня неловкость.",
+          "answers": [
+            "Cette scène me met mal à l’aise."
+          ],
+          "pieces": [
+            "Cette",
+            "scène",
+            "me",
+            "met",
+            "mal",
+            "à",
+            "l’aise."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта скульптура произвела на меня впечатление.",
+          "answers": [
+            "Cette sculpture m’a fait de l’effet."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Эта скульптура произвела на меня впечатление.",
+          "answers": [
+            "Cette sculpture m’a fait de l’effet."
+          ],
+          "pieces": [
+            "Cette",
+            "sculpture",
+            "m’a",
+            "fait",
+            "de",
+            "l’effet."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я интересуюсь импрессионизмом.",
+          "answers": [
+            "Je m’intéresse à l’impressionnisme."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я интересуюсь импрессионизмом.",
+          "answers": [
+            "Je m’intéresse à l’impressionnisme."
+          ],
+          "pieces": [
+            "Je",
+            "m’intéresse",
+            "à",
+            "l’impressionnisme."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Она увлекается сюрреализмом.",
+          "answers": [
+            "Elle se passionne pour le surréalisme."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Она увлекается сюрреализмом.",
+          "answers": [
+            "Elle se passionne pour le surréalisme."
+          ],
+          "pieces": [
+            "Elle",
+            "se",
+            "passionne",
+            "pour",
+            "le",
+            "surréalisme."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Уличное искусство занимает важное место.",
+          "answers": [
+            "L’art urbain occupe une place importante."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В исходных репликах найдите ошибку и перепишите фразу правильно. В заданиях с пропуском закрепите нужную конструкцию. Дополнительные фразы не являются новыми ошибками ученика.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: j'ai été choquante, bouleversante",
+          "answers": [
+            "j’ai été choquée, bouleversée",
+            "j’ai été choquée, j’ai été bouleversée"
+          ],
+          "explanation": "О чувстве — причастие."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Эти произведения мне понравились. Эти произведения меня тронули. (говорит женщина)",
+          "answers": [
+            "Ces œuvres m’ont plu. Ces œuvres m’ont touchée."
+          ],
+          "explanation": "Plaire à присоединяет косвенное дополнение. У toucher дополнение прямое."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: je m’attendre · я ожидала чего-то особенного",
+          "answers": [
+            "Je m’attendais à quelque chose de spécial."
+          ],
+          "explanation": "Нужна спрягаемая форма."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: cette musée",
+          "answers": [
+            "ce musée"
+          ],
+          "explanation": "Мужской род."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: je me suis mal à l’aise",
+          "answers": [
+            "Je me suis sentie mal à l’aise.",
+            "J’étais mal à l’aise."
+          ],
+          "explanation": "se sentir / être."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: je ne suis pas attire",
+          "answers": [
+            "Je ne suis pas attirée."
+          ],
+          "explanation": "Говорит женщина."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: courager",
+          "answers": [
+            "encourager"
+          ],
+          "explanation": "«Поощрять» передаётся глаголом encourager."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: la sensible",
+          "answers": [
+            "la sensibilité"
+          ],
+          "explanation": "Название качества — существительное sensibilité."
+        },
+        {
+          "q": "Переведите фразу: Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Это произведение искусства меня тронуло. (говорит женщина)",
+          "answers": [
+            "Cette œuvre d’art m’a touchée."
+          ],
+          "pieces": [
+            "Cette",
+            "œuvre",
+            "d’art",
+            "m’a",
+            "touchée."
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Un témoignage pour « On se dit tout »",
+    "paragraphs": [
+      "« On se dit tout » invite les {{0}} à raconter leur rencontre avec l’art. Une auditrice prend la parole : « Je voudrais vous parler de La Joconde. Je l’ai {{1}} au musée.",
+      "Je m’{{2}} à quelque chose de {{3}}. {{4}} m’a surprise, c’est la foule. Au début, je me suis {{5}} mal à l’aise.",
+      "Puis j’ai regardé le tableau. Cette peinture m’a {{6}}. J’ai eu un vrai {{7}} ! Elle m’a beaucoup {{8}}. »",
+      "Cette exposition m’a {{9}}.",
+      "Ce bruit {{10}}.",
+      "Cette œuvre me laisse {{11}}.",
+      "Cette scène me met mal à {{12}}.",
+      "Cette sculpture m’a fait de {{13}}.",
+      "C’était {{14}}.",
+      "Je m’intéresse à {{15}}.",
+      "Elle se passionne pour le {{16}}.",
+      "L’art urbain occupe une place {{17}}.",
+      "Je veux écouter cette {{18}}."
+    ],
+    "gaps": [
+      {
+        "answer": "auditeurs",
+        "options": [
+          "tableaux",
+          "artistes de rue",
+          "auditeurs"
+        ]
+      },
+      {
+        "answer": "vue",
+        "options": [
+          "vue",
+          "vu",
+          "vus"
+        ]
+      },
+      {
+        "answer": "attendais",
+        "options": [
+          "attendait",
+          "attendais",
+          "attendre"
+        ]
+      },
+      {
+        "answer": "spécial",
+        "options": [
+          "spéciale",
+          "spéciaux",
+          "spécial"
+        ]
+      },
+      {
+        "answer": "Ce qui",
+        "options": [
+          "Ce qui",
+          "Ce que",
+          "Ce dont"
+        ]
+      },
+      {
+        "answer": "sentie",
+        "options": [
+          "senti",
+          "sentie",
+          "sentir"
+        ]
+      },
+      {
+        "answer": "touchée",
+        "options": [
+          "touché",
+          "touchant",
+          "touchée"
+        ]
+      },
+      {
+        "answer": "coup de cœur",
+        "options": [
+          "coup de cœur",
+          "courant artistique",
+          "témoignage"
+        ]
+      },
+      {
+        "answer": "plu",
+        "options": [
+          "plues",
+          "plu",
+          "plue"
+        ]
+      },
+      {
+        "answer": "séduite",
+        "options": [
+          "séduite",
+          "Cette",
+          "œuvre"
+        ]
+      },
+      {
+        "answer": "m’énerve",
+        "options": [
+          "Cette",
+          "œuvre",
+          "m’énerve"
+        ]
+      },
+      {
+        "answer": "indifférente",
+        "options": [
+          "œuvre",
+          "indifférente",
+          "Cette"
+        ]
+      },
+      {
+        "answer": "l’aise",
+        "options": [
+          "l’aise",
+          "Cette",
+          "œuvre"
+        ]
+      },
+      {
+        "answer": "l’effet",
+        "options": [
+          "Cette",
+          "œuvre",
+          "l’effet"
+        ]
+      },
+      {
+        "answer": "surprenant",
+        "options": [
+          "œuvre",
+          "surprenant",
+          "Cette"
+        ]
+      },
+      {
+        "answer": "l’impressionnisme",
+        "options": [
+          "l’impressionnisme",
+          "Cette",
+          "œuvre"
+        ]
+      },
+      {
+        "answer": "surréalisme",
+        "options": [
+          "Cette",
+          "œuvre",
+          "surréalisme"
+        ]
+      },
+      {
+        "answer": "importante",
+        "options": [
+          "œuvre",
+          "importante",
+          "Cette"
+        ]
+      },
+      {
+        "answer": "émission",
+        "options": [
+          "émission",
+          "Cette",
+          "œuvre"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-11"
+}

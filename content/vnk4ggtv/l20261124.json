@@ -1,0 +1,2300 @@
+{
+  "id": "l20261124",
+  "date": "24 ноября",
+  "sortDate": "2026-11-24",
+  "art": "street",
+  "title": "Покупки на рынке и на развес",
+  "subtitle": "Вы потренируетесь делать покупки по-французски и отвечать на вопросы о количестве с en.",
+  "book": "Mon alter ego 2 · Dossier 2 «Agir en consommateur» · Leçon 1 «Faire des courses» · с. 30–33",
+  "vocab": [
+    [
+      "la consommation / consommer",
+      "потребление / потреблять"
+    ],
+    [
+      "le consommateur / la consommatrice",
+      "потребитель"
+    ],
+    [
+      "un marché de plein air",
+      "рынок под открытым небом"
+    ],
+    [
+      "un marché couvert",
+      "крытый рынок"
+    ],
+    [
+      "les Halles (f.)",
+      "здание крытого рынка"
+    ],
+    [
+      "un marché alimentaire",
+      "продуктовый рынок"
+    ],
+    [
+      "avoir lieu",
+      "проходить, проводиться"
+    ],
+    [
+      "une à trois fois par semaine",
+      "от одного до трёх раз в неделю"
+    ],
+    [
+      "selon leur taille",
+      "в зависимости от их размера"
+    ],
+    [
+      "ouvert toute la semaine",
+      "открыт всю неделю"
+    ],
+    [
+      "accueillir les clients",
+      "принимать покупателей"
+    ],
+    [
+      "du mardi au dimanche matin",
+      "со вторника по воскресенье (утро)"
+    ],
+    [
+      "sauf le lundi",
+      "кроме понедельника"
+    ],
+    [
+      "la fraîcheur",
+      "свежесть"
+    ],
+    [
+      "la qualité des produits",
+      "качество продуктов"
+    ],
+    [
+      "de meilleure qualité",
+      "лучшего качества"
+    ],
+    [
+      "la convivialité",
+      "дружеская, тёплая атмосфера; общение"
+    ],
+    [
+      "faire le plein de produits frais",
+      "запастись свежими продуктами"
+    ],
+    [
+      "les fruits et légumes de saison",
+      "сезонные фрукты и овощи"
+    ],
+    [
+      "une variété de fleurs locales",
+      "разнообразие местных цветов"
+    ],
+    [
+      "faire ses courses / faire ses achats",
+      "делать покупки"
+    ],
+    [
+      "ça sent très bon",
+      "очень вкусно пахнет"
+    ],
+    [
+      "goûter",
+      "пробовать (на вкус)"
+    ],
+    [
+      "le commerçant / la commerçante",
+      "торговец"
+    ],
+    [
+      "le primeur",
+      "продавец фруктов и овощей"
+    ],
+    [
+      "le caviste",
+      "продавец вин (винная лавка)"
+    ],
+    [
+      "le fromager / la fromagerie",
+      "продавец сыров / сырная лавка"
+    ],
+    [
+      "le boulanger / la boulangerie",
+      "пекарь / булочная"
+    ],
+    [
+      "le boucher / la boucherie",
+      "мясник / мясная лавка"
+    ],
+    [
+      "le charcutier / la charcuterie",
+      "продавец колбас и мясных изделий / колбасы, ветчина, мясная нарезка"
+    ],
+    [
+      "une assiette de charcuterie",
+      "тарелка мясной нарезки"
+    ],
+    [
+      "la rôtisserie",
+      "готовое жареное мясо (курица-гриль и т. п.)"
+    ],
+    [
+      "le poissonnier / la poissonnerie",
+      "продавец рыбы / рыбный магазин"
+    ],
+    [
+      "le fleuriste",
+      "флорист, продавец цветов"
+    ],
+    [
+      "l’épicerie (f.)",
+      "продуктовый магазин"
+    ],
+    [
+      "le supermarché",
+      "супермаркет"
+    ],
+    [
+      "le poisson",
+      "рыба"
+    ],
+    [
+      "les crustacés (m.)",
+      "ракообразные (крабы, креветки, раки)"
+    ],
+    [
+      "les coquillages (m.)",
+      "моллюски в раковинах (мидии, устрицы)"
+    ],
+    [
+      "les fruits de mer (m.)",
+      "морепродукты"
+    ],
+    [
+      "les crevettes (f.) / les moules (f.)",
+      "креветки / мидии"
+    ],
+    [
+      "les céréales (f.)",
+      "злаки, хлопья"
+    ],
+    [
+      "la farine",
+      "мука"
+    ],
+    [
+      "les biscuits (m.)",
+      "печенье"
+    ],
+    [
+      "les capsules de café compostables",
+      "компостируемые кофейные капсулы"
+    ],
+    [
+      "une dose individuelle",
+      "порция на один раз"
+    ],
+    [
+      "en vrac",
+      "на развес, без упаковки"
+    ],
+    [
+      "une épicerie en vrac",
+      "магазин продуктов на развес"
+    ],
+    [
+      "réduire les sacs plastique",
+      "сокращать количество пластиковых пакетов"
+    ],
+    [
+      "l’emballage (m.)",
+      "упаковка"
+    ],
+    [
+      "sans emballage",
+      "без упаковки"
+    ],
+    [
+      "zéro déchet",
+      "ноль отходов"
+    ],
+    [
+      "les déchets (m.)",
+      "отходы, мусор"
+    ],
+    [
+      "des achats responsables",
+      "ответственные покупки"
+    ],
+    [
+      "un sac en papier / en plastique",
+      "бумажный / пластиковый пакет"
+    ],
+    [
+      "un sac réutilisable",
+      "многоразовая сумка"
+    ],
+    [
+      "interdit",
+      "запрещённый"
+    ],
+    [
+      "le savon (liquide / solide)",
+      "мыло (жидкое / твёрдое)"
+    ],
+    [
+      "le shampooing solide",
+      "твёрдый шампунь"
+    ],
+    [
+      "le dentifrice solide",
+      "твёрдая зубная паста"
+    ],
+    [
+      "le soin pour le visage",
+      "средство по уходу за лицом"
+    ],
+    [
+      "le disque démaquillant lavable",
+      "многоразовый диск для снятия макияжа"
+    ],
+    [
+      "les produits ménagers",
+      "бытовая химия, средства для уборки"
+    ],
+    [
+      "la lessive (liquide ou en poudre)",
+      "средство для стирки (жидкое или порошок)"
+    ],
+    [
+      "faire la lessive",
+      "стирать"
+    ],
+    [
+      "le produit vaisselle",
+      "средство для мытья посуды"
+    ],
+    [
+      "le vinaigre",
+      "уксус"
+    ],
+    [
+      "le papier toilette recyclé",
+      "туалетная бумага из вторсырья"
+    ],
+    [
+      "un emballage alimentaire réutilisable",
+      "многоразовая пищевая упаковка"
+    ],
+    [
+      "la buanderie",
+      "прачечная"
+    ],
+    [
+      "gratuit / payant",
+      "бесплатный / платный"
+    ],
+    [
+      "un bocal (des bocaux)",
+      "стеклянная банка"
+    ],
+    [
+      "un bidon",
+      "канистра"
+    ],
+    [
+      "une bouteille",
+      "бутылка"
+    ],
+    [
+      "une boîte",
+      "коробка, банка"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Рынки во Франции",
+      "size": 23
+    },
+    {
+      "title": "Торговцы и магазины",
+      "size": 13
+    },
+    {
+      "title": "Продукты",
+      "size": 10
+    },
+    {
+      "title": "Покупки на развес и без отходов",
+      "size": 11
+    },
+    {
+      "title": "Гигиена и бытовая химия",
+      "size": 14
+    },
+    {
+      "title": "Тара",
+      "size": 4
+    }
+  ],
+  "notes": [
+    [
+      "la chanteuse",
+      "певица"
+    ],
+    [
+      "le dentifrice",
+      "зубная паста"
+    ],
+    [
+      "démaquillant",
+      "для снятия макияжа"
+    ],
+    [
+      "le visage",
+      "лицо"
+    ],
+    [
+      "un pot",
+      "стаканчик, баночка"
+    ],
+    [
+      "sauf",
+      "кроме"
+    ],
+    [
+      "la taille",
+      "размер"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "vendors",
+      "title": "У кого это купить?",
+      "instruction": "Назовите торговца. В ответе используйте chez и артикль мужского рода.",
+      "items": [
+        {
+          "q": "du vin",
+          "answers": [
+            "chez le caviste"
+          ]
+        },
+        {
+          "q": "de la viande",
+          "answers": [
+            "chez le boucher"
+          ]
+        },
+        {
+          "q": "du jambon et des saucisses",
+          "answers": [
+            "chez le charcutier"
+          ]
+        },
+        {
+          "q": "des moules et des coquillages",
+          "answers": [
+            "chez le poissonnier"
+          ]
+        },
+        {
+          "q": "des fruits de saison",
+          "answers": [
+            "chez le primeur"
+          ]
+        },
+        {
+          "q": "des fleurs",
+          "answers": [
+            "chez le fleuriste"
+          ]
+        },
+        {
+          "q": "une baguette",
+          "answers": [
+            "chez le boulanger"
+          ]
+        },
+        {
+          "q": "Вы хотите попробовать сыр перед покупкой. К кому подойдёте?",
+          "answers": [
+            "chez le fromager"
+          ],
+          "options": [
+            "chez le charcutier",
+            "chez le fromager",
+            "chez le primeur"
+          ]
+        },
+        {
+          "q": "Меню начинается с тарелки мясной нарезки. К кому вы пойдёте за готовой нарезкой?",
+          "answers": [
+            "chez le charcutier"
+          ],
+          "options": [
+            "chez le poissonnier",
+            "chez le caviste",
+            "chez le charcutier"
+          ]
+        },
+        {
+          "q": "Соберите фразу «Я покупаю креветки у продавца рыбы».",
+          "answers": [
+            "J’achète des crevettes chez le poissonnier."
+          ],
+          "pieces": [
+            "J’achète",
+            "des crevettes",
+            "chez le poissonnier."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market-translation",
+      "title": "О покупках по-французски",
+      "instruction": "Переведите фразы на французский.",
+      "items": [
+        {
+          "q": "Рынок открыт каждый день, кроме понедельника.",
+          "answers": [
+            "Le marché est ouvert tous les jours sauf le lundi.",
+            "Le marché est ouvert tous les jours sauf lundi.",
+            "Tous les jours sauf le lundi, le marché est ouvert."
+          ]
+        },
+        {
+          "q": "Французы ходят на рынок за свежестью и качеством продуктов.",
+          "answers": [
+            "Les Français vont au marché pour la fraîcheur et la qualité des produits.",
+            "Les Français vont au marché pour la fraîcheur et pour la qualité des produits."
+          ]
+        },
+        {
+          "q": "Я делаю покупки в супермаркете.",
+          "answers": [
+            "Je fais mes courses au supermarché.",
+            "Je fais mes achats au supermarché.",
+            "Au supermarché, je fais mes courses.",
+            "Au supermarché, je fais mes achats."
+          ]
+        },
+        {
+          "q": "В этом магазине продают продукты на развес, без упаковки.",
+          "answers": [
+            "Dans ce magasin, on vend des produits en vrac, sans emballage.",
+            "On vend des produits en vrac, sans emballage, dans ce magasin.",
+            "Ce magasin vend des produits en vrac, sans emballage."
+          ]
+        },
+        {
+          "q": "По воскресеньям я стираю в прачечной, это бесплатно.",
+          "answers": [
+            "Le dimanche, je fais la lessive à la buanderie, c’est gratuit.",
+            "Je fais la lessive à la buanderie le dimanche, c’est gratuit.",
+            "Tous les dimanches, je fais la lessive à la buanderie, c’est gratuit."
+          ]
+        },
+        {
+          "q": "Я беру бумажный пакет.",
+          "answers": [
+            "Je prends un sac en papier."
+          ]
+        },
+        {
+          "q": "Здесь очень вкусно пахнет.",
+          "answers": [
+            "Ça sent très bon ici.",
+            "Ici, ça sent très bon."
+          ]
+        },
+        {
+          "q": "Я покупаю сезонные овощи на крытом рынке.",
+          "answers": [
+            "J’achète des légumes de saison au marché couvert.",
+            "Au marché couvert, j’achète des légumes de saison."
+          ]
+        },
+        {
+          "q": "Я беру многоразовую сумку для покупок.",
+          "answers": [
+            "Je prends un sac réutilisable pour faire mes courses.",
+            "Je prends un sac réutilisable pour mes courses.",
+            "Pour faire mes courses, je prends un sac réutilisable."
+          ]
+        },
+        {
+          "q": "Сколько раз в неделю проходит рынок?",
+          "answers": [
+            "Combien de fois par semaine le marché a-t-il lieu ?",
+            "Le marché a lieu combien de fois par semaine ?",
+            "Combien de fois par semaine est-ce que le marché a lieu ?",
+            "Combien de fois par semaine le marché a lieu ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "low-waste-shopping",
+      "title": "Продукты, упаковка и средства для дома",
+      "instruction": "Выберите выражение по ситуации или соберите фразу из фрагментов.",
+      "items": [
+        {
+          "q": "Вы сами насыпаете нужное количество муки из общего контейнера. Как продаётся мука?",
+          "answers": [
+            "en vrac"
+          ],
+          "options": [
+            "en vrac",
+            "en poudre",
+            "en plastique"
+          ]
+        },
+        {
+          "q": "Паста для зубов в виде бруска. Найдите название на этикетке.",
+          "answers": [
+            "le dentifrice solide"
+          ],
+          "options": [
+            "le savon liquide",
+            "le dentifrice solide",
+            "le shampooing solide"
+          ]
+        },
+        {
+          "q": "После снятия макияжа диск можно постирать. Как он называется?",
+          "answers": [
+            "le disque démaquillant lavable"
+          ],
+          "options": [
+            "le soin pour le visage",
+            "le disque démaquillant lavable",
+            "le papier toilette recyclé"
+          ]
+        },
+        {
+          "q": "Вы моете тарелки и ищете нужное средство. Что возьмёте?",
+          "answers": [
+            "le produit vaisselle"
+          ],
+          "options": [
+            "la lessive en poudre",
+            "le produit vaisselle",
+            "le shampooing solide"
+          ]
+        },
+        {
+          "q": "Порошок закончился, а вам нужно жидкое средство для стирки. Что попросите?",
+          "answers": [
+            "de la lessive liquide"
+          ],
+          "options": [
+            "du savon solide",
+            "de la lessive liquide",
+            "du vinaigre"
+          ]
+        },
+        {
+          "q": "Для хранения хлопьев нужна стеклянная банка. Что возьмёте?",
+          "answers": [
+            "un bocal"
+          ],
+          "options": [
+            "un sac en papier",
+            "un bidon",
+            "un bocal"
+          ]
+        },
+        {
+          "q": "Капсулу можно отправить в компост. Какое слово ищете на этикетке?",
+          "answers": [
+            "compostable"
+          ],
+          "options": [
+            "payant",
+            "compostable",
+            "lavable"
+          ]
+        },
+        {
+          "q": "Креветки и мидии в одном отделе. Как называется эта категория?",
+          "answers": [
+            "les fruits de mer"
+          ],
+          "options": [
+            "les céréales",
+            "les fruits de mer",
+            "les biscuits"
+          ]
+        },
+        {
+          "q": "Соберите фразу «В этом магазине я покупаю печенье на развес».",
+          "answers": [
+            "Dans ce magasin, j’achète des biscuits en vrac.",
+            "J’achète des biscuits en vrac dans ce magasin."
+          ],
+          "pieces": [
+            "Dans ce magasin,",
+            "j’achète",
+            "des biscuits",
+            "en vrac."
+          ]
+        },
+        {
+          "q": "Соберите фразу «На рынке я запасаюсь свежими продуктами».",
+          "answers": [
+            "Au marché, je fais le plein de produits frais.",
+            "Je fais le plein de produits frais au marché."
+          ],
+          "pieces": [
+            "Au marché,",
+            "je fais le plein",
+            "de produits frais."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "en",
+      "title": "Местоимение en",
+      "rules": [
+        "Замените названный продукт на [[en]], если он стоит с неопределённым или частичным артиклем либо с de после отрицания.",
+        "Сохраните число или меру в утвердительном ответе. В простом отрицательном ответе используйте [[ne… pas]] без числа."
+      ],
+      "examples": [
+        [
+          "Oui, nous en avons.",
+          "Да, у нас есть."
+        ],
+        [
+          "J’en veux quatre tranches.",
+          "Я хочу четыре ломтика."
+        ],
+        [
+          "J’en bois un par jour.",
+          "Я выпиваю один в день."
+        ],
+        [
+          "Non, je n’en ai pas.",
+          "Нет, у меня нет."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Когда нужно en и что остаётся в ответе",
+          "kind": "rule",
+          "text": "Когда продукт уже назван, [[en]] заменяет сочетание с un, une, des, du, de la, de l’ или с de и d’ в отрицании. В ответе о количестве сохраните [[une]], [[un morceau]], [[quatre tranches]] или [[beaucoup]]. После меры название продукта уже выражено через en.",
+          "examples": [
+            [
+              "Vous avez des tomates ? — Oui, nous [[en]] avons.",
+              "У вас есть помидоры? — Да, есть."
+            ],
+            [
+              "Tu as une sœur ? — Oui, j’[[en]] ai une.",
+              "У тебя есть сестра? — Да, одна."
+            ],
+            [
+              "Il y a du fromage ? — J’[[en]] prends un morceau.",
+              "Есть сыр? — Я возьму кусок."
+            ],
+            [
+              "Tu manges beaucoup de poisson ? — Oui, j’[[en]] mange beaucoup.",
+              "Ты ешь много рыбы? — Да, много."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Что сохраняется в ответе",
+              "columns": [
+                {
+                  "label": "Исходное сочетание",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Ответ",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "des tomates",
+                  "Nous en avons."
+                ],
+                [
+                  "une sœur",
+                  "J’en ai une."
+                ],
+                [
+                  "quatre tranches de jambon",
+                  "J’en veux quatre tranches."
+                ],
+                [
+                  "pas de sacs plastique",
+                  "Je n’en achète pas."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Место en и выбор местоимения",
+          "kind": "note",
+          "text": "Ставьте [[en]] перед спрягаемым глаголом, перед вспомогательным глаголом в passé composé или перед инфинитивом, к которому оно относится. Пишите [[j’en]] и [[n’en]]. В утвердительной команде ставьте [[en]] после глагола через дефис. С определённым артиклем используйте [[le, la, l’, les]]. В устной речи связывайте nous, vous, ils, elles и on со следующим en.",
+          "examples": [
+            [
+              "Je [[n’en]] achète pas.",
+              "Я их не покупаю."
+            ],
+            [
+              "J’[[en]] ai goûté.",
+              "Я их попробовал(а)."
+            ],
+            [
+              "Je vais [[en]] prendre.",
+              "Я собираюсь взять немного."
+            ],
+            [
+              "Mettez-[[en]] trois !",
+              "Положите три!"
+            ],
+            [
+              "Tu prends le sac en papier ? — Oui, je [[le]] prends.",
+              "Ты берёшь бумажный пакет? — Да, беру."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Порядок слов",
+              "columns": [
+                {
+                  "label": "Конструкция"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Настоящее время",
+                  "J’en achète."
+                ],
+                [
+                  "Отрицание",
+                  "Je n’en achète pas."
+                ],
+                [
+                  "Passé composé",
+                  "J’en ai goûté."
+                ],
+                [
+                  "Глагол с инфинитивом",
+                  "Je vais en prendre."
+                ],
+                [
+                  "Утвердительная команда",
+                  "Prends-en !"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-answers",
+          "title": "Ответьте с en",
+          "instruction": "Напишите полный ответ. Сохраните количество, если оно указано в утвердительном ответе.",
+          "items": [
+            {
+              "q": "Vous avez des tomates ? (oui)",
+              "answers": [
+                "Oui, nous en avons.",
+                "Oui, j’en ai.",
+                "Oui, on en a."
+              ]
+            },
+            {
+              "q": "Tu as des frères ? (oui, deux)",
+              "answers": [
+                "Oui, j’en ai deux."
+              ]
+            },
+            {
+              "q": "Tu bois du café ? (oui, une tasse par jour)",
+              "answers": [
+                "Oui, j’en bois une tasse par jour.",
+                "Oui, j’en bois une tasse chaque jour.",
+                "Oui, j’en bois une tasse tous les jours."
+              ]
+            },
+            {
+              "q": "Tu as une voiture ? (non)",
+              "answers": [
+                "Non, je n’en ai pas."
+              ]
+            },
+            {
+              "q": "Il y a du fromage ? (oui, je prends un morceau)",
+              "answers": [
+                "Oui, j’en prends un morceau."
+              ]
+            },
+            {
+              "q": "Tu veux du jambon ? (oui, quatre tranches)",
+              "answers": [
+                "Oui, j’en veux quatre tranches."
+              ]
+            },
+            {
+              "q": "Tu as goûté des crevettes ? (oui)",
+              "answers": [
+                "Oui, j’en ai goûté."
+              ]
+            },
+            {
+              "q": "Tu achètes des sacs plastique ? (non)",
+              "answers": [
+                "Non, je n’en achète pas."
+              ]
+            },
+            {
+              "q": "Торговец показывает помидоры. Соберите просьбу «Положите два, пожалуйста».",
+              "answers": [
+                "Mettez-en deux, s’il vous plaît.",
+                "S’il vous plaît, mettez-en deux."
+              ],
+              "pieces": [
+                "Mettez-en",
+                "deux,",
+                "s’il vous plaît."
+              ]
+            },
+            {
+              "q": "— Il y a du fromage ? — «Да, я собираюсь взять кусок». Переведите ответ с en и aller.",
+              "answers": [
+                "Oui, je vais en prendre un morceau."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "choose-pronoun",
+          "title": "En или le, la, l’, les?",
+          "instruction": "Впишите или выберите местоимение. Обратите внимание на артикль при существительном в вопросе.",
+          "items": [
+            {
+              "q": "Tu aimes le fromage ? — Oui, je ___ aime beaucoup.",
+              "answers": [
+                "l’"
+              ]
+            },
+            {
+              "q": "Tu achètes des fruits au marché ? — Oui, j’___ achète souvent.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Tu prends le sac en papier ? — Oui, je ___ prends.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Tu veux de l’eau ? — Oui, j’___ veux un verre.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Tu connais la boulangère ? — Oui, je ___ connais.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Vous avez du vinaigre ? — Non, je n’___ ai pas.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Tu fais tes courses au supermarché ? — Oui, je ___ fais au supermarché.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Le caviste a des bouteilles. Je vais ___ prendre deux.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "les",
+                "en",
+                "la"
+              ]
+            },
+            {
+              "q": "Je vais goûter les crevettes. → Je vais ___ goûter.",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "les",
+                "la",
+                "en"
+              ]
+            },
+            {
+              "q": "Tu connais le caviste ? — «Да, я его знаю». Переведите ответ с местоимением.",
+              "answers": [
+                "Oui, je le connais."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shops",
+      "title": "У торговца или в магазине",
+      "rules": [
+        "Перед названием торговца используйте [[chez]], перед названием магазина или рынка — [[à]] с артиклем."
+      ],
+      "examples": [
+        [
+          "chez le boulanger",
+          "у пекаря"
+        ],
+        [
+          "à la boulangerie",
+          "в булочной"
+        ],
+        [
+          "au marché",
+          "на рынке"
+        ],
+        [
+          "à l’épicerie",
+          "в продуктовом магазине"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Торговец и место покупки",
+          "kind": "rule",
+          "text": "[[Chez]] указывает, к какому торговцу вы идёте или у кого покупаете. Артикль берите по роду названия профессии. [[À]] указывает на место покупки. Смотрите на название места и его артикль.",
+          "examples": [
+            [
+              "J’achète du pain [[chez le boulanger]].",
+              "Я покупаю хлеб у пекаря."
+            ],
+            [
+              "J’achète du pain [[à la boulangerie]].",
+              "Я покупаю хлеб в булочной."
+            ],
+            [
+              "Elle achète du fromage [[chez la fromagère]].",
+              "Она покупает сыр у продавщицы сыра."
+            ],
+            [
+              "Elle achète du fromage [[à la fromagerie]].",
+              "Она покупает сыр в сырной лавке."
+            ]
+          ]
+        },
+        {
+          "title": "Артикль после à",
+          "kind": "note",
+          "text": "С артиклем le используйте слитную форму [[au]]. Артикли la и l’ сохраняются в сочетаниях [[à la]] и [[à l’]]. После chez сохраняйте артикль отдельно.",
+          "examples": [
+            [
+              "Je fais mes courses [[au supermarché]].",
+              "Я делаю покупки в супермаркете."
+            ],
+            [
+              "On trouve des produits frais [[au marché]].",
+              "На рынке можно найти свежие продукты."
+            ],
+            [
+              "J’achète des crevettes [[à la poissonnerie]].",
+              "Я покупаю креветки в рыбном магазине."
+            ],
+            [
+              "Elle achète du vinaigre [[à l’épicerie]].",
+              "Она покупает уксус в продуктовом магазине."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы с названиями мест",
+              "columns": [
+                {
+                  "label": "С артиклем",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Место покупки",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "le marché",
+                  "au marché"
+                ],
+                [
+                  "la poissonnerie",
+                  "à la poissonnerie"
+                ],
+                [
+                  "l’épicerie",
+                  "à l’épicerie"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "location-prepositions",
+          "title": "Chez, au, à la или à l’?",
+          "instruction": "Вставьте предлог с артиклем. В последних пунктах переведите или соберите всю фразу.",
+          "items": [
+            {
+              "q": "J’achète du pain ___ boulanger.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "J’achète du pain ___ boulangerie.",
+              "answers": [
+                "à la"
+              ]
+            },
+            {
+              "q": "On trouve des fruits et des légumes ___ primeur.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "J’achète des crevettes ___ poissonnerie.",
+              "answers": [
+                "à la"
+              ]
+            },
+            {
+              "q": "Je fais mes courses ___ supermarché.",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "Il achète du vin ___ caviste.",
+              "answers": [
+                "chez le",
+                "chez la"
+              ]
+            },
+            {
+              "q": "Elle achète des fleurs ___ fleuriste.",
+              "answers": [
+                "chez le",
+                "chez la"
+              ]
+            },
+            {
+              "q": "Il achète de la farine ___ épicerie.",
+              "answers": [
+                "à l’"
+              ]
+            },
+            {
+              "q": "Переведите «Я покупаю мясо в мясной лавке».",
+              "answers": [
+                "J’achète de la viande à la boucherie.",
+                "À la boucherie, j’achète de la viande."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она покупает сыр на рынке».",
+              "answers": [
+                "Elle achète du fromage au marché.",
+                "Au marché, elle achète du fromage."
+              ],
+              "pieces": [
+                "Elle achète",
+                "du fromage",
+                "au marché."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "able",
+      "title": "Прилагательные на -able",
+      "rules": [
+        "Суффикс [[-able]] выражает возможность действия. Форма одинакова в обоих родах, а во множественном числе добавляется -s."
+      ],
+      "examples": [
+        [
+          "un emballage réutilisable",
+          "многоразовая упаковка"
+        ],
+        [
+          "des disques démaquillants lavables",
+          "многоразовые диски для снятия макияжа"
+        ],
+        [
+          "une eau buvable",
+          "вода, пригодная для питья"
+        ],
+        [
+          "un projet faisable",
+          "осуществимый проект"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "От действия к свойству",
+          "kind": "rule",
+          "text": "Чтобы сказать, что предмет можно вымыть, использовать снова или переработать, образуйте прилагательное с [[-able]] от основы глагола. У глаголов laver, réutiliser, recycler и composter уберите окончание -er и добавьте -able.",
+          "examples": [
+            [
+              "un disque [[lavable]]",
+              "диск, который можно постирать"
+            ],
+            [
+              "un emballage [[réutilisable]]",
+              "упаковка, которую можно использовать снова"
+            ],
+            [
+              "une bouteille [[recyclable]]",
+              "бутылка, которую можно переработать"
+            ],
+            [
+              "une capsule [[compostable]]",
+              "капсула, которую можно компостировать"
+            ]
+          ]
+        },
+        {
+          "title": "Особые основы и согласование",
+          "kind": "note",
+          "text": "Для boire и faire возьмите основы форм nous buvons и nous faisons. Получатся [[buvable]] и [[faisable]]. В mangeable сохраняется e после g. Суффикс [[-able]] подходит к обоим родам. Для множественного числа добавьте [[-s]].",
+          "examples": [
+            [
+              "une eau [[buvable]]",
+              "вода, пригодная для питья"
+            ],
+            [
+              "un projet [[faisable]]",
+              "осуществимый проект"
+            ],
+            [
+              "un fruit [[mangeable]]",
+              "съедобный фрукт"
+            ],
+            [
+              "des disques démaquillants [[lavables]]",
+              "многоразовые диски для снятия макияжа"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Основы и формы",
+              "columns": [
+                {
+                  "label": "Глагол",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Единственное число",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Множественное число",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "laver",
+                  "lavable",
+                  "lavables"
+                ],
+                [
+                  "boire",
+                  "buvable",
+                  "buvables"
+                ],
+                [
+                  "faire",
+                  "faisable",
+                  "faisables"
+                ],
+                [
+                  "manger",
+                  "mangeable",
+                  "mangeables"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "able-adjectives",
+          "title": "Замените описание прилагательным",
+          "instruction": "В первых шести пунктах перепишите словосочетание с прилагательным на -able. Затем примените правило в новых ситуациях.",
+          "items": [
+            {
+              "q": "un emballage qu’on peut réutiliser",
+              "answers": [
+                "un emballage réutilisable"
+              ]
+            },
+            {
+              "q": "une bouteille qu’on peut recycler",
+              "answers": [
+                "une bouteille recyclable"
+              ]
+            },
+            {
+              "q": "une capsule qu’on peut composter",
+              "answers": [
+                "une capsule compostable"
+              ]
+            },
+            {
+              "q": "une eau qu’on peut boire",
+              "answers": [
+                "une eau buvable"
+              ]
+            },
+            {
+              "q": "un projet qu’on peut faire",
+              "answers": [
+                "un projet faisable"
+              ]
+            },
+            {
+              "q": "un fruit qu’on peut manger",
+              "answers": [
+                "un fruit mangeable"
+              ]
+            },
+            {
+              "q": "Ces disques démaquillants passent à la lessive. Ils sont ___.",
+              "answers": [
+                "lavables"
+              ],
+              "options": [
+                "lavable",
+                "lavables",
+                "buvables"
+              ]
+            },
+            {
+              "q": "Переведите «Эти капсулы можно компостировать». Используйте прилагательное на -able.",
+              "answers": [
+                "Ces capsules sont compostables."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я беру две многоразовые сумки».",
+              "answers": [
+                "Je prends deux sacs réutilisables."
+              ],
+              "pieces": [
+                "Je prends",
+                "deux sacs",
+                "réutilisables."
+              ]
+            },
+            {
+              "q": "Переведите «Эта коробка пригодна для переработки». Используйте прилагательное на -able.",
+              "answers": [
+                "Cette boîte est recyclable."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "professions",
+      "title": "Род названий профессий",
+      "rules": [
+        "Сверяйте форму профессии с артиклем. У ряда названий меняется окончание, а у fleuriste и caviste меняется только артикль."
+      ],
+      "examples": [
+        [
+          "le boulanger / la boulangère",
+          "пекарь / женщина-пекарь"
+        ],
+        [
+          "le poissonnier / la poissonnière",
+          "продавец / продавщица рыбы"
+        ],
+        [
+          "le chanteur / la chanteuse",
+          "певец / певица"
+        ],
+        [
+          "le consommateur / la consommatrice",
+          "потребитель / потребительница"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как меняется окончание",
+          "kind": "rule",
+          "text": "В названиях торговцев из урока [[-er]] меняется на [[-ère]]. В слове chanteur окончание [[-eur]] переходит в [[-euse]], а в словах acteur и consommateur окончание [[-teur]] переходит в [[-trice]].",
+          "examples": [
+            [
+              "le boulanger / la [[boulangère]]",
+              "пекарь / женщина-пекарь"
+            ],
+            [
+              "le charcutier / la [[charcutière]]",
+              "продавец / продавщица колбас и мясных изделий"
+            ],
+            [
+              "le chanteur / la [[chanteuse]]",
+              "певец / певица"
+            ],
+            [
+              "l’acteur / l’[[actrice]]",
+              "актёр / актриса"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Окончания в названиях людей",
+              "columns": [
+                {
+                  "label": "Мужской род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Женский род",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "le boucher",
+                  "la bouchère"
+                ],
+                [
+                  "le fromager",
+                  "la fromagère"
+                ],
+                [
+                  "le poissonnier",
+                  "la poissonnière"
+                ],
+                [
+                  "le chanteur",
+                  "la chanteuse"
+                ],
+                [
+                  "le consommateur",
+                  "la consommatrice"
+                ],
+                [
+                  "l’amateur",
+                  "l’amatrice"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Одинаковая форма и особое название",
+          "kind": "note",
+          "text": "Слова [[fleuriste]] и [[caviste]] сохраняют форму. Род передают артикли le и la или un и une. Для оперной певицы есть отдельное слово [[une cantatrice]].",
+          "examples": [
+            [
+              "J’achète des fleurs chez [[le fleuriste]].",
+              "Я покупаю цветы у продавца цветов."
+            ],
+            [
+              "J’achète des fleurs chez [[la fleuriste]].",
+              "Я покупаю цветы у продавщицы цветов."
+            ],
+            [
+              "J’achète du vin chez [[la caviste]].",
+              "Я покупаю вино у продавщицы вин."
+            ],
+            [
+              "[[une cantatrice]]",
+              "оперная певица"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "profession-forms",
+          "title": "Назовите профессию",
+          "instruction": "Выберите или впишите подходящую форму. При переводе и сборке запишите всю фразу.",
+          "items": [
+            {
+              "q": "За прилавком с хлебом женщина. J’achète du pain chez la ___.",
+              "answers": [
+                "boulangère"
+              ],
+              "options": [
+                "boulangère",
+                "boulanger",
+                "boulangerie"
+              ]
+            },
+            {
+              "q": "За мясным прилавком мужчина. Je connais le ___.",
+              "answers": [
+                "boucher"
+              ],
+              "options": [
+                "bouchère",
+                "boucherie",
+                "boucher"
+              ]
+            },
+            {
+              "q": "Креветки продаёт женщина. J’achète des crevettes chez la ___.",
+              "answers": [
+                "poissonnière"
+              ],
+              "options": [
+                "poissonnier",
+                "poissonnerie",
+                "poissonnière"
+              ]
+            },
+            {
+              "q": "Женщина продаёт колбасы. J’achète du jambon chez la ___.",
+              "answers": [
+                "charcutière"
+              ]
+            },
+            {
+              "q": "Женщина покупает продукты. Выберите форму женского рода от consommateur.",
+              "answers": [
+                "la consommatrice"
+              ],
+              "options": [
+                "le consommateur",
+                "la consommatrice",
+                "la consommation"
+              ]
+            },
+            {
+              "q": "Дополните «Она актриса». Elle est ___.",
+              "answers": [
+                "actrice"
+              ]
+            },
+            {
+              "q": "Как назвать любительницу французского кино? une ___ du cinéma français",
+              "answers": [
+                "amatrice"
+              ]
+            },
+            {
+              "q": "Выберите специальное название профессии оперной певицы.",
+              "answers": [
+                "une cantatrice"
+              ],
+              "options": [
+                "une fleuriste",
+                "une cantatrice",
+                "une actrice"
+              ]
+            },
+            {
+              "q": "Переведите «Я покупаю цветы у продавщицы цветов».",
+              "answers": [
+                "J’achète des fleurs chez la fleuriste.",
+                "Chez la fleuriste, j’achète des fleurs."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она покупает вино у продавщицы вин».",
+              "answers": [
+                "Elle achète du vin chez la caviste.",
+                "Chez la caviste, elle achète du vin."
+              ],
+              "pieces": [
+                "Elle achète",
+                "du vin",
+                "chez la caviste."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers",
+      "title": "Числительные un и une",
+      "rules": [
+        "С существительным мужского рода используйте [[un]], а с существительным женского рода — [[une]]. Слово fois женского рода."
+      ],
+      "examples": [
+        [
+          "un marché",
+          "один рынок"
+        ],
+        [
+          "une fois par semaine",
+          "раз в неделю"
+        ],
+        [
+          "une à trois fois par semaine",
+          "от одного до трёх раз в неделю"
+        ],
+        [
+          "vingt et une fois",
+          "двадцать один раз"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Один и одна",
+          "kind": "rule",
+          "text": "Количественное числительное [[un]] согласуется в роде с существительным. При существительном женского рода пишите [[une]]. Это согласование сохраняется в [[vingt et une]] и в диапазоне [[une à trois fois]].",
+          "examples": [
+            [
+              "[[un]] marché",
+              "один рынок"
+            ],
+            [
+              "[[une]] fois par semaine",
+              "раз в неделю"
+            ],
+            [
+              "[[une]] à trois fois par semaine",
+              "от одного до трёх раз в неделю"
+            ],
+            [
+              "vingt et [[une]] fois",
+              "двадцать один раз"
+            ]
+          ]
+        },
+        {
+          "title": "Другие числа и слово «первый»",
+          "kind": "note",
+          "text": "У количественных числительных [[deux]] и [[trois]] форма одна для обоих родов. Порядковое числительное «первый» имеет формы [[premier]] и [[première]].",
+          "examples": [
+            [
+              "[[deux]] fois",
+              "два раза"
+            ],
+            [
+              "[[trois]] fois",
+              "три раза"
+            ],
+            [
+              "le [[premier]] marché",
+              "первый рынок"
+            ],
+            [
+              "la [[première]] fois",
+              "первый раз"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Согласование по роду",
+              "columns": [
+                {
+                  "label": "Мужской род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Женский род",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "un marché",
+                  "une fois"
+                ],
+                [
+                  "vingt et un marchés",
+                  "vingt et une fois"
+                ],
+                [
+                  "deux marchés",
+                  "deux fois"
+                ],
+                [
+                  "le premier marché",
+                  "la première fois"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "number-agreement",
+          "title": "Количество и частота",
+          "instruction": "Запишите числа словами. В переводах сохраните указанное количество или частоту.",
+          "items": [
+            {
+              "q": "Dans cette rue, il y a ___ marché couvert. (1)",
+              "answers": [
+                "un"
+              ]
+            },
+            {
+              "q": "Je vais au marché ___ fois par semaine. (1)",
+              "answers": [
+                "une"
+              ],
+              "options": [
+                "un",
+                "une",
+                "première"
+              ]
+            },
+            {
+              "q": "Le marché a lieu ___ à trois fois par semaine. (1)",
+              "answers": [
+                "une"
+              ]
+            },
+            {
+              "q": "Je fais mes courses ici vingt et ___ fois par an. (21)",
+              "answers": [
+                "une"
+              ]
+            },
+            {
+              "q": "Le marché a lieu ___ fois par semaine. (2)",
+              "answers": [
+                "deux"
+              ]
+            },
+            {
+              "q": "Elle achète des biscuits en vrac ___ fois par mois. (3)",
+              "answers": [
+                "trois"
+              ]
+            },
+            {
+              "q": "C’est la ___ fois que je vais à ce marché. (первый раз)",
+              "answers": [
+                "première"
+              ],
+              "options": [
+                "première",
+                "premier",
+                "une"
+              ]
+            },
+            {
+              "q": "C’est le ___ marché couvert de la ville. (первый)",
+              "answers": [
+                "premier"
+              ],
+              "options": [
+                "première",
+                "premier",
+                "un"
+              ]
+            },
+            {
+              "q": "Переведите «Я стираю один раз в неделю».",
+              "answers": [
+                "Je fais la lessive une fois par semaine.",
+                "Une fois par semaine, je fais la lessive."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я хожу на рынок два раза в неделю».",
+              "answers": [
+                "Je vais au marché deux fois par semaine.",
+                "Deux fois par semaine, je vais au marché."
+              ],
+              "pieces": [
+                "Je vais",
+                "au marché",
+                "deux fois par semaine."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ill",
+      "title": "Как читать ill и ell",
+      "rules": [
+        "После согласной сочетание [[ill]] чаще всего звучит как [ij]. В словах ville, mille, tranquille сохраняется [l]. В vaisselle сочетание [[ell]] читается [ɛl]."
+      ],
+      "examples": [
+        [
+          "fille",
+          "девочка"
+        ],
+        [
+          "famille",
+          "семья"
+        ],
+        [
+          "mille villes tranquilles",
+          "тысяча спокойных городов"
+        ],
+        [
+          "vaisselle",
+          "посуда"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Посмотрите на букву перед ll",
+          "kind": "rule",
+          "text": "В [[fille]], [[famille]] и [[gentille]] сочетание ill после согласной читается [ij]. Сочетание [[ell]] в vaisselle, elle и belle читается [ɛl]. В слове vaisselle произносите [vɛsɛl].",
+          "examples": [
+            [
+              "f[[ill]]e",
+              "девочка"
+            ],
+            [
+              "fam[[ill]]e",
+              "семья"
+            ],
+            [
+              "gent[[ill]]e",
+              "добрая"
+            ],
+            [
+              "vaiss[[ell]]e",
+              "посуда"
+            ]
+          ]
+        },
+        {
+          "title": "Где сохраняется [l]",
+          "kind": "note",
+          "text": "В словах [[ville]], [[mille]] и [[tranquille]] произносится [il]. Звук [l] сохраняется и в связанных словах из урока: village, million, milliard и tranquillité.",
+          "examples": [
+            [
+              "mille villes tranquilles",
+              "тысяча спокойных городов"
+            ],
+            [
+              "un village",
+              "деревня"
+            ],
+            [
+              "un million",
+              "миллион"
+            ],
+            [
+              "la tranquillité",
+              "спокойствие"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Чтение сочетаний в словах урока",
+              "columns": [
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Чтение"
+                }
+              ],
+              "rows": [
+                [
+                  "famille",
+                  "[ij]"
+                ],
+                [
+                  "ville",
+                  "[il]"
+                ],
+                [
+                  "vaisselle",
+                  "[ɛl]"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reading-ill",
+          "title": "Распознайте чтение по написанию",
+          "instruction": "Выберите чтение выделенного сочетания или слово, которое подходит под условие.",
+          "items": [
+            {
+              "q": "La f[[ill]]e va au marché.",
+              "answers": [
+                "[ij]"
+              ],
+              "options": [
+                "[ij]",
+                "[il]",
+                "[ɛl]"
+              ]
+            },
+            {
+              "q": "Ma fam[[ill]]e fait ses courses ici.",
+              "answers": [
+                "[ij]"
+              ],
+              "options": [
+                "[il]",
+                "[ij]",
+                "[ɛl]"
+              ]
+            },
+            {
+              "q": "La fromagère est gent[[ill]]e.",
+              "answers": [
+                "[ij]"
+              ],
+              "options": [
+                "[ɛl]",
+                "[il]",
+                "[ij]"
+              ]
+            },
+            {
+              "q": "Le marché est dans cette v[[ill]]e.",
+              "answers": [
+                "[il]"
+              ],
+              "options": [
+                "[ij]",
+                "[ɛl]",
+                "[il]"
+              ]
+            },
+            {
+              "q": "Как читается ill в числительном m[[ill]]e?",
+              "answers": [
+                "[il]"
+              ],
+              "options": [
+                "[il]",
+                "[ij]",
+                "[ɛl]"
+              ]
+            },
+            {
+              "q": "Le village est tranqu[[ill]]e.",
+              "answers": [
+                "[il]"
+              ],
+              "options": [
+                "[ɛl]",
+                "[il]",
+                "[ij]"
+              ]
+            },
+            {
+              "q": "Как читается всё слово vaisselle на этикетке produit vaisselle?",
+              "answers": [
+                "[vɛsɛl]"
+              ],
+              "options": [
+                "[vɛsij]",
+                "[vɛsɛl]",
+                "[vɛsil]"
+              ]
+            },
+            {
+              "q": "Какое слово подходит по смыслу «Она покупает цветы» и содержит [ɛl]? ___ achète des fleurs.",
+              "answers": [
+                "Elle"
+              ],
+              "options": [
+                "Elle",
+                "Fille",
+                "Ville"
+              ]
+            },
+            {
+              "q": "Найдите слово «деревня», в котором ll произносится [l].",
+              "answers": [
+                "village"
+              ],
+              "options": [
+                "famille",
+                "village",
+                "tranquillité"
+              ]
+            },
+            {
+              "q": "Как читается ell в une b[[ell]]e assiette de charcuterie?",
+              "answers": [
+                "[ɛl]"
+              ],
+              "options": [
+                "[il]",
+                "[ij]",
+                "[ɛl]"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "un à trois fois par semaine",
+      "answers": [
+        "une à trois fois par semaine"
+      ],
+      "rule": "Fois женского рода, поэтому нужна форма une."
+    },
+    {
+      "from": "c’est tout le jour",
+      "prompt": "О графике рынка со вторника по воскресенье.",
+      "answers": [
+        "tous les jours sauf le lundi",
+        "tous les jours sauf lundi"
+      ],
+      "rule": "«Каждый день» передаётся выражением tous les jours, а исключение вводится словом sauf."
+    },
+    {
+      "from": "mon commerçant préféré est le boulangère",
+      "answers": [
+        "mon commerçant préféré est le boulanger"
+      ],
+      "rule": "С артиклем le нужна форма boulanger. Boulangère употребляется с la."
+    },
+    {
+      "from": "à poisson neri",
+      "answers": [
+        "à la poissonnerie"
+      ],
+      "rule": "Poissonnerie пишется слитно. С названием этого магазина используется à la."
+    },
+    {
+      "from": "le lessive",
+      "answers": [
+        "la lessive"
+      ],
+      "rule": "Lessive женского рода. «Стирать» — faire la lessive."
+    },
+    {
+      "from": "j’en bois un café par jour",
+      "answers": [
+        "j’en bois un par jour",
+        "j’en bois une tasse par jour"
+      ],
+      "rule": "En уже заменяет café. Сохраните только число или меру."
+    },
+    {
+      "from": "j’en beaucoup",
+      "prompt": "Ответ о том, сколько вы пьёте.",
+      "answers": [
+        "j’en bois beaucoup"
+      ],
+      "rule": "После en нужен глагол. Beaucoup указывает количество и ставится после bois."
+    },
+    {
+      "from": "vaisselle (чтение)",
+      "answers": [
+        "[vɛsɛl]"
+      ],
+      "rule": "В vaisselle перед ll стоит e. Сочетание ell читается [ɛl]."
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправления и закрепление",
+      "instruction": "Найдите ошибку и перепишите правильно. В пункте о чтении выберите транскрипцию. В новых фразах заполните пропуск или исправьте запись.",
+      "items": [
+        {
+          "q": "Из урока. un à trois fois par semaine",
+          "answers": [
+            "une à trois fois par semaine"
+          ],
+          "explanation": "Fois женского рода."
+        },
+        {
+          "q": "Из урока. c’est tout le jour. Укажите, что рынок открыт каждый день, кроме понедельника.",
+          "answers": [
+            "tous les jours sauf le lundi",
+            "tous les jours sauf lundi",
+            "Le marché est ouvert tous les jours sauf le lundi.",
+            "Le marché est ouvert tous les jours sauf lundi."
+          ],
+          "explanation": "Tous les jours означает «каждый день»."
+        },
+        {
+          "q": "Из урока. mon commerçant préféré est le boulangère",
+          "answers": [
+            "mon commerçant préféré est le boulanger"
+          ],
+          "explanation": "После le нужна форма boulanger."
+        },
+        {
+          "q": "Из урока. à poisson neri",
+          "answers": [
+            "à la poissonnerie"
+          ],
+          "explanation": "С poissonnerie используйте à la."
+        },
+        {
+          "q": "Из урока. le lessive",
+          "answers": [
+            "la lessive"
+          ],
+          "explanation": "Lessive женского рода."
+        },
+        {
+          "q": "Из урока. j’en bois un café par jour",
+          "answers": [
+            "j’en bois un par jour",
+            "j’en bois une tasse par jour"
+          ],
+          "explanation": "Уберите café, уже заменённое местоимением en."
+        },
+        {
+          "q": "Из урока. j’en beaucoup. Ответ о том, сколько вы пьёте.",
+          "answers": [
+            "j’en bois beaucoup"
+          ],
+          "explanation": "Добавьте глагол bois после en."
+        },
+        {
+          "q": "Из урока. Как правильно прочитать vaisselle?",
+          "answers": [
+            "[vɛsɛl]"
+          ],
+          "options": [
+            "[vɛsij]",
+            "[vɛsil]",
+            "[vɛsɛl]"
+          ],
+          "explanation": "Сочетание ell читается [ɛl]."
+        },
+        {
+          "q": "Новая фраза. Je fais ___ lessive le dimanche.",
+          "answers": [
+            "la"
+          ]
+        },
+        {
+          "q": "Новая фраза. — Tu veux des tomates ? — Oui, j’en veux trois tomates.",
+          "answers": [
+            "Oui, j’en veux trois.",
+            "J’en veux trois."
+          ],
+          "explanation": "En уже заменяет tomates."
+        },
+        {
+          "q": "Новая фраза. La boulangerie est ouverte ___ sauf le lundi. Вставьте «каждый день».",
+          "answers": [
+            "tous les jours",
+            "chaque jour"
+          ]
+        },
+        {
+          "q": "Новая фраза. Je fais mes courses vingt et un fois par an dans cette épicerie.",
+          "answers": [
+            "Je fais mes courses vingt et une fois par an dans cette épicerie.",
+            "Dans cette épicerie, je fais mes courses vingt et une fois par an.",
+            "Je fais mes courses dans cette épicerie vingt et une fois par an."
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "В субботу на рынке",
+    "paragraphs": [
+      "Le samedi, je vais {{0}} marché de plein air avec un sac {{1}}. J’y vais {{2}} fois par semaine. J’aime la {{3}} des produits et la convivialité. Je prends du pain {{4}} le boulanger, puis j’achète des crevettes {{5}} la poissonnerie. Je demande au primeur s’il a des tomates de saison. Il {{6}} a et je lui dis : « Mettez-{{7}} trois, s’il vous plaît ! »",
+      "Je passe aussi chez {{8}} fromagère. Elle me propose du fromage et j’{{9}} prends un morceau. Elle me montre ensuite une assiette de charcuterie. Je {{10}} goûte et je vais chez le {{11}} pour acheter du jambon. J’{{12}} prends quatre tranches. Je n’{{13}} mets pas dans un sac en plastique. Je prends une boîte {{14}} que je peux utiliser plusieurs fois.",
+      "Pour finir, je vais {{15}} épicerie. On y vend des céréales {{16}}, sans {{17}}. J’{{18}} achète et je les mets dans un bocal. J’achète aussi un produit {{19}} pour laver les assiettes à la maison."
+    ],
+    "gaps": [
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "à la",
+          "chez le"
+        ]
+      },
+      {
+        "answer": "réutilisable",
+        "options": [
+          "réutilisable",
+          "buvable",
+          "mangeable"
+        ]
+      },
+      {
+        "answer": "une",
+        "options": [
+          "un",
+          "une",
+          "premier"
+        ]
+      },
+      {
+        "answer": "fraîcheur",
+        "options": [
+          "rôtisserie",
+          "fraîcheur",
+          "lessive"
+        ]
+      },
+      {
+        "answer": "chez",
+        "options": [
+          "au",
+          "à",
+          "chez"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "chez",
+          "au",
+          "à"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "les",
+          "le"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "en",
+          "la"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "le",
+          "l’",
+          "la"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "le",
+          "la",
+          "en"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "la",
+          "le",
+          "les"
+        ]
+      },
+      {
+        "answer": "charcutier",
+        "options": [
+          "fleuriste",
+          "caviste",
+          "charcutier"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "en",
+          "la"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "la",
+          "le",
+          "en"
+        ]
+      },
+      {
+        "answer": "réutilisable",
+        "options": [
+          "réutilisables",
+          "réutilisable",
+          "buvable"
+        ]
+      },
+      {
+        "answer": "à l’",
+        "options": [
+          "à l’",
+          "à la",
+          "chez le"
+        ]
+      },
+      {
+        "answer": "en vrac",
+        "options": [
+          "en plastique",
+          "en papier",
+          "en vrac"
+        ]
+      },
+      {
+        "answer": "emballage",
+        "options": [
+          "lessive",
+          "emballage",
+          "fraîcheur"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "la",
+          "le"
+        ]
+      },
+      {
+        "answer": "vaisselle",
+        "options": [
+          "démaquillant",
+          "vaisselle",
+          "lavable"
+        ]
+      }
+    ]
+  }
+}

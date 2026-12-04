@@ -1,0 +1,1809 @@
+{
+  "id": "l20261126",
+  "date": "26 ноября",
+  "sortDate": "2026-11-26",
+  "art": "street",
+  "title": "Покупки у прилавка",
+  "subtitle": "Вы потренируетесь выбирать продукты и упаковку и говорить по-французски о вкусе и количестве.",
+  "book": "Mon alter ego 2 · Dossier 2 «Agir en consommateur» · Leçon 1 «Faire des courses» · с. 30–33",
+  "vocab": [
+    [
+      "le fleuriste",
+      "цветочник, цветочный магазин"
+    ],
+    [
+      "le boucher / la boucherie",
+      "мясник / мясная лавка"
+    ],
+    [
+      "le traiteur",
+      "кулинария (готовая еда)"
+    ],
+    [
+      "le primeur",
+      "овощи и фрукты (лавка)"
+    ],
+    [
+      "le poissonnier",
+      "торговец рыбой"
+    ],
+    [
+      "la boulangerie / la pâtisserie",
+      "булочная / кондитерская"
+    ],
+    [
+      "l’épicerie",
+      "продуктовый магазин"
+    ],
+    [
+      "une boutique / un magasin de vêtements",
+      "бутик / магазин одежды"
+    ],
+    [
+      "le centre commercial",
+      "торговый центр"
+    ],
+    [
+      "une marque",
+      "марка, бренд"
+    ],
+    [
+      "un pot de crème",
+      "баночка сливок (крема)"
+    ],
+    [
+      "un flacon de shampooing",
+      "флакон шампуня"
+    ],
+    [
+      "un bidon de lessive",
+      "канистра стирального средства"
+    ],
+    [
+      "une bouteille de vinaigre",
+      "бутылка уксуса"
+    ],
+    [
+      "un sac / un sachet en papier",
+      "сумка, пакет / бумажный пакетик"
+    ],
+    [
+      "une barquette",
+      "лоток, корзиночка (для ягод)"
+    ],
+    [
+      "l’emballage / emballé(e)",
+      "упаковка / упакованный"
+    ],
+    [
+      "en vrac",
+      "на развес, без упаковки"
+    ],
+    [
+      "apporter ses contenants",
+      "приносить свою тару"
+    ],
+    [
+      "un mouchoir (jetable)",
+      "носовой платок (одноразовый)"
+    ],
+    [
+      "les crustacés",
+      "ракообразные"
+    ],
+    [
+      "les déchets recyclables",
+      "отходы для переработки"
+    ],
+    [
+      "ferme",
+      "твёрдый, упругий (об овощах)"
+    ],
+    [
+      "mûr(e) / trop mûr / pas du tout mûr",
+      "спелый / переспелый / совсем не спелый"
+    ],
+    [
+      "pas assez mûr / bien mûr",
+      "недостаточно спелый / хорошо спелый"
+    ],
+    [
+      "mou / molle",
+      "мягкий (на ощупь)"
+    ],
+    [
+      "doux / douce",
+      "мягкий, нежный (о вкусе)"
+    ],
+    [
+      "un fromage jeune / vieux",
+      "молодой / выдержанный сыр"
+    ],
+    [
+      "une tranche fine / épaisse",
+      "тонкий / толстый ломтик"
+    ],
+    [
+      "une viande tendre / grasse",
+      "нежное / жирное мясо"
+    ],
+    [
+      "sucré / salé / acide / amer",
+      "сладкий / солёный / кислый / горький"
+    ],
+    [
+      "piquant / épicé",
+      "острый / пряный"
+    ],
+    [
+      "fade",
+      "пресный"
+    ],
+    [
+      "croquant / croustillant",
+      "хрустящий"
+    ],
+    [
+      "fondant",
+      "тающий во рту"
+    ],
+    [
+      "qui a du goût / délicieux",
+      "вкусный, со вкусом / восхитительный"
+    ],
+    [
+      "Qu’est-ce qu’il vous faut ?",
+      "Что вам нужно?"
+    ],
+    [
+      "Mettez-en trois.",
+      "Положите три."
+    ],
+    [
+      "Et avec ceci ? / Autre chose ?",
+      "Что-нибудь ещё?"
+    ],
+    [
+      "Ce n’est plus la saison.",
+      "Уже не сезон."
+    ],
+    [
+      "en promotion",
+      "по акции"
+    ],
+    [
+      "Ça fait combien ? — Ça fait 16,50 € au total.",
+      "Сколько с меня? — Всего 16,50 €."
+    ],
+    [
+      "payer en espèces",
+      "платить наличными"
+    ],
+    [
+      "C’est tout.",
+      "Это всё."
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Магазины и продавцы",
+      "size": 10
+    },
+    {
+      "title": "Упаковка и покупки",
+      "size": 12
+    },
+    {
+      "title": "Характеристики продуктов",
+      "size": 14
+    },
+    {
+      "title": "У прилавка",
+      "size": 8
+    }
+  ],
+  "notes": [
+    [
+      "un goûter",
+      "перекус, полдник"
+    ],
+    [
+      "fort (fromage fort)",
+      "резкий, ядрёный (о сыре)"
+    ],
+    [
+      "une tranche / un morceau / une part",
+      "ломтик / кусок / треугольный кусок"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "packaging",
+      "title": "Упаковка",
+      "instruction": "Впишите название упаковки или выполните указание в задании.",
+      "items": [
+        {
+          "q": "un ___ de lessive",
+          "answers": [
+            "bidon"
+          ]
+        },
+        {
+          "q": "un ___ de shampooing",
+          "answers": [
+            "flacon"
+          ]
+        },
+        {
+          "q": "une ___ de vinaigre",
+          "answers": [
+            "bouteille"
+          ]
+        },
+        {
+          "q": "un ___ de crème",
+          "answers": [
+            "pot"
+          ]
+        },
+        {
+          "q": "une ___ de fraises",
+          "answers": [
+            "barquette"
+          ]
+        },
+        {
+          "q": "un ___ réutilisable pour les courses",
+          "answers": [
+            "sac"
+          ]
+        },
+        {
+          "q": "Переведите «Я покупаю уксус в бутылке».",
+          "answers": [
+            "J’achète du vinaigre en bouteille."
+          ]
+        },
+        {
+          "q": "Что подойдёт для клубники, чтобы ягоды не помялись в сумке?",
+          "answers": [
+            "une barquette"
+          ],
+          "options": [
+            "un bidon",
+            "une barquette",
+            "un flacon"
+          ]
+        },
+        {
+          "q": "Соберите «Я приношу свою тару».",
+          "answers": [
+            "J’apporte mes contenants."
+          ],
+          "pieces": [
+            "J’apporte",
+            "mes",
+            "contenants."
+          ]
+        },
+        {
+          "q": "В магазине заранее расфасовали продукты. Как описать их? Les produits sont ___.",
+          "answers": [
+            "emballés"
+          ],
+          "options": [
+            "en vrac",
+            "emballés",
+            "fondants"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qualities",
+      "title": "Описание продуктов",
+      "instruction": "Выберите или впишите характеристику. Обратите внимание на род и число.",
+      "items": [
+        {
+          "q": "Je ne veux pas de cette banane, elle est trop ___.",
+          "answers": [
+            "molle"
+          ],
+          "options": [
+            "molle",
+            "grasse",
+            "fine"
+          ]
+        },
+        {
+          "q": "Ces courgettes sont bien ___, elles sont fraîches.",
+          "answers": [
+            "fermes"
+          ],
+          "options": [
+            "fortes",
+            "fermes",
+            "fines"
+          ]
+        },
+        {
+          "q": "Je voudrais une tranche ___ de jambon.",
+          "answers": [
+            "fine"
+          ],
+          "options": [
+            "ferme",
+            "tendre",
+            "fine"
+          ]
+        },
+        {
+          "q": "Cette viande est ___, elle n’est pas dure.",
+          "answers": [
+            "tendre"
+          ],
+          "options": [
+            "fine",
+            "tendre",
+            "forte"
+          ]
+        },
+        {
+          "q": "Je n’aime pas la viande ___. (жирное мясо)",
+          "answers": [
+            "grasse"
+          ],
+          "options": [
+            "grasse",
+            "ferme",
+            "fine"
+          ]
+        },
+        {
+          "q": "Ce vieux fromage est très ___. (резкий вкус)",
+          "answers": [
+            "fort"
+          ],
+          "options": [
+            "fin",
+            "ferme",
+            "fort"
+          ]
+        },
+        {
+          "q": "У этой выпечки хрустящая корочка. La croûte est ___.",
+          "answers": [
+            "croustillante"
+          ],
+          "options": [
+            "fondante",
+            "croustillante",
+            "fade"
+          ]
+        },
+        {
+          "q": "Переведите «Этот банан тает во рту», употребив fondant.",
+          "answers": [
+            "Cette banane est fondante."
+          ]
+        },
+        {
+          "q": "Этот соус почти без вкуса. Cette sauce est ___.",
+          "answers": [
+            "fade"
+          ],
+          "options": [
+            "épicée",
+            "fade",
+            "salée"
+          ]
+        },
+        {
+          "q": "Соберите просьбу о толстом ломтике ветчины.",
+          "answers": [
+            "Je voudrais une tranche épaisse de jambon."
+          ],
+          "pieces": [
+            "Je voudrais",
+            "une tranche épaisse",
+            "de jambon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opposites",
+      "title": "Противоположные характеристики",
+      "instruction": "Подберите противоположную характеристику или выполните указание в задании.",
+      "items": [
+        {
+          "q": "sucré ≠ ___ (о вкусе)",
+          "answers": [
+            "salé",
+            "amer"
+          ]
+        },
+        {
+          "q": "ferme ≠ ___ (о консистенции)",
+          "answers": [
+            "mou",
+            "molle"
+          ]
+        },
+        {
+          "q": "une tranche fine ≠ ___",
+          "answers": [
+            "une tranche épaisse"
+          ]
+        },
+        {
+          "q": "bien mûr ≠ ___ (ещё не дозрел)",
+          "answers": [
+            "pas du tout mûr",
+            "pas assez mûr"
+          ]
+        },
+        {
+          "q": "un fromage doux ≠ ___",
+          "answers": [
+            "un fromage fort"
+          ]
+        },
+        {
+          "q": "Для рецепта нужен молодой сыр. Что взять, если первый сыр выдержанный?",
+          "answers": [
+            "un fromage jeune"
+          ],
+          "options": [
+            "un fromage vieux",
+            "un fromage jeune"
+          ]
+        },
+        {
+          "q": "Au lieu d’une viande dure, je voudrais une viande ___.",
+          "answers": [
+            "tendre"
+          ],
+          "options": [
+            "molle",
+            "tendre",
+            "fine"
+          ]
+        },
+        {
+          "q": "Соберите «Этот соус пресный, а тот острый».",
+          "answers": [
+            "Cette sauce est fade, et l’autre est piquante."
+          ],
+          "pieces": [
+            "Cette sauce",
+            "est fade,",
+            "et l’autre",
+            "est piquante."
+          ]
+        },
+        {
+          "q": "Переведите «Эти помидоры ещё твёрдые, а те мягкие».",
+          "answers": [
+            "Ces tomates sont encore fermes, et celles-là sont molles.",
+            "Ces tomates sont encore fermes, alors que celles-là sont molles."
+          ]
+        },
+        {
+          "q": "Какую характеристику выбрать, если вместо жирной порции вы хотите нежирную? Je voudrais un morceau qui n’est pas ___.",
+          "answers": [
+            "gras"
+          ],
+          "options": [
+            "gras",
+            "tendre",
+            "mûr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "counter",
+      "title": "Реплики у прилавка",
+      "instruction": "Переведите фразы и выберите реплики, которые подходят по ситуации.",
+      "items": [
+        {
+          "q": "Вы уже назвали помидоры продавцу. Переведите «Дайте, пожалуйста, три помидора, достаточно спелых, но не слишком мягких».",
+          "answers": [
+            "Mettez-en trois, s’il vous plaît, assez mûres mais pas trop molles.",
+            "Trois tomates, s’il vous plaît, assez mûres mais pas trop molles.",
+            "Mettez-moi trois tomates assez mûres mais pas trop molles, s’il vous plaît.",
+            "Je voudrais trois tomates assez mûres mais pas trop molles, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Вы уже назвали ветчину продавцу. Переведите «Я бы хотела четыре тонких ломтика ветчины».",
+          "answers": [
+            "J’en voudrais quatre tranches fines.",
+            "Je voudrais quatre tranches fines de jambon."
+          ]
+        },
+        {
+          "q": "Переведите «Вишни больше нет, уже не сезон».",
+          "answers": [
+            "Il n’y a plus de cerises, ce n’est plus la saison.",
+            "Il n’y a plus de cerises parce que ce n’est plus la saison.",
+            "Ce n’est plus la saison, il n’y a plus de cerises."
+          ]
+        },
+        {
+          "q": "Переведите «В этом магазине продают на развес, без упаковки».",
+          "answers": [
+            "Dans ce magasin, on vend en vrac, sans emballage.",
+            "On vend en vrac, sans emballage, dans ce magasin.",
+            "Dans ce magasin, on vend sans emballage, en vrac."
+          ]
+        },
+        {
+          "q": "Переведите «Сколько с меня? — Всего 13,60 €».",
+          "answers": [
+            "Ça fait combien ? — Ça fait 13,60 € au total.",
+            "Combien ça fait ? — Ça fait 13,60 € au total.",
+            "Ça fait combien ? — 13,60 € au total.",
+            "Combien ça fait ? — 13,60 € au total."
+          ]
+        },
+        {
+          "q": "Что скажет продавец, чтобы узнать, за чем вы пришли?",
+          "answers": [
+            "Qu’est-ce qu’il vous faut ?"
+          ],
+          "options": [
+            "Ce n’est plus la saison.",
+            "Qu’est-ce qu’il vous faut ?",
+            "C’est tout."
+          ]
+        },
+        {
+          "q": "Первый товар уже взвесили. Как продавец предложит продолжить покупки?",
+          "answers": [
+            "Et avec ceci ?",
+            "Autre chose ?"
+          ],
+          "options": [
+            "Et avec ceci ?",
+            "Ça fait combien ?",
+            "Autre chose ?"
+          ]
+        },
+        {
+          "q": "Соберите «Я хотела бы заплатить наличными».",
+          "answers": [
+            "Je voudrais payer en espèces."
+          ],
+          "pieces": [
+            "Je voudrais",
+            "payer",
+            "en espèces."
+          ]
+        },
+        {
+          "q": "Les fraises coûtent moins cher cette semaine. Elles sont ___. (по акции)",
+          "answers": [
+            "en promotion"
+          ]
+        },
+        {
+          "q": "Как ответить на Autre chose ?, если в списке больше ничего нет?",
+          "answers": [
+            "C’est tout."
+          ],
+          "options": [
+            "Ça fait combien ?",
+            "C’est tout.",
+            "Ce n’est plus la saison."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "able",
+      "title": "Прилагательные на -able",
+      "rules": [
+        "Основа глагола и суффикс [[-able]] дают значение «который можно…». Во множественном числе добавляйте [[-s]].",
+        "У [[boire]] возьмите основу [[buv-]] из nous buvons. Для противоположного значения встречаются [[in-]] / [[im-]] или [[non]]."
+      ],
+      "examples": [
+        [
+          "un sac réutilisable",
+          "многоразовая сумка"
+        ],
+        [
+          "une bouteille recyclable",
+          "бутылка, которую можно переработать"
+        ],
+        [
+          "une chaise empilable",
+          "стул, который можно ставить на другие стулья"
+        ],
+        [
+          "des déchets compostables",
+          "отходы, которые можно компостировать"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Прилагательные на -able",
+          "text": "Основа глагола и суффикс [[-able]] дают значение «который можно…». Во множественном числе добавляйте [[-s]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "un sac [[réutilisable]]",
+              "многоразовая сумка"
+            ],
+            [
+              "une bouteille [[recyclable]]",
+              "бутылка, которую можно переработать"
+            ],
+            [
+              "une chaise [[empilable]]",
+              "стул, который можно ставить на другие стулья"
+            ],
+            [
+              "des déchets [[compostables]]",
+              "отходы, которые можно компостировать"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Прилагательные на -able",
+              "columns": [
+                {
+                  "label": "Глагол",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Прилагательное",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "manger",
+                  "mangeable"
+                ],
+                [
+                  "jeter",
+                  "jetable"
+                ],
+                [
+                  "recycler",
+                  "recyclable"
+                ],
+                [
+                  "composter",
+                  "compostable"
+                ],
+                [
+                  "réutiliser",
+                  "réutilisable"
+                ],
+                [
+                  "plier",
+                  "pliable"
+                ],
+                [
+                  "empiler",
+                  "empilable"
+                ],
+                [
+                  "transporter",
+                  "transportable"
+                ],
+                [
+                  "boire",
+                  "buvable"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Особая основа и противоположное значение",
+          "text": "У [[boire]] возьмите основу [[buv-]] из nous buvons. Для противоположного значения встречаются [[in-]] / [[im-]] или [[non]].",
+          "kind": "note",
+          "examples": [
+            [
+              "de l’eau [[buvable]]",
+              "питьевая вода"
+            ],
+            [
+              "une sauce [[immangeable]]",
+              "несъедобный соус"
+            ],
+            [
+              "de l’eau [[imbuvable]]",
+              "вода, которую невозможно пить"
+            ],
+            [
+              "un emballage [[non recyclable]]",
+              "упаковка, которую нельзя переработать"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "derive-able",
+          "title": "От действия к свойству",
+          "instruction": "Замените оборот прилагательным на -able и запишите французское сочетание целиком. Переведите его для себя. В последних пунктах следуйте указаниям.",
+          "items": [
+            {
+              "q": "une bouteille qu’on peut recycler",
+              "answers": [
+                "une bouteille recyclable"
+              ],
+              "explanation": "Бутылка, которую можно переработать."
+            },
+            {
+              "q": "une chaise qu’on peut empiler",
+              "answers": [
+                "une chaise empilable"
+              ],
+              "explanation": "Стул, который можно ставить друг на друга."
+            },
+            {
+              "q": "de l’eau qu’on peut boire",
+              "answers": [
+                "de l’eau buvable"
+              ],
+              "explanation": "Питьевая вода."
+            },
+            {
+              "q": "des gobelets qu’on jette après utilisation",
+              "answers": [
+                "des gobelets jetables"
+              ],
+              "explanation": "Одноразовые стаканчики."
+            },
+            {
+              "q": "un sac qu’on peut plier",
+              "answers": [
+                "un sac pliable"
+              ],
+              "explanation": "Складная сумка."
+            },
+            {
+              "q": "des déchets qu’on peut composter",
+              "answers": [
+                "des déchets compostables"
+              ],
+              "explanation": "Отходы, которые можно компостировать."
+            },
+            {
+              "q": "des sacs qu’on peut réutiliser",
+              "answers": [
+                "des sacs réutilisables"
+              ]
+            },
+            {
+              "q": "des chaises qu’on peut transporter",
+              "answers": [
+                "des chaises transportables"
+              ]
+            },
+            {
+              "q": "Ce fromage a un goût tellement mauvais qu’on ne peut pas le manger. Il est ___.",
+              "answers": [
+                "immangeable"
+              ],
+              "options": [
+                "buvable",
+                "immangeable",
+                "jetable"
+              ]
+            },
+            {
+              "q": "Соберите «Я покупаю бумажные пакетики, пригодные для переработки».",
+              "answers": [
+                "J’achète des sachets en papier recyclables."
+              ],
+              "pieces": [
+                "J’achète",
+                "des sachets",
+                "en papier",
+                "recyclables."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "title": "Местоимение en и количество",
+      "rules": [
+        "[[En]] заменяет название продукта с частичным артиклем или после слова количества. В обычной фразе [[en]] стоит перед глаголом, а количество остаётся после него.",
+        "В утвердительной просьбе ставьте [[en]] после глагола через дефис. В обороте [[il n’y en a plus]] местоимение [[en]] стоит между [[y]] и [[a]]."
+      ],
+      "examples": [
+        [
+          "J’en voudrais trois.",
+          "Я бы хотела три."
+        ],
+        [
+          "J’en voudrais quatre tranches.",
+          "Я бы хотела четыре ломтика."
+        ],
+        [
+          "Je vais en prendre une part.",
+          "Я возьму один кусок."
+        ],
+        [
+          "Vous en avez ?",
+          "У вас есть?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимение en и количество",
+          "text": "[[En]] заменяет название продукта с частичным артиклем или после слова количества. В обычной фразе [[en]] стоит перед глаголом, а количество остаётся после него.",
+          "kind": "rule",
+          "examples": [
+            [
+              "J’[[en]] voudrais trois.",
+              "Я бы хотела три."
+            ],
+            [
+              "J’[[en]] voudrais quatre tranches.",
+              "Я бы хотела четыре ломтика."
+            ],
+            [
+              "Je vais [[en]] prendre une part.",
+              "Я возьму один кусок."
+            ],
+            [
+              "Vous [[en]] avez ?",
+              "У вас есть?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Местоимение en и количество",
+              "columns": [
+                {
+                  "label": "Avec le nom",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Avec en",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Je voudrais trois tomates.",
+                  "J’en voudrais trois."
+                ],
+                [
+                  "Je voudrais quatre tranches de jambon.",
+                  "J’en voudrais quatre tranches."
+                ],
+                [
+                  "Je vais prendre une part de brie.",
+                  "Je vais en prendre une part."
+                ],
+                [
+                  "Il n’y a plus de cerises.",
+                  "Il n’y en a plus."
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Приказ и отрицание",
+          "text": "В утвердительной просьбе ставьте [[en]] после глагола через дефис. В обороте [[il n’y en a plus]] местоимение [[en]] стоит между [[y]] и [[a]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Mettez-[[en]] trois.",
+              "Положите три."
+            ],
+            [
+              "Mettez-[[en]] deux.",
+              "Положите два."
+            ],
+            [
+              "Il n’y [[en]] a plus.",
+              "Больше нет."
+            ],
+            [
+              "Non, il n’y [[en]] a plus.",
+              "Нет, больше нет."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-quantity",
+          "title": "Количество в ответе",
+          "instruction": "Ответьте полной фразой с en. Используйте указанное количество или подсказку.",
+          "items": [
+            {
+              "q": "Vous voulez combien de courgettes ? (un kilo)",
+              "answers": [
+                "J’en voudrais un kilo.",
+                "J’en veux un kilo."
+              ]
+            },
+            {
+              "q": "Vous prenez des fraises ? (une barquette)",
+              "answers": [
+                "Oui, j’en prends une barquette.",
+                "J’en prends une barquette."
+              ]
+            },
+            {
+              "q": "Vous voulez du jambon ? (quatre tranches)",
+              "answers": [
+                "Oui, j’en voudrais quatre tranches.",
+                "J’en voudrais quatre tranches.",
+                "Oui, j’en veux quatre tranches.",
+                "J’en veux quatre tranches."
+              ]
+            },
+            {
+              "q": "Il y a encore des cerises ? (non, plus)",
+              "answers": [
+                "Non, il n’y en a plus.",
+                "Il n’y en a plus."
+              ]
+            },
+            {
+              "q": "Je mets combien d’avocats ? (deux, повелительное наклонение)",
+              "answers": [
+                "Mettez-en deux.",
+                "Mettez-en deux, s’il vous plaît."
+              ]
+            },
+            {
+              "q": "Vous voulez combien de tranches de jambon ? (quatre)",
+              "answers": [
+                "J’en voudrais quatre.",
+                "J’en voudrais quatre tranches.",
+                "J’en veux quatre.",
+                "J’en veux quatre tranches."
+              ]
+            },
+            {
+              "q": "Vous prenez du brie ? (une part)",
+              "answers": [
+                "Oui, j’en prends une part.",
+                "J’en prends une part."
+              ]
+            },
+            {
+              "q": "Vous avez encore des cerises ? (non, в ответе укажите, что их больше нет)",
+              "answers": [
+                "Non, il n’y en a plus.",
+                "Il n’y en a plus.",
+                "Non, nous n’en avons plus.",
+                "Nous n’en avons plus.",
+                "Non, on n’en a plus.",
+                "On n’en a plus."
+              ]
+            },
+            {
+              "q": "Je vous mets combien de tomates ? (trois, повелительное наклонение)",
+              "answers": [
+                "Mettez-en trois.",
+                "Mettez-en trois, s’il vous plaît."
+              ]
+            },
+            {
+              "q": "Вы спрашиваете, есть ли у продавца клубника, которую только что упомянули. Соберите вопрос с en.",
+              "answers": [
+                "Vous en avez ?",
+                "En avez-vous ?",
+                "Est-ce que vous en avez ?"
+              ],
+              "pieces": [
+                "Vous",
+                "en",
+                "avez ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chez-a",
+      "title": "Chez и à в названиях мест",
+      "rules": [
+        "С названием продавца употребляйте [[chez]], а с названием магазина или места покупки — [[à]].",
+        "[[À + le]] сливаются в [[au]]. Перед [[la]] пишите [[à la]], перед артиклем [[l’]] — [[à l’]]."
+      ],
+      "examples": [
+        [
+          "chez le fleuriste",
+          "у цветочника"
+        ],
+        [
+          "chez le primeur",
+          "у продавца овощей и фруктов"
+        ],
+        [
+          "à la boulangerie",
+          "в булочной"
+        ],
+        [
+          "à l’épicerie",
+          "в продуктовом магазине"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Chez и à в названиях мест",
+          "text": "С названием продавца употребляйте [[chez]], а с названием магазина или места покупки — [[à]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[chez]] le fleuriste",
+              "у цветочника"
+            ],
+            [
+              "[[chez]] le primeur",
+              "у продавца овощей и фруктов"
+            ],
+            [
+              "[[à la]] boulangerie",
+              "в булочной"
+            ],
+            [
+              "[[à l’]]épicerie",
+              "в продуктовом магазине"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Chez и à в названиях мест",
+              "columns": [
+                {
+                  "label": "Продавец",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Место покупки",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "chez le boucher",
+                  "à la boucherie"
+                ],
+                [
+                  "chez le primeur",
+                  "au marché"
+                ],
+                [
+                  "chez le fleuriste",
+                  "au centre commercial"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Формы à перед артиклем",
+          "text": "[[À + le]] сливаются в [[au]]. Перед [[la]] пишите [[à la]], перед артиклем [[l’]] — [[à l’]].",
+          "kind": "note",
+          "examples": [
+            [
+              "[[au]] centre commercial",
+              "в торговом центре"
+            ],
+            [
+              "[[au]] marché",
+              "на рынке"
+            ],
+            [
+              "[[à la]] boulangerie",
+              "в булочной"
+            ],
+            [
+              "[[à l’]]épicerie",
+              "в продуктовом магазине"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "shop-prepositions",
+          "title": "Куда за покупками",
+          "instruction": "Впишите предлог с артиклем или выполните указание в задании.",
+          "items": [
+            {
+              "q": "J’achète des fleurs ___ fleuriste.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "Je prends du pain ___ boulangerie.",
+              "answers": [
+                "à la"
+              ]
+            },
+            {
+              "q": "Je vais ___ centre commercial.",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "J’achète des steaks ___ boucher.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "On trouve des fruits ___ primeur.",
+              "answers": [
+                "chez le"
+              ]
+            },
+            {
+              "q": "Je fais mes courses ___ épicerie.",
+              "answers": [
+                "à l’"
+              ]
+            },
+            {
+              "q": "За ракообразными вы идёте к торговцу рыбой. Je vais ___ poissonnier.",
+              "answers": [
+                "chez le"
+              ],
+              "options": [
+                "au",
+                "chez le",
+                "à la"
+              ]
+            },
+            {
+              "q": "Соберите «На рынке я покупаю клубнику».",
+              "answers": [
+                "Au marché, j’achète des fraises.",
+                "J’achète des fraises au marché."
+              ],
+              "pieces": [
+                "Au marché,",
+                "j’achète",
+                "des fraises."
+              ]
+            },
+            {
+              "q": "Переведите «Я покупаю торт в кондитерской».",
+              "answers": [
+                "J’achète un gâteau à la pâtisserie.",
+                "À la pâtisserie, j’achète un gâteau."
+              ]
+            },
+            {
+              "q": "Je vais ___ boucherie pour acheter de la viande.",
+              "answers": [
+                "à la"
+              ],
+              "options": [
+                "chez le",
+                "à la",
+                "au"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "degree",
+      "title": "Степень качества",
+      "rules": [
+        "Перед прилагательным [[très]] означает «очень», [[trop]] — «слишком», [[assez]] — «достаточно», [[bien]] усиливает характеристику.",
+        "[[Pas assez]] означает, что качества недостаточно. [[Pas du tout]] означает, что качества совсем нет."
+      ],
+      "examples": [
+        [
+          "assez mûres mais pas trop molles",
+          "достаточно спелые, но не слишком мягкие"
+        ],
+        [
+          "bien mûr",
+          "хорошо спелый"
+        ],
+        [
+          "trop mûr",
+          "переспелый"
+        ],
+        [
+          "bien tendre et pas du tout grasse",
+          "очень нежное и совсем не жирное"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Степень качества",
+          "text": "Перед прилагательным [[très]] означает «очень», [[trop]] — «слишком», [[assez]] — «достаточно», [[bien]] усиливает характеристику.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[assez]] mûres mais pas [[trop]] molles",
+              "достаточно спелые, но не слишком мягкие"
+            ],
+            [
+              "[[bien]] mûr",
+              "хорошо спелый"
+            ],
+            [
+              "[[trop]] mûr",
+              "переспелый"
+            ],
+            [
+              "[[bien]] tendre et [[pas du tout]] grasse",
+              "очень нежное и совсем не жирное"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Степень качества",
+              "columns": [
+                {
+                  "label": "Degré",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Exemple",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "très",
+                  "très fort"
+                ],
+                [
+                  "trop",
+                  "trop mûr"
+                ],
+                [
+                  "assez",
+                  "assez mûres"
+                ],
+                [
+                  "bien",
+                  "bien mûr"
+                ],
+                [
+                  "pas assez",
+                  "pas assez mûr"
+                ],
+                [
+                  "pas du tout",
+                  "pas du tout mûr"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Две степени отрицания",
+          "text": "[[Pas assez]] означает, что качества недостаточно. [[Pas du tout]] означает, что качества совсем нет.",
+          "kind": "note",
+          "examples": [
+            [
+              "[[pas assez]] mûr",
+              "недостаточно спелый"
+            ],
+            [
+              "[[pas du tout]] mûr",
+              "совсем не спелый"
+            ],
+            [
+              "[[pas du tout]] grasse",
+              "совсем не жирная"
+            ],
+            [
+              "[[pas trop]] molles",
+              "не слишком мягкие"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "degree-context",
+          "title": "От «совсем не» до «слишком»",
+          "instruction": "Впишите выражение по смыслу. В последних пунктах следуйте указаниям.",
+          "items": [
+            {
+              "q": "Cette banane est noire et molle, elle est ___ mûre. (слишком)",
+              "answers": [
+                "trop"
+              ]
+            },
+            {
+              "q": "Ces avocats sont durs, ils ne sont ___ mûrs. (совсем не)",
+              "answers": [
+                "pas du tout"
+              ]
+            },
+            {
+              "q": "Un melon ___ mûr, très sucré, s’il vous plaît. (хорошо)",
+              "answers": [
+                "bien"
+              ]
+            },
+            {
+              "q": "Ces fraises sont encore un peu vertes, elles ne sont ___ mûres. (недостаточно)",
+              "answers": [
+                "pas assez"
+              ]
+            },
+            {
+              "q": "Je cherche des tomates ___ mûres pour les manger ce soir. (достаточно)",
+              "answers": [
+                "assez"
+              ]
+            },
+            {
+              "q": "Cette viande est ___ tendre. (очень, используйте très)",
+              "answers": [
+                "très"
+              ]
+            },
+            {
+              "q": "Le goût de ce fromage me gêne, il est ___ fort. (слишком)",
+              "answers": [
+                "trop"
+              ]
+            },
+            {
+              "q": "Переведите «Соус совсем не острый», употребив piquant.",
+              "answers": [
+                "La sauce n’est pas du tout piquante.",
+                "Cette sauce n’est pas du tout piquante."
+              ]
+            },
+            {
+              "q": "Соберите «Это мясо очень нежное и совсем не жирное», употребив bien.",
+              "answers": [
+                "Cette viande est bien tendre et pas du tout grasse."
+              ],
+              "pieces": [
+                "Cette viande",
+                "est bien tendre",
+                "et",
+                "pas du tout grasse."
+              ]
+            },
+            {
+              "q": "Вы ищете мягкий сыр, но этот слишком резкий. Как это сказать?",
+              "answers": [
+                "Ce fromage est trop fort."
+              ],
+              "options": [
+                "Ce fromage est assez doux.",
+                "Ce fromage est trop fort.",
+                "Ce fromage est bien doux."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjective-agreement",
+      "title": "Род и число прилагательных",
+      "rules": [
+        "Согласуйте прилагательное с существительным. Запомните формы женского рода [[molle]], [[grasse]], [[douce]] и [[délicieuse]].",
+        "Выберите форму нужного рода и обычно добавьте [[-s]] во множественном числе."
+      ],
+      "examples": [
+        [
+          "une pêche molle",
+          "мягкий персик"
+        ],
+        [
+          "une viande grasse",
+          "жирное мясо"
+        ],
+        [
+          "la crème douce",
+          "сливки с мягким вкусом"
+        ],
+        [
+          "des tomates mûres",
+          "спелые помидоры"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Род и число прилагательных",
+          "text": "Согласуйте прилагательное с существительным. Запомните формы женского рода [[molle]], [[grasse]], [[douce]] и [[délicieuse]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "une pêche [[molle]]",
+              "мягкий персик"
+            ],
+            [
+              "une viande [[grasse]]",
+              "жирное мясо"
+            ],
+            [
+              "la crème [[douce]]",
+              "сливки с мягким вкусом"
+            ],
+            [
+              "des tomates [[mûres]]",
+              "спелые помидоры"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Род и число прилагательных",
+              "columns": [
+                {
+                  "label": "Masculin",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Féminin",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "mou",
+                  "molle"
+                ],
+                [
+                  "gras",
+                  "grasse"
+                ],
+                [
+                  "doux",
+                  "douce"
+                ],
+                [
+                  "mûr",
+                  "mûre"
+                ],
+                [
+                  "délicieux",
+                  "délicieuse"
+                ],
+                [
+                  "amer",
+                  "amère"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Множественное число",
+          "text": "Выберите форму нужного рода и обычно добавьте [[-s]] во множественном числе.",
+          "kind": "note",
+          "examples": [
+            [
+              "des tomates [[mûres]]",
+              "спелые помидоры"
+            ],
+            [
+              "des tranches [[fines]]",
+              "тонкие ломтики"
+            ],
+            [
+              "des courgettes [[fermes]]",
+              "упругие кабачки"
+            ],
+            [
+              "des bananes [[molles]]",
+              "мягкие бананы"
+            ]
+          ]
+        },
+        {
+          "title": "Как читать œuf и œufs",
+          "kind": "note",
+          "text": "В сочетании [[un œuf]] слово œuf произносится [œf]. Во множественном числе в сочетании [[des œufs]] слово œufs произносится [ø], без звука [f].",
+          "examples": [
+            [
+              "un [[œuf]]",
+              "одно яйцо"
+            ],
+            [
+              "des [[œufs]]",
+              "яйца"
+            ],
+            [
+              "J’achète un [[œuf]].",
+              "Я покупаю одно яйцо."
+            ],
+            [
+              "J’achète des [[œufs]].",
+              "Я покупаю яйца."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "agree-adjectives",
+          "title": "Форма прилагательного",
+          "instruction": "Впишите только прилагательное. В заданиях на перевод и сборку запишите всю фразу.",
+          "items": [
+            {
+              "q": "une pêche (mou) ___",
+              "answers": [
+                "molle"
+              ]
+            },
+            {
+              "q": "une viande (gras) ___",
+              "answers": [
+                "grasse"
+              ]
+            },
+            {
+              "q": "une sauce (doux) ___",
+              "answers": [
+                "douce"
+              ]
+            },
+            {
+              "q": "des tomates (mûr) ___",
+              "answers": [
+                "mûres"
+              ]
+            },
+            {
+              "q": "une tarte (délicieux) ___",
+              "answers": [
+                "délicieuse"
+              ]
+            },
+            {
+              "q": "des bananes (mou) ___",
+              "answers": [
+                "molles"
+              ]
+            },
+            {
+              "q": "La sauce a un goût amer. C’est une sauce ___.",
+              "answers": [
+                "amère"
+              ],
+              "options": [
+                "amer",
+                "amère",
+                "amères"
+              ]
+            },
+            {
+              "q": "Замените fines на форму единственного числа. Je voudrais une tranche ___ de jambon.",
+              "answers": [
+                "fine"
+              ]
+            },
+            {
+              "q": "Соберите «Эти кабачки упругие».",
+              "answers": [
+                "Ces courgettes sont fermes."
+              ],
+              "pieces": [
+                "Ces courgettes",
+                "sont",
+                "fermes."
+              ]
+            },
+            {
+              "q": "Переведите «Я покупаю спелые помидоры».",
+              "answers": [
+                "J’achète des tomates mûres."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Диалог у прилавка",
+    "instruction": "Напишите диалог покупателя и продавца из 8–10 реплик и отправьте преподавателю. Используйте вопросы как план.",
+    "prompts": [
+      "Где происходит диалог?",
+      "Как покупатель и продавец приветствуют друг друга?",
+      "Как продавец спрашивает, что нужно?",
+      "Какой продукт просит покупатель?",
+      "Как покупатель описывает нужную спелость, вкус или консистенцию?",
+      "Как продавец спрашивает о количестве?",
+      "Как покупатель отвечает с en и указывает количество?",
+      "Как продавец предлагает что-нибудь ещё и что отвечает покупатель?",
+      "Как покупатель спрашивает, сколько с него?",
+      "Как продавец называет итог и как покупатель сообщает, что платит наличными?"
+    ]
+  },
+  "final": {
+    "title": "За покупками к ужину",
+    "paragraphs": [
+      "Pour préparer le dîner, je vais {{0}} marché avec un sac {{1}} que j’utilise chaque semaine. {{2}} le primeur, je demande des fraises. Il {{3}} a encore, alors j’{{4}} prends une {{5}}. Je voudrais aussi des tomates pour la salade. Je les choisis {{6}} mûres, mais pas trop {{7}}. Le primeur me demande combien j’en veux. Je lui réponds : « Mettez-{{8}} trois, s’il vous plaît. »",
+      "Ensuite, je passe {{9}} la boulangerie pour acheter du pain à la croûte {{10}}. Je vais aussi {{11}} le boucher. Je lui demande des tranches de jambon très fines et j’{{12}} prends quatre. Pour le dîner, je choisis aussi une viande bien {{13}}, qui n’est pas du tout {{14}}. Le boucher me demande : « {{15}} » Je lui réponds : « {{16}} »",
+      "Pour finir, je vais {{17}}épicerie. Les produits y sont vendus {{18}}, sans emballage. J’utilise donc les contenants que j’ai apportés. À la caisse, on me dit combien ça fait au total. Je paie {{19}} avec des billets."
+    ],
+    "gaps": [
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "à la",
+          "chez le"
+        ]
+      },
+      {
+        "answer": "réutilisable",
+        "options": [
+          "jetable",
+          "buvable",
+          "réutilisable"
+        ]
+      },
+      {
+        "answer": "Chez",
+        "options": [
+          "Au",
+          "Chez",
+          "À la"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "en",
+          "la"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "la",
+          "les",
+          "en"
+        ]
+      },
+      {
+        "answer": "barquette",
+        "options": [
+          "barquette",
+          "bidon",
+          "flacon"
+        ]
+      },
+      {
+        "answer": "assez",
+        "options": [
+          "assez",
+          "grasse",
+          "fine"
+        ]
+      },
+      {
+        "answer": "molles",
+        "options": [
+          "mou",
+          "molles",
+          "molle"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "en",
+          "la"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "chez",
+          "à",
+          "au"
+        ]
+      },
+      {
+        "answer": "croustillante",
+        "options": [
+          "croustillant",
+          "croustillantes",
+          "croustillante"
+        ]
+      },
+      {
+        "answer": "chez",
+        "options": [
+          "chez",
+          "à",
+          "au"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "la",
+          "en",
+          "les"
+        ]
+      },
+      {
+        "answer": "tendre",
+        "options": [
+          "tendres",
+          "tendre",
+          "molles"
+        ]
+      },
+      {
+        "answer": "grasse",
+        "options": [
+          "gras",
+          "grasse",
+          "grasses"
+        ]
+      },
+      {
+        "answer": "Autre chose ?",
+        "options": [
+          "Mettez-en trois.",
+          "Autre chose ?",
+          "Ce n’est plus la saison."
+        ]
+      },
+      {
+        "answer": "C’est tout.",
+        "options": [
+          "Mettez-en trois.",
+          "Qu’est-ce qu’il vous faut ?",
+          "C’est tout."
+        ]
+      },
+      {
+        "answer": "à l’",
+        "options": [
+          "chez l’",
+          "à la",
+          "à l’"
+        ]
+      },
+      {
+        "answer": "en vrac",
+        "options": [
+          "emballés",
+          "en vrac",
+          "en promotion"
+        ]
+      },
+      {
+        "answer": "en espèces",
+        "options": [
+          "en promotion",
+          "en espèces",
+          "en vrac"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1165 @@
+{
+  "id": "l20261105",
+  "date": "5 ноября",
+  "title": "Unité 7, A « Un nouveau logement » — с. 102–103",
+  "subtitle": "Диалог Марко и Давида, жильё, passé composé с avoir, место наречий",
+  "book": "Édito A1, unité 7, учебник с. 102–103",
+  "art": "house",
+  "vocab": [
+    [
+      "le logement",
+      "жильё"
+    ],
+    [
+      "un nouveau logement",
+      "новое жильё (прилагательное стоит перед существительным)"
+    ],
+    [
+      "laisser",
+      "оставить"
+    ],
+    [
+      "décorer",
+      "украшать"
+    ],
+    [
+      "un lave-linge",
+      "стиральная машина"
+    ],
+    [
+      "un lave-vaisselle",
+      "посудомоечная машина"
+    ],
+    [
+      "le frigo",
+      "холодильник"
+    ],
+    [
+      "la cuisinière",
+      "плита"
+    ],
+    [
+      "un four à micro-ondes",
+      "микроволновка"
+    ],
+    [
+      "la cuisine",
+      "кухня"
+    ],
+    [
+      "la salle à manger",
+      "столовая"
+    ],
+    [
+      "la salle de bains",
+      "ванная"
+    ],
+    [
+      "les toilettes",
+      "туалет"
+    ],
+    [
+      "un bureau",
+      "рабочий кабинет"
+    ],
+    [
+      "un jardin / une terrasse",
+      "сад / терраса"
+    ],
+    [
+      "une porte",
+      "дверь"
+    ],
+    [
+      "la surface",
+      "площадь"
+    ],
+    [
+      "un mètre carré (m²)",
+      "квадратный метр"
+    ],
+    [
+      "un étage / à l'étage",
+      "этаж / на втором этаже"
+    ],
+    [
+      "les meubles",
+      "мебель"
+    ],
+    [
+      "une lampe",
+      "лампа"
+    ],
+    [
+      "un tableau",
+      "картина"
+    ],
+    [
+      "le grenier",
+      "чердак"
+    ],
+    [
+      "un vide-grenier",
+      "распродажа ненужных вещей (дословно «освободить чердак»)"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "l20261105-vocab",
+      "title": "Сопоставьте слова и переводы",
+      "instruction": "Выберите русский перевод каждого выражения.",
+      "items": [
+        {
+          "q": "le logement",
+          "answers": [
+            "жильё"
+          ],
+          "options": [
+            "жильё",
+            "новое жильё (прилагательное стоит перед существительным)",
+            "стиральная машина",
+            "кухня"
+          ]
+        },
+        {
+          "q": "un nouveau logement",
+          "answers": [
+            "новое жильё (прилагательное стоит перед существительным)"
+          ],
+          "options": [
+            "новое жильё (прилагательное стоит перед существительным)",
+            "оставить",
+            "посудомоечная машина",
+            "столовая"
+          ]
+        },
+        {
+          "q": "laisser",
+          "answers": [
+            "оставить"
+          ],
+          "options": [
+            "оставить",
+            "украшать",
+            "холодильник",
+            "ванная"
+          ]
+        },
+        {
+          "q": "décorer",
+          "answers": [
+            "украшать"
+          ],
+          "options": [
+            "украшать",
+            "стиральная машина",
+            "плита",
+            "туалет"
+          ]
+        },
+        {
+          "q": "un lave-linge",
+          "answers": [
+            "стиральная машина"
+          ],
+          "options": [
+            "стиральная машина",
+            "посудомоечная машина",
+            "микроволновка",
+            "рабочий кабинет"
+          ]
+        },
+        {
+          "q": "un lave-vaisselle",
+          "answers": [
+            "посудомоечная машина"
+          ],
+          "options": [
+            "посудомоечная машина",
+            "холодильник",
+            "кухня",
+            "сад / терраса"
+          ]
+        },
+        {
+          "q": "le frigo",
+          "answers": [
+            "холодильник"
+          ],
+          "options": [
+            "холодильник",
+            "плита",
+            "столовая",
+            "дверь"
+          ]
+        },
+        {
+          "q": "la cuisinière",
+          "answers": [
+            "плита"
+          ],
+          "options": [
+            "плита",
+            "микроволновка",
+            "ванная",
+            "площадь"
+          ]
+        },
+        {
+          "q": "un four à micro-ondes",
+          "answers": [
+            "микроволновка"
+          ],
+          "options": [
+            "микроволновка",
+            "кухня",
+            "туалет",
+            "квадратный метр"
+          ]
+        },
+        {
+          "q": "la cuisine",
+          "answers": [
+            "кухня"
+          ],
+          "options": [
+            "кухня",
+            "столовая",
+            "рабочий кабинет",
+            "этаж / на втором этаже"
+          ]
+        },
+        {
+          "q": "la salle à manger",
+          "answers": [
+            "столовая"
+          ],
+          "options": [
+            "столовая",
+            "ванная",
+            "сад / терраса",
+            "мебель"
+          ]
+        },
+        {
+          "q": "la salle de bains",
+          "answers": [
+            "ванная"
+          ],
+          "options": [
+            "ванная",
+            "туалет",
+            "дверь",
+            "лампа"
+          ]
+        },
+        {
+          "q": "les toilettes",
+          "answers": [
+            "туалет"
+          ],
+          "options": [
+            "туалет",
+            "рабочий кабинет",
+            "площадь",
+            "картина"
+          ]
+        },
+        {
+          "q": "un bureau",
+          "answers": [
+            "рабочий кабинет"
+          ],
+          "options": [
+            "рабочий кабинет",
+            "сад / терраса",
+            "квадратный метр",
+            "чердак"
+          ]
+        },
+        {
+          "q": "un jardin / une terrasse",
+          "answers": [
+            "сад / терраса"
+          ],
+          "options": [
+            "сад / терраса",
+            "дверь",
+            "этаж / на втором этаже",
+            "распродажа ненужных вещей (дословно «освободить чердак»)"
+          ]
+        },
+        {
+          "q": "une porte",
+          "answers": [
+            "дверь"
+          ],
+          "options": [
+            "дверь",
+            "площадь",
+            "мебель",
+            "жильё"
+          ]
+        },
+        {
+          "q": "la surface",
+          "answers": [
+            "площадь"
+          ],
+          "options": [
+            "площадь",
+            "квадратный метр",
+            "лампа",
+            "новое жильё (прилагательное стоит перед существительным)"
+          ]
+        },
+        {
+          "q": "un mètre carré (m²)",
+          "answers": [
+            "квадратный метр"
+          ],
+          "options": [
+            "квадратный метр",
+            "этаж / на втором этаже",
+            "картина",
+            "оставить"
+          ]
+        },
+        {
+          "q": "un étage / à l'étage",
+          "answers": [
+            "этаж / на втором этаже"
+          ],
+          "options": [
+            "этаж / на втором этаже",
+            "мебель",
+            "чердак",
+            "украшать"
+          ]
+        },
+        {
+          "q": "les meubles",
+          "answers": [
+            "мебель"
+          ],
+          "options": [
+            "мебель",
+            "лампа",
+            "распродажа ненужных вещей (дословно «освободить чердак»)",
+            "стиральная машина"
+          ]
+        },
+        {
+          "q": "une lampe",
+          "answers": [
+            "лампа"
+          ],
+          "options": [
+            "лампа",
+            "картина",
+            "жильё",
+            "посудомоечная машина"
+          ]
+        },
+        {
+          "q": "un tableau",
+          "answers": [
+            "картина"
+          ],
+          "options": [
+            "картина",
+            "чердак",
+            "новое жильё (прилагательное стоит перед существительным)",
+            "холодильник"
+          ]
+        },
+        {
+          "q": "le grenier",
+          "answers": [
+            "чердак"
+          ],
+          "options": [
+            "чердак",
+            "распродажа ненужных вещей (дословно «освободить чердак»)",
+            "оставить",
+            "плита"
+          ]
+        },
+        {
+          "q": "un vide-grenier",
+          "answers": [
+            "распродажа ненужных вещей (дословно «освободить чердак»)"
+          ],
+          "options": [
+            "распродажа ненужных вещей (дословно «освободить чердак»)",
+            "жильё",
+            "украшать",
+            "микроволновка"
+          ]
+        }
+      ],
+      "matching": true
+    },
+    {
+      "id": "nov05-dialogue",
+      "title": "Диалог Марко и Давида",
+      "instruction": "Прочитайте диалог и ответьте на вопросы.\n\nMarco — Allô, David, c'est Marco !\nDavid — Ah, salut Marco, ça va ?\nMarco — Je suis fatigué, mais j'ai une grande nouvelle. Nous avons acheté une maison à 30 kilomètres de Paris.\nDavid — Pour une nouvelle, c'est une nouvelle ! Et vous avez déménagé ?\nMarco — Oui, on a déménagé il y a dix jours.\nDavid — Génial ! Vous avez cherché longtemps ?\nMarco — Oui, un an. Et on a trouvé la maison de nos rêves.\nDavid — Les enfants sont contents ?\nMarco — Elsa et Maxime sont très contents. Ils ont décoré leur chambre la semaine dernière.\nDavid — Et quelle est la surface ?\nMarco — La maison fait 150 mètres carrés.\nDavid — Il y a un jardin ?\nMarco — Oui, il y a un petit jardin et une jolie terrasse.\nDavid — Il y a combien de pièces ?\nMarco — Au rez-de-chaussée, il y a le salon, la salle à manger et la cuisine. Et à l'étage, il y a trois chambres : notre chambre et les chambres des enfants. Il y a aussi la salle de bains et les toilettes.\nDavid — Et pour la cuisine, vous avez acheté beaucoup d'électroménager ?\nMarco — Non, on a gardé notre frigo et notre lave-linge. On va acheter une cuisinière et un four à micro-ondes, c'est tout. Et on n'a pas trouvé les meubles pour le salon et les chambres.\nDavid — Il y a des vide-greniers, regarde sur Internet !\nMarco — Bonne idée ! Tu veux venir voir la maison ?\nDavid — Ah oui ! Avec plaisir !\nMarco — Tu peux venir quand ?\nDavid — Samedi ?\nMarco — C'est parfait !",
+      "items": [
+        {
+          "q": "Dans quel type de logement Marco et sa famille habitent-ils ?",
+          "answers": [
+            "Dans une maison.",
+            "Dans une maison",
+            "Une maison"
+          ],
+          "explanation": "В доме: « Nous avons acheté une maison »."
+        },
+        {
+          "q": "Qu’est-ce que Marco annonce à David ?",
+          "answers": [
+            "Ils ont acheté une maison."
+          ],
+          "options": [
+            "Ils vont acheter une maison.",
+            "Ils ont acheté une maison."
+          ],
+          "explanation": "b. Они купили дом: « Nous avons acheté une maison à 30 kilomètres de Paris »."
+        },
+        {
+          "q": "Où habitent Marco et sa famille maintenant ?",
+          "answers": [
+            "À 30 km de Paris."
+          ],
+          "options": [
+            "À 3 km de Paris.",
+            "À 13 km de Paris.",
+            "À 30 km de Paris."
+          ],
+          "explanation": "c. В 30 километрах от Парижа."
+        },
+        {
+          "q": "Les enfants n’aiment pas leur nouveau logement.",
+          "answers": [
+            "Faux"
+          ],
+          "options": [
+            "Vrai",
+            "Faux"
+          ],
+          "explanation": "Неверно: Эльза и Максим очень довольны."
+        },
+        {
+          "q": "Le logement fait ___ m². Écrivez le nombre.",
+          "answers": [
+            "150",
+            "150 m²"
+          ],
+          "explanation": "150 квадратных метров."
+        },
+        {
+          "q": "6. Quand David va aller chez Marco ?",
+          "answers": [
+            "Samedi."
+          ],
+          "explanation": "В субботу."
+        },
+        {
+          "q": "la salle de bains — l’intérieur ou l’extérieur ?",
+          "answers": [
+            "L’intérieur"
+          ],
+          "options": [
+            "L’intérieur",
+            "L’extérieur"
+          ]
+        },
+        {
+          "q": "la cuisine — l’intérieur ou l’extérieur ?",
+          "answers": [
+            "L’intérieur"
+          ],
+          "options": [
+            "L’intérieur",
+            "L’extérieur"
+          ]
+        },
+        {
+          "q": "la salle à manger — l’intérieur ou l’extérieur ?",
+          "answers": [
+            "L’intérieur"
+          ],
+          "options": [
+            "L’intérieur",
+            "L’extérieur"
+          ]
+        },
+        {
+          "q": "le jardin — l’intérieur ou l’extérieur ?",
+          "answers": [
+            "L’extérieur"
+          ],
+          "options": [
+            "L’intérieur",
+            "L’extérieur"
+          ]
+        },
+        {
+          "q": "la terrasse — l’intérieur ou l’extérieur ?",
+          "answers": [
+            "L’extérieur"
+          ],
+          "options": [
+            "L’intérieur",
+            "L’extérieur"
+          ]
+        },
+        {
+          "q": "Il y a combien de jours que la famille a déménagé ? Écrivez le nombre en toutes lettres.",
+          "answers": [
+            "dix",
+            "dix jours"
+          ]
+        },
+        {
+          "q": "Combien de temps la famille a-t-elle cherché une maison ?",
+          "answers": [
+            "Un an",
+            "Pendant un an"
+          ]
+        },
+        {
+          "q": "Quel électroménager va-t-elle acheter ? Complétez : une cuisinière et ___.",
+          "answers": [
+            "un four à micro-ondes"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "avoir",
+      "title": "Passé composé с avoir",
+      "rules": [
+        "Passé composé выражает завершённое действие. Для глаголов этого урока возьмите [[avoir в настоящем времени + причастие на -é]]. В отрицании [[ne … pas]] окружает форму avoir. Время можно уточнить выражениями hier, avant-hier, la semaine dernière, il y a dix jours.",
+        "Для того, что уже произошло, используйте [[avoir + причастие]]. Планы на ближайшее будущее выражаются конструкцией [[aller в настоящем времени + инфинитив]].",
+        "Короткие наречия [[beaucoup, bien, mal, toujours]] в примерах урока стоят между avoir и причастием. Longtemps можно поставить после причастия. Сравните с настоящим временем: Je mange beaucoup."
+      ],
+      "examples": [
+        [
+          "Nous [[avons acheté]] une maison.",
+          "Мы купили дом."
+        ],
+        [
+          "On [[a déménagé]] il y a dix jours.",
+          "Мы переехали десять дней назад."
+        ],
+        [
+          "Ils [[ont décoré]] leur chambre la semaine dernière.",
+          "Они украсили свою комнату на прошлой неделе."
+        ],
+        [
+          "Nous [[n'avons pas trouvé]] de lit.",
+          "Мы не нашли кровать."
+        ],
+        [
+          "Il y a trois mois, ils [[ont acheté]] un lave-linge.",
+          "Три месяца назад они купили стиральную машину."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Avoir + причастие",
+          "text": "Passé composé выражает завершённое действие. Для глаголов этого урока возьмите [[avoir в настоящем времени + причастие на -é]]. В отрицании [[ne … pas]] окружает форму avoir. Время можно уточнить выражениями hier, avant-hier, la semaine dernière, il y a dix jours.",
+          "examples": [
+            [
+              "Nous [[avons acheté]] une maison.",
+              "Мы купили дом."
+            ],
+            [
+              "On [[a déménagé]] il y a dix jours.",
+              "Мы переехали десять дней назад."
+            ],
+            [
+              "Ils [[ont décoré]] leur chambre la semaine dernière.",
+              "Они украсили свою комнату на прошлой неделе."
+            ],
+            [
+              "Nous [[n'avons pas trouvé]] de lit.",
+              "Мы не нашли кровать."
+            ],
+            [
+              "Il y a trois mois, ils [[ont acheté]] un lave-linge.",
+              "Три месяца назад они купили стиральную машину."
+            ]
+          ]
+        },
+        {
+          "title": "Passé composé и futur proche",
+          "text": "Для того, что уже произошло, используйте [[avoir + причастие]]. Планы на ближайшее будущее выражаются конструкцией [[aller в настоящем времени + инфинитив]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Ils [[ont acheté]] une maison.",
+              "Они купили дом."
+            ],
+            [
+              "Ils [[vont acheter]] une maison.",
+              "Они собираются купить дом."
+            ],
+            [
+              "On [[a gardé]] notre frigo et notre lave-linge.",
+              "Мы оставили свой холодильник и стиральную машину."
+            ],
+            [
+              "On [[va acheter]] une cuisinière et un four à micro-ondes.",
+              "Мы собираемся купить плиту и микроволновку."
+            ]
+          ]
+        },
+        {
+          "title": "Куда поставить наречие",
+          "text": "Короткие наречия [[beaucoup, bien, mal, toujours]] в примерах урока стоят между avoir и причастием. Longtemps можно поставить после причастия. Сравните с настоящим временем: Je mange beaucoup.",
+          "kind": "note",
+          "examples": [
+            [
+              "J'ai [[beaucoup]] travaillé.",
+              "Я много работала."
+            ],
+            [
+              "J'ai [[bien]] dormi.",
+              "Я хорошо спала."
+            ],
+            [
+              "J'ai [[mal]] dormi.",
+              "Я плохо спала."
+            ],
+            [
+              "J'ai [[toujours]] aimé les croissants.",
+              "Я всегда любила круассаны."
+            ],
+            [
+              "Vous avez cherché [[longtemps]] ?",
+              "Вы долго искали?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov05-passe",
+          "title": "Поставьте глаголы в passé composé",
+          "instruction": "Впишите вспомогательный глагол и причастие. Для ne pas добавьте отрицание. В последнем задании назовите вспомогательный глагол в инфинитиве.",
+          "items": [
+            {
+              "q": "L'année dernière, tu (chercher) ___ un logement.",
+              "answers": [
+                "as cherché"
+              ],
+              "hint": "В прошлом году ты искал жильё."
+            },
+            {
+              "q": "La semaine dernière, vous (trouver) ___ un appartement.",
+              "answers": [
+                "avez trouvé"
+              ],
+              "hint": "На прошлой неделе вы нашли квартиру."
+            },
+            {
+              "q": "Il y a trois mois, ils (acheter) ___ un lave-linge.",
+              "answers": [
+                "ont acheté"
+              ],
+              "hint": "Три месяца назад они купили стиральную машину."
+            },
+            {
+              "q": "Hier soir, j’(visiter) ___ une maison.",
+              "answers": [
+                "ai visité"
+              ],
+              "hint": "Вчера вечером я осматривала дом."
+            },
+            {
+              "q": "Le mois dernier, elle (ne pas déménager) ___.",
+              "answers": [
+                "n'a pas déménagé"
+              ],
+              "hint": "В прошлом месяце она не переехала."
+            },
+            {
+              "q": "Nous (ne pas visiter) ___ cet immeuble.",
+              "answers": [
+                "n'avons pas visité"
+              ],
+              "hint": "Мы не осматривали этот дом."
+            },
+            {
+              "q": "Les enfants (décorer) ___ leur chambre.",
+              "answers": [
+                "ont décoré"
+              ],
+              "hint": "Дети украсили свою комнату."
+            },
+            {
+              "q": "On (déménager) ___ il y a dix jours.",
+              "answers": [
+                "a déménagé"
+              ]
+            },
+            {
+              "q": "On (garder) ___ notre frigo et notre lave-linge.",
+              "answers": [
+                "a gardé"
+              ]
+            },
+            {
+              "q": "On (ne pas trouver) ___ les meubles pour le salon et les chambres.",
+              "answers": [
+                "n’a pas trouvé"
+              ]
+            },
+            {
+              "q": "Le passé composé étudié ici se forme avec le verbe ___ au présent et le participe passé.",
+              "answers": [
+                "avoir"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nov05-adverbes",
+          "title": "Место наречия",
+          "instruction": "Перепишите фразы с наречиями. В заданиях с вариантами выберите порядок слов.",
+          "items": [
+            {
+              "q": "J'ai travaillé. (beaucoup)",
+              "answers": [
+                "J'ai beaucoup travaillé."
+              ],
+              "hint": "Я много работала."
+            },
+            {
+              "q": "J'ai dormi. (bien)",
+              "answers": [
+                "J'ai bien dormi."
+              ],
+              "hint": "Я хорошо спала."
+            },
+            {
+              "q": "J'ai dormi. (mal)",
+              "answers": [
+                "J'ai mal dormi."
+              ],
+              "hint": "Я плохо спала."
+            },
+            {
+              "q": "J'ai aimé les croissants. (toujours)",
+              "answers": [
+                "J'ai toujours aimé les croissants."
+              ],
+              "hint": "Я всегда любила круассаны."
+            },
+            {
+              "q": "Vous avez cherché ? (longtemps)",
+              "answers": [
+                "Vous avez cherché longtemps ?"
+              ],
+              "hint": "Вы долго искали?"
+            },
+            {
+              "q": "Nous avons décoré la chambre. (bien)",
+              "answers": [
+                "Nous avons bien décoré la chambre."
+              ],
+              "options": [
+                "Nous avons bien décoré la chambre.",
+                "Nous bien avons décoré la chambre."
+              ]
+            },
+            {
+              "q": "Ils ont aimé leur chambre. (toujours)",
+              "answers": [
+                "Ils ont toujours aimé leur chambre."
+              ],
+              "options": [
+                "Ils toujours ont aimé leur chambre.",
+                "Ils ont toujours aimé leur chambre."
+              ]
+            },
+            {
+              "q": "On a travaillé. (beaucoup)",
+              "answers": [
+                "On a beaucoup travaillé."
+              ],
+              "options": [
+                "On a beaucoup travaillé.",
+                "On beaucoup a travaillé."
+              ]
+            },
+            {
+              "q": "Elle a dormi. (mal)",
+              "answers": [
+                "Elle a mal dormi."
+              ],
+              "options": [
+                "Elle mal a dormi.",
+                "Elle a mal dormi."
+              ]
+            },
+            {
+              "q": "Tu as cherché ? (longtemps)",
+              "answers": [
+                "Tu as cherché longtemps ?"
+              ],
+              "options": [
+                "Tu as cherché longtemps ?",
+                "Tu longtemps as cherché ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "logement",
+      "title": "Как расспросить о жилье",
+      "rules": [
+        "Спросите о площади с [[Quelle est la surface ?]], о числе комнат с [[Il y a combien de pièces ?]]. Для ответа о площади употребляйте [[faire + число + mètres carrés]]. Укажите этаж с [[au rez-de-chaussée]] или [[à l’étage]]. В выражении [[avoir de la chance]] употребляется частичный артикль de la. В отрицании — pas de chance."
+      ],
+      "examples": [
+        [
+          "– Quelle est [[la surface]] ? – La maison [[fait 100 m²]] (mètres carrés).",
+          "– Какая площадь? – Площадь дома — 100 квадратных метров."
+        ],
+        [
+          "– Il y a [[combien de pièces]] ? – Il y a cinq pièces.",
+          "– Сколько комнат? – Пять комнат."
+        ],
+        [
+          "– Il y a un jardin ? – Oui, il y a un petit jardin.",
+          "– Есть сад? – Да, есть маленький сад."
+        ],
+        [
+          "À la question « Tu peux venir [[quand]] ? », on peut répondre par : « Samedi / Aujourd'hui / Demain / Le 24 mai… »",
+          "На вопрос «Когда ты можешь прийти?» можно ответить: «В субботу / Сегодня / Завтра / 24 мая…»"
+        ],
+        [
+          "[[Au rez-de-chaussée]], il y a le salon, la salle à manger et la cuisine.",
+          "На первом этаже гостиная, столовая и кухня."
+        ],
+        [
+          "Vous [[avez de la chance]] !",
+          "Вам везёт!"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Площадь, комнаты и этаж",
+          "text": "Спросите о площади с [[Quelle est la surface ?]], о числе комнат с [[Il y a combien de pièces ?]]. Для ответа о площади употребляйте [[faire + число + mètres carrés]]. Укажите этаж с [[au rez-de-chaussée]] или [[à l’étage]]. В выражении [[avoir de la chance]] употребляется частичный артикль de la. В отрицании — pas de chance.",
+          "examples": [
+            [
+              "– Quelle est [[la surface]] ? – La maison [[fait 100 m²]] (mètres carrés).",
+              "– Какая площадь? – Площадь дома — 100 квадратных метров."
+            ],
+            [
+              "– Il y a [[combien de pièces]] ? – Il y a cinq pièces.",
+              "– Сколько комнат? – Пять комнат."
+            ],
+            [
+              "– Il y a un jardin ? – Oui, il y a un petit jardin.",
+              "– Есть сад? – Да, есть маленький сад."
+            ],
+            [
+              "À la question « Tu peux venir [[quand]] ? », on peut répondre par : « Samedi / Aujourd'hui / Demain / Le 24 mai… »",
+              "На вопрос «Когда ты можешь прийти?» можно ответить: «В субботу / Сегодня / Завтра / 24 мая…»"
+            ],
+            [
+              "[[Au rez-de-chaussée]], il y a le salon, la salle à manger et la cuisine.",
+              "На первом этаже гостиная, столовая и кухня."
+            ],
+            [
+              "Vous [[avez de la chance]] !",
+              "Вам везёт!"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov05-translate",
+          "title": "Перевод о жилье",
+          "instruction": "Переведите предложения на французский. В заданиях с фрагментами соберите фразу.",
+          "items": [
+            {
+              "q": "Переведите. Мы купили дом в 30 километрах от Парижа.",
+              "answers": [
+                "Nous avons acheté une maison à 30 kilomètres de Paris."
+              ]
+            },
+            {
+              "q": "Переведите. Мы переехали 10 дней назад.",
+              "answers": [
+                "On a déménagé il y a 10 jours.",
+                "On a déménagé il y a dix jours.",
+                "Nous avons déménagé il y a dix jours.",
+                "Nous avons déménagé il y a 10 jours."
+              ]
+            },
+            {
+              "q": "Переведите. На первом этаже есть гостиная, столовая и кухня.",
+              "answers": [
+                "Au rez-de-chaussée, il y a le salon, la salle à manger et la cuisine."
+              ]
+            },
+            {
+              "q": "Переведите. На втором этаже три спальни.",
+              "answers": [
+                "À l'étage, il y a trois chambres."
+              ]
+            },
+            {
+              "q": "Переведите. Площадь квартиры — 60 квадратных метров.",
+              "answers": [
+                "L'appartement fait 60 mètres carrés."
+              ]
+            },
+            {
+              "q": "Переведите. Моя любимая комната — ванная.",
+              "answers": [
+                "Ma pièce préférée, c'est la salle de bains."
+              ]
+            },
+            {
+              "q": "Переведите. Вам везёт!",
+              "answers": [
+                "Vous avez de la chance !"
+              ]
+            },
+            {
+              "q": "Соберите фразу. Какая площадь?",
+              "answers": [
+                "Quelle est la surface ?"
+              ],
+              "pieces": [
+                "Quelle",
+                "est",
+                "la surface",
+                "?"
+              ]
+            },
+            {
+              "q": "Соберите фразу. Есть маленький сад.",
+              "answers": [
+                "Il y a un petit jardin."
+              ],
+              "pieces": [
+                "Il y a",
+                "un petit jardin."
+              ]
+            },
+            {
+              "q": "Соберите фразу. Площадь дома — 150 квадратных метров.",
+              "answers": [
+                "La maison fait 150 mètres carrés."
+              ],
+              "pieces": [
+                "La maison",
+                "fait",
+                "150 mètres carrés."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    [
+      "s'entraîner",
+      "тренироваться"
+    ],
+    [
+      "conjuguer",
+      "спрягать"
+    ],
+    [
+      "le ménage / faire le ménage",
+      "домашнее хозяйство / заниматься уборкой"
+    ],
+    [
+      "déménager",
+      "переезжать"
+    ],
+    [
+      "avant-hier",
+      "позавчера"
+    ],
+    [
+      "une armoire",
+      "шкаф"
+    ],
+    [
+      "le linge",
+      "бельё (un lave-linge — стиральная машина)"
+    ],
+    [
+      "la vaisselle",
+      "посуда"
+    ],
+    [
+      "une onde",
+      "волна (в физике); une vague — волна на море"
+    ],
+    [
+      "un four",
+      "духовка (не путать с quatre)"
+    ],
+    [
+      "le séjour",
+      "пребывание; гостиная"
+    ],
+    [
+      "le rez-de-chaussée",
+      "первый этаж"
+    ],
+    [
+      "une pièce / une chambre",
+      "комната / спальня"
+    ],
+    [
+      "un immeuble / une résidence",
+      "многоквартирный дом / жилой комплекс"
+    ],
+    [
+      "une fenêtre",
+      "окно"
+    ],
+    [
+      "une chaise",
+      "стул"
+    ],
+    [
+      "une table basse",
+      "журнальный столик"
+    ],
+    [
+      "la moquette",
+      "ковровое покрытие"
+    ],
+    [
+      "prendre un bain / une douche",
+      "принимать ванну / душ"
+    ],
+    [
+      "nager / faire de la natation",
+      "плавать / заниматься плаванием"
+    ],
+    [
+      "pas de chance",
+      "не повезло"
+    ],
+    [
+      "la cheminée",
+      "камин"
+    ],
+    [
+      "la liberté",
+      "свобода"
+    ],
+    [
+      "Dialogue « Vous avez déménagé ? »\nMarco — Allô, David, c'est Marco !\nDavid — Ah, salut Marco, ça va ?\nMarco — Je suis fatigué, mais j'ai une grande nouvelle. Nous avons acheté une maison à 30 kilomètres de Paris.\nDavid — Pour une nouvelle, c'est une nouvelle ! Et vous avez déménagé ?\nMarco — Oui, on a déménagé il y a dix jours.\nDavid — Génial ! Vous avez cherché longtemps ?\nMarco — Oui, un an. Et on a trouvé la maison de nos rêves.\nDavid — Les enfants sont contents ?\nMarco — Elsa et Maxime sont très contents. Ils ont décoré leur chambre la semaine dernière.\nDavid — Et quelle est la surface ?\nMarco — La maison fait 150 mètres carrés.\nDavid — Il y a un jardin ?\nMarco — Oui, il y a un petit jardin et une jolie terrasse.\nDavid — Il y a combien de pièces ?\nMarco — Au rez-de-chaussée, il y a le salon, la salle à manger et la cuisine. Et à l'étage, il y a trois chambres : notre chambre et les chambres des enfants. Il y a aussi la salle de bains et les toilettes.\nDavid — Et pour la cuisine, vous avez acheté beaucoup d'électroménager ?\nMarco — Non, on a gardé notre frigo et notre lave-linge. On va acheter une cuisinière et un four à micro-ondes, c'est tout. Et on n'a pas trouvé les meubles pour le salon et les chambres.\nDavid — Il y a des vide-greniers, regarde sur Internet !\nMarco — Bonne idée ! Tu veux venir voir la maison ?\nDavid — Ah oui ! Avec plaisir !\nMarco — Tu peux venir quand ?\nDavid — Samedi ?\nMarco — C'est parfait !",
+      "Marco — Алло, Давид, это Марко!\nDavid — А, привет, Марко, как дела?\nMarco — Я устал, но у меня большая новость. Мы купили дом в 30 километрах от Парижа.\nDavid — Вот это новость так новость! И вы уже переехали?\nMarco — Да, мы переехали десять дней назад.\nDavid — Здорово! Вы долго искали?\nMarco — Да, год. И мы нашли дом нашей мечты.\nDavid — Дети довольны?\nMarco — Эльза и Максим очень довольны. Они украсили свою комнату на прошлой неделе.\nDavid — А какая площадь?\nMarco — Площадь дома — 150 квадратных метров.\nDavid — Есть сад?\nMarco — Да, есть маленький сад и красивая терраса.\nDavid — Сколько там комнат?\nMarco — На первом этаже гостиная, столовая и кухня. А на втором этаже три спальни: наша спальня и комнаты детей. Ещё есть ванная и туалет.\nDavid — А для кухни вы купили много бытовой техники?\nMarco — Нет, мы оставили свой холодильник и стиральную машину. Купим плиту и микроволновку, и всё. А мебель для гостиной и спален мы не нашли.\nDavid — Есть же распродажи ненужных вещей, посмотри в интернете!\nMarco — Хорошая идея! Хочешь приехать посмотреть дом?\nDavid — О да! С удовольствием!\nMarco — Когда ты можешь приехать?\nDavid — В субботу?\nMarco — Отлично!"
+    ]
+  ],
+  "final": {
+    "title": "La maison de Marco",
+    "paragraphs": [
+      "Marco et sa famille {{0}} une maison à 30 kilomètres de Paris. Ils {{1}} il y a dix jours. Les enfants {{2}} leur chambre la semaine dernière. La maison fait 150 {{3}}.",
+      "{{4}}, il y a le salon, la salle à manger et la cuisine. {{5}}, il y a trois chambres. Pour la cuisine, ils {{6}} le frigo et le {{7}}. Ils {{8}} une cuisinière et un four à micro-ondes. Ils {{9}} les meubles pour le salon."
+    ],
+    "gaps": [
+      {
+        "answer": "ont acheté",
+        "options": [
+          "ont acheté",
+          "a acheté",
+          "achetez"
+        ]
+      },
+      {
+        "answer": "ont déménagé",
+        "options": [
+          "avez déménagé",
+          "ont déménagé",
+          "a déménagé"
+        ]
+      },
+      {
+        "answer": "ont décoré",
+        "options": [
+          "a décoré",
+          "ont décorer",
+          "ont décoré"
+        ]
+      },
+      {
+        "answer": "mètres carrés",
+        "options": [
+          "mètres carrés",
+          "pièces",
+          "étages"
+        ]
+      },
+      {
+        "answer": "Au rez-de-chaussée",
+        "options": [
+          "La semaine dernière",
+          "Au rez-de-chaussée",
+          "Il y a dix jours"
+        ]
+      },
+      {
+        "answer": "À l’étage",
+        "options": [
+          "À 30 kilomètres",
+          "Avec plaisir",
+          "À l’étage"
+        ]
+      },
+      {
+        "answer": "ont gardé",
+        "options": [
+          "ont gardé",
+          "a gardé",
+          "ont garder"
+        ]
+      },
+      {
+        "answer": "lave-linge",
+        "options": [
+          "cuisinière",
+          "lave-linge",
+          "terrasse"
+        ]
+      },
+      {
+        "answer": "vont acheter",
+        "options": [
+          "va acheter",
+          "vont acheté",
+          "vont acheter"
+        ]
+      },
+      {
+        "answer": "n’ont pas trouvé",
+        "options": [
+          "n’ont pas trouvé",
+          "ne sont pas trouvés",
+          "n’ont pas trouver"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-05"
+}

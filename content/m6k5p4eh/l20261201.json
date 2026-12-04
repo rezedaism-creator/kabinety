@@ -1,0 +1,2868 @@
+{
+  "id": "l20261201",
+  "date": "1 декабря",
+  "sortDate": "2026-12-01",
+  "art": "house",
+  "title": "Правила дома и сборы в отпуск",
+  "subtitle": "Вы потренируетесь формулировать правила дома и рассказывать о подготовке к отпуску.",
+  "book": "Édito A1 · Unité 7 «Chez moi !» · Cahier, с. 82, упр. 1 · Livre, с. 110, упр. 2 · Unité 9 «Bonnes vacances !» · Livre, с. 129 и далее",
+  "vocab": [
+    [
+      "un règlement intérieur",
+      "правила внутреннего распорядка"
+    ],
+    [
+      "une interdiction / interdire",
+      "запрет / запрещать"
+    ],
+    [
+      "la défense de",
+      "запрещается"
+    ],
+    [
+      "une obligation",
+      "обязанность, требование"
+    ],
+    [
+      "une prière (Prière de…)",
+      "просьба (букв. мольба, молитва)"
+    ],
+    [
+      "tenir les chiens en laisse",
+      "держать собак на поводке"
+    ],
+    [
+      "les parties communes",
+      "места общего пользования"
+    ],
+    [
+      "vapoter",
+      "курить электронную сигарету"
+    ],
+    [
+      "frapper avant d’entrer",
+      "стучать перед тем, как войти"
+    ],
+    [
+      "fermer à clé",
+      "запирать на ключ"
+    ],
+    [
+      "trier ses déchets",
+      "сортировать мусор"
+    ],
+    [
+      "faire du bruit",
+      "шуметь"
+    ],
+    [
+      "laisser son vélo dans le couloir",
+      "оставлять велосипед в коридоре"
+    ],
+    [
+      "faire un barbecue sur le balcon",
+      "жарить барбекю на балконе"
+    ],
+    [
+      "respecter les pelouses",
+      "не ходить по газонам"
+    ],
+    [
+      "partir en vacances",
+      "уехать в отпуск"
+    ],
+    [
+      "faire sa valise / une valise",
+      "собирать чемодан / чемодан"
+    ],
+    [
+      "vérifier la liste",
+      "проверить список"
+    ],
+    [
+      "la tenue",
+      "наряд, комплект одежды"
+    ],
+    [
+      "les bagages",
+      "багаж"
+    ],
+    [
+      "le bagage à main",
+      "ручная кладь"
+    ],
+    [
+      "un aller simple",
+      "билет в один конец"
+    ],
+    [
+      "un aller-retour",
+      "билет туда и обратно"
+    ],
+    [
+      "Il n’y a pas assez de place.",
+      "Не хватает места."
+    ],
+    [
+      "lourd(e)",
+      "тяжёлый"
+    ],
+    [
+      "le sac à dos",
+      "рюкзак"
+    ],
+    [
+      "la météo / le temps",
+      "прогноз погоды / погода"
+    ],
+    [
+      "s’adapter",
+      "приспособиться"
+    ],
+    [
+      "préparer son voyage à l’avance",
+      "готовить поездку заранее"
+    ],
+    [
+      "plusieurs mois à l’avance",
+      "за несколько месяцев"
+    ],
+    [
+      "s’informer sur",
+      "узнавать, собирать информацию о"
+    ],
+    [
+      "d’abord / puis",
+      "сначала / затем"
+    ],
+    [
+      "le lieu d’hébergement / l’hébergement",
+      "место проживания / проживание"
+    ],
+    [
+      "acheter des guides",
+      "покупать путеводители"
+    ],
+    [
+      "étudier des cartes",
+      "изучать карты"
+    ],
+    [
+      "l’argent (m)",
+      "деньги"
+    ],
+    [
+      "faire du camping",
+      "жить в палатке, в кемпинге"
+    ],
+    [
+      "une auberge de jeunesse",
+      "молодёжная турбаза, хостел"
+    ],
+    [
+      "louer une chambre chez l’habitant",
+      "снимать комнату у местных жителей"
+    ],
+    [
+      "de préférence",
+      "предпочтительно"
+    ],
+    [
+      "voyager en train / en voiture",
+      "путешествовать на поезде / на машине"
+    ],
+    [
+      "se décider au dernier moment",
+      "решать в последний момент"
+    ],
+    [
+      "une agence de voyages",
+      "турагентство"
+    ],
+    [
+      "un vol bon marché",
+      "дешёвый перелёт"
+    ],
+    [
+      "acheter son billet",
+      "купить билет"
+    ],
+    [
+      "l’imprévu (m)",
+      "непредвиденное"
+    ],
+    [
+      "réserver un hôtel pour la première nuit",
+      "забронировать отель на первую ночь"
+    ],
+    [
+      "louer quelque chose sur place",
+      "снять что-нибудь на месте"
+    ],
+    [
+      "changer d’idée",
+      "передумать"
+    ],
+    [
+      "se sentir libre",
+      "чувствовать себя свободным"
+    ],
+    [
+      "les monuments historiques",
+      "исторические памятники"
+    ],
+    [
+      "laisser de la place à l’imprévu",
+      "оставлять место для непредвиденного"
+    ],
+    [
+      "le confort",
+      "комфорт"
+    ],
+    [
+      "les spécialités locales",
+      "местные блюда"
+    ],
+    [
+      "traditionnel(le)",
+      "традиционный"
+    ],
+    [
+      "se sentir proche de cette culture",
+      "чувствовать близость к этой культуре"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Правила дома",
+      "size": 15
+    },
+    {
+      "title": "Сборы в отпуск",
+      "size": 13
+    },
+    {
+      "title": "Какой вы путешественник?",
+      "size": 28
+    }
+  ],
+  "notes": [
+    [
+      "un événement",
+      "мероприятие, событие"
+    ],
+    [
+      "l’équipe (f)",
+      "команда"
+    ],
+    [
+      "les travaux (m)",
+      "ремонт"
+    ],
+    [
+      "les meubles / la décoration",
+      "мебель / декор"
+    ],
+    [
+      "réfléchir",
+      "подумать, обдумать"
+    ],
+    [
+      "être victime de ses affaires",
+      "стать жертвой своих вещей"
+    ],
+    [
+      "à l’avance",
+      "заранее"
+    ],
+    [
+      "d’abord",
+      "сначала"
+    ],
+    [
+      "bon marché",
+      "дешёвый"
+    ],
+    [
+      "un vol",
+      "перелёт, рейс"
+    ],
+    [
+      "se sentir",
+      "чувствовать себя"
+    ],
+    [
+      "agressif / agressive",
+      "агрессивный"
+    ],
+    [
+      "dangereux / dangereuse",
+      "опасный"
+    ],
+    [
+      "avoir peur de",
+      "бояться"
+    ],
+    [
+      "les invités",
+      "гости"
+    ]
+  ],
+  "errors": [],
+  "topics": [
+    {
+      "id": "interdiction",
+      "title": "Как запретить действие",
+      "rules": [
+        "Для запрета используйте Il est interdit de, Interdiction de или Défense de с инфинитивом. Défense de часто встречается на строгих табличках. Краткий запрет можно начать с Ne pas и продолжить инфинитивом."
+      ],
+      "examples": [
+        [
+          "Il est interdit de fumer dans le couloir.",
+          "В коридоре запрещено курить."
+        ],
+        [
+          "Interdiction de fumer ou de vapoter dans les parties communes.",
+          "В местах общего пользования запрещено курить и пользоваться электронными сигаретами."
+        ],
+        [
+          "Défense de fumer dans le couloir de l’immeuble.",
+          "В коридоре дома курить запрещено."
+        ],
+        [
+          "Ne pas marcher sur la pelouse.",
+          "Не ходить по газону."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как запретить действие",
+          "text": "Для запрета используйте Il est interdit de, Interdiction de или Défense de с инфинитивом. Défense de часто встречается на строгих табличках. Краткий запрет можно начать с Ne pas и продолжить инфинитивом.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Il est interdit de]] fumer dans le couloir.",
+              "В коридоре запрещено курить."
+            ],
+            [
+              "[[Interdiction de]] fumer ou de vapoter dans les parties communes.",
+              "В местах общего пользования запрещено курить и пользоваться электронными сигаретами."
+            ],
+            [
+              "[[Défense de]] fumer dans le couloir de l’immeuble.",
+              "В коридоре дома курить запрещено."
+            ],
+            [
+              "[[Ne pas]] marcher sur la pelouse.",
+              "Не ходить по газону."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Употребление"
+                }
+              ],
+              "rows": [
+                [
+                  "Il est interdit de + infinitif",
+                  "полная формулировка запрета"
+                ],
+                [
+                  "Interdiction de + infinitif",
+                  "краткое объявление"
+                ],
+                [
+                  "Défense de + infinitif",
+                  "строгая надпись"
+                ],
+                [
+                  "Ne pas + infinitif",
+                  "краткая инструкция о запрете"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "interdiction-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Перепишите через Il est interdit de. Ne marchez pas sur la pelouse.",
+              "answers": [
+                "Il est interdit de marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "Перепишите через Interdiction de. Ne faites pas de barbecue sur le balcon.",
+              "answers": [
+                "Interdiction de faire un barbecue sur le balcon."
+              ]
+            },
+            {
+              "q": "На табличке «Здесь запрещено курить». Начните с Défense de.",
+              "answers": [
+                "Défense de fumer ici."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Запрещено курить электронные сигареты в местах общего пользования».",
+              "pieces": [
+                "Interdiction de",
+                "vapoter",
+                "dans les parties communes."
+              ],
+              "answers": [
+                "Interdiction de vapoter dans les parties communes."
+              ]
+            },
+            {
+              "q": "Выберите краткий запрет для таблички у газона.",
+              "answers": [
+                "Ne pas marcher sur la pelouse."
+              ],
+              "options": [
+                "Tenir les chiens en laisse.",
+                "Ne pas marcher sur la pelouse.",
+                "Merci de fermer la porte."
+              ]
+            },
+            {
+              "q": "Переведите «Запрещено шуметь в коридоре». Начните с Il est interdit de.",
+              "answers": [
+                "Il est interdit de faire du bruit dans le couloir."
+              ]
+            },
+            {
+              "q": "Переведите «Запрещено оставлять велосипед в коридоре». Начните с Défense de.",
+              "answers": [
+                "Défense de laisser son vélo dans le couloir.",
+                "Défense de laisser un vélo dans le couloir."
+              ]
+            },
+            {
+              "q": "Выберите запрет курить в холле.",
+              "answers": [
+                "Interdiction de fumer dans le hall."
+              ],
+              "options": [
+                "Interdiction de fumez dans le hall.",
+                "Interdiction de fumer dans le hall.",
+                "Interdiction fumer dans le hall."
+              ]
+            },
+            {
+              "q": "Соберите фразу «В местах общего пользования запрещено шуметь».",
+              "pieces": [
+                "Il est interdit de",
+                "faire du bruit",
+                "dans les parties communes."
+              ],
+              "answers": [
+                "Il est interdit de faire du bruit dans les parties communes."
+              ]
+            },
+            {
+              "q": "Переведите «Не жарить барбекю на балконе». Начните с Ne pas.",
+              "answers": [
+                "Ne pas faire de barbecue sur le balcon.",
+                "Ne pas faire un barbecue sur le balcon."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demande",
+      "title": "Как попросить о действии",
+      "rules": [
+        "Для вежливой просьбы используйте Merci de + инфинитив. Для официального объявления подходит Prière de + инфинитив."
+      ],
+      "examples": [
+        [
+          "Merci de fermer la porte.",
+          "Просьба закрыть дверь."
+        ],
+        [
+          "Prière de frapper avant d’entrer.",
+          "Просьба постучать перед входом."
+        ],
+        [
+          "Prière de trier vos déchets.",
+          "Просьба сортировать мусор."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как попросить о действии",
+          "text": "Для вежливой просьбы используйте Merci de + инфинитив. Для официального объявления подходит Prière de + инфинитив.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Merci de]] fermer la porte.",
+              "Просьба закрыть дверь."
+            ],
+            [
+              "[[Prière de]] frapper avant d’entrer.",
+              "Просьба постучать перед входом."
+            ],
+            [
+              "[[Prière de]] trier vos déchets.",
+              "Просьба сортировать мусор."
+            ],
+            [
+              "[[Merci de]] fermer la porte à clé.",
+              "Пожалуйста, заприте дверь на ключ."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "demande-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Перепишите через Merci de. Fermez la porte, s’il vous plaît.",
+              "answers": [
+                "Merci de fermer la porte."
+              ]
+            },
+            {
+              "q": "Перепишите через Prière de. Triez vos déchets.",
+              "answers": [
+                "Prière de trier vos déchets."
+              ]
+            },
+            {
+              "q": "Перепишите через Prière de. Frappez avant d’entrer.",
+              "answers": [
+                "Prière de frapper avant d’entrer."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Пожалуйста, заприте дверь на ключ».",
+              "pieces": [
+                "Merci de",
+                "fermer la porte",
+                "à clé."
+              ],
+              "answers": [
+                "Merci de fermer la porte à clé."
+              ]
+            },
+            {
+              "q": "Выберите официальную просьбу держать собак на поводке.",
+              "answers": [
+                "Prière de tenir les chiens en laisse."
+              ],
+              "options": [
+                "Prière de tenez les chiens en laisse.",
+                "Prière de tenir les chiens en laisse.",
+                "Prière tenir les chiens en laisse."
+              ]
+            },
+            {
+              "q": "Переведите «Пожалуйста, держите собак на поводке в парке». Начните с Merci de.",
+              "answers": [
+                "Merci de tenir les chiens en laisse dans le parc."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Просьба закрыть дверь».",
+              "pieces": [
+                "Prière de",
+                "fermer",
+                "la porte."
+              ],
+              "answers": [
+                "Prière de fermer la porte."
+              ]
+            },
+            {
+              "q": "Выберите вежливую просьбу постучать.",
+              "answers": [
+                "Merci de frapper avant d’entrer."
+              ],
+              "options": [
+                "Défense de frapper avant d’entrer.",
+                "Merci de frapper avant d’entrer.",
+                "Merci de frappez avant d’entrer."
+              ]
+            },
+            {
+              "q": "Переведите «Пожалуйста, сортируйте мусор». Начните с Merci de и используйте vos.",
+              "answers": [
+                "Merci de trier vos déchets."
+              ]
+            },
+            {
+              "q": "Переведите «Просьба соблюдать правила пользования газонами». Начните с Prière de.",
+              "answers": [
+                "Prière de respecter les pelouses."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obligation",
+      "title": "Как сформулировать требование",
+      "rules": [
+        "Обращаясь к жильцам, можно использовать повелительную форму vous без местоимения. В общей инструкции также употребляется инфинитив."
+      ],
+      "examples": [
+        [
+          "Fermez la porte.",
+          "Закройте дверь."
+        ],
+        [
+          "Respectez les pelouses.",
+          "Не ходите по газонам."
+        ],
+        [
+          "Ne laissez pas vos vélos dans les couloirs.",
+          "Не оставляйте велосипеды в коридорах."
+        ],
+        [
+          "Tenir les chiens en laisse dans le parc.",
+          "Держать собак на поводке в парке."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сформулировать требование",
+          "text": "Обращаясь к жильцам, можно использовать повелительную форму vous без местоимения. В общей инструкции также употребляется инфинитив.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Fermez]] la porte.",
+              "Закройте дверь."
+            ],
+            [
+              "[[Respectez]] les pelouses.",
+              "Не ходите по газонам."
+            ],
+            [
+              "[[Ne laissez pas]] vos vélos dans les couloirs.",
+              "Не оставляйте велосипеды в коридорах."
+            ],
+            [
+              "[[Tenir]] les chiens en laisse dans le parc.",
+              "Держать собак на поводке в парке."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "obligation-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Перепишите в форме инструкции с инфинитивом. Tenez les chiens en laisse.",
+              "answers": [
+                "Tenir les chiens en laisse."
+              ]
+            },
+            {
+              "q": "Переведите «Заприте дверь на ключ». Используйте повелительную форму vous.",
+              "answers": [
+                "Fermez la porte à clé."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Сортируйте мусор».",
+              "pieces": [
+                "Triez",
+                "vos déchets."
+              ],
+              "answers": [
+                "Triez vos déchets."
+              ]
+            },
+            {
+              "q": "Выберите инструкцию с инфинитивом для таблички у газона.",
+              "answers": [
+                "Respecter les pelouses."
+              ],
+              "options": [
+                "Respectez les pelouses.",
+                "Respecter les pelouses.",
+                "Respecter de les pelouses."
+              ]
+            },
+            {
+              "q": "Обратитесь к жильцам в повелительной форме vous. Frapper avant d’entrer.",
+              "answers": [
+                "Frappez avant d’entrer."
+              ]
+            },
+            {
+              "q": "Переведите «Не шумите в коридоре». Используйте повелительную форму vous.",
+              "answers": [
+                "Ne faites pas de bruit dans le couloir."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Не оставляйте велосипеды в холле».",
+              "pieces": [
+                "Ne laissez pas",
+                "vos vélos",
+                "dans le hall."
+              ],
+              "answers": [
+                "Ne laissez pas vos vélos dans le hall."
+              ]
+            },
+            {
+              "q": "Выберите повелительную форму vous для владельцев собак.",
+              "answers": [
+                "Tenez les chiens en laisse."
+              ],
+              "options": [
+                "Tenir les chiens en laisse.",
+                "Tenez les chiens en laisse.",
+                "Tiennent les chiens en laisse."
+              ]
+            },
+            {
+              "q": "Напишите инструкцию «Сортировать мусор» с инфинитивом и ses.",
+              "answers": [
+                "Trier ses déchets."
+              ]
+            },
+            {
+              "q": "Перепишите в повелительной форме vous. Fermer la porte du hall.",
+              "answers": [
+                "Fermez la porte du hall."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reglement-intention",
+          "title": "Запрет, просьба или требование?",
+          "instruction": "Выберите З (запрет), П (просьба) или Т (требование).",
+          "items": [
+            {
+              "q": "Défense de fumer dans le couloir de l’immeuble.",
+              "answers": [
+                "З"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Merci de fermer la porte.",
+              "answers": [
+                "П"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Respectez les pelouses.",
+              "answers": [
+                "Т"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Prière de frapper avant d’entrer.",
+              "answers": [
+                "П"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Interdiction de vapoter dans les parties communes.",
+              "answers": [
+                "З"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Tenir les chiens en laisse dans le parc.",
+              "answers": [
+                "Т"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Fermez la porte à clé.",
+              "answers": [
+                "Т"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Il est interdit de faire du bruit après 22 heures.",
+              "answers": [
+                "З"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Merci de trier vos déchets.",
+              "answers": [
+                "П"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            },
+            {
+              "q": "Ne pas faire de barbecue sur le balcon.",
+              "answers": [
+                "З"
+              ],
+              "options": [
+                "З",
+                "П",
+                "Т"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ne-pas",
+      "title": "Место ne и pas",
+      "rules": [
+        "Перед инфинитивом ставьте ne pas вместе. При спряжении ne и pas окружают глагол, а в passé composé — вспомогательный глагол. Перед гласной ne сокращается до n’."
+      ],
+      "examples": [
+        [
+          "Je ne fume pas.",
+          "Я не курю."
+        ],
+        [
+          "Je n’ai pas fumé.",
+          "Я не курил(а)."
+        ],
+        [
+          "Prière de ne pas fumer.",
+          "Просьба не курить."
+        ],
+        [
+          "Merci de ne pas laisser vos vélos dans le hall.",
+          "Просьба не оставлять велосипеды в холле."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Место ne и pas",
+          "text": "Перед инфинитивом ставьте ne pas вместе. При спряжении ne и pas окружают глагол, а в passé composé — вспомогательный глагол. Перед гласной ne сокращается до n’.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[ne]] fume [[pas]].",
+              "Я не курю."
+            ],
+            [
+              "Je [[n’]]ai [[pas]] fumé.",
+              "Я не курил(а)."
+            ],
+            [
+              "Prière de [[ne pas]] fumer.",
+              "Просьба не курить."
+            ],
+            [
+              "Merci de [[ne pas]] laisser vos vélos dans le hall.",
+              "Просьба не оставлять велосипеды в холле."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Употребление"
+                }
+              ],
+              "rows": [
+                [
+                  "ne pas fumer",
+                  "инфинитив"
+                ],
+                [
+                  "ne fume pas",
+                  "настоящее время"
+                ],
+                [
+                  "n’a pas fumé",
+                  "passé composé"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ne-pas-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Запишите фразу целиком с отрицанием. Merci de / laisser vos vélos dans le hall.",
+              "answers": [
+                "Merci de ne pas laisser vos vélos dans le hall."
+              ]
+            },
+            {
+              "q": "Запишите фразу целиком с отрицанием. Prière de / faire de bruit après 22 heures.",
+              "answers": [
+                "Prière de ne pas faire de bruit après 22 heures."
+              ]
+            },
+            {
+              "q": "Запишите фразу целиком с отрицанием. Je / fume.",
+              "answers": [
+                "Je ne fume pas."
+              ]
+            },
+            {
+              "q": "Запишите фразу целиком с отрицанием. Merci de / fermer cette porte à clé.",
+              "answers": [
+                "Merci de ne pas fermer cette porte à clé."
+              ]
+            },
+            {
+              "q": "Запишите фразу целиком с отрицанием. Nous / avons trié les déchets.",
+              "answers": [
+                "Nous n’avons pas trié les déchets."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Просьба не ходить по газону».",
+              "pieces": [
+                "Prière de",
+                "ne pas marcher",
+                "sur la pelouse."
+              ],
+              "answers": [
+                "Prière de ne pas marcher sur la pelouse."
+              ]
+            },
+            {
+              "q": "Выберите просьбу не курить электронные сигареты.",
+              "answers": [
+                "Merci de ne pas vapoter."
+              ],
+              "options": [
+                "Merci de ne vapoter pas.",
+                "Merci de ne pas vapoter.",
+                "Merci de ne pas vapotez."
+              ]
+            },
+            {
+              "q": "Переведите «Я не закрыл(а) дверь на ключ». Используйте passé composé.",
+              "answers": [
+                "Je n’ai pas fermé la porte à clé."
+              ]
+            },
+            {
+              "q": "Переведите «Просьба не оставлять велосипед в коридоре». Начните с Prière de и используйте votre.",
+              "answers": [
+                "Prière de ne pas laisser votre vélo dans le couloir."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я не шумлю в холле».",
+              "pieces": [
+                "Je ne fais pas",
+                "de bruit",
+                "dans le hall."
+              ],
+              "answers": [
+                "Je ne fais pas de bruit dans le hall."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partir-aller",
+      "title": "Отпуск и направление",
+      "rules": [
+        "О поездке в отпуск говорите partir en vacances. С aller обычно называют место назначения. С Paris употребляйте à, с Chine — en, с montagne — à la."
+      ],
+      "examples": [
+        [
+          "Nous partons en vacances en juillet.",
+          "Мы уезжаем в отпуск в июле."
+        ],
+        [
+          "aller à Paris",
+          "ехать в Париж"
+        ],
+        [
+          "aller en Chine",
+          "ехать в Китай"
+        ],
+        [
+          "aller à la montagne",
+          "ехать в горы"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отпуск и направление",
+          "text": "О поездке в отпуск говорите partir en vacances. С aller обычно называют место назначения. С Paris употребляйте à, с Chine — en, с montagne — à la.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Nous [[partons en vacances]] en juillet.",
+              "Мы уезжаем в отпуск в июле."
+            ],
+            [
+              "[[aller à Paris]]",
+              "ехать в Париж"
+            ],
+            [
+              "[[aller en Chine]]",
+              "ехать в Китай"
+            ],
+            [
+              "[[aller à la montagne]]",
+              "ехать в горы"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "partir-aller-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Cet été, nous ___ (уезжаем в отпуск). Используйте partir в présent.",
+              "answers": [
+                "partons en vacances"
+              ]
+            },
+            {
+              "q": "Je ___ (еду в Париж) en train. Используйте aller в présent.",
+              "answers": [
+                "vais à Paris"
+              ]
+            },
+            {
+              "q": "Переведите «Мы едем в горы на поезде». Используйте nous и aller.",
+              "answers": [
+                "Nous allons à la montagne en train.",
+                "Nous allons en train à la montagne."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Они едут в Китай» с aller.",
+              "answers": [
+                "Ils vont en Chine."
+              ],
+              "options": [
+                "Ils vont à Chine.",
+                "Ils vont en Chine.",
+                "Ils allez en Chine."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я уезжаю в отпуск в июле».",
+              "pieces": [
+                "Je pars",
+                "en vacances",
+                "en juillet."
+              ],
+              "answers": [
+                "Je pars en vacances en juillet."
+              ]
+            },
+            {
+              "q": "Elle ___ (едет в горы) en voiture. Используйте aller.",
+              "answers": [
+                "va à la montagne"
+              ]
+            },
+            {
+              "q": "Переведите «Вы едете в Париж?» Начните с Vous, Est-ce que или используйте инверсию.",
+              "answers": [
+                "Vous allez à Paris ?",
+                "Est-ce que vous allez à Paris ?",
+                "Allez-vous à Paris ?"
+              ]
+            },
+            {
+              "q": "Выберите правильную форму partir. Tu ___ en vacances en juillet.",
+              "answers": [
+                "pars"
+              ],
+              "options": [
+                "part",
+                "pars",
+                "partons"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Летом они уезжают в отпуск».",
+              "pieces": [
+                "En été,",
+                "ils partent",
+                "en vacances."
+              ],
+              "answers": [
+                "En été, ils partent en vacances."
+              ]
+            },
+            {
+              "q": "Переведите «Она уезжает в отпуск». Используйте partir.",
+              "answers": [
+                "Elle part en vacances."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aller-partir-passe",
+      "title": "Aller и partir в passé composé",
+      "rules": [
+        "Aller и partir образуют passé composé с être. Причастия allé и parti согласуются с подлежащим по роду и числу."
+      ],
+      "examples": [
+        [
+          "Je suis parti(e).",
+          "Я уехал(а)."
+        ],
+        [
+          "Je suis allé(e).",
+          "Я поехал(а)."
+        ],
+        [
+          "Elle est allée dans l’Altaï.",
+          "Она ездила на Алтай."
+        ],
+        [
+          "Ils sont partis en vacances sans bagages.",
+          "Они уехали в отпуск без багажа."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Aller и partir в passé composé",
+          "text": "Aller и partir образуют passé composé с être. Причастия allé и parti согласуются с подлежащим по роду и числу.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[suis parti(e)]].",
+              "Я уехал(а)."
+            ],
+            [
+              "Je [[suis allé(e)]].",
+              "Я поехал(а)."
+            ],
+            [
+              "Elle [[est allée]] dans l’Altaï.",
+              "Она ездила на Алтай."
+            ],
+            [
+              "Ils [[sont partis]] en vacances sans bagages.",
+              "Они уехали в отпуск без багажа."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Употребление"
+                }
+              ],
+              "rows": [
+                [
+                  "il est allé / elle est allée",
+                  "единственное число"
+                ],
+                [
+                  "ils sont partis / elles sont parties",
+                  "множественное число"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "aller-partir-passe-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "L’année dernière, elle ___ (ездила на Алтай). Используйте aller в passé composé.",
+              "answers": [
+                "est allée dans l’Altaï"
+              ]
+            },
+            {
+              "q": "Ils ___ (уехали в отпуск) sans bagages. Используйте partir в passé composé.",
+              "answers": [
+                "sont partis en vacances"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Они (женщины) уехали в отпуск в июле».",
+              "pieces": [
+                "Elles sont parties",
+                "en vacances",
+                "en juillet."
+              ],
+              "answers": [
+                "Elles sont parties en vacances en juillet."
+              ]
+            },
+            {
+              "q": "Выберите форму для рассказа от лица женщины. Je ___ à Paris en train.",
+              "answers": [
+                "suis allée"
+              ],
+              "options": [
+                "suis allé",
+                "suis allée",
+                "ai allée"
+              ]
+            },
+            {
+              "q": "Переведите «Он поехал в горы». Используйте aller.",
+              "answers": [
+                "Il est allé à la montagne."
+              ]
+            },
+            {
+              "q": "Переведите «Она уехала в отпуск без багажа». Используйте partir.",
+              "answers": [
+                "Elle est partie en vacances sans bagages."
+              ]
+            },
+            {
+              "q": "Выберите форму для двух мужчин. Nous ___ à Paris.",
+              "answers": [
+                "sommes allés"
+              ],
+              "options": [
+                "sommes allées",
+                "sommes allés",
+                "avons allé"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Они (женщины) поехали в Китай».",
+              "pieces": [
+                "Elles",
+                "sont allées",
+                "en Chine."
+              ],
+              "answers": [
+                "Elles sont allées en Chine."
+              ]
+            },
+            {
+              "q": "Как мужчина скажет «Я уехал в отпуск в июле»? Используйте partir.",
+              "answers": [
+                "Je suis parti en vacances en juillet.",
+                "En juillet, je suis parti en vacances."
+              ]
+            },
+            {
+              "q": "Переведите «Они (мужчины) поехали в горы на машине». Используйте aller.",
+              "answers": [
+                "Ils sont allés à la montagne en voiture.",
+                "Ils sont allés en voiture à la montagne."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-train-de",
+      "title": "Действие в процессе",
+      "rules": [
+        "Чтобы подчеркнуть, что действие происходит прямо сейчас, используйте спрягаемую форму être, затем en train de и инфинитив."
+      ],
+      "examples": [
+        [
+          "Je suis en train de lire.",
+          "Я сейчас читаю."
+        ],
+        [
+          "Elle est en train de faire sa valise.",
+          "Она сейчас собирает чемодан."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Действие в процессе",
+          "text": "Чтобы подчеркнуть, что действие происходит прямо сейчас, используйте спрягаемую форму être, затем en train de и инфинитив.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[suis en train de lire]].",
+              "Я сейчас читаю."
+            ],
+            [
+              "Elle [[est en train de faire sa valise]].",
+              "Она сейчас собирает чемодан."
+            ],
+            [
+              "Nous [[sommes en train de vérifier la liste]].",
+              "Мы сейчас проверяем список."
+            ],
+            [
+              "Ils [[sont en train d’étudier des cartes]].",
+              "Они сейчас изучают карты."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-train-de-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Je ___ (сейчас проверяю список). Используйте en train de.",
+              "answers": [
+                "suis en train de vérifier la liste"
+              ]
+            },
+            {
+              "q": "Elle ___ (сейчас собирает чемодан). Используйте en train de.",
+              "answers": [
+                "est en train de faire sa valise"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы сейчас изучаем карты».",
+              "pieces": [
+                "Nous sommes",
+                "en train d’étudier",
+                "des cartes."
+              ],
+              "answers": [
+                "Nous sommes en train d’étudier des cartes."
+              ]
+            },
+            {
+              "q": "Вы звоните другу в момент, когда он покупает билет. Что он говорит?",
+              "answers": [
+                "Je suis en train d’acheter mon billet."
+              ],
+              "options": [
+                "Je suis en train à acheter mon billet.",
+                "Je suis en train d’acheter mon billet.",
+                "Je en train d’acheter mon billet."
+              ]
+            },
+            {
+              "q": "Переведите «Они сейчас сортируют мусор». Используйте ils, en train de и leurs.",
+              "answers": [
+                "Ils sont en train de trier leurs déchets."
+              ]
+            },
+            {
+              "q": "Vous ___ (сейчас бронируете отель) pour la première nuit. Используйте en train de.",
+              "answers": [
+                "êtes en train de réserver un hôtel"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она сейчас читает путеводитель».",
+              "pieces": [
+                "Elle est",
+                "en train de lire",
+                "un guide."
+              ],
+              "answers": [
+                "Elle est en train de lire un guide."
+              ]
+            },
+            {
+              "q": "Выберите «Ты сейчас покупаешь билет в один конец?»",
+              "answers": [
+                "Tu es en train d’acheter un aller simple ?"
+              ],
+              "options": [
+                "Tu es en train d’achètes un aller simple ?",
+                "Tu es en train d’acheter un aller simple ?",
+                "Tu est en train d’acheter un aller simple ?"
+              ]
+            },
+            {
+              "q": "Переведите «Мы сейчас собираем информацию о месте проживания». Используйте nous и en train de.",
+              "answers": [
+                "Nous sommes en train de nous informer sur le lieu d’hébergement."
+              ]
+            },
+            {
+              "q": "Il ___ (сейчас запирает дверь на ключ). Используйте en train de.",
+              "answers": [
+                "est en train de fermer la porte à clé"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "falloir",
+      "title": "Как сказать «надо» с il faut",
+      "rules": [
+        "Il faut + инфинитив выражает общую необходимость. Когда нужно назвать вещь и сказать, кому она нужна, перед faut ставьте местоимение. В il lui faut une valise слово lui может означать «ему» или «ей»."
+      ],
+      "examples": [
+        [
+          "Il faut faire une valise.",
+          "Надо собрать чемодан."
+        ],
+        [
+          "Il lui faut une autre valise.",
+          "Ему или ей нужен другой чемодан."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сказать «надо» с il faut",
+          "text": "Il faut + инфинитив выражает общую необходимость. Когда нужно назвать вещь и сказать, кому она нужна, перед faut ставьте местоимение. В il lui faut une valise слово lui может означать «ему» или «ей».",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Il faut faire]] une valise.",
+              "Надо собрать чемодан."
+            ],
+            [
+              "[[Il lui faut]] une autre valise.",
+              "Ему или ей нужен другой чемодан."
+            ],
+            [
+              "[[Il faut vérifier]] la liste.",
+              "Надо проверить список."
+            ],
+            [
+              "[[Il lui faut]] un aller simple.",
+              "Ему или ей нужен билет в один конец."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "falloir-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "___ (надо собрать чемодан). Используйте il faut и une valise.",
+              "answers": [
+                "Il faut faire une valise"
+              ]
+            },
+            {
+              "q": "___ (ей нужен другой чемодан). Используйте il faut.",
+              "answers": [
+                "Il lui faut une autre valise"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Надо проверить прогноз погоды».",
+              "pieces": [
+                "Il faut",
+                "vérifier",
+                "la météo."
+              ],
+              "answers": [
+                "Il faut vérifier la météo."
+              ]
+            },
+            {
+              "q": "Выберите общую рекомендацию ознакомиться с картами.",
+              "answers": [
+                "Il faut étudier des cartes."
+              ],
+              "options": [
+                "Il faut étudiez des cartes.",
+                "Il faut étudier des cartes.",
+                "Il faut d’étudier des cartes."
+              ]
+            },
+            {
+              "q": "Переведите «Надо купить билет». Начните с Il faut и используйте son.",
+              "answers": [
+                "Il faut acheter son billet."
+              ]
+            },
+            {
+              "q": "Путешественник хочет купить билет только до места назначения. Что ему нужно?",
+              "answers": [
+                "Il lui faut un aller simple."
+              ],
+              "options": [
+                "Il lui faut un aller-retour.",
+                "Il lui faut un aller simple.",
+                "Il lui faut une tenue."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Ей нужен рюкзак».",
+              "pieces": [
+                "Il lui faut",
+                "un sac à dos."
+              ],
+              "answers": [
+                "Il lui faut un sac à dos."
+              ]
+            },
+            {
+              "q": "___ (надо забронировать отель) pour la première nuit. Используйте il faut.",
+              "answers": [
+                "Il faut réserver un hôtel"
+              ]
+            },
+            {
+              "q": "Переведите «Надо сортировать мусор». Начните с Il faut и используйте ses.",
+              "answers": [
+                "Il faut trier ses déchets."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Ей нужен наряд».",
+              "answers": [
+                "Il lui faut une tenue."
+              ],
+              "options": [
+                "Il faut lui une tenue.",
+                "Il lui faut une tenue.",
+                "Elle lui faut une tenue."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "devoir",
+      "title": "Личная обязанность с devoir",
+      "rules": [
+        "Ставьте devoir в форму нужного лица, а действие выражайте инфинитивом сразу после него."
+      ],
+      "examples": [
+        [
+          "Je dois prendre une seule valise.",
+          "Мне нужно взять только один чемодан."
+        ],
+        [
+          "Il doit porter les bagages.",
+          "Он должен нести багаж."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Личная обязанность с devoir",
+          "text": "Ставьте devoir в форму нужного лица, а действие выражайте инфинитивом сразу после него.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[dois prendre]] une seule valise.",
+              "Мне нужно взять только один чемодан."
+            ],
+            [
+              "Il [[doit porter]] les bagages.",
+              "Он должен нести багаж."
+            ],
+            [
+              "Vous [[devez fermer]] la porte.",
+              "Вы должны закрыть дверь."
+            ],
+            [
+              "Nous [[devons vérifier]] la liste.",
+              "Мы должны проверить список."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Употребление"
+                }
+              ],
+              "rows": [
+                [
+                  "je dois / tu dois / il doit",
+                  "единственное число"
+                ],
+                [
+                  "nous devons / vous devez / ils doivent",
+                  "множественное число"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "devoir-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Je ___ (должен или должна взять) une seule valise. Используйте devoir.",
+              "answers": [
+                "dois prendre"
+              ]
+            },
+            {
+              "q": "Il ___ (должен нести) les bagages. Используйте devoir.",
+              "answers": [
+                "doit porter"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы должны проверить список».",
+              "pieces": [
+                "Nous devons",
+                "vérifier",
+                "la liste."
+              ],
+              "answers": [
+                "Nous devons vérifier la liste."
+              ]
+            },
+            {
+              "q": "Выберите «Вы должны закрыть дверь на ключ».",
+              "answers": [
+                "Vous devez fermer la porte à clé."
+              ],
+              "options": [
+                "Vous dois fermer la porte à clé.",
+                "Vous devez fermer la porte à clé.",
+                "Vous devez fermez la porte à clé."
+              ]
+            },
+            {
+              "q": "Переведите «Она должна собрать чемодан». Используйте devoir.",
+              "answers": [
+                "Elle doit faire sa valise.",
+                "Elle doit faire une valise."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Вы должны сортировать мусор».",
+              "pieces": [
+                "Vous devez",
+                "trier",
+                "vos déchets."
+              ],
+              "answers": [
+                "Vous devez trier vos déchets."
+              ]
+            },
+            {
+              "q": "Tu ___ (должен или должна купить) ton billet. Используйте devoir.",
+              "answers": [
+                "dois acheter"
+              ]
+            },
+            {
+              "q": "Выберите реплику «Они должны держать собак на поводке».",
+              "answers": [
+                "Ils doivent tenir les chiens en laisse."
+              ],
+              "options": [
+                "Ils doit tenir les chiens en laisse.",
+                "Ils doivent tenir les chiens en laisse.",
+                "Ils doivent de tenir les chiens en laisse."
+              ]
+            },
+            {
+              "q": "Переведите «Мы должны забронировать отель на первую ночь». Используйте nous и devoir.",
+              "answers": [
+                "Nous devons réserver un hôtel pour la première nuit."
+              ]
+            },
+            {
+              "q": "Elle ___ (должна проверить прогноз погоды). Используйте devoir и la météo.",
+              "answers": [
+                "doit vérifier la météo"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "entendre-dire",
+      "title": "Как передать услышанное",
+      "rules": [
+        "Чтобы передать услышанное со слов других, используйте j’ai entendu dire. После dire можно поставить существительное или добавить que и целую фразу. Причастие глагола entendre — entendu."
+      ],
+      "examples": [
+        [
+          "J’ai entendu dire une phrase…",
+          "Я слышал(а) одну фразу…"
+        ],
+        [
+          "J’ai entendu dire que …",
+          "Я слышал(а), что…"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как передать услышанное",
+          "text": "Чтобы передать услышанное со слов других, используйте j’ai entendu dire. После dire можно поставить существительное или добавить que и целую фразу. Причастие глагола entendre — entendu.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[J’ai entendu dire]] une phrase…",
+              "Я слышал(а) одну фразу…"
+            ],
+            [
+              "[[J’ai entendu dire que]] …",
+              "Я слышал(а), что…"
+            ],
+            [
+              "[[J’ai entendu dire que]] le vol était bon marché.",
+              "Я слышал(а), что рейс был дешёвым."
+            ],
+            [
+              "[[J’ai entendu dire qu’]]il part en vacances en juillet.",
+              "Я слышал(а), что он уезжает в отпуск в июле."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "entendre-dire-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "___ (я слышал(а), как произнесли) une phrase. Используйте entendre dire.",
+              "answers": [
+                "J’ai entendu dire"
+              ]
+            },
+            {
+              "q": "___ (я слышал(а), что) le vol était bon marché. Используйте entendre dire.",
+              "answers": [
+                "J’ai entendu dire que"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я слышал(а), что он едет в Париж на поезде».",
+              "pieces": [
+                "J’ai entendu dire",
+                "qu’il va à Paris",
+                "en train."
+              ],
+              "answers": [
+                "J’ai entendu dire qu’il va à Paris en train."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Я слышал(а), что она уезжает в отпуск».",
+              "answers": [
+                "J’ai entendu dire qu’elle part en vacances."
+              ],
+              "options": [
+                "J’ai entendu dire que elle part en vacances.",
+                "J’ai entendu dire qu’elle part en vacances.",
+                "J’ai entendé dire qu’elle part en vacances."
+              ]
+            },
+            {
+              "q": "Переведите «Я слышал(а), что он покупает путеводители». Используйте entendre dire.",
+              "answers": [
+                "J’ai entendu dire qu’il achète des guides."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я слышал(а), что багаж тяжёлый».",
+              "pieces": [
+                "J’ai entendu dire",
+                "que les bagages",
+                "sont lourds."
+              ],
+              "answers": [
+                "J’ai entendu dire que les bagages sont lourds."
+              ]
+            },
+            {
+              "q": "___ (я слышал(а), что) vous voyagez en voiture. Используйте entendre dire.",
+              "answers": [
+                "J’ai entendu dire que"
+              ]
+            },
+            {
+              "q": "Выберите фразу для передачи услышанного о правилах дома.",
+              "answers": [
+                "J’ai entendu dire qu’il est interdit de vapoter dans le hall."
+              ],
+              "options": [
+                "Je suis entendu dire qu’il est interdit de vapoter dans le hall.",
+                "J’ai entendu dire qu’il est interdit de vapoter dans le hall.",
+                "J’ai entendu dit qu’il est interdit de vapoter dans le hall."
+              ]
+            },
+            {
+              "q": "Переведите «Я слышал(а), что они уезжают в отпуск в июле». Используйте ils и entendre dire.",
+              "answers": [
+                "J’ai entendu dire qu’ils partent en vacances en juillet.",
+                "J’ai entendu dire qu’en juillet ils partent en vacances."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я слышал(а), что он меняет решение».",
+              "pieces": [
+                "J’ai entendu dire",
+                "qu’il",
+                "change d’idée."
+              ],
+              "answers": [
+                "J’ai entendu dire qu’il change d’idée."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "il-y-a-temps",
+      "title": "Сколько времени назад",
+      "rules": [
+        "Чтобы сказать, сколько времени прошло, поставьте il y a перед обозначением периода. Весь оборот можно поставить в начале или в конце фразы."
+      ],
+      "examples": [
+        [
+          "Il y a quelques années, j’avais le même problème.",
+          "Несколько лет назад у меня была та же проблема."
+        ],
+        [
+          "Il y a quelques années",
+          "несколько лет назад"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Сколько времени назад",
+          "text": "Чтобы сказать, сколько времени прошло, поставьте il y a перед обозначением периода. Весь оборот можно поставить в начале или в конце фразы.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Il y a quelques années]], j’avais le même problème.",
+              "Несколько лет назад у меня была та же проблема."
+            ],
+            [
+              "[[Il y a quelques années]]",
+              "несколько лет назад"
+            ],
+            [
+              "Il est allé à Paris [[il y a deux ans]].",
+              "Он ездил в Париж два года назад."
+            ],
+            [
+              "[[Il y a trois mois]], elle a acheté son billet.",
+              "Три месяца назад она купила билет."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "il-y-a-temps-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "___ (несколько лет назад), j’avais le même problème.",
+              "answers": [
+                "Il y a quelques années"
+              ]
+            },
+            {
+              "q": "Elle est allée à Paris ___ (два года назад).",
+              "answers": [
+                "il y a deux ans"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Три месяца назад она купила билет».",
+              "pieces": [
+                "Il y a trois mois,",
+                "elle a acheté",
+                "son billet."
+              ],
+              "answers": [
+                "Il y a trois mois, elle a acheté son billet."
+              ]
+            },
+            {
+              "q": "Выберите «пять лет назад».",
+              "answers": [
+                "il y a cinq ans"
+              ],
+              "options": [
+                "cinq ans à l’avance",
+                "il y a cinq ans",
+                "il y a cinq mois"
+              ]
+            },
+            {
+              "q": "Переведите «Я купил(а) билет месяц назад». Используйте acheter son billet.",
+              "answers": [
+                "J’ai acheté mon billet il y a un mois.",
+                "Il y a un mois, j’ai acheté mon billet."
+              ]
+            },
+            {
+              "q": "Nous avons réservé un hôtel ___ (несколько месяцев назад).",
+              "answers": [
+                "il y a quelques mois"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы уехали в отпуск два месяца назад».",
+              "pieces": [
+                "Nous sommes partis",
+                "en vacances",
+                "il y a deux mois."
+              ],
+              "answers": [
+                "Nous sommes partis en vacances il y a deux mois."
+              ]
+            },
+            {
+              "q": "Выберите фразу о поездке, которая состоялась год назад.",
+              "answers": [
+                "Elle est allée en Chine il y a un an."
+              ],
+              "options": [
+                "Elle est allée en Chine il y a un mois.",
+                "Elle est allée en Chine il y a un an.",
+                "Elle est allée en Chine il y a deux ans."
+              ]
+            },
+            {
+              "q": "Переведите «Он изучал карты несколько лет назад». Используйте passé composé и des cartes.",
+              "answers": [
+                "Il a étudié des cartes il y a quelques années.",
+                "Il y a quelques années, il a étudié des cartes."
+              ]
+            },
+            {
+              "q": "Ils sont partis en vacances ___ (три года назад).",
+              "answers": [
+                "il y a trois ans"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imparfait",
+      "title": "Описание ситуации в прошлом",
+      "rules": [
+        "Для описания прежнего состояния используйте imparfait. В первом лице avoir принимает форму j’avais."
+      ],
+      "examples": [
+        [
+          "Il y a quelques années, j’avais le même problème.",
+          "Несколько лет назад у меня была та же проблема."
+        ],
+        [
+          "J’avais",
+          "у меня было"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Описание ситуации в прошлом",
+          "text": "Для описания прежнего состояния используйте imparfait. В первом лице avoir принимает форму j’avais.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il y a quelques années, [[j’avais]] le même problème.",
+              "Несколько лет назад у меня была та же проблема."
+            ],
+            [
+              "[[J’avais]]",
+              "у меня было"
+            ],
+            [
+              "Le vol [[était]] bon marché.",
+              "Перелёт был дешёвым."
+            ],
+            [
+              "Le sac à dos [[était]] lourd.",
+              "Рюкзак был тяжёлым."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "imparfait-pratique",
+          "title": "Примените правило",
+          "instruction": "Впишите ответ, выберите подходящий вариант или соберите фразу.",
+          "items": [
+            {
+              "q": "Il y a quelques années, ___ (у меня была) le même problème. Используйте avoir в imparfait.",
+              "answers": [
+                "j’avais"
+              ]
+            },
+            {
+              "q": "Как описать тяжёлый рюкзак в прошлом?",
+              "answers": [
+                "Mon sac à dos était lourd."
+              ],
+              "options": [
+                "Mon sac à dos étais lourd.",
+                "Mon sac à dos était lourd.",
+                "Mon sac à dos étaient lourd."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Перелёт был дешёвым».",
+              "pieces": [
+                "Le vol",
+                "était",
+                "bon marché."
+              ],
+              "answers": [
+                "Le vol était bon marché."
+              ]
+            },
+            {
+              "q": "Переведите «У неё был билет в один конец». Используйте imparfait.",
+              "answers": [
+                "Elle avait un aller simple."
+              ]
+            },
+            {
+              "q": "Переведите «У меня был рюкзак». Используйте imparfait.",
+              "answers": [
+                "J’avais un sac à dos."
+              ]
+            },
+            {
+              "q": "Выберите «Он боялся непредвиденного».",
+              "answers": [
+                "Il avait peur de l’imprévu."
+              ],
+              "options": [
+                "Il avais peur de l’imprévu.",
+                "Il avait peur de l’imprévu.",
+                "Il avait peur à l’imprévu."
+              ]
+            },
+            {
+              "q": "Соберите фразу «У нас был тот же чемодан».",
+              "pieces": [
+                "Nous avions",
+                "la même valise."
+              ],
+              "answers": [
+                "Nous avions la même valise."
+              ]
+            },
+            {
+              "q": "Переведите «Багаж был тяжёлым». Начните с Les bagages и используйте imparfait.",
+              "answers": [
+                "Les bagages étaient lourds."
+              ]
+            },
+            {
+              "q": "___ (у них был) un aller-retour. Используйте ils и imparfait.",
+              "answers": [
+                "Ils avaient"
+              ]
+            },
+            {
+              "q": "Выберите «Вы были в Париже». Используйте imparfait.",
+              "answers": [
+                "Vous étiez à Paris."
+              ],
+              "options": [
+                "Vous était à Paris.",
+                "Vous étiez à Paris.",
+                "Vous étaient à Paris."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sons-e",
+      "title": "Звуки [e] и [ɛ] на письме",
+      "rules": [
+        "Буква é передаёт закрытый [e], а è и ê — открытый [ɛ]. В merci и interdiction буква e находится перед согласным того же слога и читается [ɛ]. Окончания -er и -ez в изученных глаголах дают [e], а -et, -ais и -ait в примерах урока — [ɛ]."
+      ],
+      "examples": [
+        [
+          "vélo",
+          "велосипед, [e]"
+        ],
+        [
+          "prière",
+          "просьба, [ɛ]"
+        ],
+        [
+          "merci",
+          "спасибо, [ɛ]"
+        ],
+        [
+          "trier",
+          "сортировать, [e]"
+        ],
+        [
+          "j’avais",
+          "у меня было, [ɛ]"
+        ],
+        [
+          "déchets",
+          "мусор, [ɛ] в последнем слоге"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Звуки [e] и [ɛ] на письме",
+          "text": "Буква é передаёт закрытый [e], а è и ê — открытый [ɛ]. В merci и interdiction буква e находится перед согласным того же слога и читается [ɛ]. Окончания -er и -ez в изученных глаголах дают [e], а -et, -ais и -ait в примерах урока — [ɛ].",
+          "kind": "rule",
+          "examples": [
+            [
+              "v[[é]]lo",
+              "велосипед, [e]"
+            ],
+            [
+              "pri[[è]]re",
+              "просьба, [ɛ]"
+            ],
+            [
+              "m[[e]]rci",
+              "спасибо, [ɛ]"
+            ],
+            [
+              "tri[[er]]",
+              "сортировать, [e]"
+            ],
+            [
+              "j’av[[ais]]",
+              "у меня было, [ɛ]"
+            ],
+            [
+              "déch[[ets]]",
+              "мусор, [ɛ] в последнем слоге"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы и употребление",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Употребление"
+                }
+              ],
+              "rows": [
+                [
+                  "é · vélo, été",
+                  "[e]"
+                ],
+                [
+                  "è, ê · prière, fenêtre",
+                  "[ɛ]"
+                ],
+                [
+                  "e в закрытом слоге · merci, interdiction",
+                  "[ɛ]"
+                ],
+                [
+                  "-er, -ez · trier, fermez",
+                  "[e]"
+                ],
+                [
+                  "-et, -ais, -ait · déchets, j’avais, il était",
+                  "[ɛ]"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "sons-e-pratique",
+          "title": "Различите [e] и [ɛ]",
+          "instruction": "Выберите звук, который передаёт указанная буква или окончание.",
+          "items": [
+            {
+              "q": "vélo · é",
+              "answers": [
+                "[e]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "prière · è",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "interdiction · e",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "télé · первое é",
+              "answers": [
+                "[e]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "fenêtre · ê",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "été · второе é",
+              "answers": [
+                "[e]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "merci · e",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "même · ê",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "trier · -er",
+              "answers": [
+                "[e]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            },
+            {
+              "q": "j’avais · -ais",
+              "answers": [
+                "[ɛ]"
+              ],
+              "options": [
+                "[e]",
+                "[ɛ]"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "billets-logement",
+      "title": "Билеты и жильё",
+      "instruction": "Подберите перевод, впишите ответ или соберите фразу.",
+      "items": [
+        {
+          "q": "Подберите перевод. un aller simple",
+          "answers": [
+            "билет в один конец"
+          ],
+          "options": [
+            "билет туда и обратно",
+            "билет в один конец",
+            "ручная кладь"
+          ]
+        },
+        {
+          "q": "Подберите перевод. un aller-retour",
+          "answers": [
+            "билет туда и обратно"
+          ],
+          "options": [
+            "билет в один конец",
+            "билет туда и обратно",
+            "хостел"
+          ]
+        },
+        {
+          "q": "Подберите перевод. le bagage à main",
+          "answers": [
+            "ручная кладь"
+          ],
+          "options": [
+            "деньги",
+            "ручная кладь",
+            "наряд"
+          ]
+        },
+        {
+          "q": "Подберите перевод. l’imprévu",
+          "answers": [
+            "непредвиденное"
+          ],
+          "options": [
+            "комфорт",
+            "непредвиденное",
+            "проживание"
+          ]
+        },
+        {
+          "q": "Подберите перевод. louer une chambre chez l’habitant",
+          "answers": [
+            "снимать комнату у местных жителей"
+          ],
+          "options": [
+            "жить в палатке, в кемпинге",
+            "снимать комнату у местных жителей",
+            "забронировать отель на первую ночь"
+          ]
+        },
+        {
+          "q": "Подберите перевод. une auberge de jeunesse",
+          "answers": [
+            "молодёжная турбаза, хостел"
+          ],
+          "options": [
+            "место проживания",
+            "молодёжная турбаза, хостел",
+            "турагентство"
+          ]
+        },
+        {
+          "q": "Обратный билет вам не нужен. Что купить?",
+          "answers": [
+            "un aller simple"
+          ],
+          "options": [
+            "un aller-retour",
+            "un aller simple",
+            "un bagage à main"
+          ]
+        },
+        {
+          "q": "Соберите фразу «Я бронирую отель на первую ночь».",
+          "pieces": [
+            "Je réserve",
+            "un hôtel",
+            "pour la première nuit."
+          ],
+          "answers": [
+            "Je réserve un hôtel pour la première nuit."
+          ]
+        },
+        {
+          "q": "Переведите «Мы снимаем комнату у местных жителей».",
+          "answers": [
+            "Nous louons une chambre chez l’habitant.",
+            "On loue une chambre chez l’habitant."
+          ]
+        },
+        {
+          "q": "Вы хотите ночевать в палатке. Что вы планируете?",
+          "answers": [
+            "faire du camping"
+          ],
+          "options": [
+            "acheter des guides",
+            "faire du camping",
+            "louer une chambre chez l’habitant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preparer-voyage",
+      "title": "Перед поездкой",
+      "instruction": "Впишите слово или оборот по подсказке, переведите фразу или соберите её.",
+      "items": [
+        {
+          "q": "Je prépare mon voyage plusieurs mois ___ (заранее).",
+          "answers": [
+            "à l’avance"
+          ]
+        },
+        {
+          "q": "Je m’informe ___ (сначала) sur le lieu d’hébergement.",
+          "answers": [
+            "d’abord"
+          ]
+        },
+        {
+          "q": "Je m’informe d’abord sur le lieu d’___ (проживания).",
+          "answers": [
+            "hébergement"
+          ]
+        },
+        {
+          "q": "Je cherche un vol ___ (дешёвый) et j’achète mon billet.",
+          "answers": [
+            "bon marché"
+          ]
+        },
+        {
+          "q": "Je réserve un hôtel pour la première nuit, puis je loue quelque chose ___ (на месте).",
+          "answers": [
+            "sur place"
+          ]
+        },
+        {
+          "q": "Parfois je change d’idée au dernier moment : j’aime me sentir ___ (свободным).",
+          "answers": [
+            "libre"
+          ]
+        },
+        {
+          "q": "Il n’y a pas assez de place dans ma ___ (чемодане).",
+          "answers": [
+            "valise"
+          ]
+        },
+        {
+          "q": "Соберите фразу «Сначала я собираю чемодан, затем проверяю список».",
+          "pieces": [
+            "D’abord,",
+            "je fais ma valise,",
+            "puis",
+            "je vérifie la liste."
+          ],
+          "answers": [
+            "D’abord, je fais ma valise, puis je vérifie la liste."
+          ]
+        },
+        {
+          "q": "Переведите «Я путешествую на поезде».",
+          "answers": [
+            "Je voyage en train."
+          ]
+        },
+        {
+          "q": "Вы хотите узнать, где будете жить. Какое выражение подходит?",
+          "answers": [
+            "s’informer sur le lieu d’hébergement"
+          ],
+          "options": [
+            "étudier des cartes",
+            "s’informer sur le lieu d’hébergement",
+            "vérifier la liste"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maison-vacances",
+      "title": "От дома до отпуска",
+      "instruction": "Выберите выражение по ситуации, переведите или соберите фразу.",
+      "items": [
+        {
+          "q": "Гости ждут у двери. Что сделать перед входом?",
+          "answers": [
+            "frapper avant d’entrer"
+          ],
+          "options": [
+            "fermer à clé",
+            "frapper avant d’entrer",
+            "vapoter"
+          ]
+        },
+        {
+          "q": "Нужно распределить мусор по контейнерам. Что сделать?",
+          "answers": [
+            "trier ses déchets"
+          ],
+          "options": [
+            "faire du bruit",
+            "trier ses déchets",
+            "faire sa valise"
+          ]
+        },
+        {
+          "q": "У вас с собой только небольшая сумка в салон самолёта. Что это?",
+          "answers": [
+            "le bagage à main"
+          ],
+          "options": [
+            "un aller-retour",
+            "le bagage à main",
+            "une tenue"
+          ]
+        },
+        {
+          "q": "Вы хотите оставить часть поездки без плана. Что вы делаете?",
+          "answers": [
+            "laisser de la place à l’imprévu"
+          ],
+          "options": [
+            "préparer son voyage à l’avance",
+            "laisser de la place à l’imprévu",
+            "vérifier la liste"
+          ]
+        },
+        {
+          "q": "Переведите «Я покупаю путеводители перед поездкой». Используйте des guides.",
+          "answers": [
+            "J’achète des guides avant le voyage.",
+            "Avant le voyage, j’achète des guides.",
+            "J’achète des guides avant de partir.",
+            "Avant de partir, j’achète des guides."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Я изучаю карты и покупаю путеводители».",
+          "pieces": [
+            "J’étudie des cartes",
+            "et",
+            "j’achète des guides."
+          ],
+          "answers": [
+            "J’étudie des cartes et j’achète des guides."
+          ]
+        },
+        {
+          "q": "На табличке «Держать собак на поводке». Используйте инфинитив.",
+          "answers": [
+            "Tenir les chiens en laisse."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Я проверяю прогноз погоды перед отъездом».",
+          "pieces": [
+            "Je vérifie",
+            "la météo",
+            "avant de partir."
+          ],
+          "answers": [
+            "Je vérifie la météo avant de partir."
+          ]
+        },
+        {
+          "q": "Переведите «Мой рюкзак тяжёлый».",
+          "answers": [
+            "Mon sac à dos est lourd."
+          ]
+        },
+        {
+          "q": "Вы выбираете маршрут прямо перед отъездом. Как описать свой подход?",
+          "answers": [
+            "se décider au dernier moment"
+          ],
+          "options": [
+            "préparer son voyage plusieurs mois à l’avance",
+            "se décider au dernier moment",
+            "réserver un hôtel pour la première nuit"
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Какой вы путешественник?",
+    "instruction": "Напишите по-французски 6–8 предложений о том, как вы готовите поездку, где останавливаетесь, на чём путешествуете и что для вас важно в отпуске. Выберите подходящие вопросы из плана и отправьте текст преподавателю.",
+    "prompts": [
+      "Вы готовите поездку заранее или решаете в последний момент?",
+      "О чём вы узнаёте в первую очередь?",
+      "Вы покупаете путеводители или изучаете карты?",
+      "Вы проверяете прогноз погоды перед поездкой?",
+      "Какое жильё вы предпочитаете?",
+      "Вы бронируете жильё заранее или ищете на месте?",
+      "Вы предпочитаете путешествовать на поезде или на машине?",
+      "Вы покупаете билет в один конец или туда и обратно?",
+      "Что для вас важнее в поездке: комфорт или возможность менять планы?",
+      "Вам интереснее посещать исторические памятники или пробовать местные блюда?"
+    ]
+  },
+  "final": {
+    "title": "Avant le départ",
+    "paragraphs": [
+      "Ce matin, je lis le {{0}} de l’immeuble. « {{1}} vapoter dans les {{2}}. Merci de {{3}} vos vélos dans le hall. {{4}} vos déchets. » Ensuite, je ferme la porte {{5}} et je vais acheter mon billet. Je vais à Paris {{6}} et je reviens aussi par le train. Je prends donc {{7}}.",
+      "Je {{8}} en vacances en juillet. À la maison, je {{9}} ma valise. Je vérifie d’abord {{10}} pour savoir quelles tenues prendre. Il y a quelques années, mon sac à dos {{11}} trop lourd. Cette fois, je {{12}} prendre une seule valise. Je {{13}} la liste et je choisis un petit sac comme {{14}}.",
+      "À Paris, je veux visiter les {{15}} et goûter les {{16}}. Je réserve un hôtel {{17}}. Après, je préfère louer une chambre {{18}} pour rencontrer des habitants. Je ne prépare pas tout à l’avance. J’aime laisser de la place {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "règlement intérieur",
+        "options": [
+          "règlement intérieur",
+          "sac à dos",
+          "aller-retour"
+        ]
+      },
+      {
+        "answer": "Il est interdit de",
+        "options": [
+          "Il est interdit",
+          "Il est interdit de",
+          "Défense"
+        ]
+      },
+      {
+        "answer": "parties communes",
+        "options": [
+          "fermer à clé",
+          "s’adapter",
+          "parties communes"
+        ]
+      },
+      {
+        "answer": "ne pas laisser",
+        "options": [
+          "ne pas laisser",
+          "ne laissez pas",
+          "ne laisser pas"
+        ]
+      },
+      {
+        "answer": "Triez",
+        "options": [
+          "Trient",
+          "Triez",
+          "Trier de"
+        ]
+      },
+      {
+        "answer": "à clé",
+        "options": [
+          "en laisse",
+          "en train",
+          "à clé"
+        ]
+      },
+      {
+        "answer": "en train",
+        "options": [
+          "en train",
+          "à train",
+          "en trains"
+        ]
+      },
+      {
+        "answer": "un aller-retour",
+        "options": [
+          "un aller simple",
+          "un aller-retour",
+          "une auberge de jeunesse"
+        ]
+      },
+      {
+        "answer": "pars",
+        "options": [
+          "part",
+          "partons",
+          "pars"
+        ]
+      },
+      {
+        "answer": "suis en train de faire",
+        "options": [
+          "suis en train de faire",
+          "suis en train à faire",
+          "suis en train de fais"
+        ]
+      },
+      {
+        "answer": "la météo",
+        "options": [
+          "les monuments historiques",
+          "la météo",
+          "les parties communes"
+        ]
+      },
+      {
+        "answer": "était",
+        "options": [
+          "étais",
+          "étaient",
+          "était"
+        ]
+      },
+      {
+        "answer": "dois",
+        "options": [
+          "dois",
+          "doit",
+          "devez"
+        ]
+      },
+      {
+        "answer": "vérifie",
+        "options": [
+          "vérifient",
+          "vérifie",
+          "vérifiez"
+        ]
+      },
+      {
+        "answer": "bagage à main",
+        "options": [
+          "lieu d’hébergement",
+          "aller simple",
+          "bagage à main"
+        ]
+      },
+      {
+        "answer": "monuments historiques",
+        "options": [
+          "monuments historiques",
+          "bagages",
+          "déchets"
+        ]
+      },
+      {
+        "answer": "spécialités locales",
+        "options": [
+          "parties communes",
+          "spécialités locales",
+          "cartes"
+        ]
+      },
+      {
+        "answer": "pour la première nuit",
+        "options": [
+          "en laisse",
+          "sur le balcon",
+          "pour la première nuit"
+        ]
+      },
+      {
+        "answer": "chez l’habitant",
+        "options": [
+          "chez l’habitant",
+          "en train",
+          "à clé"
+        ]
+      },
+      {
+        "answer": "à l’imprévu",
+        "options": [
+          "en voiture",
+          "à l’imprévu",
+          "en vacances"
+        ]
+      }
+    ]
+  }
+}

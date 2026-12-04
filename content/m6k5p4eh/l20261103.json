@@ -1,0 +1,1005 @@
+{
+  "id": "l20261103",
+  "date": "3 ноября",
+  "title": "Passé composé: первое знакомство",
+  "subtitle": "Возвратные глаголы, on вместо nous, схема passé composé, глаголы с être",
+  "book": "Материалы урока",
+  "art": "street",
+  "vocab": [
+    [
+      "un jour férié",
+      "праздничный, нерабочий день"
+    ],
+    [
+      "une fête (religieuse)",
+      "(религиозный) праздник"
+    ],
+    [
+      "ça dépend de la région",
+      "это зависит от региона"
+    ],
+    [
+      "au bureau",
+      "в офисе"
+    ],
+    [
+      "la salle de sport",
+      "спортзал"
+    ],
+    [
+      "le jogging",
+      "бег"
+    ],
+    [
+      "le yoga",
+      "йога"
+    ],
+    [
+      "ça prend combien de temps ?",
+      "сколько это занимает времени?"
+    ],
+    [
+      "une résidence",
+      "жилой комплекс"
+    ],
+    [
+      "à côté de",
+      "рядом с"
+    ],
+    [
+      "le sauna",
+      "сауна"
+    ],
+    [
+      "la douche",
+      "душ"
+    ],
+    [
+      "un coach",
+      "тренер"
+    ],
+    [
+      "en compagnie",
+      "в компании"
+    ],
+    [
+      "c'est pratique",
+      "это удобно"
+    ],
+    [
+      "c'est une bonne motivation",
+      "это хорошая мотивация"
+    ],
+    [
+      "vous avez de la chance",
+      "вам повезло"
+    ],
+    [
+      "les embouteillages",
+      "пробки"
+    ],
+    [
+      "se réveiller",
+      "просыпаться"
+    ],
+    [
+      "se lever",
+      "вставать"
+    ],
+    [
+      "se doucher",
+      "принимать душ"
+    ],
+    [
+      "se raser",
+      "бриться"
+    ],
+    [
+      "se laver",
+      "мыться"
+    ],
+    [
+      "se maquiller",
+      "краситься"
+    ],
+    [
+      "se préparer",
+      "собираться"
+    ],
+    [
+      "se promener",
+      "гулять"
+    ],
+    [
+      "prendre le petit-déjeuner",
+      "завтракать"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "l20261103-vocab",
+      "title": "Сопоставьте слова и переводы",
+      "instruction": "Выберите русский перевод каждого выражения.",
+      "items": [
+        {
+          "q": "un jour férié",
+          "answers": [
+            "праздничный, нерабочий день"
+          ],
+          "options": [
+            "праздничный, нерабочий день",
+            "(религиозный) праздник",
+            "спортзал",
+            "рядом с"
+          ]
+        },
+        {
+          "q": "une fête (religieuse)",
+          "answers": [
+            "(религиозный) праздник"
+          ],
+          "options": [
+            "(религиозный) праздник",
+            "это зависит от региона",
+            "бег",
+            "сауна"
+          ]
+        },
+        {
+          "q": "ça dépend de la région",
+          "answers": [
+            "это зависит от региона"
+          ],
+          "options": [
+            "это зависит от региона",
+            "в офисе",
+            "йога",
+            "душ"
+          ]
+        },
+        {
+          "q": "au bureau",
+          "answers": [
+            "в офисе"
+          ],
+          "options": [
+            "в офисе",
+            "спортзал",
+            "сколько это занимает времени?",
+            "тренер"
+          ]
+        },
+        {
+          "q": "la salle de sport",
+          "answers": [
+            "спортзал"
+          ],
+          "options": [
+            "спортзал",
+            "бег",
+            "жилой комплекс",
+            "в компании"
+          ]
+        },
+        {
+          "q": "le jogging",
+          "answers": [
+            "бег"
+          ],
+          "options": [
+            "бег",
+            "йога",
+            "рядом с",
+            "это удобно"
+          ]
+        },
+        {
+          "q": "le yoga",
+          "answers": [
+            "йога"
+          ],
+          "options": [
+            "йога",
+            "сколько это занимает времени?",
+            "сауна",
+            "это хорошая мотивация"
+          ]
+        },
+        {
+          "q": "ça prend combien de temps ?",
+          "answers": [
+            "сколько это занимает времени?"
+          ],
+          "options": [
+            "сколько это занимает времени?",
+            "жилой комплекс",
+            "душ",
+            "вам повезло"
+          ]
+        },
+        {
+          "q": "une résidence",
+          "answers": [
+            "жилой комплекс"
+          ],
+          "options": [
+            "жилой комплекс",
+            "рядом с",
+            "тренер",
+            "пробки"
+          ]
+        },
+        {
+          "q": "à côté de",
+          "answers": [
+            "рядом с"
+          ],
+          "options": [
+            "рядом с",
+            "сауна",
+            "в компании",
+            "просыпаться"
+          ]
+        },
+        {
+          "q": "le sauna",
+          "answers": [
+            "сауна"
+          ],
+          "options": [
+            "сауна",
+            "душ",
+            "это удобно",
+            "вставать"
+          ]
+        },
+        {
+          "q": "la douche",
+          "answers": [
+            "душ"
+          ],
+          "options": [
+            "душ",
+            "тренер",
+            "это хорошая мотивация",
+            "принимать душ"
+          ]
+        },
+        {
+          "q": "un coach",
+          "answers": [
+            "тренер"
+          ],
+          "options": [
+            "тренер",
+            "в компании",
+            "вам повезло",
+            "бриться"
+          ]
+        },
+        {
+          "q": "en compagnie",
+          "answers": [
+            "в компании"
+          ],
+          "options": [
+            "в компании",
+            "это удобно",
+            "пробки",
+            "мыться"
+          ]
+        },
+        {
+          "q": "c'est pratique",
+          "answers": [
+            "это удобно"
+          ],
+          "options": [
+            "это удобно",
+            "это хорошая мотивация",
+            "просыпаться",
+            "краситься"
+          ]
+        },
+        {
+          "q": "c'est une bonne motivation",
+          "answers": [
+            "это хорошая мотивация"
+          ],
+          "options": [
+            "это хорошая мотивация",
+            "вам повезло",
+            "вставать",
+            "собираться"
+          ]
+        },
+        {
+          "q": "vous avez de la chance",
+          "answers": [
+            "вам повезло"
+          ],
+          "options": [
+            "вам повезло",
+            "пробки",
+            "принимать душ",
+            "гулять"
+          ]
+        },
+        {
+          "q": "les embouteillages",
+          "answers": [
+            "пробки"
+          ],
+          "options": [
+            "пробки",
+            "просыпаться",
+            "бриться",
+            "завтракать"
+          ]
+        },
+        {
+          "q": "se réveiller",
+          "answers": [
+            "просыпаться"
+          ],
+          "options": [
+            "просыпаться",
+            "вставать",
+            "мыться",
+            "праздничный, нерабочий день"
+          ]
+        },
+        {
+          "q": "se lever",
+          "answers": [
+            "вставать"
+          ],
+          "options": [
+            "вставать",
+            "принимать душ",
+            "краситься",
+            "(религиозный) праздник"
+          ]
+        },
+        {
+          "q": "se doucher",
+          "answers": [
+            "принимать душ"
+          ],
+          "options": [
+            "принимать душ",
+            "бриться",
+            "собираться",
+            "это зависит от региона"
+          ]
+        },
+        {
+          "q": "se raser",
+          "answers": [
+            "бриться"
+          ],
+          "options": [
+            "бриться",
+            "мыться",
+            "гулять",
+            "в офисе"
+          ]
+        },
+        {
+          "q": "se laver",
+          "answers": [
+            "мыться"
+          ],
+          "options": [
+            "мыться",
+            "краситься",
+            "завтракать",
+            "спортзал"
+          ]
+        },
+        {
+          "q": "se maquiller",
+          "answers": [
+            "краситься"
+          ],
+          "options": [
+            "краситься",
+            "собираться",
+            "праздничный, нерабочий день",
+            "бег"
+          ]
+        },
+        {
+          "q": "se préparer",
+          "answers": [
+            "собираться"
+          ],
+          "options": [
+            "собираться",
+            "гулять",
+            "(религиозный) праздник",
+            "йога"
+          ]
+        },
+        {
+          "q": "se promener",
+          "answers": [
+            "гулять"
+          ],
+          "options": [
+            "гулять",
+            "завтракать",
+            "это зависит от региона",
+            "сколько это занимает времени?"
+          ]
+        },
+        {
+          "q": "prendre le petit-déjeuner",
+          "answers": [
+            "завтракать"
+          ],
+          "options": [
+            "завтракать",
+            "праздничный, нерабочий день",
+            "в офисе",
+            "жилой комплекс"
+          ]
+        }
+      ],
+      "matching": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "reflexifs",
+      "title": "Возвратные глаголы и on",
+      "rules": [
+        "Частица относится к подлежащему: [[je me]], [[tu te]], [[il / elle / on se]], [[nous nous]], [[vous vous]], [[ils / elles se]]. У se lever пишите [[è]] в je me lève, tu te lèves, il se lève, ils se lèvent, но [[e]] в nous nous levons и vous vous levez. Il se lève и ils se lèvent звучат одинаково. Определяйте число по контексту или по написанию.",
+        "В настоящем времени [[ne … pas]] окружает возвратную частицу вместе с глаголом. В разговоре [[on]] может означать «мы», но глагол стоит в третьем лице единственного числа. В официальной речи употребляйте [[nous]]. Если речь о людях вообще, переводите без «мы»."
+      ],
+      "examples": [
+        [
+          "Tous les matins, je [[me réveille]] à huit heures.",
+          "Каждое утро я просыпаюсь в восемь."
+        ],
+        [
+          "Tu [[te douches]] avant le petit-déjeuner.",
+          "Ты принимаешь душ перед завтраком."
+        ],
+        [
+          "Nous [[nous préparons]] dans la salle de bains.",
+          "Мы собираемся в ванной."
+        ],
+        [
+          "Ils [[se promènent]] le soir.",
+          "Они гуляют вечером."
+        ],
+        [
+          "Je [[me lève]].",
+          "Я встаю."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Возвратная частица и форма глагола",
+          "text": "Частица относится к подлежащему: [[je me]], [[tu te]], [[il / elle / on se]], [[nous nous]], [[vous vous]], [[ils / elles se]]. У se lever пишите [[è]] в je me lève, tu te lèves, il se lève, ils se lèvent, но [[e]] в nous nous levons и vous vous levez. Il se lève и ils se lèvent звучат одинаково. Определяйте число по контексту или по написанию.",
+          "examples": [
+            [
+              "Tous les matins, je [[me réveille]] à huit heures.",
+              "Каждое утро я просыпаюсь в восемь."
+            ],
+            [
+              "Tu [[te douches]] avant le petit-déjeuner.",
+              "Ты принимаешь душ перед завтраком."
+            ],
+            [
+              "Nous [[nous préparons]] dans la salle de bains.",
+              "Мы собираемся в ванной."
+            ],
+            [
+              "Ils [[se promènent]] le soir.",
+              "Они гуляют вечером."
+            ],
+            [
+              "Je [[me lève]].",
+              "Я встаю."
+            ]
+          ]
+        },
+        {
+          "title": "Отрицание и местоимение on",
+          "text": "В настоящем времени [[ne … pas]] окружает возвратную частицу вместе с глаголом. В разговоре [[on]] может означать «мы», но глагол стоит в третьем лице единственного числа. В официальной речи употребляйте [[nous]]. Если речь о людях вообще, переводите без «мы».",
+          "kind": "note",
+          "examples": [
+            [
+              "Je [[ne me réveille pas]] à sept heures.",
+              "Я не просыпаюсь в семь."
+            ],
+            [
+              "Mon frère [[ne se lave pas]] le soir.",
+              "Мой брат не моется вечером."
+            ],
+            [
+              "[[On ne se prépare pas]] dans la salle de bains.",
+              "Мы не собираемся в ванной."
+            ],
+            [
+              "[[On avance]] = [[Nous avançons]].",
+              "Мы идём вперёд."
+            ],
+            [
+              "En France, [[on aime le fromage]].",
+              "Во Франции любят сыр."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov03-present",
+          "title": "Возвратные глаголы в настоящем времени",
+          "instruction": "Впишите возвратную частицу и глагол. Если в скобках есть ne pas, добавьте отрицание.",
+          "items": [
+            {
+              "q": "Tous les matins, je (se réveiller) ___ à huit heures.",
+              "answers": [
+                "me réveille"
+              ],
+              "hint": "Каждое утро я просыпаюсь в восемь."
+            },
+            {
+              "q": "Mon frère (se lever) ___ à sept heures.",
+              "answers": [
+                "se lève"
+              ],
+              "hint": "Мой брат встаёт в семь."
+            },
+            {
+              "q": "Nous (se préparer) ___ dans la salle de bains.",
+              "answers": [
+                "nous préparons"
+              ],
+              "hint": "Мы собираемся в ванной."
+            },
+            {
+              "q": "Tu (se doucher) ___ avant le petit-déjeuner.",
+              "answers": [
+                "te douches"
+              ],
+              "hint": "Ты принимаешь душ перед завтраком."
+            },
+            {
+              "q": "Ils (se promener) ___ le soir.",
+              "answers": [
+                "se promènent"
+              ],
+              "hint": "Они гуляют вечером."
+            },
+            {
+              "q": "On (se lever) ___ tôt.",
+              "answers": [
+                "se lève"
+              ],
+              "hint": "Мы встаём рано."
+            },
+            {
+              "q": "Mon frère (ne pas se laver) ___ le soir.",
+              "answers": [
+                "ne se lave pas"
+              ]
+            },
+            {
+              "q": "Je (ne pas se réveiller) ___ à sept heures.",
+              "answers": [
+                "ne me réveille pas"
+              ]
+            },
+            {
+              "q": "Tu (ne pas se raser) ___ le matin.",
+              "answers": [
+                "ne te rases pas"
+              ]
+            },
+            {
+              "q": "On (ne pas se préparer) ___ dans la salle de bains.",
+              "answers": [
+                "ne se prépare pas"
+              ]
+            },
+            {
+              "q": "Vous (se lever) ___ tôt.",
+              "answers": [
+                "vous levez"
+              ]
+            },
+            {
+              "q": "Nous avançons. → On ___.",
+              "answers": [
+                "avance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passe-compose",
+      "title": "Passé composé",
+      "rules": [
+        "Для завершённого действия в прошлом, например единичного события, используйте [[avoir или être в настоящем времени + причастие]]. У глаголов первой группы -er меняется на [[-é]], у второй -ir на [[-i]]. Причастия третьей группы запоминайте по отдельности. С avoir лицо меняет форму вспомогательного глагола (j’ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont): voir → vu, pouvoir → pu, vouloir → voulu, devoir → dû, mettre → mis.",
+        "Большинство глаголов образуют passé composé с [[avoir]]. Глаголы aller, venir, arriver, partir, monter, descendre, entrer, sortir, naître, mourir, rester, retourner, tomber, passer в значении движения или смены состояния, а также возвратные глаголы употребляются с [[être]]. С être причастие согласуется с подлежащим: [[venu, venue, venus, venues]].",
+        "В passé composé [[ne … pas]] ставится вокруг вспомогательного глагола. Перед гласной ne сокращается до [[n’]]. Причастие остаётся после pas."
+      ],
+      "examples": [
+        [
+          "[[J'ai parlé]] avec ma mère.",
+          "Я поговорила с мамой."
+        ],
+        [
+          "Nous [[avons fini]] le travail.",
+          "Мы закончили работу."
+        ],
+        [
+          "Tu [[as vu]] le film.",
+          "Ты посмотрел фильм."
+        ],
+        [
+          "J'[[ai mis]] le livre sur la table.",
+          "Я положила книгу на стол."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как образуется passé composé",
+          "text": "Для завершённого действия в прошлом, например единичного события, используйте [[avoir или être в настоящем времени + причастие]]. У глаголов первой группы -er меняется на [[-é]], у второй -ir на [[-i]]. Причастия третьей группы запоминайте по отдельности. С avoir лицо меняет форму вспомогательного глагола (j’ai, tu as, il / elle / on a, nous avons, vous avez, ils / elles ont): voir → vu, pouvoir → pu, vouloir → voulu, devoir → dû, mettre → mis.",
+          "examples": [
+            [
+              "[[J'ai parlé]] avec ma mère.",
+              "Я поговорила с мамой."
+            ],
+            [
+              "Nous [[avons fini]] le travail.",
+              "Мы закончили работу."
+            ],
+            [
+              "Tu [[as vu]] le film.",
+              "Ты посмотрел фильм."
+            ],
+            [
+              "J'[[ai mis]] le livre sur la table.",
+              "Я положила книгу на стол."
+            ]
+          ]
+        },
+        {
+          "title": "Выбор между avoir и être",
+          "text": "Большинство глаголов образуют passé composé с [[avoir]]. Глаголы aller, venir, arriver, partir, monter, descendre, entrer, sortir, naître, mourir, rester, retourner, tomber, passer в значении движения или смены состояния, а также возвратные глаголы употребляются с [[être]]. С être причастие согласуется с подлежащим: [[venu, venue, venus, venues]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Il [[est arrivé]] hier.",
+              "Он приехал вчера."
+            ],
+            [
+              "Elle [[est venue]] au cours.",
+              "Она пришла на занятие."
+            ],
+            [
+              "Ils [[sont restés]] à la maison.",
+              "Они остались дома."
+            ],
+            [
+              "Elle [[est née]] en juin.",
+              "Она родилась в июне."
+            ]
+          ]
+        },
+        {
+          "title": "Место отрицания",
+          "text": "В passé composé [[ne … pas]] ставится вокруг вспомогательного глагола. Перед гласной ne сокращается до [[n’]]. Причастие остаётся после pas.",
+          "examples": [
+            [
+              "Je [[n'ai pas parlé]].",
+              "Я не поговорила."
+            ],
+            [
+              "Tu [[n'as pas vu]] le film.",
+              "Ты не посмотрел фильм."
+            ],
+            [
+              "Je [[n'ai pas pu]] venir.",
+              "Я не смогла прийти."
+            ],
+            [
+              "Je [[n'ai pas fini]].",
+              "Я не закончила."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov03-transform",
+          "title": "Поставьте предложения в passé composé",
+          "instruction": "Напишите всё предложение в passé composé.",
+          "items": [
+            {
+              "q": "Je parle avec ma mère.",
+              "answers": [
+                "J'ai parlé avec ma mère."
+              ],
+              "hint": "Я говорю с мамой."
+            },
+            {
+              "q": "Nous finissons le travail.",
+              "answers": [
+                "Nous avons fini le travail."
+              ],
+              "hint": "Мы заканчиваем работу."
+            },
+            {
+              "q": "Tu vois le film.",
+              "answers": [
+                "Tu as vu le film."
+              ],
+              "hint": "Ты смотришь фильм."
+            },
+            {
+              "q": "Elle va à la salle de sport.",
+              "answers": [
+                "Elle est allée à la salle de sport."
+              ],
+              "hint": "Она идёт в спортзал."
+            },
+            {
+              "q": "Ils arrivent à huit heures.",
+              "answers": [
+                "Ils sont arrivés à huit heures."
+              ],
+              "hint": "Они приезжают в восемь."
+            },
+            {
+              "q": "Je ne peux pas venir.",
+              "answers": [
+                "Je n'ai pas pu venir."
+              ],
+              "hint": "Я не могу прийти."
+            },
+            {
+              "q": "Elle vient au cours.",
+              "answers": [
+                "Elle est venue au cours."
+              ],
+              "hint": "Она приходит на занятие."
+            },
+            {
+              "q": "Nous chantons.",
+              "answers": [
+                "Nous avons chanté."
+              ]
+            },
+            {
+              "q": "Elle ne parle pas avec sa mère.",
+              "answers": [
+                "Elle n’a pas parlé avec sa mère."
+              ]
+            },
+            {
+              "q": "Vous mettez le livre sur la table.",
+              "answers": [
+                "Vous avez mis le livre sur la table."
+              ]
+            },
+            {
+              "q": "Ils restent à la maison.",
+              "answers": [
+                "Ils sont restés à la maison."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nov03-auxiliaires",
+          "title": "Вспомогательный глагол",
+          "instruction": "Напишите только пропущенную форму avoir или être.",
+          "items": [
+            {
+              "q": "Hier, je ___ allée au bureau.",
+              "answers": [
+                "suis"
+              ],
+              "hint": "Вчера я ходила в офис."
+            },
+            {
+              "q": "Nous ___ chanté.",
+              "answers": [
+                "avons"
+              ],
+              "hint": "Мы спели."
+            },
+            {
+              "q": "Elle ___ née en juin.",
+              "answers": [
+                "est"
+              ],
+              "hint": "Она родилась в июне."
+            },
+            {
+              "q": "Vous ___ mis le livre sur la table.",
+              "answers": [
+                "avez"
+              ],
+              "hint": "Вы положили книгу на стол."
+            },
+            {
+              "q": "Ils ___ restés à la maison.",
+              "answers": [
+                "sont"
+              ],
+              "hint": "Они остались дома."
+            },
+            {
+              "q": "Tu ___ voulu partir.",
+              "answers": [
+                "as"
+              ],
+              "hint": "Ты захотел уйти."
+            },
+            {
+              "q": "Il ___ tombé.",
+              "answers": [
+                "est"
+              ],
+              "hint": "Он упал."
+            },
+            {
+              "q": "Elle ___ venue au cours.",
+              "answers": [
+                "est"
+              ]
+            },
+            {
+              "q": "Nous ___ fini le travail.",
+              "answers": [
+                "avons"
+              ]
+            },
+            {
+              "q": "Tu n’___ pas vu le film.",
+              "answers": [
+                "as"
+              ]
+            },
+            {
+              "q": "Elles ___ arrivées à huit heures.",
+              "answers": [
+                "sont"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    [
+      "la musculation",
+      "упражнения на тренажёрах, силовые"
+    ],
+    [
+      "une heure et demie",
+      "полтора часа"
+    ],
+    [
+      "le vestiaire",
+      "раздевалка, переодевалка в общественных местах (спортзал, театр)"
+    ],
+    [
+      "la fontaine (à eau)",
+      "кулер, аппарат для воды"
+    ],
+    [
+      "on",
+      "«мы» в разговорной речи: спрягается как il, а значит «мы»"
+    ],
+    [
+      "grave",
+      "серьёзный (un problème grave); отсюда название accent grave"
+    ],
+    [
+      "avancer",
+      "двигаться вперёд: j'avance, on avance / nous avançons"
+    ]
+  ],
+  "final": {
+    "title": "Une journée entre le bureau et le sport",
+    "paragraphs": [
+      "Tous les matins, je {{0}} à huit heures. Je {{1}} et je {{2}} avant le petit-déjeuner. Mon frère ne {{3}} pas le matin. Dans la salle de bains, {{4}} ne se prépare pas.",
+      "Hier, je {{5}} allée au bureau. Ensuite, je suis {{6}} à la salle de sport. Elle est {{7}} la résidence. Nous {{8}} fini le travail. Le soir, j’{{9}} avec ma mère."
+    ],
+    "gaps": [
+      {
+        "answer": "me réveille",
+        "options": [
+          "me réveille",
+          "se réveille",
+          "te réveilles"
+        ]
+      },
+      {
+        "answer": "me lève",
+        "options": [
+          "me lèves",
+          "me lève",
+          "se lève"
+        ]
+      },
+      {
+        "answer": "me douche",
+        "options": [
+          "te douches",
+          "se douche",
+          "me douche"
+        ]
+      },
+      {
+        "answer": "se lave",
+        "options": [
+          "se lave",
+          "me lave",
+          "se lavent"
+        ]
+      },
+      {
+        "answer": "on",
+        "options": [
+          "nous",
+          "on",
+          "vous"
+        ]
+      },
+      {
+        "answer": "suis",
+        "options": [
+          "ai",
+          "est",
+          "suis"
+        ]
+      },
+      {
+        "answer": "allée",
+        "options": [
+          "allée",
+          "allé",
+          "allées"
+        ]
+      },
+      {
+        "answer": "à côté de",
+        "options": [
+          "au bureau",
+          "à côté de",
+          "en compagnie"
+        ]
+      },
+      {
+        "answer": "avons",
+        "options": [
+          "sommes",
+          "avez",
+          "avons"
+        ]
+      },
+      {
+        "answer": "ai parlé",
+        "options": [
+          "ai parlé",
+          "as parlé",
+          "ont parlé"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-03"
+}

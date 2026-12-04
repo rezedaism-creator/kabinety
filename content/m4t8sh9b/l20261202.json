@@ -1,0 +1,2137 @@
+{
+  "sortDate": "2026-12-02",
+  "id": "l20261202",
+  "date": "2 декабря",
+  "art": "phone",
+  "title": "Отношения и косвенная речь",
+  "subtitle": "Вы потренируетесь передавать чужие слова и вопросы, описывать эмоции и поддерживать собеседника.",
+  "book": "Mon alter ego 3 · Dossier 4 «Bien vivre ses relations» · Leçon 2 «Rapporter des situations relationnelles» · с. 82–87",
+  "vocab": [
+    [
+      "témoigner dans une émission",
+      "дать свидетельство, рассказать свою историю в передаче"
+    ],
+    [
+      "une émission consacrée aux relations parents-ados",
+      "передача, посвящённая отношениям родителей и подростков"
+    ],
+    [
+      "prendre contact avec qqn",
+      "связаться с кем-то"
+    ],
+    [
+      "les représentants de la FCPE",
+      "представители FCPE (федерации родительских советов)"
+    ],
+    [
+      "les parents délégués",
+      "родители-представители"
+    ],
+    [
+      "les parents élus",
+      "избранные"
+    ],
+    [
+      "réactif, réactive",
+      "быстро реагирующий"
+    ],
+    [
+      "hésiter",
+      "колебаться, сомневаться"
+    ],
+    [
+      "prévenir les surveillants",
+      "предупредить надзирателей (тех, кто следит за дисциплиной)"
+    ],
+    [
+      "menacer qqn",
+      "угрожать кому-то"
+    ],
+    [
+      "garder des informations confidentielles",
+      "сохранять информацию в тайне"
+    ],
+    [
+      "prendre la défense de qqn",
+      "встать на защиту кого-то"
+    ],
+    [
+      "laisser qqn gérer ses problèmes lui-même",
+      "дать кому-то самому решать свои проблемы"
+    ],
+    [
+      "nos gosses (fam.)",
+      "наши дети (разг.)"
+    ],
+    [
+      "le pauvre !",
+      "бедняга!"
+    ],
+    [
+      "Ça fait du bien de pouvoir en parler à quelqu’un.",
+      "Как хорошо, что можно с кем-то об этом поговорить."
+    ],
+    [
+      "Ça va bien se passer.",
+      "Всё будет хорошо."
+    ],
+    [
+      "Ça va s’arranger.",
+      "Всё наладится."
+    ],
+    [
+      "bienveillant(e)",
+      "доброжелательный"
+    ],
+    [
+      "à l’écoute",
+      "внимательно выслушивающий"
+    ],
+    [
+      "impliqué(e)",
+      "вовлечённый, увлечённо участвующий"
+    ],
+    [
+      "rassurer",
+      "успокаивать"
+    ],
+    [
+      "rassurant(e)",
+      "успокаивающий"
+    ],
+    [
+      "encourager",
+      "подбадривать, поддерживать"
+    ],
+    [
+      "l’état d’esprit",
+      "настрой, состояние духа"
+    ],
+    [
+      "hésitant(e)",
+      "колеблющийся"
+    ],
+    [
+      "compatissant(e)",
+      "сочувствующий"
+    ],
+    [
+      "compatir",
+      "сочувствовать"
+    ],
+    [
+      "inquiet, inquiète",
+      "обеспокоенный"
+    ],
+    [
+      "l’inquiétude",
+      "беспокойство (есть конкретная причина)"
+    ],
+    [
+      "anxieux, anxieuse",
+      "тревожный"
+    ],
+    [
+      "l’anxiété",
+      "тревожность (часто без явной причины)"
+    ],
+    [
+      "la peur",
+      "страх, испуг"
+    ],
+    [
+      "avoir peur de",
+      "бояться"
+    ],
+    [
+      "la raison majeure",
+      "главная причина"
+    ],
+    [
+      "l’école maternelle",
+      "детский сад (школа с 3 лет)"
+    ],
+    [
+      "l’école primaire",
+      "начальная школа"
+    ],
+    [
+      "le collège",
+      "средняя школа (6e–3e)"
+    ],
+    [
+      "être en troisième",
+      "быть в 3e (последний класс коллежа)"
+    ],
+    [
+      "le lycée",
+      "лицей (старшие классы)"
+    ],
+    [
+      "changer d’école",
+      "сменить школу"
+    ],
+    [
+      "un bâtiment",
+      "здание"
+    ],
+    [
+      "s’intégrer dans un nouveau groupe",
+      "влиться в новый коллектив"
+    ],
+    [
+      "rétablir de bonnes relations",
+      "восстановить хорошие отношения"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Разговор о школьной ситуации",
+      "size": 24
+    },
+    {
+      "title": "Состояние и эмоции",
+      "size": 11
+    },
+    {
+      "title": "Школа во Франции",
+      "size": 9
+    }
+  ],
+  "notes": [
+    [
+      "un mois pile",
+      "ровно месяц"
+    ],
+    [
+      "à huit heures pile",
+      "ровно в восемь"
+    ],
+    [
+      "la confiance",
+      "доверие"
+    ],
+    [
+      "la confidence",
+      "доверенный секрет, признание"
+    ],
+    [
+      "être sûr(e) de soi / avoir confiance en soi",
+      "быть уверенным в себе"
+    ],
+    [
+      "l’examinateur",
+      "экзаменатор"
+    ],
+    [
+      "l’examinatrice",
+      "экзаменаторша"
+    ],
+    [
+      "les épreuves (f)",
+      "части (испытания) экзамена"
+    ],
+    [
+      "la production orale",
+      "устная часть"
+    ],
+    [
+      "la production écrite",
+      "письменная часть"
+    ],
+    [
+      "la compréhension orale",
+      "аудирование"
+    ],
+    [
+      "de manière plus sophistiquée",
+      "более изысканно, сложно"
+    ],
+    [
+      "un imprévu",
+      "непредвиденная ситуация"
+    ],
+    [
+      "embêter",
+      "донимать, дразнить"
+    ],
+    [
+      "les répercussions (f)",
+      "последствия"
+    ]
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Пересказ разговора с близким человеком",
+    "instruction": "Перескажите недавний разговор с близким человеком в 8–10 предложениях. Передайте, что вам сказали, о чём спросили и что вы ответили. Используйте косвенную речь в прошедшем времени и отправьте работу преподавателю на проверку.",
+    "prompts": [
+      "С кем вы разговаривали?",
+      "Когда состоялся разговор?",
+      "С чего он начался?",
+      "Какую новость или мысль вам сообщили?",
+      "Что вам рассказали о событиях до разговора?",
+      "Какой вопрос вам задали?",
+      "Что вы ответили?",
+      "Говорили ли вы о том, что будет дальше?",
+      "Как собеседник отреагировал на ваш ответ?",
+      "Чем закончился разговор?"
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "moods",
+      "title": "Определите состояние говорящего",
+      "instruction": "Подберите прилагательное по ситуации. Первые шесть ответов возьмите из списка «sûr de lui, hésitant, compatissante, inquiète, anxieuse, rassurante».",
+      "items": [
+        {
+          "q": "Elle dit : « Je suis vraiment désolée pour Tom, le pauvre. » Elle est ___ .",
+          "answers": [
+            "compatissante"
+          ]
+        },
+        {
+          "q": "Il dit : « Je ne sais pas trop, je ne sais pas si ça va nous aider. » Il est ___ .",
+          "answers": [
+            "hésitant"
+          ]
+        },
+        {
+          "q": "Elle dit : « Ne t’en fais pas, ça va s’arranger. » Elle est ___ .",
+          "answers": [
+            "rassurante"
+          ]
+        },
+        {
+          "q": "Il dit : « C’est la bonne décision, j’en suis certain. » Il est ___ .",
+          "answers": [
+            "sûr de lui"
+          ]
+        },
+        {
+          "q": "Ma fille n’a pas appelé, je ne sais pas où elle est. Je suis ___ . La personne qui parle est la mère.",
+          "answers": [
+            "inquiète"
+          ]
+        },
+        {
+          "q": "Elle a souvent peur sans raison précise, elle est ___ .",
+          "answers": [
+            "anxieuse"
+          ]
+        },
+        {
+          "q": "Представители сразу откликнулись на просьбу. Как их описать? Ils sont ___ (быстро реагирующие).",
+          "answers": [
+            "réactifs"
+          ],
+          "options": [
+            "hésitants",
+            "réactifs",
+            "anxieux"
+          ]
+        },
+        {
+          "q": "Она внимательно выслушивает родителей. Elle est ___ (внимательно выслушивает).",
+          "answers": [
+            "à l’écoute"
+          ],
+          "options": [
+            "à l’écoute",
+            "inquiète",
+            "hésitante"
+          ]
+        },
+        {
+          "q": "Она активно участвует в работе совета. Elle est ___ (вовлечена).",
+          "answers": [
+            "impliquée"
+          ],
+          "options": [
+            "compatissante",
+            "anxieuse",
+            "impliquée"
+          ]
+        },
+        {
+          "q": "Она доброжелательно относится к новым ученикам. Elle est ___ (доброжелательная).",
+          "answers": [
+            "bienveillante"
+          ],
+          "options": [
+            "anxieuse",
+            "bienveillante",
+            "hésitante"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "school-dialogue",
+      "title": "Разговор о школе",
+      "instruction": "Заполните пропуски по подсказкам. В заданиях с выбором отметьте подходящую реплику, а в последнем соберите фразу.",
+      "items": [
+        {
+          "q": "Des élèves de troisième ___ (донимали) des élèves plus jeunes.",
+          "answers": [
+            "embêtaient"
+          ]
+        },
+        {
+          "q": "Tom voulait ___ (предупредить тех, кто следит за дисциплиной).",
+          "answers": [
+            "prévenir les surveillants"
+          ]
+        },
+        {
+          "q": "Les élèves ___ (ему угрожали).",
+          "answers": [
+            "l’ont menacé"
+          ]
+        },
+        {
+          "q": "La psy lui a conseillé de ___ (связаться с FCPE).",
+          "answers": [
+            "prendre contact avec la FCPE"
+          ]
+        },
+        {
+          "q": "Cédric a peur que cela ___ (имело последствия для его сына). Используйте répercussions.",
+          "answers": [
+            "ait des répercussions sur son fils"
+          ]
+        },
+        {
+          "q": "Les parents représentants sont bienveillants et ___ (внимательно выслушивают).",
+          "answers": [
+            "à l’écoute"
+          ]
+        },
+        {
+          "q": "Elle va ___ (рассказать свою историю в передаче).",
+          "answers": [
+            "témoigner dans une émission"
+          ]
+        },
+        {
+          "q": "Ils veulent ___ (сохранить информацию в тайне).",
+          "answers": [
+            "garder des informations confidentielles"
+          ]
+        },
+        {
+          "q": "Кто-то просит вас не решать проблему за него. Выберите подходящее действие.",
+          "answers": [
+            "laisser cette personne gérer ses problèmes elle-même"
+          ],
+          "options": [
+            "prendre la défense de cette personne",
+            "laisser cette personne gérer ses problèmes elle-même",
+            "prévenir les surveillants"
+          ]
+        },
+        {
+          "q": "Соберите фразу «Они хотят восстановить хорошие отношения».",
+          "answers": [
+            "Ils veulent rétablir de bonnes relations."
+          ],
+          "pieces": [
+            "Ils veulent",
+            "rétablir",
+            "de bonnes relations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "title": "От разговора к пересказу",
+      "instruction": "Переведите фразы на французский. Используйте указанные конструкции, если они даны в задании.",
+      "items": [
+        {
+          "q": "Он сказал, что его сын больше с ними не разговаривает.",
+          "answers": [
+            "Il a dit que son fils ne leur parlait plus.",
+            "Il a dit que son fils ne parlait plus avec eux."
+          ]
+        },
+        {
+          "q": "Она спросила, что он об этом думает. Используйте en с penser.",
+          "answers": [
+            "Elle a demandé ce qu’il en pensait."
+          ]
+        },
+        {
+          "q": "Они хорошо знают друг друга с коллежа.",
+          "answers": [
+            "Ils se connaissent bien depuis le collège.",
+            "Elles se connaissent bien depuis le collège."
+          ]
+        },
+        {
+          "q": "Я не уверена в себе, когда говорю по-французски.",
+          "answers": [
+            "Je ne suis pas sûre de moi quand je parle français.",
+            "Je n’ai pas confiance en moi quand je parle français.",
+            "Quand je parle français, je ne suis pas sûre de moi.",
+            "Quand je parle français, je n’ai pas confiance en moi."
+          ]
+        },
+        {
+          "q": "Психолог посоветовал ему связаться с представителями родителей. Используйте prendre contact.",
+          "answers": [
+            "Le psychologue lui a conseillé de prendre contact avec les représentants des parents.",
+            "Le psy lui a conseillé de prendre contact avec les représentants des parents."
+          ]
+        },
+        {
+          "q": "Я получила результаты ровно через месяц. Используйте pile.",
+          "answers": [
+            "J’ai reçu les résultats un mois pile après.",
+            "J’ai reçu les résultats un mois pile plus tard.",
+            "Un mois pile après, j’ai reçu les résultats.",
+            "Un mois pile plus tard, j’ai reçu les résultats."
+          ]
+        },
+        {
+          "q": "Он хочет сменить школу. Используйте changer.",
+          "answers": [
+            "Il veut changer d’école."
+          ]
+        },
+        {
+          "q": "Всё наладится. Используйте s’arranger.",
+          "answers": [
+            "Ça va s’arranger.",
+            "Cela va s’arranger.",
+            "Ça s’arrangera.",
+            "Cela s’arrangera."
+          ]
+        },
+        {
+          "q": "Она хочет влиться в новый коллектив. Используйте s’intégrer и groupe.",
+          "answers": [
+            "Elle veut s’intégrer dans un nouveau groupe.",
+            "Elle veut s’intégrer à un nouveau groupe."
+          ]
+        },
+        {
+          "q": "Он боится говорить. Используйте avoir peur.",
+          "answers": [
+            "Il a peur de parler."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "sequence",
+      "title": "Согласование времён",
+      "rules": [
+        "После глагола сообщения в прошедшем présent переходит в imparfait, passé composé — в plus-que-parfait, futur simple — в conditionnel présent. В futur proche поставьте aller в imparfait. Imparfait, plus-que-parfait и conditionnel сохраняются. После глагола сообщения в настоящем сохраняйте исходное время."
+      ],
+      "examples": [
+        [
+          "Il a dit qu’il [[était]] content.",
+          "Он сказал, что доволен."
+        ],
+        [
+          "Il nous a raconté qu’il [[avait vu]] un groupe d’élèves.",
+          "Он рассказал нам, что видел группу учеников."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование времён",
+          "text": "После глагола сообщения в прошедшем présent переходит в imparfait, passé composé — в plus-que-parfait, futur simple — в conditionnel présent. В futur proche поставьте aller в imparfait. Imparfait, plus-que-parfait и conditionnel сохраняются. После глагола сообщения в настоящем сохраняйте исходное время.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il a dit qu’il [[était]] content.",
+              "Он сказал, что доволен."
+            ],
+            [
+              "Il nous a raconté qu’il [[avait vu]] un groupe d’élèves.",
+              "Он рассказал нам, что видел группу учеников."
+            ],
+            [
+              "Ils lui ont dit qu’il [[aurait]] de gros problèmes.",
+              "Они сказали ему, что у него будут большие проблемы."
+            ],
+            [
+              "Il leur a dit qu’il [[allait prévenir]] les surveillants.",
+              "Он сказал им, что собирается предупредить тех, кто следит за дисциплиной."
+            ],
+            [
+              "Il dit qu’il [[est]] content.",
+              "Он говорит, что доволен."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Время после глагола сообщения в прошедшем",
+              "columns": [
+                {
+                  "label": "Discours direct",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Discours indirect",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "présent",
+                  "imparfait"
+                ],
+                [
+                  "passé composé",
+                  "plus-que-parfait"
+                ],
+                [
+                  "futur simple",
+                  "conditionnel présent"
+                ],
+                [
+                  "futur proche",
+                  "aller à l’imparfait + infinitif"
+                ],
+                [
+                  "imparfait, plus-que-parfait, conditionnel",
+                  "imparfait, plus-que-parfait, conditionnel"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-sequence",
+          "title": "Согласование времён",
+          "instruction": "Запишите полную фразу в косвенной речи. В двух последних заданиях выберите и соберите ответ.",
+          "items": [
+            {
+              "q": "Lucie : « Les parents délégués ont l’air vraiment bien. » → Lucie a dit…",
+              "answers": [
+                "Lucie a dit que les parents délégués avaient l’air vraiment bien."
+              ]
+            },
+            {
+              "q": "Cédric : « J’ai témoigné dans une émission. » → Cédric a dit…",
+              "answers": [
+                "Cédric a dit qu’il avait témoigné dans une émission."
+              ]
+            },
+            {
+              "q": "Tom : « Je vais prévenir les surveillants. » → Tom a dit…",
+              "answers": [
+                "Tom a dit qu’il allait prévenir les surveillants."
+              ]
+            },
+            {
+              "q": "Les élèves à Tom : « Tu auras de gros problèmes. » → Les élèves lui ont dit…",
+              "answers": [
+                "Les élèves lui ont dit qu’il aurait de gros problèmes."
+              ]
+            },
+            {
+              "q": "Cédric : « Le psy m’a conseillé de contacter la FCPE. » → Cédric a dit…",
+              "answers": [
+                "Cédric a dit que le psy lui avait conseillé de contacter la FCPE."
+              ]
+            },
+            {
+              "q": "Lucie : « Ça va bien se passer. » → Lucie a dit…",
+              "answers": [
+                "Lucie a dit que ça allait bien se passer.",
+                "Lucie a dit que cela allait bien se passer."
+              ]
+            },
+            {
+              "q": "Cédric : « Je ne sais pas quoi faire. » → Cédric a dit…",
+              "answers": [
+                "Cédric a dit qu’il ne savait pas quoi faire."
+              ]
+            },
+            {
+              "q": "Tom : « J’avais peur de parler. » → Tom a dit…",
+              "answers": [
+                "Tom a dit qu’il avait peur de parler."
+              ]
+            },
+            {
+              "q": "Она говорит: « Je veux changer d’école. » Выберите пересказ с Elle dit.",
+              "answers": [
+                "Elle dit qu’elle veut changer d’école."
+              ],
+              "options": [
+                "Elle dit qu’elle voulait changer d’école.",
+                "Elle dit qu’elle veut changer d’école.",
+                "Elle dit qu’elle voudrait changer d’école."
+              ]
+            },
+            {
+              "q": "Соберите пересказ « Elle a dit : “J’avais déjà prévenu les surveillants.” »",
+              "answers": [
+                "Elle a dit qu’elle avait déjà prévenu les surveillants."
+              ],
+              "pieces": [
+                "Elle a dit",
+                "qu’elle avait déjà prévenu",
+                "les surveillants."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stems",
+      "title": "Основы imparfait и conditionnel",
+      "rules": [
+        "У обоих времён окончания -ais, -ais, -ait, -ions, -iez, -aient. Для imparfait возьмите форму nous в présent без -ons. У être особая основа ét-. Для conditionnel présent используйте основу futur simple."
+      ],
+      "examples": [
+        [
+          "Nous avons → j’[[avais]].",
+          "У нас есть → у меня было."
+        ],
+        [
+          "J’aurai → j’[[aurais]].",
+          "У меня будет → у меня было бы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Основы imparfait и conditionnel",
+          "text": "У обоих времён окончания -ais, -ais, -ait, -ions, -iez, -aient. Для imparfait возьмите форму nous в présent без -ons. У être особая основа ét-. Для conditionnel présent используйте основу futur simple.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Nous avons → j’[[avais]].",
+              "У нас есть → у меня было."
+            ],
+            [
+              "J’aurai → j’[[aurais]].",
+              "У меня будет → у меня было бы."
+            ],
+            [
+              "Il a dit qu’il [[était]] inquiet.",
+              "Он сказал, что был обеспокоен."
+            ],
+            [
+              "Elle a dit qu’elle [[reviendrait]] la semaine suivante.",
+              "Она сказала, что вернётся на следующей неделе."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы avoir",
+              "columns": [
+                {
+                  "label": "Pronom",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Imparfait",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Conditionnel présent",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "j’",
+                  "avais",
+                  "aurais"
+                ],
+                [
+                  "tu",
+                  "avais",
+                  "aurais"
+                ],
+                [
+                  "il / elle",
+                  "avait",
+                  "aurait"
+                ],
+                [
+                  "nous",
+                  "avions",
+                  "aurions"
+                ],
+                [
+                  "vous",
+                  "aviez",
+                  "auriez"
+                ],
+                [
+                  "ils / elles",
+                  "avaient",
+                  "auraient"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-stems",
+          "title": "Основы imparfait и conditionnel",
+          "instruction": "Заполните пропуски указанной формой. В последних двух заданиях выберите и соберите фразу.",
+          "items": [
+            {
+              "q": "Penser, imparfait, je → ___ souvent à cette idée.",
+              "answers": [
+                "Je pensais"
+              ]
+            },
+            {
+              "q": "Penser, conditionnel présent, vous → Qu’en ___ ? Используйте инверсию.",
+              "answers": [
+                "penseriez-vous"
+              ]
+            },
+            {
+              "q": "Avoir, imparfait, ils → Ils ___ peur de parler.",
+              "answers": [
+                "avaient"
+              ]
+            },
+            {
+              "q": "Avoir, conditionnel présent, elle → Elle a dit qu’elle ___ peur de parler.",
+              "answers": [
+                "aurait"
+              ]
+            },
+            {
+              "q": "Aller, imparfait, nous → Nous ___ au collège.",
+              "answers": [
+                "allions"
+              ]
+            },
+            {
+              "q": "Aller, conditionnel présent, nous → Nous ___ au collège.",
+              "answers": [
+                "irions"
+              ]
+            },
+            {
+              "q": "Revenir, conditionnel présent, tu → Tu ___ le lendemain.",
+              "answers": [
+                "reviendrais"
+              ]
+            },
+            {
+              "q": "Être, imparfait, elles → Elles ___ inquiètes.",
+              "answers": [
+                "étaient"
+              ]
+            },
+            {
+              "q": "Он собирался позвонить. Выберите форму aller в imparfait.",
+              "answers": [
+                "Il allait appeler."
+              ],
+              "options": [
+                "Il irait appeler.",
+                "Il allait appeler.",
+                "Il ira appeler."
+              ]
+            },
+            {
+              "q": "Соберите «Она сказала, что у неё будут проблемы».",
+              "answers": [
+                "Elle a dit qu’elle aurait des problèmes."
+              ],
+              "pieces": [
+                "Elle a dit",
+                "qu’elle aurait",
+                "des problèmes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pqp",
+      "title": "Plus-que-parfait",
+      "rules": [
+        "Поставьте avoir или être в imparfait и добавьте причастие. Выбирайте вспомогательный глагол и согласуйте причастие по тем же правилам, что и в passé composé."
+      ],
+      "examples": [
+        [
+          "Il [[avait vu]] un groupe d’élèves.",
+          "Он видел группу учеников."
+        ],
+        [
+          "Elle [[était venue]].",
+          "Она приходила."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Plus-que-parfait",
+          "text": "Поставьте avoir или être в imparfait и добавьте причастие. Выбирайте вспомогательный глагол и согласуйте причастие по тем же правилам, что и в passé composé.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il [[avait vu]] un groupe d’élèves.",
+              "Он видел группу учеников."
+            ],
+            [
+              "Elle [[était venue]].",
+              "Она приходила."
+            ],
+            [
+              "Ils [[s’étaient disputés]].",
+              "Они поссорились."
+            ],
+            [
+              "Il [[avait parlé]] au directeur.",
+              "Он поговорил с директором."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Образование plus-que-parfait",
+              "columns": [
+                {
+                  "label": "Auxiliaire à l’imparfait",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Participe passé",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Plus-que-parfait",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "avait",
+                  "vu",
+                  "il avait vu"
+                ],
+                [
+                  "était",
+                  "venue",
+                  "elle était venue"
+                ],
+                [
+                  "s’étaient",
+                  "disputés",
+                  "ils s’étaient disputés"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-pqp",
+          "title": "Plus-que-parfait",
+          "instruction": "Заполните пропуски в plus-que-parfait. В последних заданиях следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Il a vu un groupe d’élèves. → Il ___ un groupe d’élèves.",
+              "answers": [
+                "avait vu"
+              ]
+            },
+            {
+              "q": "Elle est venue. → Elle ___ .",
+              "answers": [
+                "était venue"
+              ]
+            },
+            {
+              "q": "Ils se sont disputés. → Ils ___ .",
+              "answers": [
+                "s’étaient disputés"
+              ]
+            },
+            {
+              "q": "Nous avons changé d’école. → Nous ___ (сменили школу).",
+              "answers": [
+                "avions changé d’école"
+              ]
+            },
+            {
+              "q": "Elles se sont appelées. → Elles ___ .",
+              "answers": [
+                "s’étaient appelées"
+              ]
+            },
+            {
+              "q": "Tu as prévenu les surveillants. → Tu ___ (предупредил тех, кто следит за дисциплиной).",
+              "answers": [
+                "avais prévenu les surveillants"
+              ]
+            },
+            {
+              "q": "Vous avez témoigné dans une émission. → Vous ___ (рассказали свою историю в передаче).",
+              "answers": [
+                "aviez témoigné dans une émission"
+              ]
+            },
+            {
+              "q": "Lucie et Maëlle sont venues. Выберите форму plus-que-parfait.",
+              "answers": [
+                "Lucie et Maëlle étaient venues."
+              ],
+              "options": [
+                "Lucie et Maëlle avaient venu.",
+                "Lucie et Maëlle étaient venu.",
+                "Lucie et Maëlle étaient venues."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Он сказал, что поговорил с директором».",
+              "answers": [
+                "Il a dit qu’il avait parlé au directeur."
+              ],
+              "pieces": [
+                "Il a dit",
+                "qu’il avait parlé",
+                "au directeur."
+              ]
+            },
+            {
+              "q": "Передайте в косвенной речи « Elle a expliqué : “J’ai reçu les résultats.” »",
+              "answers": [
+                "Elle a expliqué qu’elle avait reçu les résultats."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Местоимения в пересказе",
+      "rules": [
+        "При пересказе выбирайте личные и притяжательные формы по тому, кто теперь говорит, о ком идёт речь и кому была адресована реплика. Например, mon становится son, если речь о сыне другого человека."
+      ],
+      "examples": [
+        [
+          "Il a dit qu’[[il]] parlait à [[son]] fils.",
+          "Он сказал, что разговаривал со своим сыном."
+        ],
+        [
+          "Cédric a dit que [[son]] fils ne [[leur]] parlait plus.",
+          "Седрик сказал, что его сын больше с ними не разговаривает."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимения в пересказе",
+          "text": "При пересказе выбирайте личные и притяжательные формы по тому, кто теперь говорит, о ком идёт речь и кому была адресована реплика. Например, mon становится son, если речь о сыне другого человека.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il a dit qu’[[il]] parlait à [[son]] fils.",
+              "Он сказал, что разговаривал со своим сыном."
+            ],
+            [
+              "Cédric a dit que [[son]] fils ne [[leur]] parlait plus.",
+              "Седрик сказал, что его сын больше с ними не разговаривает."
+            ],
+            [
+              "Il [[leur]] a dit qu’[[il]] allait prévenir les surveillants.",
+              "Он сказал им, что предупредит тех, кто следит за дисциплиной."
+            ],
+            [
+              "Cédric a dit que le psy [[lui]] avait conseillé de contacter la FCPE.",
+              "Седрик сказал, что психолог посоветовал ему связаться с FCPE."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-pronouns",
+          "title": "Местоимения в пересказе",
+          "instruction": "Вставьте подходящее местоимение или притяжательное слово. В последних заданиях выберите, соберите или запишите полную фразу.",
+          "items": [
+            {
+              "q": "Lucie : « Ma fille est inquiète. » → Lucie a dit que ___ fille était inquiète.",
+              "answers": [
+                "sa"
+              ]
+            },
+            {
+              "q": "Tom : « Mes parents sont à l’écoute. » → Tom a dit que ___ parents étaient à l’écoute.",
+              "answers": [
+                "ses"
+              ]
+            },
+            {
+              "q": "Tom à ses parents : « Je vous appelle ce soir. » → Tom a dit à ses parents qu’il ___ appelait ce soir-là.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Lucie à Tom : « Je te parle. » → Lucie a dit à Tom qu’elle ___ parlait.",
+              "answers": [
+                "lui"
+              ]
+            },
+            {
+              "q": "Cédric et Lucie : « Nous hésitons. » → Cédric et Lucie ont dit qu’___ hésitaient.",
+              "answers": [
+                "ils"
+              ]
+            },
+            {
+              "q": "Tom m’a dit : « Tu es à l’écoute. » → Tom m’a dit que ___ (я внимательно выслушиваю).",
+              "answers": [
+                "j’étais à l’écoute"
+              ]
+            },
+            {
+              "q": "Lucie à Cédric : « Ton fils va mieux. » → Lucie a dit à Cédric que ___ fils allait mieux.",
+              "answers": [
+                "son"
+              ]
+            },
+            {
+              "q": "Les parents : « Notre fils a peur. » Выберите пересказ.",
+              "answers": [
+                "Ils ont dit que leur fils avait peur."
+              ],
+              "options": [
+                "Ils ont dit que son fils avait peur.",
+                "Ils ont dit que notre fils avait peur.",
+                "Ils ont dit que leur fils avait peur."
+              ]
+            },
+            {
+              "q": "Соберите пересказ « Cédric a dit : “Mon fils change d’école.” »",
+              "answers": [
+                "Cédric a dit que son fils changeait d’école."
+              ],
+              "pieces": [
+                "Cédric a dit",
+                "que son fils",
+                "changeait d’école."
+              ]
+            },
+            {
+              "q": "Перескажите « Tom nous a dit : “Je vais vous appeler.” »",
+              "answers": [
+                "Tom nous a dit qu’il allait nous appeler."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "time-markers",
+      "title": "Указатели времени",
+      "rules": [
+        "При пересказе с другой временной точки соотнесите указатель времени с моментом исходной реплики. Например, hier становится la veille, а demain — le lendemain."
+      ],
+      "examples": [
+        [
+          "Il m’a dit qu’il partait [[le lendemain]].",
+          "Он сказал мне, что уезжает на следующий день."
+        ],
+        [
+          "Elle a expliqué qu’elle l’avait vu [[la veille]].",
+          "Она объяснила, что видела его накануне."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Указатели времени",
+          "text": "При пересказе с другой временной точки соотнесите указатель времени с моментом исходной реплики. Например, hier становится la veille, а demain — le lendemain.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il m’a dit qu’il partait [[le lendemain]].",
+              "Он сказал мне, что уезжает на следующий день."
+            ],
+            [
+              "Elle a expliqué qu’elle l’avait vu [[la veille]].",
+              "Она объяснила, что видела его накануне."
+            ],
+            [
+              "Il a annoncé qu’il avait un rendez-vous [[ce jour-là]].",
+              "Он объявил, что в тот день у него встреча."
+            ],
+            [
+              "Elle a dit qu’elle reviendrait [[la semaine suivante]].",
+              "Она сказала, что вернётся на следующей неделе."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Указатели времени при пересказе",
+              "columns": [
+                {
+                  "label": "Discours direct",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Discours indirect",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "aujourd’hui",
+                  "ce jour-là"
+                ],
+                [
+                  "hier",
+                  "la veille"
+                ],
+                [
+                  "demain",
+                  "le lendemain"
+                ],
+                [
+                  "maintenant",
+                  "à ce moment-là"
+                ],
+                [
+                  "ce soir",
+                  "ce soir-là"
+                ],
+                [
+                  "la semaine prochaine",
+                  "la semaine suivante"
+                ],
+                [
+                  "la semaine dernière",
+                  "la semaine précédente"
+                ],
+                [
+                  "il y a deux jours",
+                  "deux jours plus tôt / deux jours avant"
+                ],
+                [
+                  "dans deux jours",
+                  "deux jours plus tard / deux jours après"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-time-markers",
+          "title": "Указатели времени",
+          "instruction": "Передайте первые пять реплик в косвенной речи. Затем заполните пропуски, выберите указатель времени и соберите фразу. Представьте, что вы пересказываете разговор позже.",
+          "items": [
+            {
+              "q": "Il m’a dit : « Je pars demain. »",
+              "answers": [
+                "Il m’a dit qu’il partait le lendemain."
+              ]
+            },
+            {
+              "q": "Elle a expliqué : « Je l’ai vu hier. »",
+              "answers": [
+                "Elle a expliqué qu’elle l’avait vu la veille."
+              ]
+            },
+            {
+              "q": "Il a annoncé : « J’ai un rendez-vous aujourd’hui. »",
+              "answers": [
+                "Il a annoncé qu’il avait un rendez-vous ce jour-là."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Je reviendrai la semaine prochaine. »",
+              "answers": [
+                "Elle a dit qu’elle reviendrait la semaine suivante."
+              ]
+            },
+            {
+              "q": "Il a raconté : « Il y a deux jours, j’ai parlé au directeur. »",
+              "answers": [
+                "Il a raconté que deux jours plus tôt, il avait parlé au directeur.",
+                "Il a raconté qu’il avait parlé au directeur deux jours plus tôt.",
+                "Il a raconté que deux jours avant, il avait parlé au directeur.",
+                "Il a raconté qu’il avait parlé au directeur deux jours avant."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Maintenant, je suis inquiète. » → Elle a dit qu’elle était inquiète ___ .",
+              "answers": [
+                "à ce moment-là"
+              ]
+            },
+            {
+              "q": "Il a dit : « Je vais appeler ce soir. » → Il a dit qu’il allait appeler ___ .",
+              "answers": [
+                "ce soir-là"
+              ]
+            },
+            {
+              "q": "Elle a expliqué : « J’ai changé d’école la semaine dernière. » → Elle a expliqué qu’elle avait changé d’école ___ .",
+              "answers": [
+                "la semaine précédente"
+              ]
+            },
+            {
+              "q": "Il a dit : « Je reviendrai dans deux jours. » Выберите указатель времени для пересказа.",
+              "answers": [
+                "deux jours plus tard"
+              ],
+              "options": [
+                "deux jours plus tôt",
+                "la veille",
+                "deux jours plus tard"
+              ]
+            },
+            {
+              "q": "Соберите пересказ « Elle a dit : “Je vais témoigner ce soir.” »",
+              "answers": [
+                "Elle a dit qu’elle allait témoigner ce soir-là."
+              ],
+              "pieces": [
+                "Elle a dit",
+                "qu’elle allait témoigner",
+                "ce soir-là."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Косвенные вопросы",
+      "rules": [
+        "Общий вопрос вводите с si. Заменяйте qu’est-ce que на ce que, а qu’est-ce qui на ce qui. Остальные вопросительные слова сохраняйте. Используйте прямой порядок слов, убирайте est-ce que и заканчивайте пересказ точкой."
+      ],
+      "examples": [
+        [
+          "Il a demandé [[si je venais]].",
+          "Он спросил, приду ли я."
+        ],
+        [
+          "Frank a demandé à Luca [[ce qu’il aimait]] au collège.",
+          "Франк спросил Луку, что ему нравится в коллеже."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Косвенные вопросы",
+          "text": "Общий вопрос вводите с si. Заменяйте qu’est-ce que на ce que, а qu’est-ce qui на ce qui. Остальные вопросительные слова сохраняйте. Используйте прямой порядок слов, убирайте est-ce que и заканчивайте пересказ точкой.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il a demandé [[si je venais]].",
+              "Он спросил, приду ли я."
+            ],
+            [
+              "Frank a demandé à Luca [[ce qu’il aimait]] au collège.",
+              "Франк спросил Луку, что ему нравится в коллеже."
+            ],
+            [
+              "Il lui a demandé [[pourquoi elle pleurait]].",
+              "Он спросил её, почему она плачет."
+            ],
+            [
+              "La psy a demandé à Cédric [[ce qui s’était passé]].",
+              "Психолог спросила Седрика, что случилось."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как начать косвенный вопрос",
+              "columns": [
+                {
+                  "label": "Discours direct",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Discours indirect",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "question fermée",
+                  "si"
+                ],
+                [
+                  "qu’est-ce que",
+                  "ce que"
+                ],
+                [
+                  "qu’est-ce qui",
+                  "ce qui"
+                ],
+                [
+                  "pourquoi, quand, où, comment, combien",
+                  "pourquoi, quand, où, comment, combien"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-questions",
+          "title": "Косвенные вопросы",
+          "instruction": "Передайте вопросы в косвенной речи. В заданиях с выбором, переводом и сборкой следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Lucie à Cédric : « Ton fils va mieux ? » → Lucie a demandé à Cédric…",
+              "answers": [
+                "Lucie a demandé à Cédric si son fils allait mieux."
+              ]
+            },
+            {
+              "q": "Frank à Luca : « Qu’est-ce que tu aimes au collège ? » → Frank a demandé à Luca…",
+              "answers": [
+                "Frank a demandé à Luca ce qu’il aimait au collège."
+              ]
+            },
+            {
+              "q": "Cédric à Tom : « Pourquoi tu ne veux plus aller au collège ? » → Cédric a demandé à Tom…",
+              "answers": [
+                "Cédric a demandé à Tom pourquoi il ne voulait plus aller au collège."
+              ]
+            },
+            {
+              "q": "La psy à Cédric : « Qu’est-ce qui s’est passé ? » → La psy a demandé à Cédric…",
+              "answers": [
+                "La psy a demandé à Cédric ce qui s’était passé."
+              ]
+            },
+            {
+              "q": "Lucie à Cédric : « Vous avez réussi à le faire parler ? » Vous désigne Cédric et ses proches. → Lucie a demandé à Cédric…",
+              "answers": [
+                "Lucie a demandé à Cédric s’ils avaient réussi à le faire parler."
+              ]
+            },
+            {
+              "q": "Nicolas à Maëlle : « Où est-ce que tu as rencontré ces élèves ? » → Nicolas a demandé à Maëlle…",
+              "answers": [
+                "Nicolas a demandé à Maëlle où elle avait rencontré ces élèves."
+              ]
+            },
+            {
+              "q": "Elle m’a demandé : « Quand vas-tu prévenir les surveillants ? »",
+              "answers": [
+                "Elle m’a demandé quand j’allais prévenir les surveillants."
+              ]
+            },
+            {
+              "q": "Il m’a demandé : « Est-ce que tu as peur ? » Выберите пересказ.",
+              "answers": [
+                "Il m’a demandé si j’avais peur."
+              ],
+              "options": [
+                "Il m’a demandé est-ce que j’avais peur.",
+                "Il m’a demandé si j’avais peur.",
+                "Il m’a demandé ce que j’avais peur."
+              ]
+            },
+            {
+              "q": "Переведите «Она спросила его, сколько учеников он видел». Начните с Elle lui a demandé.",
+              "answers": [
+                "Elle lui a demandé combien d’élèves il avait vus."
+              ]
+            },
+            {
+              "q": "Соберите пересказ « Elle lui a demandé : “Comment as-tu réagi ?” »",
+              "answers": [
+                "Elle lui a demandé comment il avait réagi."
+              ],
+              "pieces": [
+                "Elle lui a demandé",
+                "comment il",
+                "avait réagi."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penser",
+      "title": "Penser à и penser de",
+      "rules": [
+        "Используйте penser à, когда мысленно возвращаетесь к человеку или теме. Для темы можно использовать y. В вопросе о мнении употребляйте penser de. Если тема уже названа, замените de с дополнением на en."
+      ],
+      "examples": [
+        [
+          "Je pense souvent [[à mon fils]].",
+          "Я часто думаю о своём сыне."
+        ],
+        [
+          "Qu’est-ce que tu penses [[de cette idée]] ?",
+          "Что ты думаешь об этой идее?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Penser à и penser de",
+          "text": "Используйте penser à, когда мысленно возвращаетесь к человеку или теме. Для темы можно использовать y. В вопросе о мнении употребляйте penser de. Если тема уже названа, замените de с дополнением на en.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je pense souvent [[à mon fils]].",
+              "Я часто думаю о своём сыне."
+            ],
+            [
+              "Qu’est-ce que tu penses [[de cette idée]] ?",
+              "Что ты думаешь об этой идее?"
+            ],
+            [
+              "J’[[y]] pense.",
+              "Я об этом думаю."
+            ],
+            [
+              "Qu’[[en]] penses-tu ?",
+              "Что ты об этом думаешь?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-penser",
+          "title": "Penser à и penser de",
+          "instruction": "Дополните или преобразуйте фразы. В заданиях по ситуации выберите, соберите или переведите ответ.",
+          "items": [
+            {
+              "q": "Je pense souvent ___ (о сыне). Используйте mon.",
+              "answers": [
+                "à mon fils"
+              ]
+            },
+            {
+              "q": "Que pensez-vous ___ (об этой идее)?",
+              "answers": [
+                "de cette idée"
+              ]
+            },
+            {
+              "q": "Je pense à cette émission. → ___ . Замените à cette émission на y.",
+              "answers": [
+                "J’y pense."
+              ]
+            },
+            {
+              "q": "Que penses-tu de ces résultats ? Задайте тот же вопрос с en.",
+              "answers": [
+                "Qu’en penses-tu ?",
+                "Qu’est-ce que tu en penses ?",
+                "Tu en penses quoi ?"
+              ]
+            },
+            {
+              "q": "Il pense souvent aux répercussions. → ___ . Замените aux répercussions на y.",
+              "answers": [
+                "Il y pense souvent."
+              ]
+            },
+            {
+              "q": "Elle a demandé ce qu’il pensait de cette idée. → ___ . Замените de cette idée на en.",
+              "answers": [
+                "Elle a demandé ce qu’il en pensait."
+              ]
+            },
+            {
+              "q": "Она рассказала о передаче. Спросите её мнение о передаче.",
+              "answers": [
+                "Qu’est-ce que tu en penses ?"
+              ],
+              "options": [
+                "Est-ce que tu y penses ?",
+                "Qu’est-ce que tu en penses ?",
+                "Est-ce que tu as peur d’en parler ?"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я часто думаю об этом здании».",
+              "answers": [
+                "Je pense souvent à ce bâtiment."
+              ],
+              "pieces": [
+                "Je pense souvent",
+                "à ce bâtiment."
+              ]
+            },
+            {
+              "q": "Переведите «О чём вы думаете?» с penser à.",
+              "answers": [
+                "À quoi pensez-vous ?",
+                "À quoi est-ce que vous pensez ?",
+                "Vous pensez à quoi ?"
+              ]
+            },
+            {
+              "q": "Переведите «Что вы думаете об этой передаче?» с penser de.",
+              "answers": [
+                "Que pensez-vous de cette émission ?",
+                "Qu’est-ce que vous pensez de cette émission ?",
+                "Vous pensez quoi de cette émission ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reciprocal",
+      "title": "Взаимные действия",
+      "rules": [
+        "Чтобы сказать «друг друга» или «друг другу», поставьте nous, vous или se перед глаголом по подлежащему. При одном и том же местоимении взаимный смысл виден из контекста."
+      ],
+      "examples": [
+        [
+          "Ils [[se connaissent]] bien.",
+          "Они хорошо знают друг друга."
+        ],
+        [
+          "Nous [[nous appelons]] souvent.",
+          "Мы часто звоним друг другу."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Взаимные действия",
+          "text": "Чтобы сказать «друг друга» или «друг другу», поставьте nous, vous или se перед глаголом по подлежащему. При одном и том же местоимении взаимный смысл виден из контекста.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Ils [[se connaissent]] bien.",
+              "Они хорошо знают друг друга."
+            ],
+            [
+              "Nous [[nous appelons]] souvent.",
+              "Мы часто звоним друг другу."
+            ],
+            [
+              "Ils [[se connaissent]] bien depuis le collège.",
+              "Они хорошо знают друг друга с коллежа."
+            ],
+            [
+              "Ils [[s’étaient disputés]].",
+              "Они поссорились друг с другом."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-reciprocal",
+          "title": "Взаимные действия",
+          "instruction": "Переведите фразы с взаимным местоимением. В заданиях с выбором, сборкой и пропуском следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Они (мужчины) часто созваниваются. Используйте appeler.",
+              "answers": [
+                "Ils s’appellent souvent."
+              ]
+            },
+            {
+              "q": "Мы хорошо знаем друг друга. Используйте connaître.",
+              "answers": [
+                "Nous nous connaissons bien.",
+                "On se connaît bien."
+              ]
+            },
+            {
+              "q": "Вы знакомы друг с другом? Используйте connaître и vous.",
+              "answers": [
+                "Vous vous connaissez ?",
+                "Est-ce que vous vous connaissez ?",
+                "Vous connaissez-vous ?"
+              ]
+            },
+            {
+              "q": "Они (женщины) разговаривают друг с другом. Используйте parler.",
+              "answers": [
+                "Elles se parlent."
+              ]
+            },
+            {
+              "q": "Мы часто поддерживаем друг друга. Используйте encourager и nous.",
+              "answers": [
+                "Nous nous encourageons souvent."
+              ]
+            },
+            {
+              "q": "Два ученика больше не разговаривают друг с другом. В ответе начните с Les deux élèves.",
+              "answers": [
+                "Les deux élèves ne se parlent plus."
+              ]
+            },
+            {
+              "q": "Сёстры встречаются и разговаривают друг с другом. Какая фраза это передаёт?",
+              "answers": [
+                "Elles se parlent."
+              ],
+              "options": [
+                "Elle leur parle.",
+                "Elles lui parlent.",
+                "Elles se parlent."
+              ]
+            },
+            {
+              "q": "Соберите «Они знают друг друга с начальной школы».",
+              "answers": [
+                "Ils se connaissent depuis l’école primaire."
+              ],
+              "pieces": [
+                "Ils",
+                "se connaissent",
+                "depuis l’école primaire."
+              ]
+            },
+            {
+              "q": "Переведите «Они (женщины) вчера поссорились». Используйте se disputer.",
+              "answers": [
+                "Elles se sont disputées hier.",
+                "Hier, elles se sont disputées."
+              ]
+            },
+            {
+              "q": "Они звонят друг другу сегодня вечером. Вставьте всю конструкцию с appeler: Ils ___ (звонят друг другу) ce soir.",
+              "answers": [
+                "s’appellent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "influencer",
+      "title": "Дополнение с influencer",
+      "rules": [
+        "После influencer ставьте прямое дополнение. Существительное идёт сразу после глагола, а местоимение прямого дополнения ставится перед спрягаемым глаголом в простой форме: le, la, l’ или les."
+      ],
+      "examples": [
+        [
+          "Le stress [[influence les résultats]].",
+          "Стресс влияет на результаты."
+        ],
+        [
+          "Cette situation [[influence son état d’esprit]].",
+          "Эта ситуация влияет на его настрой."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Дополнение с influencer",
+          "text": "После influencer ставьте прямое дополнение. Существительное идёт сразу после глагола, а местоимение прямого дополнения ставится перед спрягаемым глаголом в простой форме: le, la, l’ или les.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Le stress [[influence les résultats]].",
+              "Стресс влияет на результаты."
+            ],
+            [
+              "Cette situation [[influence son état d’esprit]].",
+              "Эта ситуация влияет на его настрой."
+            ],
+            [
+              "Le stress [[l’influence]].",
+              "Стресс влияет на него."
+            ],
+            [
+              "Son état d’esprit [[influence sa décision]].",
+              "Его настрой влияет на его решение."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-influencer",
+          "title": "Дополнение с influencer",
+          "instruction": "Используйте influencer с прямым дополнением и следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Стресс влияет на результаты. Используйте influencer, le stress и les résultats.",
+              "answers": [
+                "Le stress influence les résultats."
+              ]
+            },
+            {
+              "q": "Тревожность влияет на её настрой. Используйте l’anxiété и état d’esprit.",
+              "answers": [
+                "L’anxiété influence son état d’esprit."
+              ]
+            },
+            {
+              "q": "Его настрой влияет на его решение. Используйте état d’esprit и décision.",
+              "answers": [
+                "Son état d’esprit influence sa décision."
+              ]
+            },
+            {
+              "q": "Выберите фразу «Страх влияет на его решение».",
+              "answers": [
+                "La peur influence sa décision."
+              ],
+              "options": [
+                "La peur influence sur sa décision.",
+                "La peur influence à sa décision.",
+                "La peur influence sa décision."
+              ]
+            },
+            {
+              "q": "Соберите «Эта ситуация влияет на результаты».",
+              "answers": [
+                "Cette situation influence les résultats."
+              ],
+              "pieces": [
+                "Cette situation",
+                "influence",
+                "les résultats."
+              ]
+            },
+            {
+              "q": "Les parents influencent Tom. Замените Tom на местоимение.",
+              "answers": [
+                "Les parents l’influencent."
+              ]
+            },
+            {
+              "q": "Son état d’esprit influence ses relations. Замените ses relations на местоимение.",
+              "answers": [
+                "Son état d’esprit les influence."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Le stress influence mes résultats. » Начните пересказ с Elle a dit.",
+              "answers": [
+                "Elle a dit que le stress influençait ses résultats."
+              ]
+            },
+            {
+              "q": "Les résultats influencent son état d’esprit. Замените son état d’esprit на местоимение.",
+              "answers": [
+                "Les résultats l’influencent."
+              ]
+            },
+            {
+              "q": "Спросите «Что влияет на ваши результаты?». Используйте influencer и vos résultats.",
+              "answers": [
+                "Qu’est-ce qui influence vos résultats ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "confidence",
+      "title": "Уверенность в себе",
+      "rules": [
+        "Используйте être sûr de или avoir confiance en с ударным местоимением, которое соответствует подлежащему: moi, toi, lui, elle, nous, vous, eux, elles. В обобщении употребляйте soi. Согласуйте sûr с подлежащим."
+      ],
+      "examples": [
+        [
+          "Je suis plus [[sûre de moi]].",
+          "Я стала увереннее в себе."
+        ],
+        [
+          "J’ai plus [[confiance en moi]].",
+          "Я больше верю в себя."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Уверенность в себе",
+          "text": "Используйте être sûr de или avoir confiance en с ударным местоимением, которое соответствует подлежащему: moi, toi, lui, elle, nous, vous, eux, elles. В обобщении употребляйте soi. Согласуйте sûr с подлежащим.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je suis plus [[sûre de moi]].",
+              "Я стала увереннее в себе."
+            ],
+            [
+              "J’ai plus [[confiance en moi]].",
+              "Я больше верю в себя."
+            ],
+            [
+              "Il est [[sûr de lui]].",
+              "Он уверен в себе."
+            ],
+            [
+              "Je ne suis pas [[sûre de moi]] quand je parle français.",
+              "Я не уверена в себе, когда говорю по-французски."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-confidence",
+          "title": "Уверенность в себе",
+          "instruction": "Используйте указанное выражение и подберите местоимение по подлежащему. В последних заданиях следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Вставьте выражение с sûr. Elle ___ (уверена в себе) quand elle parle français.",
+              "answers": [
+                "est sûre d’elle"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с confiance. Ils ___ (уверены в себе) au collège.",
+              "answers": [
+                "ont confiance en eux"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с sûr. Tu ___ (уверена в себе) pendant l’épreuve.",
+              "answers": [
+                "es sûre de toi"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с confiance. Nous ___ (уверены в себе) quand nous parlons français.",
+              "answers": [
+                "avons confiance en nous"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с sûr. Elles ___ (уверены в себе) dans le nouveau groupe.",
+              "answers": [
+                "sont sûres d’elles"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с confiance. Vous ___ (уверены в себе) pendant la production orale.",
+              "answers": [
+                "avez confiance en vous"
+              ]
+            },
+            {
+              "q": "Переведите «У него больше уверенности в себе». Используйте confiance.",
+              "answers": [
+                "Il a plus confiance en lui.",
+                "Il a davantage confiance en lui."
+              ]
+            },
+            {
+              "q": "Ученица говорит, что уверена в себе. Выберите подходящую реплику.",
+              "answers": [
+                "Je suis sûre de moi."
+              ],
+              "options": [
+                "Je suis sûre d’elle.",
+                "Je suis sûre de moi.",
+                "J’ai confiance de moi."
+              ]
+            },
+            {
+              "q": "Соберите «Чтобы выступить в передаче, нужно быть уверенным в себе».",
+              "answers": [
+                "Pour témoigner dans une émission, il faut être sûr de soi."
+              ],
+              "pieces": [
+                "Pour témoigner",
+                "dans une émission,",
+                "il faut",
+                "être sûr de soi."
+              ]
+            },
+            {
+              "q": "Передайте в косвенной речи: Elle a dit : « J’ai plus confiance en moi. »",
+              "answers": [
+                "Elle a dit qu’elle avait plus confiance en elle."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Un nouveau départ au collège",
+    "paragraphs": [
+      "Après avoir changé d’école, un élève avait du mal à {{0}} dans son nouveau groupe. Son père était {{1}} : son fils ne {{2}} parlait presque plus. Il lui a demandé {{3}} s’était passé et {{4}} il avait peur d’aller au collège. Le garçon a expliqué que des élèves l’{{5}} dans le couloir {{6}}.",
+      "Son père lui a dit qu’il {{7}} prendre contact avec les parents délégués. Au téléphone, une représentante {{8}} a écouté le père et l’a aidé à réfléchir. Elle lui a demandé ce qu’il {{9}} pensait et lui a rappelé que son fils pouvait {{10}} les surveillants. Le père lui a répondu qu’il en parlerait à son fils {{11}}.",
+      "Le soir, le garçon a dit qu’il {{12}} encore à ce qui s’était passé. Son père lui a répondu : « Ça va {{13}}. » Le garçon a finalement décidé de parler à un surveillant {{14}}. La semaine suivante, il a expliqué à son père qu’il {{15}} déjà parlé au surveillant et qu’il se sentait plus {{16}} de lui. Depuis, son père et lui {{17}} parlent plus souvent. Le garçon a maintenant plus {{18}} en lui et essaie de {{19}} de bonnes relations avec ses camarades."
+    ],
+    "gaps": [
+      {
+        "answer": "s’intégrer",
+        "options": [
+          "s’intégrer",
+          "prévenir",
+          "témoigner"
+        ]
+      },
+      {
+        "answer": "inquiet",
+        "options": [
+          "inquiète",
+          "inquiet",
+          "inquiéter"
+        ]
+      },
+      {
+        "answer": "lui",
+        "options": [
+          "les",
+          "le",
+          "lui"
+        ]
+      },
+      {
+        "answer": "ce qui",
+        "options": [
+          "qu’est-ce qui",
+          "ce qui",
+          "ce que"
+        ]
+      },
+      {
+        "answer": "si",
+        "options": [
+          "ce que",
+          "si",
+          "est-ce que"
+        ]
+      },
+      {
+        "answer": "avaient menacé",
+        "options": [
+          "avait menacé",
+          "avaient menacés",
+          "avaient menacé"
+        ]
+      },
+      {
+        "answer": "la veille",
+        "options": [
+          "la lendemain",
+          "la veille",
+          "ce veille-là"
+        ]
+      },
+      {
+        "answer": "allait",
+        "options": [
+          "allait",
+          "allaient",
+          "irait à"
+        ]
+      },
+      {
+        "answer": "à l’écoute",
+        "options": [
+          "anxieux",
+          "impliqué",
+          "à l’écoute"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "y",
+          "en",
+          "lui"
+        ]
+      },
+      {
+        "answer": "prévenir",
+        "options": [
+          "prévenu",
+          "prévenait",
+          "prévenir"
+        ]
+      },
+      {
+        "answer": "ce soir-là",
+        "options": [
+          "cette soir-là",
+          "ce soir-là",
+          "le soir-là"
+        ]
+      },
+      {
+        "answer": "pensait",
+        "options": [
+          "pensait",
+          "pensaient",
+          "penser"
+        ]
+      },
+      {
+        "answer": "s’arranger",
+        "options": [
+          "se passer bien de",
+          "s’arrange",
+          "s’arranger"
+        ]
+      },
+      {
+        "answer": "le lendemain",
+        "options": [
+          "la lendemain",
+          "le lendemain",
+          "à le lendemain"
+        ]
+      },
+      {
+        "answer": "avait",
+        "options": [
+          "avait",
+          "étaient",
+          "avaient"
+        ]
+      },
+      {
+        "answer": "sûr",
+        "options": [
+          "sûres",
+          "sûre",
+          "sûr"
+        ]
+      },
+      {
+        "answer": "se",
+        "options": [
+          "s’en",
+          "se",
+          "lui"
+        ]
+      },
+      {
+        "answer": "confiance",
+        "options": [
+          "confiance",
+          "confiance de",
+          "confiance à"
+        ]
+      },
+      {
+        "answer": "rétablir",
+        "options": [
+          "rétabli",
+          "rétablir à",
+          "rétablir"
+        ]
+      }
+    ]
+  }
+}

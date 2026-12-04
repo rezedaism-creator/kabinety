@@ -1,0 +1,2446 @@
+{
+  "id": "l20261115",
+  "date": "15 ноября",
+  "title": "Привычки, внешность и характер",
+  "subtitle": "Расскажите о привычках, опишите человека и объясните, как готовить вафли.",
+  "book": "Édito A1 · Unité 6 «Qu’est-ce qu’on fait aujourd’hui ?»",
+  "art": "house",
+  "vocab": [
+    [
+      "se coucher",
+      "ложиться спать"
+    ],
+    [
+      "se lever",
+      "вставать"
+    ],
+    [
+      "se brosser les dents",
+      "чистить зубы"
+    ],
+    [
+      "se doucher / prendre une douche",
+      "принимать душ"
+    ],
+    [
+      "prendre un bain",
+      "принимать ванну"
+    ],
+    [
+      "se maquiller",
+      "краситься"
+    ],
+    [
+      "s’habiller",
+      "одеваться"
+    ],
+    [
+      "se promener",
+      "гулять"
+    ],
+    [
+      "s’occuper des enfants",
+      "заниматься детьми"
+    ],
+    [
+      "rentrer à la maison",
+      "возвращаться домой"
+    ],
+    [
+      "prendre le petit-déjeuner",
+      "завтракать"
+    ],
+    [
+      "dîner",
+      "ужинать"
+    ],
+    [
+      "faire le ménage",
+      "убирать квартиру"
+    ],
+    [
+      "faire la vaisselle",
+      "мыть посуду"
+    ],
+    [
+      "faire la cuisine",
+      "готовить"
+    ],
+    [
+      "un lave-vaisselle",
+      "посудомоечная машина"
+    ],
+    [
+      "les sorties (f.)",
+      "выходы «в люди»: кино, театр, музей"
+    ],
+    [
+      "sortir",
+      "выходить, ходить куда-то"
+    ],
+    [
+      "le temps libre",
+      "свободное время"
+    ],
+    [
+      "la lecture",
+      "чтение"
+    ],
+    [
+      "dessiner ; la peinture",
+      "рисовать; живопись"
+    ],
+    [
+      "le bricolage",
+      "поделки, ремонт своими руками"
+    ],
+    [
+      "aller à un cours de dessin",
+      "ходить на курсы рисования"
+    ],
+    [
+      "écouter de la musique, la radio",
+      "слушать музыку, радио"
+    ],
+    [
+      "faire du jogging",
+      "бегать"
+    ],
+    [
+      "jouer aux jeux vidéo",
+      "играть в видеоигры"
+    ],
+    [
+      "jamais ; rarement ; parfois",
+      "никогда; редко; иногда"
+    ],
+    [
+      "de temps en temps ; souvent ; toujours",
+      "время от времени; часто; всегда"
+    ],
+    [
+      "tous les jours ; le week-end",
+      "каждый день; по выходным"
+    ],
+    [
+      "une qualité ; un défaut",
+      "достоинство; недостаток"
+    ],
+    [
+      "courageux, courageuse",
+      "смелый, смелая"
+    ],
+    [
+      "généreux, généreuse",
+      "щедрый, щедрая"
+    ],
+    [
+      "sérieux, sérieuse",
+      "серьёзный, серьёзная"
+    ],
+    [
+      "gentil, gentille",
+      "добрый, милый"
+    ],
+    [
+      "méchant, méchante",
+      "злой"
+    ],
+    [
+      "intelligent, intelligente",
+      "умный"
+    ],
+    [
+      "drôle ; sympa ; dynamique ; timide",
+      "весёлый, смешной; симпатичный; энергичный; робкий"
+    ],
+    [
+      "sociable ; stressé(e)",
+      "общительный; в стрессе"
+    ],
+    [
+      "apprécier",
+      "ценить"
+    ],
+    [
+      "les yeux bleus, verts, noirs, marron",
+      "глаза голубые, зелёные, чёрные, карие"
+    ],
+    [
+      "les cheveux blonds, bruns, roux, blancs",
+      "волосы светлые, тёмные, рыжие, седые"
+    ],
+    [
+      "les cheveux courts, longs",
+      "волосы короткие, длинные"
+    ],
+    [
+      "les cheveux raides, ondulés, frisés",
+      "волосы прямые, волнистые, кудрявые"
+    ],
+    [
+      "brun(e) ; blond(e) ; roux, rousse",
+      "брюнет(ка); блондин(ка); рыжий, рыжая"
+    ],
+    [
+      "chauve",
+      "лысый"
+    ],
+    [
+      "la barbe ; la moustache",
+      "борода; усы"
+    ],
+    [
+      "grand(e) ; petit(e) ; de taille moyenne",
+      "высокий; маленький; среднего роста"
+    ],
+    [
+      "mince",
+      "худой, стройный"
+    ],
+    [
+      "jeune ; vieux, vieille",
+      "молодой; старый"
+    ],
+    [
+      "beau, belle ; joli(e)",
+      "красивый; хорошенький"
+    ],
+    [
+      "prochain(e) ; dernier, dernière",
+      "следующий; последний"
+    ],
+    [
+      "une gaufre ; un gaufrier",
+      "вафля; вафельница"
+    ],
+    [
+      "la recette",
+      "рецепт"
+    ],
+    [
+      "des œufs ; de la farine ; du beurre",
+      "яйца; мука; масло"
+    ],
+    [
+      "du sucre ; de la vanille ; du kéfir",
+      "сахар; ваниль; кефир"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "chores-and-hobbies",
+      "title": "Дела и свободное время",
+      "instruction": "Выберите выражение, которое подходит по ситуации.",
+      "items": [
+        {
+          "q": "На столе грязные тарелки. Что нужно сделать?",
+          "answers": [
+            "faire la vaisselle"
+          ],
+          "options": [
+            "faire la vaisselle",
+            "faire du bricolage",
+            "faire du jogging"
+          ]
+        },
+        {
+          "q": "Вы кладёте грязные тарелки в машину. Как она называется?",
+          "answers": [
+            "un lave-vaisselle"
+          ],
+          "options": [
+            "un lave-vaisselle",
+            "un gaufrier",
+            "une recette"
+          ]
+        },
+        {
+          "q": "Вам нужно убрать квартиру.",
+          "answers": [
+            "faire le ménage"
+          ],
+          "options": [
+            "faire le ménage",
+            "faire de la peinture",
+            "jouer aux jeux vidéo"
+          ]
+        },
+        {
+          "q": "Готовите ужин для семьи.",
+          "answers": [
+            "faire la cuisine"
+          ],
+          "options": [
+            "faire la cuisine",
+            "faire la vaisselle",
+            "prendre le petit-déjeuner"
+          ]
+        },
+        {
+          "q": "Вы купили билеты в кино и музей. Как назвать этот вид досуга?",
+          "answers": [
+            "les sorties"
+          ],
+          "options": [
+            "les sorties",
+            "le temps libre",
+            "la lecture"
+          ]
+        },
+        {
+          "q": "Вечером вы открываете книгу.",
+          "answers": [
+            "la lecture"
+          ],
+          "options": [
+            "la lecture",
+            "la peinture",
+            "le bricolage"
+          ]
+        },
+        {
+          "q": "Вы чините дома полку своими руками.",
+          "answers": [
+            "le bricolage"
+          ],
+          "options": [
+            "le bricolage",
+            "les sorties",
+            "le jogging"
+          ]
+        },
+        {
+          "q": "Нужен прибор для приготовления вафель.",
+          "answers": [
+            "un gaufrier"
+          ],
+          "options": [
+            "un gaufrier",
+            "un lave-vaisselle",
+            "une gaufre"
+          ]
+        },
+        {
+          "q": "Вы хотите узнать, сколько муки добавить. Что открыть?",
+          "answers": [
+            "la recette"
+          ],
+          "options": [
+            "la recette",
+            "la lecture",
+            "la peinture"
+          ]
+        },
+        {
+          "q": "Вы гуляете с детьми и присматриваете за ними.",
+          "answers": [
+            "s’occuper des enfants"
+          ],
+          "options": [
+            "s’occuper des enfants",
+            "se coucher",
+            "prendre un bain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portrait-and-recipe",
+      "title": "Портрет и рецепт",
+      "instruction": "Переведите на французский. Для описания волос используйте avoir les cheveux.",
+      "items": [
+        {
+          "q": "Мой друг высокий и худой, у него короткие тёмные волосы и карие глаза.",
+          "answers": [
+            "Mon ami est grand et mince, il a les cheveux bruns et courts et les yeux marron.",
+            "Mon ami est grand et mince. Il a les cheveux courts et bruns et les yeux marron."
+          ]
+        },
+        {
+          "q": "У моей подруги очень длинные волнистые волосы. Она весёлая и добрая.",
+          "answers": [
+            "Mon amie a les cheveux très longs et ondulés. Elle est drôle et gentille.",
+            "Mon amie a les cheveux ondulés et très longs. Elle est gentille et drôle."
+          ]
+        },
+        {
+          "q": "Это красивый мужчина и старый друг моего брата.",
+          "answers": [
+            "C’est un bel homme et un vieil ami de mon frère."
+          ]
+        },
+        {
+          "q": "В следующий вторник я иду на курс французского.",
+          "answers": [
+            "Mardi prochain, je vais à un cours de français.",
+            "Je vais à un cours de français mardi prochain."
+          ]
+        },
+        {
+          "q": "В рецепте есть яйца, мука, немного сахара и немного ванили.",
+          "answers": [
+            "Dans la recette, il y a des œufs, de la farine, un peu de sucre et un peu de vanille.",
+            "Il y a des œufs, de la farine, un peu de sucre et un peu de vanille dans la recette."
+          ]
+        },
+        {
+          "q": "Я очень люблю вафли. Я готовлю их по субботам.",
+          "answers": [
+            "J’aime beaucoup les gaufres. Je les prépare le samedi.",
+            "J’aime beaucoup les gaufres. Je les prépare tous les samedis."
+          ]
+        },
+        {
+          "q": "Она рыжая и у неё голубые глаза.",
+          "answers": [
+            "Elle est rousse et elle a les yeux bleus.",
+            "Elle est rousse et a les yeux bleus."
+          ]
+        },
+        {
+          "q": "У него короткие прямые волосы.",
+          "answers": [
+            "Il a les cheveux courts et raides.",
+            "Il a les cheveux raides et courts."
+          ]
+        },
+        {
+          "q": "По выходным она рисует.",
+          "answers": [
+            "Le week-end, elle dessine.",
+            "Elle dessine le week-end."
+          ]
+        },
+        {
+          "q": "Я часто готовлю вафли.",
+          "answers": [
+            "Je prépare souvent des gaufres.",
+            "Je fais souvent des gaufres."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daily-phrases",
+      "title": "Дела, характер и внешность",
+      "instruction": "Соберите фразу по переводу.",
+      "items": [
+        {
+          "q": "У моего друга кудрявые волосы.",
+          "answers": [
+            "Mon ami a les cheveux frisés."
+          ],
+          "pieces": [
+            "Mon ami",
+            "a",
+            "les cheveux frisés."
+          ]
+        },
+        {
+          "q": "Моя подруга общительная и энергичная.",
+          "answers": [
+            "Mon amie est sociable et dynamique."
+          ],
+          "pieces": [
+            "Mon amie",
+            "est",
+            "sociable et dynamique."
+          ]
+        },
+        {
+          "q": "Он среднего роста.",
+          "answers": [
+            "Il est de taille moyenne."
+          ],
+          "pieces": [
+            "Il est",
+            "de",
+            "taille moyenne."
+          ]
+        },
+        {
+          "q": "У него борода и усы.",
+          "answers": [
+            "Il a une barbe et une moustache."
+          ],
+          "pieces": [
+            "Il a",
+            "une barbe",
+            "et une moustache."
+          ]
+        },
+        {
+          "q": "Её брат лысый.",
+          "answers": [
+            "Son frère est chauve."
+          ],
+          "pieces": [
+            "Son frère",
+            "est",
+            "chauve."
+          ]
+        },
+        {
+          "q": "Она серьёзная и щедрая.",
+          "answers": [
+            "Elle est sérieuse et généreuse."
+          ],
+          "pieces": [
+            "Elle est",
+            "sérieuse",
+            "et généreuse."
+          ]
+        },
+        {
+          "q": "Я время от времени занимаюсь рукоделием или ремонтом.",
+          "answers": [
+            "De temps en temps, je fais du bricolage."
+          ],
+          "pieces": [
+            "De temps en temps,",
+            "je fais",
+            "du bricolage."
+          ]
+        },
+        {
+          "q": "По вечерам он заботится о детях.",
+          "answers": [
+            "Le soir, il s’occupe des enfants."
+          ],
+          "pieces": [
+            "Le soir,",
+            "il s’occupe",
+            "des enfants."
+          ]
+        },
+        {
+          "q": "Я часто слушаю музыку.",
+          "answers": [
+            "J’écoute souvent de la musique."
+          ],
+          "pieces": [
+            "J’écoute",
+            "souvent",
+            "de la musique."
+          ]
+        },
+        {
+          "q": "У меня есть рецепт моей бабушки.",
+          "answers": [
+            "J’ai la recette de ma grand-mère."
+          ],
+          "pieces": [
+            "J’ai",
+            "la recette",
+            "de ma grand-mère."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "reflexives",
+      "title": "Возвратные глаголы",
+      "rules": [
+        "Выберите возвратное местоимение по подлежащему. Перед гласной или немым h используйте [[m’]], [[t’]], [[s’]]. В отрицании ставьте [[ne]] перед местоимением, а [[pas]] — после глагола. После aimer, préférer и других глаголов перед возвратным инфинитивом сохраняйте местоимение действующего лица. В présent у se promener пишите [[je me promène]], но [[nous nous promenons]] и [[vous vous promenez]]."
+      ],
+      "examples": [
+        [
+          "Je me couche tôt.",
+          "Я рано ложусь спать."
+        ],
+        [
+          "Je m’habille.",
+          "Я одеваюсь."
+        ],
+        [
+          "Elle ne se maquille pas tous les jours.",
+          "Она красится не каждый день."
+        ],
+        [
+          "Je préfère me coucher tôt.",
+          "Я предпочитаю ложиться спать рано."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Возвратные глаголы",
+          "text": "Выберите возвратное местоимение по подлежащему. Перед гласной или немым h используйте [[m’]], [[t’]], [[s’]]. В отрицании ставьте [[ne]] перед местоимением, а [[pas]] — после глагола. После aimer, préférer и других глаголов перед возвратным инфинитивом сохраняйте местоимение действующего лица. В présent у se promener пишите [[je me promène]], но [[nous nous promenons]] и [[vous vous promenez]].",
+          "examples": [
+            [
+              "Je [[me couche]] tôt.",
+              "Я рано ложусь спать."
+            ],
+            [
+              "Je [[m’habille]].",
+              "Я одеваюсь."
+            ],
+            [
+              "Elle [[ne se maquille pas]] tous les jours.",
+              "Она красится не каждый день."
+            ],
+            [
+              "Je préfère [[me coucher]] tôt.",
+              "Я предпочитаю ложиться спать рано."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Местоимения и формы настоящего времени",
+              "columns": [
+                {
+                  "label": "Подлежащее",
+                  "lang": "fr"
+                },
+                {
+                  "label": "se lever",
+                  "lang": "fr"
+                },
+                {
+                  "label": "s’habiller",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "[[me]] lève",
+                  "[[m’]]habille"
+                ],
+                [
+                  "tu",
+                  "[[te]] lèves",
+                  "[[t’]]habilles"
+                ],
+                [
+                  "il / elle / on",
+                  "[[se]] lève",
+                  "[[s’]]habille"
+                ],
+                [
+                  "nous",
+                  "[[nous]] levons",
+                  "[[nous]] habillons"
+                ],
+                [
+                  "vous",
+                  "[[vous]] levez",
+                  "[[vous]] habillez"
+                ],
+                [
+                  "ils / elles",
+                  "[[se]] lèvent",
+                  "[[s’]]habillent"
+                ]
+              ]
+            },
+            {
+              "title": "Основные возвратные глаголы",
+              "columns": [
+                {
+                  "label": "Инфинитив",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "se réveiller",
+                  "просыпаться"
+                ],
+                [
+                  "se lever",
+                  "вставать"
+                ],
+                [
+                  "se laver",
+                  "мыться, умываться"
+                ],
+                [
+                  "se doucher",
+                  "принимать душ"
+                ],
+                [
+                  "se brosser les dents",
+                  "чистить зубы"
+                ],
+                [
+                  "se raser",
+                  "бриться"
+                ],
+                [
+                  "se coiffer",
+                  "причёсываться"
+                ],
+                [
+                  "se maquiller",
+                  "краситься"
+                ],
+                [
+                  "s’habiller",
+                  "одеваться"
+                ],
+                [
+                  "se déshabiller",
+                  "раздеваться"
+                ],
+                [
+                  "se préparer",
+                  "собираться, готовиться"
+                ],
+                [
+                  "se dépêcher",
+                  "торопиться"
+                ],
+                [
+                  "se reposer",
+                  "отдыхать"
+                ],
+                [
+                  "se détendre",
+                  "расслабляться"
+                ],
+                [
+                  "se promener",
+                  "гулять"
+                ],
+                [
+                  "se retrouver",
+                  "встречаться в условленном месте"
+                ],
+                [
+                  "se rencontrer",
+                  "встречаться, знакомиться"
+                ],
+                [
+                  "s’amuser",
+                  "развлекаться"
+                ],
+                [
+                  "s’intéresser à",
+                  "интересоваться"
+                ],
+                [
+                  "s’occuper de",
+                  "заниматься кем-либо или чем-либо"
+                ],
+                [
+                  "s’excuser",
+                  "извиняться"
+                ],
+                [
+                  "se sentir",
+                  "чувствовать себя"
+                ],
+                [
+                  "se coucher",
+                  "ложиться спать"
+                ],
+                [
+                  "s’endormir",
+                  "засыпать"
+                ]
+              ]
+            },
+            {
+              "title": "Десять глаголов 3-й группы. Настоящее время",
+              "columns": [
+                {
+                  "label": "Инфинитив и перевод"
+                },
+                {
+                  "label": "je",
+                  "lang": "fr"
+                },
+                {
+                  "label": "tu",
+                  "lang": "fr"
+                },
+                {
+                  "label": "il / elle / on",
+                  "lang": "fr"
+                },
+                {
+                  "label": "nous",
+                  "lang": "fr"
+                },
+                {
+                  "label": "vous",
+                  "lang": "fr"
+                },
+                {
+                  "label": "ils / elles",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "se souvenir de\nпомнить",
+                  "me souviens",
+                  "te souviens",
+                  "se souvient",
+                  "nous souvenons",
+                  "vous souvenez",
+                  "se souviennent"
+                ],
+                [
+                  "s’asseoir\nсадиться",
+                  "m’assieds\nm’assois",
+                  "t’assieds\nt’assois",
+                  "s’assied\ns’assoit",
+                  "nous asseyons\nnous assoyons",
+                  "vous asseyez\nvous assoyez",
+                  "s’asseyent\ns’assoient"
+                ],
+                [
+                  "se battre\nдраться",
+                  "me bats",
+                  "te bats",
+                  "se bat",
+                  "nous battons",
+                  "vous battez",
+                  "se battent"
+                ],
+                [
+                  "se taire\nмолчать, замолкать",
+                  "me tais",
+                  "te tais",
+                  "se tait",
+                  "nous taisons",
+                  "vous taisez",
+                  "se taisent"
+                ],
+                [
+                  "s’en aller\nуходить",
+                  "m’en vais",
+                  "t’en vas",
+                  "s’en va",
+                  "nous en allons",
+                  "vous en allez",
+                  "s’en vont"
+                ],
+                [
+                  "se conduire\nвести себя",
+                  "me conduis",
+                  "te conduis",
+                  "se conduit",
+                  "nous conduisons",
+                  "vous conduisez",
+                  "se conduisent"
+                ],
+                [
+                  "se faire\nделать себе",
+                  "me fais",
+                  "te fais",
+                  "se fait",
+                  "nous faisons",
+                  "vous faites",
+                  "se font"
+                ],
+                [
+                  "se plaire\nхорошо себя чувствовать где-либо",
+                  "me plais",
+                  "te plais",
+                  "se plaît",
+                  "nous plaisons",
+                  "vous plaisez",
+                  "se plaisent"
+                ],
+                [
+                  "se résoudre à\nрешиться на что-либо",
+                  "me résous",
+                  "te résous",
+                  "se résout",
+                  "nous résolvons",
+                  "vous résolvez",
+                  "se résolvent"
+                ],
+                [
+                  "s’abstenir de\nвоздерживаться от чего-либо",
+                  "m’abstiens",
+                  "t’abstiens",
+                  "s’abstient",
+                  "nous abstenons",
+                  "vous abstenez",
+                  "s’abstiennent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "routine-forms",
+          "title": "Распорядок дня",
+          "instruction": "Впишите формы вместе с возвратными местоимениями. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Le matin, je ___ et je ___. (se doucher, s’habiller)",
+              "answers": [
+                "me douche, m’habille"
+              ]
+            },
+            {
+              "q": "Nous ___ souvent dans le parc. (se promener)",
+              "answers": [
+                "nous promenons"
+              ]
+            },
+            {
+              "q": "Vous ___ à quelle heure ? (se coucher)",
+              "answers": [
+                "vous couchez"
+              ]
+            },
+            {
+              "q": "Le soir, il ___ des enfants. (s’occuper)",
+              "answers": [
+                "s’occupe"
+              ]
+            },
+            {
+              "q": "Je préfère ___ tôt. (se coucher)",
+              "answers": [
+                "me coucher"
+              ]
+            },
+            {
+              "q": "Tu ___ tous les jours ? (se maquiller)",
+              "answers": [
+                "te maquilles"
+              ]
+            },
+            {
+              "q": "Vous ___ les dents après le dîner. (se brosser)",
+              "answers": [
+                "vous brossez"
+              ]
+            },
+            {
+              "q": "Ils ___ à sept heures. (se lever)",
+              "answers": [
+                "se lèvent"
+              ]
+            },
+            {
+              "q": "Nous préférons ___ après le déjeuner. (se promener)",
+              "answers": [
+                "nous promener"
+              ]
+            },
+            {
+              "q": "Elle ne ___ pas le matin. (se maquiller)",
+              "answers": [
+                "se maquille"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "frequency",
+      "title": "Частотность и отрицание",
+      "rules": [
+        "В настоящем времени наречие обычно следует за глаголом. [[Parfois]] и [[de temps en temps]] можно поставить в начале фразы. В письменном отрицании ставьте [[ne / n’]] перед глаголом или возвратным местоимением, а [[jamais]] — после глагола. Неопределённые и частичные артикли обычно переходят в [[de / d’]]; определённый артикль и сочетания [[au / aux]] сохраняются."
+      ],
+      "examples": [
+        [
+          "Je me lève toujours à sept heures.",
+          "Я всегда встаю в семь."
+        ],
+        [
+          "Parfois, elle va au cinéma.",
+          "Иногда она ходит в кино."
+        ],
+        [
+          "Nous allons souvent au musée.",
+          "Мы часто ходим в музей."
+        ],
+        [
+          "Nous n’allons jamais au théâtre.",
+          "Мы никогда не ходим в театр."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Частотность и отрицание",
+          "text": "В настоящем времени наречие обычно следует за глаголом. [[Parfois]] и [[de temps en temps]] можно поставить в начале фразы. В письменном отрицании ставьте [[ne / n’]] перед глаголом или возвратным местоимением, а [[jamais]] — после глагола. Неопределённые и частичные артикли обычно переходят в [[de / d’]]; определённый артикль и сочетания [[au / aux]] сохраняются.",
+          "examples": [
+            [
+              "Je me lève [[toujours]] à sept heures.",
+              "Я всегда встаю в семь."
+            ],
+            [
+              "[[Parfois]], elle va au cinéma.",
+              "Иногда она ходит в кино."
+            ],
+            [
+              "Nous allons [[souvent]] au musée.",
+              "Мы часто ходим в музей."
+            ],
+            [
+              "Nous [[n’]]allons [[jamais]] au théâtre.",
+              "Мы никогда не ходим в театр."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как часто?",
+              "columns": [
+                {
+                  "label": "Наречие",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "toujours",
+                  "всегда"
+                ],
+                [
+                  "souvent",
+                  "часто"
+                ],
+                [
+                  "parfois / quelquefois",
+                  "иногда"
+                ],
+                [
+                  "de temps en temps",
+                  "время от времени"
+                ],
+                [
+                  "rarement",
+                  "редко"
+                ],
+                [
+                  "ne … jamais",
+                  "никогда"
+                ]
+              ]
+            },
+            {
+              "title": "Утверждение и отрицание с jamais",
+              "columns": [
+                {
+                  "label": "Утверждение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Отрицание",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "J’écoute [[souvent]] de la musique.",
+                  "Je [[n’]]écoute [[jamais de]] musique."
+                ],
+                [
+                  "Elle joue [[parfois]] aux jeux vidéo.",
+                  "Elle [[ne]] joue [[jamais]] aux jeux vidéo."
+                ],
+                [
+                  "Nous faisons [[rarement]] du jogging.",
+                  "Nous [[ne]] faisons [[jamais de]] jogging."
+                ],
+                [
+                  "Il écoute la radio [[de temps en temps]].",
+                  "Il [[n’]]écoute [[jamais la]] radio."
+                ],
+                [
+                  "Vous vous promenez [[toujours]] après le dîner.",
+                  "Vous [[ne]] vous promenez [[jamais]] après le dîner."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "never",
+          "title": "Никогда",
+          "instruction": "Начните с Non и ответьте целой фразой с ne … jamais. На вопрос с tu отвечайте от je. На вопрос с vous можно ответить от je или nous.",
+          "items": [
+            {
+              "q": "Vous mangez du poisson ?",
+              "answers": [
+                "Non, je ne mange jamais de poisson.",
+                "Non, nous ne mangeons jamais de poisson."
+              ]
+            },
+            {
+              "q": "Tu écoutes la radio ?",
+              "answers": [
+                "Non, je n’écoute jamais la radio."
+              ]
+            },
+            {
+              "q": "Elle fait du jogging ?",
+              "answers": [
+                "Non, elle ne fait jamais de jogging."
+              ]
+            },
+            {
+              "q": "Vous jouez aux jeux vidéo ?",
+              "answers": [
+                "Non, nous ne jouons jamais aux jeux vidéo.",
+                "Non, je ne joue jamais aux jeux vidéo."
+              ]
+            },
+            {
+              "q": "Il prend un bain le matin ?",
+              "answers": [
+                "Non, il ne prend jamais de bain le matin.",
+                "Non, le matin, il ne prend jamais de bain."
+              ]
+            },
+            {
+              "q": "Tu bois du kéfir ?",
+              "answers": [
+                "Non, je ne bois jamais de kéfir."
+              ]
+            },
+            {
+              "q": "Elles font de la peinture ?",
+              "answers": [
+                "Non, elles ne font jamais de peinture."
+              ]
+            },
+            {
+              "q": "Il fait la vaisselle ?",
+              "answers": [
+                "Non, il ne fait jamais la vaisselle."
+              ]
+            },
+            {
+              "q": "Tu mets du beurre dans les gaufres ?",
+              "answers": [
+                "Non, je ne mets jamais de beurre dans les gaufres.",
+                "Non, dans les gaufres, je ne mets jamais de beurre."
+              ]
+            },
+            {
+              "q": "Elle va au cinéma le lundi ?",
+              "answers": [
+                "Non, elle ne va jamais au cinéma le lundi.",
+                "Non, le lundi, elle ne va jamais au cinéma."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "frequency-position",
+          "title": "Как часто?",
+          "instruction": "Перепишите предложение, поставив выражение в нужное место.",
+          "items": [
+            {
+              "q": "Je me lève à sept heures. (toujours)",
+              "answers": [
+                "Je me lève toujours à sept heures."
+              ]
+            },
+            {
+              "q": "Elle écoute la radio. (jamais)",
+              "answers": [
+                "Elle n’écoute jamais la radio."
+              ]
+            },
+            {
+              "q": "Nous faisons le ménage. (de temps en temps)",
+              "answers": [
+                "Nous faisons le ménage de temps en temps.",
+                "De temps en temps, nous faisons le ménage."
+              ]
+            },
+            {
+              "q": "Tu te promènes le week-end. (souvent)",
+              "answers": [
+                "Tu te promènes souvent le week-end.",
+                "Le week-end, tu te promènes souvent."
+              ]
+            },
+            {
+              "q": "Il fait du jogging. (rarement)",
+              "answers": [
+                "Il fait rarement du jogging."
+              ]
+            },
+            {
+              "q": "Je vais au cinéma. (parfois)",
+              "answers": [
+                "Je vais parfois au cinéma.",
+                "Parfois, je vais au cinéma.",
+                "Je vais au cinéma parfois."
+              ]
+            },
+            {
+              "q": "Ils prennent un bain. (tous les jours)",
+              "answers": [
+                "Ils prennent un bain tous les jours.",
+                "Tous les jours, ils prennent un bain."
+              ]
+            },
+            {
+              "q": "Nous dessinons. (le week-end)",
+              "answers": [
+                "Nous dessinons le week-end.",
+                "Le week-end, nous dessinons."
+              ]
+            },
+            {
+              "q": "Elle joue au tennis. (souvent)",
+              "answers": [
+                "Elle joue souvent au tennis."
+              ]
+            },
+            {
+              "q": "Je préfère me promener. (parfois относится к préférer)",
+              "answers": [
+                "Je préfère parfois me promener.",
+                "Parfois, je préfère me promener."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "title": "Который час?",
+      "rules": [
+        "Чтобы назвать время, начинайте с [[Il est]]. Если говорите, во сколько происходит действие, употребляйте [[à]] для точного времени или [[vers]] для приблизительного. В 24-часовом формате называйте минуты числом."
+      ],
+      "examples": [
+        [
+          "Quelle heure est-il ?",
+          "Который час?"
+        ],
+        [
+          "À quelle heure vous retrouvez-vous ?",
+          "Во сколько вы встречаетесь?"
+        ],
+        [
+          "Le musée ouvre à dix heures.",
+          "Музей открывается в десять."
+        ],
+        [
+          "On se retrouve vers dix-huit heures.",
+          "Встретимся около шести вечера."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Который час?",
+          "text": "Чтобы назвать время, начинайте с [[Il est]]. Если говорите, во сколько происходит действие, употребляйте [[à]] для точного времени или [[vers]] для приблизительного. В 24-часовом формате называйте минуты числом.",
+          "examples": [
+            [
+              "[[Quelle heure est-il ?]]",
+              "Который час?"
+            ],
+            [
+              "[[À quelle heure]] vous retrouvez-vous ?",
+              "Во сколько вы встречаетесь?"
+            ],
+            [
+              "Le musée ouvre [[à]] dix heures.",
+              "Музей открывается в десять."
+            ],
+            [
+              "On se retrouve [[vers]] dix-huit heures.",
+              "Встретимся около шести вечера."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как спросить время",
+              "columns": [
+                {
+                  "label": "Что вы хотите узнать"
+                },
+                {
+                  "label": "Вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Ответ",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Который сейчас час?",
+                  "[[Quelle heure est-il ?]]\nIl est quelle heure ? (в разговоре)",
+                  "[[Il est]] neuf heures."
+                ],
+                [
+                  "Во сколько начинается действие?",
+                  "[[À quelle heure]] commence le cours ?\nLe cours commence à quelle heure ? (в разговоре)",
+                  "Le cours commence [[à]] neuf heures et demie."
+                ],
+                [
+                  "Ответ с приблизительным временем",
+                  "À quelle heure rentrez-vous ?",
+                  "Je rentre [[vers]] dix-neuf heures."
+                ]
+              ]
+            },
+            {
+              "title": "Как сказать время",
+              "columns": [
+                {
+                  "label": "Время"
+                },
+                {
+                  "label": "Форма или правило"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "01:00",
+                  "une heure, в единственном числе",
+                  "Il est [[une heure]]."
+                ],
+                [
+                  "07:05",
+                  "число часов + heures + число минут",
+                  "Il est [[sept heures cinq]]."
+                ],
+                [
+                  "07:15",
+                  "et quart в разговорном 12-часовом формате",
+                  "Il est sept heures [[et quart]]."
+                ],
+                [
+                  "07:30",
+                  "et demie после heure или heures",
+                  "Il est sept heures [[et demie]]."
+                ],
+                [
+                  "07:45",
+                  "следующий час + moins le quart",
+                  "Il est [[huit heures moins le quart]]."
+                ],
+                [
+                  "12:00 / 00:00",
+                  "midi / minuit; с половиной — et demi",
+                  "Il est [[midi]].\nIl est [[minuit]].\nIl est midi [[et demi]]."
+                ],
+                [
+                  "19:15",
+                  "24-часовой формат или разговорный вариант с du soir",
+                  "Il est [[dix-neuf heures quinze]].\nIl est [[sept heures et quart du soir]]."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "tell-time",
+          "title": "Напишите время словами",
+          "instruction": "Для заданий без предложения начните с Il est. Употребляйте указанные разговорные обороты.",
+          "items": [
+            {
+              "q": "7:15 (с et quart)",
+              "answers": [
+                "Il est sept heures et quart."
+              ]
+            },
+            {
+              "q": "6:45 (с moins le quart)",
+              "answers": [
+                "Il est sept heures moins le quart."
+              ]
+            },
+            {
+              "q": "8:30 (с et demie)",
+              "answers": [
+                "Il est huit heures et demie."
+              ]
+            },
+            {
+              "q": "12:00 (полдень)",
+              "answers": [
+                "Il est midi."
+              ]
+            },
+            {
+              "q": "10:50 (с moins dix)",
+              "answers": [
+                "Il est onze heures moins dix."
+              ]
+            },
+            {
+              "q": "00:00 (полночь)",
+              "answers": [
+                "Il est minuit."
+              ]
+            },
+            {
+              "q": "12:30 (с midi)",
+              "answers": [
+                "Il est midi et demi."
+              ]
+            },
+            {
+              "q": "00:30 (с minuit)",
+              "answers": [
+                "Il est minuit et demi."
+              ]
+            },
+            {
+              "q": "Я ложусь ровно в 23:00. (Укажите время с vingt-trois.)",
+              "answers": [
+                "Je me couche à vingt-trois heures.",
+                "À vingt-trois heures, je me couche."
+              ]
+            },
+            {
+              "q": "Я встаю около 7:00. (Начните с Je.)",
+              "answers": [
+                "Je me lève vers sept heures."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adjectives",
+      "title": "Род и место прилагательных",
+      "rules": [
+        "Согласуйте прилагательное с существительным или местоимением по роду и числу. В [[elle est brune]] прилагательное описывает человека, а в [[elle a les cheveux bruns]] оно согласуется со словом cheveux. В таблицах ниже найдите нужное окончание и позицию прилагательного. Формы [[fol]] и [[mol]] характерны прежде всего для книжной речи и устойчивых сочетаний."
+      ],
+      "examples": [
+        [
+          "C’est une femme courageuse.",
+          "Это смелая женщина."
+        ],
+        [
+          "Elle est gentille et sérieuse.",
+          "Она добрая и серьёзная."
+        ],
+        [
+          "Elle a les yeux marron.",
+          "У неё карие глаза."
+        ],
+        [
+          "Elle a les cheveux bruns et courts.",
+          "У неё короткие тёмные волосы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Род и место прилагательных",
+          "text": "Согласуйте прилагательное с существительным или местоимением по роду и числу. В [[elle est brune]] прилагательное описывает человека, а в [[elle a les cheveux bruns]] оно согласуется со словом cheveux. В таблицах ниже найдите нужное окончание и позицию прилагательного. Формы [[fol]] и [[mol]] характерны прежде всего для книжной речи и устойчивых сочетаний.",
+          "examples": [
+            [
+              "C’est une femme [[courageuse]].",
+              "Это смелая женщина."
+            ],
+            [
+              "Elle est [[gentille]] et [[sérieuse]].",
+              "Она добрая и серьёзная."
+            ],
+            [
+              "Elle a les yeux [[marron]].",
+              "У неё карие глаза."
+            ],
+            [
+              "Elle a les cheveux [[bruns et courts]].",
+              "У неё короткие тёмные волосы."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Женский род. Основные модели",
+              "columns": [
+                {
+                  "label": "Модель"
+                },
+                {
+                  "label": "Мужской род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Женский род",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Добавьте -e",
+                  "grand\nnoir\nnational\nfrançais",
+                  "grand[[e]]\nnoir[[e]]\nnational[[e]]\nfrançais[[e]]"
+                ],
+                [
+                  "Конечное -e сохраняется",
+                  "jeun[[e]]\nfacil[[e]]\ncalm[[e]]\ndrôl[[e]]",
+                  "jeun[[e]]\nfacil[[e]]\ncalm[[e]]\ndrôl[[e]]"
+                ],
+                [
+                  "Удвоение l",
+                  "cru[[el]]\npar[[eil]]\ngent[[il]]\nn[[ul]]",
+                  "cru[[elle]]\npar[[eille]]\ngent[[ille]]\nn[[ulle]]"
+                ],
+                [
+                  "Удвоение n",
+                  "moy[[en]]\nanc[[ien]]\nb[[on]]\npays[[an]]",
+                  "moy[[enne]]\nanc[[ienne]]\nb[[onne]]\npays[[anne]]"
+                ],
+                [
+                  "Удвоение t",
+                  "mu[[et]]\ncoqu[[et]]\ns[[ot]]\nvieill[[ot]]",
+                  "mu[[ette]]\ncoqu[[ette]]\ns[[otte]]\nvieill[[otte]]"
+                ],
+                [
+                  "Удвоение s",
+                  "b[[as]]\nmé[[tis]]\ngr[[os]]",
+                  "b[[asse]]\nmé[[tisse]]\ngr[[osse]]"
+                ],
+                [
+                  "-et → -ète у ряда прилагательных",
+                  "compl[[et]]\nconcr[[et]]\ndésu[[et]]\ndiscr[[et]]\ninqui[[et]]\nrepl[[et]]\nsecr[[et]]",
+                  "compl[[ète]]\nconcr[[ète]]\ndésu[[ète]]\ndiscr[[ète]]\ninqui[[ète]]\nrepl[[ète]]\nsecr[[ète]]"
+                ],
+                [
+                  "-eux → -euse",
+                  "courag[[eux]]\ngénér[[eux]]\nséri[[eux]]",
+                  "courag[[euse]]\ngénér[[euse]]\nséri[[euse]]"
+                ],
+                [
+                  "-eur → -euse или -eure; -teur → -teuse или -trice, реже -teresse",
+                  "jou[[eur]]\nmeill[[eur]]\nsau[[teur]]\ncréa[[teur]]\nenchan[[teur]]",
+                  "jou[[euse]]\nmeill[[eure]]\nsau[[teuse]]\ncréa[[trice]]\nenchan[[teresse]]"
+                ],
+                [
+                  "-f → -ve; иногда добавляется accent grave",
+                  "neu[[f]]\nacti[[f]]\nbr[[ef]]",
+                  "neu[[ve]]\nacti[[ve]]\nbr[[ève]]"
+                ],
+                [
+                  "-er → -ère; -ier → -ière",
+                  "ch[[er]]\nétrang[[er]]\nf[[ier]]\nprem[[ier]]",
+                  "ch[[ère]]\nétrang[[ère]]\nf[[ière]]\nprem[[ière]]"
+                ],
+                [
+                  "-c → -que или -che, у grec → -cque",
+                  "publi[[c]]\ncadu[[c]]\nblan[[c]]\nfran[[c]]\ngre[[c]]",
+                  "publi[[que]]\ncadu[[que]]\nblan[[che]]\nfran[[che]]\ngre[[cque]]"
+                ],
+                [
+                  "-eau → -elle",
+                  "jum[[eau]]\nbeau\nnouveau",
+                  "jum[[elle]]\nb[[elle]]\nnouv[[elle]]"
+                ]
+              ]
+            },
+            {
+              "title": "Женский род. Особые окончания и неизменяемые формы",
+              "columns": [
+                {
+                  "label": "Мужской род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Женский род",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Что запомнить"
+                }
+              ],
+              "rows": [
+                [
+                  "lo[[ng]]\ns[[ec]]\nfr[[ais]]",
+                  "lo[[ngue]]\ns[[èche]]\nfr[[aîche]]",
+                  "Вариант fraiche также допустим по орфографической реформе."
+                ],
+                [
+                  "do[[ux]]\nfau[[x]]\nrou[[x]]\njalou[[x]]",
+                  "do[[uce]]\nfau[[sse]]\nrou[[sse]]\njalou[[se]]",
+                  "Формы на -x заучивайте парами."
+                ],
+                [
+                  "béni[[n]]\nmali[[n]]\ntier[[s]]",
+                  "béni[[gne]]\nmali[[gne]]\ntier[[ce]]",
+                  "У malin в разговорном значении «хитрый, сообразительный» встречается и maline."
+                ],
+                [
+                  "favor[[i]]\nrigol[[o]]\nandal[[ou]]",
+                  "favor[[ite]]\nrigol[[ote]]\nandal[[ouse]]",
+                  "Перед -e появляется согласная."
+                ],
+                [
+                  "aig[[u]]\nambig[[u]]\ncontig[[u]]\nexig[[u]]",
+                  "aig[[uë]] / aig[[üe]]\nambig[[uë]] / ambig[[üe]]\ncontig[[uë]] / contig[[üe]]\nexig[[uë]] / exig[[üe]]",
+                  "Оба написания допустимы."
+                ],
+                [
+                  "chic\nsympa\nmarron\nkaki",
+                  "chic\nsympa\nmarron\nkaki",
+                  "Род не меняется. В значении цвета marron и kaki также не меняются по числу."
+                ]
+              ]
+            },
+            {
+              "title": "Пять особых форм перед гласной или немым h",
+              "columns": [
+                {
+                  "label": "М. р. перед согласной или h aspiré",
+                  "lang": "fr"
+                },
+                {
+                  "label": "М. р. перед гласной или h muet",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Ж. р.",
+                  "lang": "fr"
+                },
+                {
+                  "label": "М. р. мн. ч.",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Ж. р. мн. ч.",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "[[beau]] jardin",
+                  "[[bel]] homme",
+                  "[[belle]] maison",
+                  "[[beaux]] jardins",
+                  "[[belles]] maisons"
+                ],
+                [
+                  "[[vieux]] port",
+                  "[[vieil]] ami",
+                  "[[vieille]] amie",
+                  "[[vieux]] ports",
+                  "[[vieilles]] amies"
+                ],
+                [
+                  "[[nouveau]] quartier",
+                  "[[nouvel]] hôtel",
+                  "[[nouvelle]] école",
+                  "[[nouveaux]] quartiers",
+                  "[[nouvelles]] écoles"
+                ],
+                [
+                  "un projet [[fou]]",
+                  "un [[fol]] espoir",
+                  "une idée [[folle]]",
+                  "des projets [[fous]]",
+                  "des idées [[folles]]"
+                ],
+                [
+                  "un caramel [[mou]]",
+                  "un [[mol]] oreiller",
+                  "une pâte [[molle]]",
+                  "des caramels [[mous]]",
+                  "des pâtes [[molles]]"
+                ]
+              ]
+            },
+            {
+              "title": "Множественное число",
+              "columns": [
+                {
+                  "label": "Правило"
+                },
+                {
+                  "label": "Единственное число",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Множественное число",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Обычно добавляйте -s.",
+                  "un cheveu blond\nune robe noire",
+                  "des cheveux blond[[s]]\ndes robes noire[[s]]"
+                ],
+                [
+                  "Конечные -s и -x сохраняются.",
+                  "un pantalon gris\nun homme courageux",
+                  "des pantalons gris\ndes hommes courageux"
+                ],
+                [
+                  "У мужских форм на -eau добавляйте -x. Многие формы на -al переходят в -aux; banal, fatal и другие дают -als.",
+                  "un beau parc\nun projet national\nun détail banal",
+                  "de beau[[x]] parcs\ndes projets nation[[aux]]\ndes détails banal[[s]]"
+                ],
+                [
+                  "Цвета от названий предметов часто неизменяемы. Некоторые, например rose, согласуются. Составное обозначение цвета обычно неизменяемо.",
+                  "un œil marron\nune robe rose\nun mur bleu clair",
+                  "des yeux marron\ndes robes roses\ndes murs bleu clair"
+                ]
+              ]
+            },
+            {
+              "title": "Место прилагательного",
+              "columns": [
+                {
+                  "label": "Когда"
+                },
+                {
+                  "label": "Позиция"
+                },
+                {
+                  "label": "Пример"
+                }
+              ],
+              "rows": [
+                [
+                  "Цвет, форма, происхождение, классификация и причастия в роли прилагательных",
+                  "Обычно после существительного.",
+                  "des cheveux [[bruns]]\nune table [[ronde]]\nun film [[français]]\nune visite [[guidée]]"
+                ],
+                [
+                  "Частые короткие оценки и признаки размера, возраста, красоты; порядковые числительные",
+                  "Обычно перед существительным, особенно beau, joli, bon, mauvais, petit, grand, jeune, vieux, nouveau, autre.",
+                  "un [[petit]] appartement\nune [[jeune]] femme\nun [[bon]] café\nle [[premier]] étage"
+                ],
+                [
+                  "Сильная оценка или несколько прилагательных",
+                  "Позиция зависит от смысла и акцента. Прилагательное с дополнением обычно следует за существительным.",
+                  "une [[magnifique]] exposition\nune exposition [[magnifique]]\nune [[belle]] maison [[ancienne]]\nune personne [[fière de son travail]]"
+                ],
+                [
+                  "Неопределённое des перед прилагательным",
+                  "Перед прилагательным во множественном числе обычно употребляйте de.",
+                  "[[de]] beaux jardins\n[[des]] jardins publics"
+                ],
+                [
+                  "Значение меняется в зависимости от позиции",
+                  "Перед существительным часто получается переносное или особое значение.",
+                  "un [[grand]] homme — выдающийся человек\nun homme [[grand]] — высокий мужчина\nmon [[ancien]] quartier — мой прежний район\nun quartier [[ancien]] — старинный район\nune [[pauvre]] femme — несчастная женщина\nune femme [[pauvre]] — бедная женщина\nson [[propre]] bureau — её или его собственный кабинет\nun bureau [[propre]] — чистый кабинет\nun [[seul]] ami — только один друг\nun ami [[seul]] — друг, который один"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "adjective-position",
+          "title": "Форма и место прилагательного",
+          "instruction": "Перепишите всю группу слов или фразу с подходящим прилагательным.",
+          "items": [
+            {
+              "q": "une (vieux) dame",
+              "answers": [
+                "une vieille dame"
+              ]
+            },
+            {
+              "q": "un (vieux) ami",
+              "answers": [
+                "un vieil ami"
+              ]
+            },
+            {
+              "q": "une (courageux) femme",
+              "answers": [
+                "une femme courageuse"
+              ]
+            },
+            {
+              "q": "un (petit) appartement",
+              "answers": [
+                "un petit appartement"
+              ]
+            },
+            {
+              "q": "le (prochain) arrêt",
+              "answers": [
+                "le prochain arrêt"
+              ]
+            },
+            {
+              "q": "la semaine (prochain)",
+              "answers": [
+                "la semaine prochaine"
+              ]
+            },
+            {
+              "q": "des yeux (marron)",
+              "answers": [
+                "des yeux marron"
+              ]
+            },
+            {
+              "q": "Elle est (gentil) et (sérieux).",
+              "answers": [
+                "Elle est gentille et sérieuse."
+              ]
+            },
+            {
+              "q": "un (beau) homme",
+              "answers": [
+                "un bel homme"
+              ]
+            },
+            {
+              "q": "Elle a les cheveux (roux) et (court).",
+              "answers": [
+                "Elle a les cheveux roux et courts."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantities",
+      "title": "Количество, très и beaucoup",
+      "rules": [
+        "Перед существительным употребляйте выражения количества с [[de / d’]]. С прилагательными и глаголами схема меняется. [[Ne / n’]] ставьте перед глаголом, [[pas]] — после него."
+      ],
+      "examples": [
+        [
+          "Ses cheveux sont très longs.",
+          "У неё очень длинные волосы."
+        ],
+        [
+          "On ajoute un peu de vanille.",
+          "Добавляют немного ванили."
+        ],
+        [
+          "On met moins de sucre.",
+          "Кладут меньше сахара."
+        ],
+        [
+          "Je n’ajoute pas de sucre.",
+          "Я не добавляю сахар."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Количество, très и beaucoup",
+          "text": "Перед существительным употребляйте выражения количества с [[de / d’]]. С прилагательными и глаголами схема меняется. [[Ne / n’]] ставьте перед глаголом, [[pas]] — после него.",
+          "examples": [
+            [
+              "Ses cheveux sont [[très]] longs.",
+              "У неё очень длинные волосы."
+            ],
+            [
+              "On ajoute [[un peu de]] vanille.",
+              "Добавляют немного ванили."
+            ],
+            [
+              "On met [[moins de]] sucre.",
+              "Кладут меньше сахара."
+            ],
+            [
+              "Je n’ajoute [[pas de]] sucre.",
+              "Я не добавляю сахар."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Степень и количество",
+              "columns": [
+                {
+                  "label": "С чем употреблять"
+                },
+                {
+                  "label": "Формула"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Прилагательное или наречие",
+                  "[[très / assez / trop]] + прилагательное или наречие\n[[un peu]] + прилагательное в подходящем контексте",
+                  "Elle est [[très]] calme.\nVous parlez [[assez]] vite.\nLe café est [[trop]] chaud.\nLa pâte est [[un peu]] sèche."
+                ],
+                [
+                  "Глагол в настоящем времени",
+                  "глагол + [[beaucoup / assez / trop / un peu]]",
+                  "J’aime [[beaucoup]] les gaufres.\nElle parle [[un peu]].\nJe mange [[trop]].\nVous travaillez [[assez]]."
+                ],
+                [
+                  "Существительное",
+                  "[[beaucoup de / assez de / trop de / un peu de]] + существительное",
+                  "Il y a [[beaucoup de]] parcs.\nNous avons [[assez de]] farine.\nIl y a [[trop de]] sucre.\nAjoutez [[un peu d’]]huile."
+                ],
+                [
+                  "Считаемые предметы",
+                  "числительное или [[quelques]] + существительное",
+                  "Il faut [[deux]] œufs.\nOn achète [[quelques]] pommes."
+                ],
+                [
+                  "Порция или мера",
+                  "название меры + [[de / d’]] + существительное",
+                  "Je bois [[une tasse de]] café.\nVersez [[un verre d’]]eau."
+                ],
+                [
+                  "Сравнение количества",
+                  "[[plus de / moins de / autant de]] + существительное + [[que]]",
+                  "Il y a [[plus d’]]œufs [[que]] dans votre recette.\nJe mets [[moins de]] sucre [[que]] vous.\nOn met [[autant de]] farine [[que de]] beurre."
+                ]
+              ]
+            },
+            {
+              "title": "Артикли и отрицание",
+              "columns": [
+                {
+                  "label": "Правило"
+                },
+                {
+                  "label": "Утверждение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Отрицание",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Неопределённое количество. После pas обычно употребляйте [[de / d’]].",
+                  "Je mange [[du]] poisson.\nOn achète [[de la]] farine.\nJe bois [[de l’]]eau.",
+                  "Je ne mange pas [[de]] poisson.\nOn n’achète pas [[de]] farine.\nJe ne bois pas [[d’]]eau."
+                ],
+                [
+                  "Неопределённые [[un, une, des]] при отрицании обычно тоже переходят в [[de / d’]].",
+                  "J’ai [[un]] vélo.\nJ’achète [[des]] œufs.",
+                  "Je n’ai pas [[de]] vélo.\nJe n’achète pas [[d’]]œufs."
+                ],
+                [
+                  "Определённый артикль [[le, la, l’, les]] сохраняется. После être артикль также сохраняется.",
+                  "J’aime [[le]] café.\nC’est [[du]] thé.",
+                  "Je n’aime pas [[le]] café.\nCe n’est pas [[du]] thé."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantity-words",
+          "title": "Сколько?",
+          "instruction": "Заполните пропуск. Используйте un peu de, beaucoup de, plus de, moins de или autant de с нужной формой de.",
+          "items": [
+            {
+              "q": "Dans cette ville, il y a ___ parcs. (Много парков.)",
+              "answers": [
+                "beaucoup de"
+              ]
+            },
+            {
+              "q": "Ajoutez ___ vanille, pas trop.",
+              "answers": [
+                "un peu de"
+              ]
+            },
+            {
+              "q": "J’ai ___ temps que toi : je finis plus tôt.",
+              "answers": [
+                "plus de"
+              ]
+            },
+            {
+              "q": "Il y a ___ farine que de beurre : la même quantité.",
+              "answers": [
+                "autant de"
+              ]
+            },
+            {
+              "q": "Dans cette recette, il y a ___ sucre que de farine : elle n’est pas très sucrée.",
+              "answers": [
+                "moins de"
+              ]
+            },
+            {
+              "q": "Elle a ___ devoirs ce week-end. (Много заданий.)",
+              "answers": [
+                "beaucoup de"
+              ]
+            },
+            {
+              "q": "Il y a ___ œufs que dans ta recette : six ici, deux dans la tienne.",
+              "answers": [
+                "plus d’"
+              ]
+            },
+            {
+              "q": "Mettez ___ beurre, juste une petite quantité.",
+              "answers": [
+                "un peu de"
+              ]
+            },
+            {
+              "q": "Nous avons ___ œufs que vous : quatre de chaque côté.",
+              "answers": [
+                "autant d’"
+              ]
+            },
+            {
+              "q": "Je mets ___ farine que toi : cent grammes au lieu de deux cents.",
+              "answers": [
+                "moins de"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Привычка и конкретный день",
+      "rules": [
+        "Для повторяющегося действия употребляйте [[le]] перед названием дня. День без артикля обычно обозначает одну дату. Позиция [[prochain]] и [[dernier]] зависит от того, отсчитываете ли вы время от настоящего момента или указываете порядок."
+      ],
+      "examples": [
+        [
+          "Je pars vendredi.",
+          "Я уезжаю в эту пятницу."
+        ],
+        [
+          "Je dessine le mercredi.",
+          "По средам я рисую."
+        ],
+        [
+          "On se voit le mois prochain.",
+          "Увидимся в следующем месяце."
+        ],
+        [
+          "C’était la première semaine de mai.",
+          "Это было в первую неделю мая."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Привычка и конкретный день",
+          "text": "Для повторяющегося действия употребляйте [[le]] перед названием дня. День без артикля обычно обозначает одну дату. Позиция [[prochain]] и [[dernier]] зависит от того, отсчитываете ли вы время от настоящего момента или указываете порядок.",
+          "examples": [
+            [
+              "Je pars [[vendredi]].",
+              "Я уезжаю в эту пятницу."
+            ],
+            [
+              "Je dessine [[le mercredi]].",
+              "По средам я рисую."
+            ],
+            [
+              "On se voit [[le mois prochain]].",
+              "Увидимся в следующем месяце."
+            ],
+            [
+              "C’était [[la première semaine]] de mai.",
+              "Это было в первую неделю мая."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Дни недели и календарные периоды",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Формула"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Названия дней пишутся со строчной буквы, кроме начала предложения.",
+                  "lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche",
+                  "Le marché est ouvert du lundi au samedi."
+                ],
+                [
+                  "Повторяемость",
+                  "[[le]] + день недели\n[[tous les]] + день во множественном числе",
+                  "Je fais les courses [[le lundi]].\nJe fais les courses [[tous les lundis]]."
+                ],
+                [
+                  "Один день, обычно на этой неделе или в пределах понятного из разговора периода",
+                  "день недели без артикля",
+                  "Je vais au marché [[mardi]]."
+                ],
+                [
+                  "Следующий или прошлый день недели",
+                  "день + [[prochain]] / [[dernier]], обычно без артикля",
+                  "On se retrouve [[lundi prochain]].\nJe suis allé au marché [[samedi dernier]]."
+                ],
+                [
+                  "Следующий или прошлый календарный период относительно настоящего момента",
+                  "период + [[prochain(e)]] / [[dernier, dernière]]",
+                  "On se voit [[la semaine prochaine]].\nLe musée était fermé [[la semaine dernière]].\nLe café ouvre [[le mois prochain]].\nIl a ouvert [[l’année dernière]]."
+                ],
+                [
+                  "Порядок, очередность или количество периодов",
+                  "[[premier]], [[deuxième]], [[même]] обычно перед названием периода; [[prochain]] / [[dernier]] тоже перед ним, если речь о порядке в ряду",
+                  "Le musée ouvre [[le premier lundi]] du mois.\nOn se voit [[le même jour]] chaque semaine.\nLe marché ferme [[la dernière semaine]] de juillet.\nC’est [[le prochain arrêt]]."
+                ],
+                [
+                  "Описательное определение подчиняется обычным правилам места прилагательного.",
+                  "после названия дня или периода возможны уточнения",
+                  "Le quartier a changé pendant [[la semaine suivante]].\nOn se retrouve le mardi [[précédent]]."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "calendar-phrases",
+          "title": "Дни недели и ближайшие планы",
+          "instruction": "Выберите выражение по смыслу.",
+          "items": [
+            {
+              "q": "Je dessine ___. (По понедельникам.)",
+              "answers": [
+                "le lundi"
+              ],
+              "options": [
+                "le lundi",
+                "lundi prochain",
+                "lundi dernier"
+              ]
+            },
+            {
+              "q": "Je vais à un cours de français ___. (В следующий вторник.)",
+              "answers": [
+                "mardi prochain"
+              ],
+              "options": [
+                "mardi prochain",
+                "le mardi",
+                "le mardi prochain"
+              ]
+            },
+            {
+              "q": "Je pars ___. (В эту пятницу.)",
+              "answers": [
+                "vendredi"
+              ],
+              "options": [
+                "vendredi",
+                "le vendredi",
+                "vendredi dernier"
+              ]
+            },
+            {
+              "q": "On se retrouve ___. (На следующей неделе.)",
+              "answers": [
+                "la semaine prochaine"
+              ],
+              "options": [
+                "la semaine prochaine",
+                "la prochaine semaine",
+                "le prochain arrêt"
+              ]
+            },
+            {
+              "q": "Il se promène ___. (По воскресеньям.)",
+              "answers": [
+                "le dimanche"
+              ],
+              "options": [
+                "le dimanche",
+                "dimanche prochain",
+                "dimanche dernier"
+              ]
+            },
+            {
+              "q": "Où est-ce qu’on descend ? C’est ici ? Non, c’est ___.",
+              "answers": [
+                "le prochain arrêt"
+              ],
+              "options": [
+                "le prochain arrêt",
+                "l’arrêt prochaine",
+                "le prochaine arrêt"
+              ]
+            },
+            {
+              "q": "C’était ___. (В прошлую субботу.)",
+              "answers": [
+                "samedi dernier"
+              ],
+              "options": [
+                "samedi dernier",
+                "le samedi",
+                "samedi prochaine"
+              ]
+            },
+            {
+              "q": "J’ai commencé ___. (В прошлом году.)",
+              "answers": [
+                "l’année dernière"
+              ],
+              "options": [
+                "l’année dernière",
+                "l’année dernier",
+                "dernière fois"
+              ]
+            },
+            {
+              "q": "Je fais le ménage ___. (По средам.)",
+              "answers": [
+                "le mercredi"
+              ],
+              "options": [
+                "le mercredi",
+                "mercredi prochain",
+                "mercredi dernier"
+              ]
+            },
+            {
+              "q": "C’est ___. (Это последний раз.)",
+              "answers": [
+                "la dernière fois"
+              ],
+              "options": [
+                "la dernière fois",
+                "la dernier fois",
+                "le dernier fois"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "final": {
+    "title": "Суббота дома и в городе",
+    "paragraphs": [
+      "Le samedi, je {{0}} à huit heures {{1}}. Je fais le ménage et j’écoute souvent de la musique. Je n’écoute {{2}} la radio : je préfère la musique. Ensuite, je fais {{3}} jogging.",
+      "À {{4}}, je prépare des gaufres avec deux œufs et un peu {{5}} vanille. Mon amie arrive vers treize heures. Elle est {{6}} et généreuse. Elle a les yeux {{7}} et les cheveux très {{8}}. Après le goûter, on va au musée. À la sortie du musée, nous décidons de nous retrouver {{9}} prochain pour un cours de dessin.",
+      "Le mardi suivant, nous arrivons en avance. Dans la salle, il y a une {{10}} élève. Elle a les cheveux {{11}} et elle est très {{12}}. Elle nous montre un {{13}} album de dessins. Elle dessine {{14}} soir, du lundi au dimanche.",
+      "— {{15}} commence le cours ?\n— Il est dix-sept heures ; il commence à dix-sept heures {{16}}.\nOn {{17}} prépare pour dessiner ensemble. Nous avons {{18}} de papier pour tout le groupe, mais il n’y a pas {{19}} encre."
+    ],
+    "gaps": [
+      {
+        "answer": "me lève",
+        "options": [
+          "me lève",
+          "se lève",
+          "me lever"
+        ]
+      },
+      {
+        "answer": "et demie",
+        "options": [
+          "et demie",
+          "et demi",
+          "moins quart"
+        ]
+      },
+      {
+        "answer": "jamais",
+        "options": [
+          "jamais",
+          "toujours",
+          "rarement"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "au",
+          "le"
+        ]
+      },
+      {
+        "answer": "midi",
+        "options": [
+          "midi",
+          "samedi prochain",
+          "et quart"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "de la",
+          "du"
+        ]
+      },
+      {
+        "answer": "gentille",
+        "options": [
+          "gentille",
+          "gentil",
+          "gentils"
+        ]
+      },
+      {
+        "answer": "marron",
+        "options": [
+          "marron",
+          "marrons",
+          "marronnes"
+        ]
+      },
+      {
+        "answer": "longs",
+        "options": [
+          "longs",
+          "long",
+          "longues"
+        ]
+      },
+      {
+        "answer": "mardi",
+        "options": [
+          "mardi",
+          "le mardi",
+          "mardi dernier"
+        ]
+      },
+      {
+        "answer": "nouvelle",
+        "options": [
+          "nouvel",
+          "nouvelle",
+          "nouveau"
+        ]
+      },
+      {
+        "answer": "roux",
+        "options": [
+          "roux",
+          "rousse",
+          "rousses"
+        ]
+      },
+      {
+        "answer": "sérieuse",
+        "options": [
+          "sérieux",
+          "sérieuse",
+          "sérieuses"
+        ]
+      },
+      {
+        "answer": "bel",
+        "options": [
+          "beau",
+          "belle",
+          "bel"
+        ]
+      },
+      {
+        "answer": "chaque",
+        "options": [
+          "chaque",
+          "tous",
+          "la"
+        ]
+      },
+      {
+        "answer": "À quelle heure",
+        "options": [
+          "Quelle heure est-il",
+          "À quelle heure",
+          "Quel jour est-il"
+        ]
+      },
+      {
+        "answer": "et quart",
+        "options": [
+          "et quarts",
+          "moins quart",
+          "et quart"
+        ]
+      },
+      {
+        "answer": "se",
+        "options": [
+          "se",
+          "te",
+          "nous"
+        ]
+      },
+      {
+        "answer": "assez",
+        "options": [
+          "très",
+          "assez",
+          "trop de"
+        ]
+      },
+      {
+        "answer": "d’",
+        "options": [
+          "de la",
+          "du",
+          "d’"
+        ]
+      }
+    ]
+  },
+  "vocabGroups": [
+    {
+      "title": "Возвратные глаголы",
+      "size": 9
+    },
+    {
+      "title": "Повседневные дела и дом",
+      "size": 7
+    },
+    {
+      "title": "Досуг",
+      "size": 10
+    },
+    {
+      "title": "Частотность и время",
+      "size": 3
+    },
+    {
+      "title": "Характер",
+      "size": 10
+    },
+    {
+      "title": "Внешность",
+      "size": 11
+    },
+    {
+      "title": "Календарные ориентиры",
+      "size": 1
+    },
+    {
+      "title": "Рецепт и продукты",
+      "size": 4
+    }
+  ],
+  "sortDate": "2026-11-15"
+}

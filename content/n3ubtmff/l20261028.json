@@ -1,0 +1,1193 @@
+{
+  "id": "l20261028",
+  "date": "28 октября",
+  "title": "Les produits et les quantités",
+  "subtitle": "Продукты, вкусы, покупки и количество без лишних артиклей.",
+  "book": "Édito A1 · Unité 3 · Produits alimentaires",
+  "art": "house",
+  "vocab": [
+    [
+      "les fruits",
+      "фрукты"
+    ],
+    [
+      "les légumes",
+      "овощи"
+    ],
+    [
+      "la pomme",
+      "яблоко"
+    ],
+    [
+      "la banane",
+      "банан"
+    ],
+    [
+      "l'orange",
+      "апельсин"
+    ],
+    [
+      "la tomate",
+      "помидор"
+    ],
+    [
+      "la courgette",
+      "кабачок"
+    ],
+    [
+      "les haricots",
+      "фасоль"
+    ],
+    [
+      "le poivron",
+      "сладкий перец"
+    ],
+    [
+      "la pomme de terre",
+      "картофель"
+    ],
+    [
+      "le pain",
+      "хлеб"
+    ],
+    [
+      "la baguette",
+      "багет"
+    ],
+    [
+      "le croissant",
+      "круассан"
+    ],
+    [
+      "le lait",
+      "молоко"
+    ],
+    [
+      "le beurre",
+      "сливочное масло"
+    ],
+    [
+      "le fromage",
+      "сыр"
+    ],
+    [
+      "la farine",
+      "мука"
+    ],
+    [
+      "l'huile d'olive",
+      "оливковое масло"
+    ],
+    [
+      "un paquet de",
+      "пачка, пакет чего-либо"
+    ],
+    [
+      "une bouteille de",
+      "бутылка чего-либо"
+    ],
+    [
+      "un kilo de",
+      "килограмм чего-либо"
+    ],
+    [
+      "beaucoup de choix",
+      "большой выбор"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я люблю фрукты.",
+          "answers": [
+            "J'aime les fruits."
+          ],
+          "hint": "Используйте: les fruits"
+        },
+        {
+          "q": "Я предпочитаю овощи.",
+          "answers": [
+            "Je préfère les légumes."
+          ],
+          "hint": "Используйте: les légumes"
+        },
+        {
+          "q": "Я беру яблоко.",
+          "answers": [
+            "Je prends une pomme."
+          ],
+          "hint": "Используйте: la pomme"
+        },
+        {
+          "q": "Она покупает бананы.",
+          "answers": [
+            "Elle achète des bananes."
+          ],
+          "hint": "Используйте: la banane"
+        },
+        {
+          "q": "Я хотел бы апельсин.",
+          "answers": [
+            "Je voudrais une orange."
+          ],
+          "hint": "Используйте: l'orange"
+        },
+        {
+          "q": "Мы берём помидоры.",
+          "answers": [
+            "Nous prenons des tomates."
+          ],
+          "hint": "Используйте: la tomate"
+        },
+        {
+          "q": "Я покупаю два кабачка.",
+          "answers": [
+            "J'achète deux courgettes."
+          ],
+          "hint": "Используйте: la courgette"
+        },
+        {
+          "q": "Я не люблю фасоль.",
+          "answers": [
+            "Je n'aime pas les haricots."
+          ],
+          "hint": "Используйте: les haricots"
+        },
+        {
+          "q": "Он берёт сладкий перец.",
+          "answers": [
+            "Il prend un poivron."
+          ],
+          "hint": "Используйте: le poivron"
+        },
+        {
+          "q": "Мы покупаем картофель.",
+          "answers": [
+            "Nous achetons des pommes de terre."
+          ],
+          "hint": "Используйте: la pomme de terre"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "Я хотел бы хлеб.",
+          "answers": [
+            "Je voudrais du pain."
+          ],
+          "options": [
+            "Je voudrais du pain.",
+            "Je prends une bouteille de lait.",
+            "Elle prend une bouteille d'huile d'olive.",
+            "Je préfère les légumes."
+          ]
+        },
+        {
+          "q": "Она берёт багет.",
+          "answers": [
+            "Elle prend une baguette."
+          ],
+          "options": [
+            "Elle prend une baguette.",
+            "Je voudrais un peu de beurre.",
+            "Je voudrais un paquet de riz.",
+            "Je prends une pomme."
+          ]
+        },
+        {
+          "q": "Мы покупаем три круассана.",
+          "answers": [
+            "Nous achetons trois croissants."
+          ],
+          "options": [
+            "Nous achetons trois croissants.",
+            "Il aime le fromage.",
+            "Il y a beaucoup de choix.",
+            "Elle achète des bananes."
+          ]
+        },
+        {
+          "q": "Я беру бутылку молока.",
+          "answers": [
+            "Je prends une bouteille de lait."
+          ],
+          "options": [
+            "Je prends une bouteille de lait.",
+            "J'achète un kilo de farine.",
+            "J'aime les fruits.",
+            "Je voudrais une orange."
+          ]
+        },
+        {
+          "q": "Я хотел бы немного сливочного масла.",
+          "answers": [
+            "Je voudrais un peu de beurre."
+          ],
+          "options": [
+            "Je voudrais un peu de beurre.",
+            "Elle prend une bouteille d'huile d'olive.",
+            "Je préfère les légumes.",
+            "Nous prenons des tomates."
+          ]
+        },
+        {
+          "q": "Он любит сыр.",
+          "answers": [
+            "Il aime le fromage."
+          ],
+          "options": [
+            "Il aime le fromage.",
+            "Je voudrais un paquet de riz.",
+            "Je prends une pomme.",
+            "J'achète deux courgettes."
+          ]
+        },
+        {
+          "q": "Я покупаю килограмм муки.",
+          "answers": [
+            "J'achète un kilo de farine."
+          ],
+          "options": [
+            "J'achète un kilo de farine.",
+            "Il y a beaucoup de choix.",
+            "Elle achète des bananes.",
+            "Je n'aime pas les haricots."
+          ]
+        },
+        {
+          "q": "Она берёт бутылку оливкового масла.",
+          "answers": [
+            "Elle prend une bouteille d'huile d'olive."
+          ],
+          "options": [
+            "Elle prend une bouteille d'huile d'olive.",
+            "J'aime les fruits.",
+            "Je voudrais une orange.",
+            "Il prend un poivron."
+          ]
+        },
+        {
+          "q": "Я хотел бы пачку риса.",
+          "answers": [
+            "Je voudrais un paquet de riz."
+          ],
+          "options": [
+            "Je voudrais un paquet de riz.",
+            "Je préfère les légumes.",
+            "Nous prenons des tomates.",
+            "Nous achetons des pommes de terre."
+          ]
+        },
+        {
+          "q": "Есть большой выбор.",
+          "answers": [
+            "Il y a beaucoup de choix."
+          ],
+          "options": [
+            "Il y a beaucoup de choix.",
+            "Je prends une pomme.",
+            "J'achète deux courgettes.",
+            "Je voudrais du pain."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "Я хотел бы хлеб.",
+          "answers": [
+            "Je voudrais du pain."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "du",
+            "pain."
+          ]
+        },
+        {
+          "q": "Она берёт багет.",
+          "answers": [
+            "Elle prend une baguette."
+          ],
+          "pieces": [
+            "Elle",
+            "prend",
+            "une",
+            "baguette."
+          ]
+        },
+        {
+          "q": "Мы покупаем три круассана.",
+          "answers": [
+            "Nous achetons trois croissants."
+          ],
+          "pieces": [
+            "Nous",
+            "achetons",
+            "trois",
+            "croissants."
+          ]
+        },
+        {
+          "q": "Я беру бутылку молока.",
+          "answers": [
+            "Je prends une bouteille de lait."
+          ],
+          "pieces": [
+            "Je",
+            "prends",
+            "une",
+            "bouteille",
+            "de",
+            "lait."
+          ]
+        },
+        {
+          "q": "Я хотел бы немного сливочного масла.",
+          "answers": [
+            "Je voudrais un peu de beurre."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "un",
+            "peu",
+            "de",
+            "beurre."
+          ]
+        },
+        {
+          "q": "Он любит сыр.",
+          "answers": [
+            "Il aime le fromage."
+          ],
+          "pieces": [
+            "Il",
+            "aime",
+            "le",
+            "fromage."
+          ]
+        },
+        {
+          "q": "Я покупаю килограмм муки.",
+          "answers": [
+            "J'achète un kilo de farine."
+          ],
+          "pieces": [
+            "J'achète",
+            "un",
+            "kilo",
+            "de",
+            "farine."
+          ]
+        },
+        {
+          "q": "Она берёт бутылку оливкового масла.",
+          "answers": [
+            "Elle prend une bouteille d'huile d'olive."
+          ],
+          "pieces": [
+            "Elle",
+            "prend",
+            "une",
+            "bouteille",
+            "d'huile",
+            "d'olive."
+          ]
+        },
+        {
+          "q": "Я хотел бы пачку риса.",
+          "answers": [
+            "Je voudrais un paquet de riz."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "un",
+            "paquet",
+            "de",
+            "riz."
+          ]
+        },
+        {
+          "q": "Есть большой выбор.",
+          "answers": [
+            "Il y a beaucoup de choix."
+          ],
+          "pieces": [
+            "Il",
+            "y",
+            "a",
+            "beaucoup",
+            "de",
+            "choix."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "les fruits",
+          "answers": [
+            "фрукты"
+          ],
+          "options": [
+            "фрукты",
+            "банан",
+            "фасоль",
+            "багет"
+          ]
+        },
+        {
+          "q": "les légumes",
+          "answers": [
+            "овощи"
+          ],
+          "options": [
+            "овощи",
+            "апельсин",
+            "сладкий перец",
+            "круассан"
+          ]
+        },
+        {
+          "q": "la pomme",
+          "answers": [
+            "яблоко"
+          ],
+          "options": [
+            "яблоко",
+            "помидор",
+            "картофель",
+            "молоко"
+          ]
+        },
+        {
+          "q": "la banane",
+          "answers": [
+            "банан"
+          ],
+          "options": [
+            "банан",
+            "кабачок",
+            "хлеб",
+            "сливочное масло"
+          ]
+        },
+        {
+          "q": "l'orange",
+          "answers": [
+            "апельсин"
+          ],
+          "options": [
+            "апельсин",
+            "фасоль",
+            "багет",
+            "сыр"
+          ]
+        },
+        {
+          "q": "la tomate",
+          "answers": [
+            "помидор"
+          ],
+          "options": [
+            "помидор",
+            "сладкий перец",
+            "круассан",
+            "мука"
+          ]
+        },
+        {
+          "q": "la courgette",
+          "answers": [
+            "кабачок"
+          ],
+          "options": [
+            "кабачок",
+            "картофель",
+            "молоко",
+            "оливковое масло"
+          ]
+        },
+        {
+          "q": "les haricots",
+          "answers": [
+            "фасоль"
+          ],
+          "options": [
+            "фасоль",
+            "хлеб",
+            "сливочное масло",
+            "пачка, пакет чего-либо"
+          ]
+        },
+        {
+          "q": "le poivron",
+          "answers": [
+            "сладкий перец"
+          ],
+          "options": [
+            "сладкий перец",
+            "багет",
+            "сыр",
+            "бутылка чего-либо"
+          ]
+        },
+        {
+          "q": "la pomme de terre",
+          "answers": [
+            "картофель"
+          ],
+          "options": [
+            "картофель",
+            "круассан",
+            "мука",
+            "килограмм чего-либо"
+          ]
+        },
+        {
+          "q": "le pain",
+          "answers": [
+            "хлеб"
+          ],
+          "options": [
+            "хлеб",
+            "молоко",
+            "оливковое масло",
+            "большой выбор"
+          ]
+        },
+        {
+          "q": "la baguette",
+          "answers": [
+            "багет"
+          ],
+          "options": [
+            "багет",
+            "сливочное масло",
+            "пачка, пакет чего-либо",
+            "фрукты"
+          ]
+        },
+        {
+          "q": "le croissant",
+          "answers": [
+            "круассан"
+          ],
+          "options": [
+            "круассан",
+            "сыр",
+            "бутылка чего-либо",
+            "овощи"
+          ]
+        },
+        {
+          "q": "le lait",
+          "answers": [
+            "молоко"
+          ],
+          "options": [
+            "молоко",
+            "мука",
+            "килограмм чего-либо",
+            "яблоко"
+          ]
+        },
+        {
+          "q": "le beurre",
+          "answers": [
+            "сливочное масло"
+          ],
+          "options": [
+            "сливочное масло",
+            "оливковое масло",
+            "большой выбор",
+            "банан"
+          ]
+        },
+        {
+          "q": "le fromage",
+          "answers": [
+            "сыр"
+          ],
+          "options": [
+            "сыр",
+            "пачка, пакет чего-либо",
+            "фрукты",
+            "апельсин"
+          ]
+        },
+        {
+          "q": "la farine",
+          "answers": [
+            "мука"
+          ],
+          "options": [
+            "мука",
+            "бутылка чего-либо",
+            "овощи",
+            "помидор"
+          ]
+        },
+        {
+          "q": "l'huile d'olive",
+          "answers": [
+            "оливковое масло"
+          ],
+          "options": [
+            "оливковое масло",
+            "килограмм чего-либо",
+            "яблоко",
+            "кабачок"
+          ]
+        },
+        {
+          "q": "un paquet de",
+          "answers": [
+            "пачка, пакет чего-либо"
+          ],
+          "options": [
+            "пачка, пакет чего-либо",
+            "большой выбор",
+            "банан",
+            "фасоль"
+          ]
+        },
+        {
+          "q": "une bouteille de",
+          "answers": [
+            "бутылка чего-либо"
+          ],
+          "options": [
+            "бутылка чего-либо",
+            "фрукты",
+            "апельсин",
+            "сладкий перец"
+          ]
+        },
+        {
+          "q": "un kilo de",
+          "answers": [
+            "килограмм чего-либо"
+          ],
+          "options": [
+            "килограмм чего-либо",
+            "овощи",
+            "помидор",
+            "картофель"
+          ]
+        },
+        {
+          "q": "beaucoup de choix",
+          "answers": [
+            "большой выбор"
+          ],
+          "options": [
+            "большой выбор",
+            "яблоко",
+            "кабачок",
+            "хлеб"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "food",
+      "title": "Что вы любите и что покупаете?",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "С [[aimer, adorer, préférer]] для общей категории используйте определённый артикль: j’aime [[les fruits]], je préfère [[le fromage]]. Для неопределённого количества еды: [[du]] pain, [[de la]] salade, [[de l’]]huile; отдельные предметы: [[des]] pommes.",
+          "kind": "rule",
+          "examples": [
+            [
+              "J'aime les fruits.",
+              "Я люблю фрукты."
+            ],
+            [
+              "Je préfère le fromage.",
+              "Я предпочитаю сыр."
+            ],
+            [
+              "Je prends du pain.",
+              "Я беру хлеб."
+            ],
+            [
+              "Elle achète de l'huile.",
+              "Она покупает масло."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Не смешивайте предпочтение вообще (j’aime le pain) и покупаемую порцию (je prends du pain). В обычном отрицании неопределённое количество становится [[de / d’]]: je ne prends pas de lait. Но после aimer определённый артикль сохраняется: [[je n’aime pas le lait]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Je n'aime pas les légumes.",
+              "Я не люблю овощи."
+            ],
+            [
+              "Je ne prends pas de fromage.",
+              "Я не беру сыр."
+            ],
+            [
+              "Je mange une pomme.",
+              "Я ем одно яблоко."
+            ],
+            [
+              "Je prends des pommes.",
+              "Я беру яблоки."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "food-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "J'aime ___ fruits. · Фрукты вообще.",
+              "answers": [
+                "les"
+              ],
+              "hint": "Фрукты вообще."
+            },
+            {
+              "q": "Je préfère ___ pain. · Хлеб вообще.",
+              "answers": [
+                "le"
+              ],
+              "hint": "Хлеб вообще."
+            },
+            {
+              "q": "Elle adore ___ salade. · Салат вообще.",
+              "answers": [
+                "la"
+              ],
+              "hint": "Салат вообще."
+            },
+            {
+              "q": "Je prends ___ fromage. · Неопределённое количество.",
+              "answers": [
+                "du"
+              ],
+              "hint": "Неопределённое количество."
+            },
+            {
+              "q": "Nous achetons ___ farine. · Женский род.",
+              "answers": [
+                "de la"
+              ],
+              "hint": "Женский род."
+            },
+            {
+              "q": "Il prend ___huile. · Перед гласной.",
+              "answers": [
+                "de l'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Elle achète ___ pommes. · Несколько яблок.",
+              "answers": [
+                "des"
+              ],
+              "hint": "Несколько яблок."
+            },
+            {
+              "q": "Je ne prends pas ___ lait. · Отрицание количества.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Отрицание количества."
+            },
+            {
+              "q": "Je n'aime pas ___ riz. · Общее предпочтение.",
+              "answers": [
+                "le"
+              ],
+              "hint": "Общее предпочтение."
+            },
+            {
+              "q": "Tu préfères ___ légumes ? · Категория в целом.",
+              "answers": [
+                "les"
+              ],
+              "hint": "Категория в целом."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity",
+      "title": "Количество и упаковки",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "После названия количества ставится [[de + produit]]: un kilo de tomates, un paquet de riz, une bouteille de lait. Перед гласной de → [[d’]]: une bouteille d’huile. Тот же принцип: [[beaucoup de]], peu de, un peu de.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Un kilo de pommes.",
+              "Килограмм яблок."
+            ],
+            [
+              "Une bouteille de lait.",
+              "Бутылка молока."
+            ],
+            [
+              "Un paquet de riz.",
+              "Пачка риса."
+            ],
+            [
+              "Un peu de fromage.",
+              "Немного сыра."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Во множественном числе меняется упаковка: [[deux bouteilles de lait]], а не de laits. Если предметов несколько, их существительное обычно во множественном числе: un kilo de [[pommes]]. После de не добавляйте du или des, когда речь идёт о количестве продукта вообще.",
+          "kind": "note",
+          "examples": [
+            [
+              "Deux bouteilles d'huile.",
+              "Две бутылки масла."
+            ],
+            [
+              "Trois paquets de biscuits.",
+              "Три пачки печенья."
+            ],
+            [
+              "Beaucoup de choix.",
+              "Большой выбор."
+            ],
+            [
+              "Pas beaucoup de fruits.",
+              "Немного фруктов."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantity-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Un kilo ___ tomates. · Количество.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Количество."
+            },
+            {
+              "q": "Une bouteille ___huile. · Перед гласной.",
+              "answers": [
+                "d'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Deux paquets ___ riz. · После упаковки.",
+              "answers": [
+                "de"
+              ],
+              "hint": "После упаковки."
+            },
+            {
+              "q": "Un pot ___ crème. · После pot.",
+              "answers": [
+                "de"
+              ],
+              "hint": "После pot."
+            },
+            {
+              "q": "Une boîte ___ thon. · После boîte.",
+              "answers": [
+                "de"
+              ],
+              "hint": "После boîte."
+            },
+            {
+              "q": "Beaucoup ___ légumes. · Количество.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Количество."
+            },
+            {
+              "q": "Un peu ___ beurre. · Немного.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Немного."
+            },
+            {
+              "q": "Deux ___ de lait. · Бутылки: множественное число.",
+              "answers": [
+                "bouteilles"
+              ],
+              "hint": "Бутылки: множественное число."
+            },
+            {
+              "q": "Trois ___ de biscuits. · Пачки: множественное число.",
+              "answers": [
+                "paquets"
+              ],
+              "hint": "Пачки: множественное число."
+            },
+            {
+              "q": "Un kilo de ___. · Яблоки: множественное число.",
+              "answers": [
+                "pommes"
+              ],
+              "hint": "Яблоки: множественное число."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Мой список покупок",
+    "instruction": "Составьте список из 10 покупок, затем напишите 4–5 фраз о своих вкусах. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Назовите минимум три упаковки или количества.",
+      "Укажите два любимых продукта.",
+      "Напишите, что вы не покупаете."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Au marché, je prends {{0}} oranges.",
+      "J'aime {{1}} pommes.",
+      "Je voudrais {{2}} beurre.",
+      "Elle achète {{3}} salade.",
+      "Nous prenons {{4}}huile d'olive.",
+      "Je n'achète pas {{5}} riz.",
+      "Il n'aime pas {{6}} fromage.",
+      "Un paquet {{7}} biscuits.",
+      "Deux bouteilles {{8}}eau.",
+      "Un kilo {{9}} courgettes.",
+      "J'ai beaucoup {{10}} légumes.",
+      "Je prends un peu {{11}} crème.",
+      "Elle achète trois {{12}}.",
+      "Nous avons deux {{13}} de jus.",
+      "Tu préfères {{14}} fruits ?",
+      "Je ne prends pas {{15}}huile.",
+      "Voici une {{16}}.",
+      "Pour le gâteau, il faut de la {{17}}.",
+      "Pour la salade, je prends une {{18}}.",
+      "Au magasin, il y a beaucoup de {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "de la",
+          "de"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "les",
+          "de l'",
+          "d'",
+          "croissants"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "de",
+          "bouteilles"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de la",
+          "le",
+          "de",
+          "les"
+        ]
+      },
+      {
+        "answer": "de l'",
+        "options": [
+          "de l'",
+          "de",
+          "d'"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "d'",
+          "croissants",
+          "baguette"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "le",
+          "de",
+          "bouteilles",
+          "farine"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "les",
+          "tomate"
+        ]
+      },
+      {
+        "answer": "d'",
+        "options": [
+          "d'",
+          "de",
+          "choix"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "croissants",
+          "baguette",
+          "des"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "bouteilles",
+          "farine",
+          "les"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "les",
+          "tomate",
+          "du"
+        ]
+      },
+      {
+        "answer": "croissants",
+        "options": [
+          "croissants",
+          "d'",
+          "choix",
+          "de la"
+        ]
+      },
+      {
+        "answer": "bouteilles",
+        "options": [
+          "bouteilles",
+          "baguette",
+          "des",
+          "de l'"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "les",
+          "farine",
+          "de"
+        ]
+      },
+      {
+        "answer": "d'",
+        "options": [
+          "d'",
+          "tomate",
+          "du",
+          "le"
+        ]
+      },
+      {
+        "answer": "baguette",
+        "options": [
+          "baguette",
+          "choix",
+          "de la",
+          "de"
+        ]
+      },
+      {
+        "answer": "farine",
+        "options": [
+          "farine",
+          "des",
+          "de l'",
+          "d'"
+        ]
+      },
+      {
+        "answer": "tomate",
+        "options": [
+          "tomate",
+          "les",
+          "de"
+        ]
+      },
+      {
+        "answer": "choix",
+        "options": [
+          "choix",
+          "du",
+          "le",
+          "de"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-10-28"
+}

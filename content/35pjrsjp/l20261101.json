@@ -1,0 +1,1175 @@
+{
+  "id": "l20261101",
+  "date": "1 ноября",
+  "title": "Знакомство и район",
+  "subtitle": "Потренируйтесь рассказывать о своём квартале, покупках и привычках.",
+  "book": "Édito A1 · Город, квартал и магазины",
+  "art": "street",
+  "vocab": [
+    [
+      "un lieu",
+      "место"
+    ],
+    [
+      "un endroit",
+      "место, местечко (французы очень любят это слово)"
+    ],
+    [
+      "une place",
+      "площадь (не путать с «местом»!)"
+    ],
+    [
+      "le quartier",
+      "квартал, район"
+    ],
+    [
+      "le centre-ville",
+      "центр города"
+    ],
+    [
+      "une église",
+      "церковь"
+    ],
+    [
+      "une cathédrale",
+      "собор"
+    ],
+    [
+      "un parc",
+      "парк"
+    ],
+    [
+      "un jardin",
+      "сад"
+    ],
+    [
+      "une fontaine",
+      "фонтан"
+    ],
+    [
+      "la mairie",
+      "мэрия"
+    ],
+    [
+      "un musée",
+      "музей"
+    ],
+    [
+      "la poste",
+      "почта"
+    ],
+    [
+      "une station de métro",
+      "станция метро"
+    ],
+    [
+      "le marché",
+      "рынок"
+    ],
+    [
+      "le supermarché",
+      "супермаркет"
+    ],
+    [
+      "une épicerie",
+      "продуктовый магазинчик (как «Пятёрочка»)"
+    ],
+    [
+      "la boulangerie",
+      "булочная"
+    ],
+    [
+      "le fromager",
+      "продавец сыра (магазин — la fromagerie)"
+    ],
+    [
+      "le boucher",
+      "мясник (магазин — la boucherie)"
+    ],
+    [
+      "le poissonnier / la poissonnière",
+      "продавец рыбы"
+    ],
+    [
+      "les fruits et légumes",
+      "фрукты и овощи"
+    ],
+    [
+      "faire les courses",
+      "делать покупки"
+    ],
+    [
+      "c'est pratique",
+      "это удобно"
+    ],
+    [
+      "c'est calme",
+      "там спокойно"
+    ],
+    [
+      "à cause du trafic",
+      "из-за пробок"
+    ],
+    [
+      "à côté de chez moi",
+      "рядом с моим домом"
+    ],
+    [
+      "trois fois par semaine",
+      "три раза в неделю"
+    ],
+    [
+      "par jour",
+      "в день (не «pour jour»!)"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "places",
+      "title": "Куда пойти в квартале",
+      "instruction": "Выберите место или выражение по ситуации.",
+      "items": [
+        {
+          "q": "Хотите отправить письмо.",
+          "answers": [
+            "la poste"
+          ],
+          "options": [
+            "la poste",
+            "la mairie",
+            "la boulangerie"
+          ]
+        },
+        {
+          "q": "Хотите купить свежий багет.",
+          "answers": [
+            "la boulangerie"
+          ],
+          "options": [
+            "la boulangerie",
+            "la boucherie",
+            "la poste"
+          ]
+        },
+        {
+          "q": "Покупаете мясо в специализированном магазине.",
+          "answers": [
+            "la boucherie"
+          ],
+          "options": [
+            "la boucherie",
+            "la fromagerie",
+            "une église"
+          ]
+        },
+        {
+          "q": "Хотите купить сыр у специалиста.",
+          "answers": [
+            "le fromager"
+          ],
+          "options": [
+            "le fromager",
+            "le boucher",
+            "le poissonnier"
+          ]
+        },
+        {
+          "q": "Покупаете рыбу. К кому обратиться?",
+          "answers": [
+            "le poissonnier"
+          ],
+          "options": [
+            "le poissonnier",
+            "le fromager",
+            "le boucher"
+          ]
+        },
+        {
+          "q": "Хотите посмотреть картины.",
+          "answers": [
+            "un musée"
+          ],
+          "options": [
+            "un musée",
+            "un marché",
+            "une épicerie"
+          ]
+        },
+        {
+          "q": "Хотите спуститься в метро.",
+          "answers": [
+            "une station de métro"
+          ],
+          "options": [
+            "une station de métro",
+            "un jardin",
+            "une cathédrale"
+          ]
+        },
+        {
+          "q": "Встречаетесь на городской площади.",
+          "answers": [
+            "une place"
+          ],
+          "options": [
+            "une place",
+            "un quartier",
+            "une épicerie"
+          ]
+        },
+        {
+          "q": "Покупаете овощи у торговцев под открытым небом.",
+          "answers": [
+            "le marché"
+          ],
+          "options": [
+            "le marché",
+            "la mairie",
+            "la poste"
+          ]
+        },
+        {
+          "q": "Описываете место без шума.",
+          "answers": [
+            "C’est calme."
+          ],
+          "options": [
+            "C’est calme.",
+            "C’est pratique.",
+            "À cause du trafic."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": "Покупки в городе",
+      "instruction": "Переведите короткие фразы на французский.",
+      "items": [
+        {
+          "q": "Я делаю покупки в супермаркете.",
+          "answers": [
+            "Je fais les courses au supermarché."
+          ]
+        },
+        {
+          "q": "Я покупаю багет в булочной.",
+          "answers": [
+            "J’achète une baguette à la boulangerie."
+          ]
+        },
+        {
+          "q": "Я покупаю мясо у мясника.",
+          "answers": [
+            "J’achète de la viande chez le boucher."
+          ]
+        },
+        {
+          "q": "Рядом с моим домом есть продуктовый магазинчик.",
+          "answers": [
+            "Il y a une épicerie à côté de chez moi.",
+            "À côté de chez moi, il y a une épicerie."
+          ]
+        },
+        {
+          "q": "У меня много друзей.",
+          "answers": [
+            "J’ai beaucoup d’amis."
+          ]
+        },
+        {
+          "q": "По субботам я хожу на рынок.",
+          "answers": [
+            "Le samedi, je vais au marché.",
+            "Je vais au marché le samedi."
+          ]
+        },
+        {
+          "q": "Я пью одну чашку кофе в день.",
+          "answers": [
+            "Je bois une tasse de café par jour."
+          ]
+        },
+        {
+          "q": "У нас в районе есть фонтан.",
+          "answers": [
+            "Il y a une fontaine dans notre quartier.",
+            "Dans notre quartier, il y a une fontaine."
+          ]
+        },
+        {
+          "q": "Я покупаю фрукты и овощи на рынке.",
+          "answers": [
+            "J’achète des fruits et légumes au marché.",
+            "J’achète des fruits et des légumes au marché."
+          ]
+        },
+        {
+          "q": "Я хожу в супермаркет три раза в неделю.",
+          "answers": [
+            "Je vais au supermarché trois fois par semaine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "neighborhood-phrases",
+      "title": "Фразы о городе",
+      "instruction": "Соберите французскую фразу по переводу.",
+      "items": [
+        {
+          "q": "В центре города есть собор.",
+          "answers": [
+            "Il y a une cathédrale dans le centre-ville."
+          ],
+          "pieces": [
+            "Il y a",
+            "une cathédrale",
+            "dans le centre-ville."
+          ]
+        },
+        {
+          "q": "Фонтан находится на площади.",
+          "answers": [
+            "La fontaine est sur la place."
+          ],
+          "pieces": [
+            "La fontaine",
+            "est",
+            "sur la place."
+          ]
+        },
+        {
+          "q": "Станция метро рядом с парком.",
+          "answers": [
+            "La station de métro est à côté du parc."
+          ],
+          "pieces": [
+            "La station de métro",
+            "est",
+            "à côté du parc."
+          ]
+        },
+        {
+          "q": "Я покупаю сыр у продавца сыра.",
+          "answers": [
+            "J’achète du fromage chez le fromager."
+          ],
+          "pieces": [
+            "J’achète",
+            "du fromage",
+            "chez le fromager."
+          ]
+        },
+        {
+          "q": "По понедельникам я делаю покупки.",
+          "answers": [
+            "Le lundi, je fais les courses."
+          ],
+          "pieces": [
+            "Le lundi,",
+            "je fais",
+            "les courses."
+          ]
+        },
+        {
+          "q": "В районе есть маленькая церковь.",
+          "answers": [
+            "Il y a une petite église dans le quartier."
+          ],
+          "pieces": [
+            "Il y a",
+            "une petite église",
+            "dans le quartier."
+          ]
+        },
+        {
+          "q": "Рядом с моим домом спокойно.",
+          "answers": [
+            "C’est calme à côté de chez moi."
+          ],
+          "pieces": [
+            "C’est calme",
+            "à côté",
+            "de chez moi."
+          ]
+        },
+        {
+          "q": "Это удобное место.",
+          "answers": [
+            "C’est un endroit pratique."
+          ],
+          "pieces": [
+            "C’est",
+            "un endroit",
+            "pratique."
+          ]
+        },
+        {
+          "q": "Из-за пробок я еду на метро.",
+          "answers": [
+            "À cause du trafic, je prends le métro."
+          ],
+          "pieces": [
+            "À cause du trafic,",
+            "je prends",
+            "le métro."
+          ]
+        },
+        {
+          "q": "В саду нет фонтана.",
+          "answers": [
+            "Il n’y a pas de fontaine dans le jardin."
+          ],
+          "pieces": [
+            "Il n’y a pas",
+            "de fontaine",
+            "dans le jardin."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "articles",
+      "title": "Три группы артиклей",
+      "rules": [
+        "Un, une, des представляют предметы, о которых говорят впервые. Le, la, l’, les обозначают уже известное, уникальное или целую категорию после aimer, adorer и détester. Du, de la и de l’ обозначают неопределённое количество."
+      ],
+      "examples": [
+        [
+          "J’ai [[une sœur]].",
+          "У меня есть сестра."
+        ],
+        [
+          "J’aime [[le chocolat]].",
+          "Я люблю шоколад."
+        ],
+        [
+          "Je mange [[du poisson]].",
+          "Я ем рыбу."
+        ],
+        [
+          "Je bois [[de l’eau]].",
+          "Я пью воду."
+        ],
+        [
+          "Je bois [[un café]].",
+          "Я пью чашку кофе."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Три группы артиклей",
+          "text": "Un, une, des представляют предметы, о которых говорят впервые. Le, la, l’, les обозначают уже известное, уникальное или целую категорию после aimer, adorer и détester. Du, de la и de l’ обозначают неопределённое количество. Un café — одна чашка, du café — кофе как напиток в неопределённом количестве. В à côté du parc форма du получается из de + le.",
+          "examples": [
+            [
+              "J’ai [[une sœur]].",
+              "У меня есть сестра."
+            ],
+            [
+              "J’aime [[le chocolat]].",
+              "Я люблю шоколад."
+            ],
+            [
+              "Je mange [[du poisson]].",
+              "Я ем рыбу."
+            ],
+            [
+              "Je bois [[de l’eau]].",
+              "Я пью воду."
+            ],
+            [
+              "Je bois [[un café]].",
+              "Я пью чашку кофе."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "choose-article",
+          "title": "Какой артикль?",
+          "instruction": "Впишите артикль и существительное или всю группу на месте пропуска.",
+          "items": [
+            {
+              "q": "J’ai ___ (sœur et frère).",
+              "answers": [
+                "une sœur et un frère"
+              ]
+            },
+            {
+              "q": "J’aime ___ (chocolat).",
+              "answers": [
+                "le chocolat"
+              ]
+            },
+            {
+              "q": "Le matin, je bois ___ (café).",
+              "answers": [
+                "du café",
+                "un café"
+              ]
+            },
+            {
+              "q": "Je mange ___ (viande et poisson, неопределённое количество).",
+              "answers": [
+                "de la viande et du poisson"
+              ]
+            },
+            {
+              "q": "Il y a ___ dans mon quartier (petite église).",
+              "answers": [
+                "une petite église"
+              ]
+            },
+            {
+              "q": "Je bois ___ (eau, неопределённое количество).",
+              "answers": [
+                "de l’eau"
+              ]
+            },
+            {
+              "q": "J’achète ___ (fruits, говорим впервые).",
+              "answers": [
+                "des fruits"
+              ]
+            },
+            {
+              "q": "J’adore ___ (café, напиток в целом).",
+              "answers": [
+                "le café"
+              ]
+            },
+            {
+              "q": "Il y a un parc. ___ est calme (parc).",
+              "answers": [
+                "Le parc"
+              ]
+            },
+            {
+              "q": "Chez moi, j’ai ___ (électricité).",
+              "answers": [
+                "l’électricité"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-and-amount",
+      "title": "Отрицание и количество",
+      "rules": [
+        "Перед существительным употребляйте выражения количества с [[de / d’]]. С прилагательными и глаголами схема меняется. [[Ne / n’]] ставьте перед глаголом, [[pas]] — после него."
+      ],
+      "examples": [
+        [
+          "J’achète beaucoup de légumes.",
+          "Я покупаю много овощей."
+        ],
+        [
+          "Le marché est très animé.",
+          "На рынке очень оживлённо."
+        ],
+        [
+          "Je n’ai pas d’œufs.",
+          "У меня нет яиц."
+        ],
+        [
+          "Je n’aime pas les oignons.",
+          "Я не люблю лук."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицание и количество",
+          "text": "Перед существительным употребляйте выражения количества с [[de / d’]]. С прилагательными и глаголами схема меняется. [[Ne / n’]] ставьте перед глаголом, [[pas]] — после него.",
+          "examples": [
+            [
+              "J’achète [[beaucoup de]] légumes.",
+              "Я покупаю много овощей."
+            ],
+            [
+              "Le marché est [[très]] animé.",
+              "На рынке очень оживлённо."
+            ],
+            [
+              "Je n’ai [[pas d’]]œufs.",
+              "У меня нет яиц."
+            ],
+            [
+              "Je n’aime pas [[les]] oignons.",
+              "Я не люблю лук."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Степень и количество",
+              "columns": [
+                {
+                  "label": "С чем употреблять"
+                },
+                {
+                  "label": "Формула"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Прилагательное или наречие",
+                  "[[très / assez / trop]] + прилагательное или наречие\n[[un peu]] + прилагательное в подходящем контексте",
+                  "Elle est [[très]] calme.\nVous parlez [[assez]] vite.\nLe café est [[trop]] chaud.\nLa pâte est [[un peu]] sèche."
+                ],
+                [
+                  "Глагол в настоящем времени",
+                  "глагол + [[beaucoup / assez / trop / un peu]]",
+                  "J’aime [[beaucoup]] les gaufres.\nElle parle [[un peu]].\nJe mange [[trop]].\nVous travaillez [[assez]]."
+                ],
+                [
+                  "Существительное",
+                  "[[beaucoup de / assez de / trop de / un peu de]] + существительное",
+                  "Il y a [[beaucoup de]] parcs.\nNous avons [[assez de]] farine.\nIl y a [[trop de]] sucre.\nAjoutez [[un peu d’]]huile."
+                ],
+                [
+                  "Считаемые предметы",
+                  "числительное или [[quelques]] + существительное",
+                  "Il faut [[deux]] œufs.\nOn achète [[quelques]] pommes."
+                ],
+                [
+                  "Порция или мера",
+                  "название меры + [[de / d’]] + существительное",
+                  "Je bois [[une tasse de]] café.\nVersez [[un verre d’]]eau."
+                ],
+                [
+                  "Сравнение количества",
+                  "[[plus de / moins de / autant de]] + существительное + [[que]]",
+                  "Il y a [[plus d’]]œufs [[que]] dans votre recette.\nJe mets [[moins de]] sucre [[que]] vous.\nOn met [[autant de]] farine [[que de]] beurre."
+                ]
+              ]
+            },
+            {
+              "title": "Артикли и отрицание",
+              "columns": [
+                {
+                  "label": "Правило"
+                },
+                {
+                  "label": "Утверждение",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Отрицание",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Неопределённое количество. После pas обычно употребляйте [[de / d’]].",
+                  "Je mange [[du]] poisson.\nOn achète [[de la]] farine.\nJe bois [[de l’]]eau.",
+                  "Je ne mange pas [[de]] poisson.\nOn n’achète pas [[de]] farine.\nJe ne bois pas [[d’]]eau."
+                ],
+                [
+                  "Неопределённые [[un, une, des]] при отрицании обычно тоже переходят в [[de / d’]].",
+                  "J’ai [[un]] vélo.\nJ’achète [[des]] œufs.",
+                  "Je n’ai pas [[de]] vélo.\nJe n’achète pas [[d’]]œufs."
+                ],
+                [
+                  "Определённый артикль [[le, la, l’, les]] сохраняется. После être артикль также сохраняется.",
+                  "J’aime [[le]] café.\nC’est [[du]] thé.",
+                  "Je n’aime pas [[le]] café.\nCe n’est pas [[du]] thé."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negate",
+          "title": "Поставьте фразы в отрицание",
+          "instruction": "Перепишите целое предложение с ne … pas.",
+          "items": [
+            {
+              "q": "J’ai un vélo.",
+              "answers": [
+                "Je n’ai pas de vélo."
+              ]
+            },
+            {
+              "q": "Je mange du poisson.",
+              "answers": [
+                "Je ne mange pas de poisson."
+              ]
+            },
+            {
+              "q": "Il y a une boulangerie dans mon quartier.",
+              "answers": [
+                "Il n’y a pas de boulangerie dans mon quartier."
+              ]
+            },
+            {
+              "q": "J’aime le café.",
+              "answers": [
+                "Je n’aime pas le café."
+              ]
+            },
+            {
+              "q": "Je bois de l’eau.",
+              "answers": [
+                "Je ne bois pas d’eau."
+              ]
+            },
+            {
+              "q": "Il y a un musée sur la place.",
+              "answers": [
+                "Il n’y a pas de musée sur la place."
+              ]
+            },
+            {
+              "q": "J’achète de la viande.",
+              "answers": [
+                "Je n’achète pas de viande."
+              ]
+            },
+            {
+              "q": "Il y a des églises dans le quartier.",
+              "answers": [
+                "Il n’y a pas d’églises dans le quartier."
+              ]
+            },
+            {
+              "q": "J’aime les légumes.",
+              "answers": [
+                "Je n’aime pas les légumes."
+              ]
+            },
+            {
+              "q": "J’ai une sœur.",
+              "answers": [
+                "Je n’ai pas de sœur."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prepositions-and-days",
+      "title": "Куда идти и в какой день",
+      "rules": [
+        "Для места или направления употребляйте [[au]], [[à la]], [[à l’]] или [[aux]] в зависимости от артикля. [[Chez]] употребляйте перед указанием на человека или на его дом.\nДля повторяющегося действия употребляйте [[le]] перед названием дня. День без артикля обычно обозначает одну дату. Позиция [[prochain]] и [[dernier]] зависит от того, отсчитываете ли вы время от настоящего момента или указываете порядок."
+      ],
+      "examples": [
+        [
+          "Je vais au marché.",
+          "Я иду на рынок."
+        ],
+        [
+          "Je vais à la boulangerie.",
+          "Я иду в булочную."
+        ],
+        [
+          "J’achète de la viande chez le boucher.",
+          "Я покупаю мясо у мясника."
+        ],
+        [
+          "Nous allons aux halles.",
+          "Мы идём на крытый рынок."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Куда идти и в какой день",
+          "text": "Для места или направления употребляйте [[au]], [[à la]], [[à l’]] или [[aux]] в зависимости от артикля. [[Chez]] употребляйте перед указанием на человека или на его дом.\nДля повторяющегося действия употребляйте [[le]] перед названием дня. День без артикля обычно обозначает одну дату. Позиция [[prochain]] и [[dernier]] зависит от того, отсчитываете ли вы время от настоящего момента или указываете порядок.",
+          "examples": [
+            [
+              "Je vais [[au marché]].",
+              "Я иду на рынок."
+            ],
+            [
+              "Je vais [[à la boulangerie]].",
+              "Я иду в булочную."
+            ],
+            [
+              "J’achète de la viande [[chez le boucher]].",
+              "Я покупаю мясо у мясника."
+            ],
+            [
+              "Nous allons [[aux halles]].",
+              "Мы идём на крытый рынок."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Дни недели и календарные периоды",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Формула"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Названия дней пишутся со строчной буквы, кроме начала предложения.",
+                  "lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche",
+                  "Le marché est ouvert du lundi au samedi."
+                ],
+                [
+                  "Повторяемость",
+                  "[[le]] + день недели\n[[tous les]] + день во множественном числе",
+                  "Je fais les courses [[le lundi]].\nJe fais les courses [[tous les lundis]]."
+                ],
+                [
+                  "Один день, обычно на этой неделе или в пределах понятного из разговора периода",
+                  "день недели без артикля",
+                  "Je vais au marché [[mardi]]."
+                ],
+                [
+                  "Следующий или прошлый день недели",
+                  "день + [[prochain]] / [[dernier]], обычно без артикля",
+                  "On se retrouve [[lundi prochain]].\nJe suis allé au marché [[samedi dernier]]."
+                ],
+                [
+                  "Следующий или прошлый календарный период относительно настоящего момента",
+                  "период + [[prochain(e)]] / [[dernier, dernière]]",
+                  "On se voit [[la semaine prochaine]].\nLe musée était fermé [[la semaine dernière]].\nLe café ouvre [[le mois prochain]].\nIl a ouvert [[l’année dernière]]."
+                ],
+                [
+                  "Порядок, очередность или количество периодов",
+                  "[[premier]], [[deuxième]], [[même]] обычно перед названием периода; [[prochain]] / [[dernier]] тоже перед ним, если речь о порядке в ряду",
+                  "Le musée ouvre [[le premier lundi]] du mois.\nOn se voit [[le même jour]] chaque semaine.\nLe marché ferme [[la dernière semaine]] de juillet.\nC’est [[le prochain arrêt]]."
+                ],
+                [
+                  "Описательное определение подчиняется обычным правилам места прилагательного.",
+                  "после названия дня или периода возможны уточнения",
+                  "Le quartier a changé pendant [[la semaine suivante]].\nOn se retrouve le mardi [[précédent]]."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "place-or-person",
+          "title": "Место, человек или день",
+          "instruction": "Выберите подходящее начало или окончание фразы.",
+          "items": [
+            {
+              "q": "Je vais ___ supermarché.",
+              "answers": [
+                "au"
+              ],
+              "options": [
+                "au",
+                "à la",
+                "chez"
+              ]
+            },
+            {
+              "q": "Je vais ___ boulangerie.",
+              "answers": [
+                "à la"
+              ],
+              "options": [
+                "à la",
+                "au",
+                "chez la"
+              ]
+            },
+            {
+              "q": "J’achète de la viande ___ le boucher.",
+              "answers": [
+                "chez"
+              ],
+              "options": [
+                "chez",
+                "au",
+                "du"
+              ]
+            },
+            {
+              "q": "On se retrouve ___ église.",
+              "answers": [
+                "à l’"
+              ],
+              "options": [
+                "à l’",
+                "au",
+                "à la"
+              ]
+            },
+            {
+              "q": "Nous sommes à côté ___ parc.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "de la",
+                "au"
+              ]
+            },
+            {
+              "q": "Vous venez ___ moi ?",
+              "answers": [
+                "chez"
+              ],
+              "options": [
+                "chez",
+                "au",
+                "à la"
+              ]
+            },
+            {
+              "q": "___, je travaille. (В этот понедельник.)",
+              "answers": [
+                "Lundi"
+              ],
+              "options": [
+                "Lundi",
+                "Le lundi",
+                "Au lundi"
+              ]
+            },
+            {
+              "q": "___, je fais les courses. (Каждую субботу.)",
+              "answers": [
+                "Le samedi"
+              ],
+              "options": [
+                "Le samedi",
+                "Samedi prochain",
+                "Au samedi"
+              ]
+            },
+            {
+              "q": "Il y a un jardin à côté ___ mairie.",
+              "answers": [
+                "de la"
+              ],
+              "options": [
+                "de la",
+                "du",
+                "à la"
+              ]
+            },
+            {
+              "q": "Il boit deux tasses ___ café.",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "du",
+                "le"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "final": {
+    "title": "Утро в квартале",
+    "paragraphs": [
+      "Dans mon {{0}}, il y a {{1}} cathédrale et un parc. La cathédrale est sur la {{2}}. Il n’y a pas {{3}} musée, mais la station de métro est à côté {{4}} parc.",
+      "{{5}} samedi, je fais les courses {{6}} marché. J’achète des fruits au marché et {{7}} viande chez le boucher. À la boulangerie, j’achète une baguette. Chez moi, je bois une tasse {{8}} café. J’aime {{9}} café.",
+      "J’ai pris du café, mais je n’ai pas pris {{10}} thé. Demain, je vais {{11}} le fromager pour acheter {{12}} fromage. Je passe aussi {{13}} la boulangerie pour prendre deux baguettes.",
+      "Mardi {{14}}, je retrouve une amie à côté de {{15}} mairie. On va au parc s’il fait beau. Le vendredi, je vais au marché {{16}} faire les courses. J’y achète {{17}} de pommes pour la semaine. Le marché est {{18}} pratique : on y trouve des fruits, des légumes et {{19}} pain."
+    ],
+    "gaps": [
+      {
+        "answer": "quartier",
+        "options": [
+          "quartier",
+          "viande",
+          "place"
+        ]
+      },
+      {
+        "answer": "une",
+        "options": [
+          "une",
+          "un",
+          "du"
+        ]
+      },
+      {
+        "answer": "place",
+        "options": [
+          "place",
+          "parc",
+          "quartier"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "du",
+          "un"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "au",
+          "de la"
+        ]
+      },
+      {
+        "answer": "Le",
+        "options": [
+          "Le",
+          "Au",
+          "Du"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "chez",
+          "à la"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de la",
+          "du",
+          "de l’"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "du",
+          "un"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "le",
+          "du",
+          "de"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de l’",
+          "de la",
+          "de"
+        ]
+      },
+      {
+        "answer": "chez",
+        "options": [
+          "au",
+          "chez",
+          "à la"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "de la",
+          "des"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "au",
+          "chez",
+          "à"
+        ]
+      },
+      {
+        "answer": "prochain",
+        "options": [
+          "prochaine",
+          "prochain",
+          "prochains"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "du",
+          "la",
+          "des"
+        ]
+      },
+      {
+        "answer": "pour",
+        "options": [
+          "pour",
+          "chez",
+          "du"
+        ]
+      },
+      {
+        "answer": "beaucoup",
+        "options": [
+          "très",
+          "beaucoup",
+          "assez de"
+        ]
+      },
+      {
+        "answer": "très",
+        "options": [
+          "beaucoup",
+          "très",
+          "un peu de"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "de la",
+          "des",
+          "du"
+        ]
+      }
+    ]
+  },
+  "vocabGroups": [
+    {
+      "title": "Квартал и городские места",
+      "size": 14
+    },
+    {
+      "title": "Магазины и покупки",
+      "size": 9
+    },
+    {
+      "title": "Как описать квартал",
+      "size": 4
+    },
+    {
+      "title": "Временные выражения",
+      "size": 2
+    }
+  ],
+  "sortDate": "2026-11-01"
+}

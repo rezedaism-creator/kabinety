@@ -1,0 +1,1594 @@
+{
+  "id": "l20261201",
+  "sortDate": "2026-12-01",
+  "date": "1 декабря",
+  "title": "Как выразить недовольство и предложить решение",
+  "subtitle": "Жители квартала Renard, дорожное движение и обращения в мэрию",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 2 · с. 64–69",
+  "art": "street",
+  "vocab": [
+    [
+      "les riverains (m)",
+      "жители близлежащих домов, улицы, квартала"
+    ],
+    [
+      "mécontent(e) / le mécontentement",
+      "недовольный / недовольство"
+    ],
+    [
+      "se plaindre de qqch",
+      "жаловаться на что-то"
+    ],
+    [
+      "les problèmes de circulation (f)",
+      "проблемы с движением транспорта"
+    ],
+    [
+      "se mobiliser",
+      "объединиться, мобилизоваться (объединить усилия)"
+    ],
+    [
+      "signaler qqch à la municipalité",
+      "сообщить о чём-то в муниципалитет"
+    ],
+    [
+      "subir qqch au quotidien",
+      "испытывать, терпеть что-то каждый день"
+    ],
+    [
+      "s’agacer de qqch / être agacé(e)",
+      "раздражаться из-за чего-то / быть раздражённым"
+    ],
+    [
+      "exagérer",
+      "перегибать палку, переходить все границы (букв. преувеличивать)"
+    ],
+    [
+      "la vitesse excessive / l’excès (m) de vitesse",
+      "превышение скорости"
+    ],
+    [
+      "la limitation de vitesse (à 50 km/h)",
+      "ограничение скорости (до 50 км/ч)"
+    ],
+    [
+      "ne plus en pouvoir",
+      "больше не мочь терпеть"
+    ],
+    [
+      "être excédé(e)",
+      "быть доведённым до предела, выйти из себя"
+    ],
+    [
+      "causer des accidents",
+      "приводить к авариям"
+    ],
+    [
+      "faillir se faire renverser",
+      "чуть не попасть под машину"
+    ],
+    [
+      "l’inaction (f) de la municipalité",
+      "бездействие муниципалитета"
+    ],
+    [
+      "vivre sereinement",
+      "жить спокойно"
+    ],
+    [
+      "être menacé(e)",
+      "быть под угрозой"
+    ],
+    [
+      "entraîner qqch",
+      "влечь за собой"
+    ],
+    [
+      "les nuisances sonores (f)",
+      "шумовое загрязнение, вредный шум"
+    ],
+    [
+      "le bruit des scooters",
+      "шум скутеров"
+    ],
+    [
+      "insupportable",
+      "невыносимый"
+    ],
+    [
+      "la police municipale, pourtant alertée",
+      "муниципальная полиция, хотя её предупредили"
+    ],
+    [
+      "alerter qqn",
+      "предупредить, поднять тревогу"
+    ],
+    [
+      "pourtant",
+      "однако, тем не менее"
+    ],
+    [
+      "la tranquillité",
+      "спокойствие"
+    ],
+    [
+      "inadmissible",
+      "недопустимый, неприемлемый"
+    ],
+    [
+      "le trottoir / étroit(e)",
+      "тротуар / узкий"
+    ],
+    [
+      "être en fauteuil roulant",
+      "передвигаться в инвалидной коляске"
+    ],
+    [
+      "mettre en cause qqch",
+      "обвинять, указывать как на причину"
+    ],
+    [
+      "le stationnement anarchique / sauvage",
+      "стихийная, неправильная парковка"
+    ],
+    [
+      "se garer (à cheval sur le trottoir)",
+      "парковаться (заехав колёсами на тротуар)"
+    ],
+    [
+      "les personnes à mobilité réduite",
+      "люди с ограниченной подвижностью"
+    ],
+    [
+      "exaspérant(e)",
+      "выводящий из себя"
+    ],
+    [
+      "l’accessibilité (f)",
+      "доступность (для всех)"
+    ],
+    [
+      "s’indigner",
+      "возмущаться"
+    ],
+    [
+      "être décidé(e) à + inf.",
+      "быть настроенным решительно"
+    ],
+    [
+      "faire bouger les choses",
+      "сдвинуть дело с мёртвой точки"
+    ],
+    [
+      "se réunir prochainement",
+      "скоро собраться"
+    ],
+    [
+      "lancer une action collective",
+      "начать коллективную акцию"
+    ],
+    [
+      "C’est n’importe quoi !",
+      "Это чёрт знает что!"
+    ],
+    [
+      "C’est pénible !",
+      "Это тяжело, утомительно!"
+    ],
+    [
+      "J’en ai marre ! / Il y en a marre !",
+      "Надоело! Достало! (разг.)"
+    ],
+    [
+      "J’en ai ras le bol !",
+      "Сыт по горло! (разг.)"
+    ],
+    [
+      "C’est inadmissible !",
+      "Это недопустимо!"
+    ],
+    [
+      "Ça commence à bien faire !",
+      "Хватит уже! Сколько можно!"
+    ],
+    [
+      "C’est insupportable !",
+      "Это невыносимо!"
+    ],
+    [
+      "C’est agaçant !",
+      "Это раздражает!"
+    ],
+    [
+      "Ça ne peut plus durer !",
+      "Так больше продолжаться не может!"
+    ],
+    [
+      "C’est exaspérant !",
+      "Это выводит из себя!"
+    ],
+    [
+      "C’est pas normal !",
+      "Это ненормально! (разг.)"
+    ],
+    [
+      "être en colère",
+      "злиться, быть в гневе"
+    ],
+    [
+      "Il y a de quoi être en colère.",
+      "Есть от чего разозлиться."
+    ],
+    [
+      "un chauffard",
+      "лихач, опасный водитель"
+    ],
+    [
+      "déclencher les échanges",
+      "вызвать разговор (что его запустило)"
+    ],
+    [
+      "l’état (m) d’esprit",
+      "настроение, состояние"
+    ],
+    [
+      "les sujets évoqués",
+      "затронутые темы"
+    ],
+    [
+      "les déplacements à vélo",
+      "передвижение на велосипеде"
+    ],
+    [
+      "un enfant en poussette",
+      "ребёнок в коляске"
+    ],
+    [
+      "descendre sur la route",
+      "сходить на проезжую часть"
+    ],
+    [
+      "une trottinette",
+      "самокат"
+    ],
+    [
+      "une piste cyclable",
+      "велодорожка"
+    ],
+    [
+      "sécurisé(e) / sécuriser",
+      "безопасный / сделать безопасным"
+    ],
+    [
+      "un automobiliste / un piéton",
+      "автомобилист / пешеход"
+    ],
+    [
+      "une rue piétonne / la piétonnisation",
+      "пешеходная улица / превращение в пешеходную зону"
+    ],
+    [
+      "la végétalisation",
+      "озеленение"
+    ],
+    [
+      "l’élargissement (m) / élargir",
+      "расширение / расширить"
+    ],
+    [
+      "l’aménagement (m) / aménager",
+      "обустройство / обустроить"
+    ],
+    [
+      "le conseil municipal",
+      "городской совет"
+    ],
+    [
+      "l’association (f) de riverains",
+      "ассоциация жителей квартала"
+    ],
+    [
+      "les élus (m)",
+      "избранные депутаты"
+    ],
+    [
+      "un radar pédagogique",
+      "информационное табло скорости («Ваша скорость…»)"
+    ],
+    [
+      "une caméra de surveillance",
+      "камера наблюдения"
+    ],
+    [
+      "inciter les usagers à ralentir",
+      "побуждать участников движения снижать скорость"
+    ],
+    [
+      "un usager",
+      "пользователь (дороги, транспорта, услуг)"
+    ],
+    [
+      "réclamer",
+      "требовать"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Статья о квартале Renard · с. 64",
+      "size": 40
+    },
+    {
+      "title": "Выражения недовольства · с. 65",
+      "size": 14
+    },
+    {
+      "title": "Дорожное движение и благоустройство · с. 64, 68",
+      "size": 22
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "traffic-gaps",
+      "title": "Движение и парковка",
+      "instruction": "Заполните пропуски целыми выражениями. Русский перевод подскажет смысл.",
+      "items": [
+        {
+          "q": "___ (жители квартала) sont mécontents.",
+          "answers": [
+            "Les riverains du quartier"
+          ]
+        },
+        {
+          "q": "Ils ___ (жалуются на проблемы с движением транспорта).",
+          "answers": [
+            "se plaignent des problèmes de circulation"
+          ]
+        },
+        {
+          "q": "___ (чрезмерная скорость транспорта) cause des accidents.",
+          "answers": [
+            "La vitesse excessive des véhicules"
+          ]
+        },
+        {
+          "q": "Le bruit des scooters ___ (влечёт за собой вредный шум).",
+          "answers": [
+            "entraîne des nuisances sonores"
+          ]
+        },
+        {
+          "q": "Les gens se garent n’importe où : ___ (это неправильная парковка).",
+          "answers": [
+            "c’est le stationnement anarchique",
+            "c’est du stationnement anarchique",
+            "c’est le stationnement sauvage",
+            "c’est du stationnement sauvage"
+          ]
+        },
+        {
+          "q": "Les enfants à vélo sont en danger parce qu’___ (нет велодорожки).",
+          "answers": [
+            "il n’y a pas de piste cyclable"
+          ]
+        },
+        {
+          "q": "Les habitants ___ (устали от бездействия муниципалитета).",
+          "answers": [
+            "sont fatigués de l’inaction de la municipalité",
+            "en ont assez de l’inaction de la municipalité"
+          ]
+        },
+        {
+          "q": "Une trentaine de riverains ___ (решили объединить усилия).",
+          "answers": [
+            "ont décidé de se mobiliser"
+          ]
+        },
+        {
+          "q": "Les automobilistes ___ (паркуются, заехав колёсами на тротуар).",
+          "answers": [
+            "se garent à cheval sur le trottoir"
+          ]
+        },
+        {
+          "q": "Les radars pédagogiques ___ (побуждают участников движения снижать скорость).",
+          "answers": [
+            "incitent les usagers à ralentir"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complaint-translations",
+      "title": "Выражения недовольства",
+      "instruction": "Подберите русский перевод.",
+      "items": [
+        {
+          "q": "C’est pénible !",
+          "answers": [
+            "Это тяжело, утомительно!"
+          ],
+          "options": [
+            "Хватит уже!",
+            "Это тяжело, утомительно!",
+            "Это невыносимо!",
+            "Это выводит из себя!"
+          ]
+        },
+        {
+          "q": "C’est inadmissible !",
+          "answers": [
+            "Это недопустимо!"
+          ],
+          "options": [
+            "Так больше продолжаться не может!",
+            "Это недопустимо!",
+            "Это раздражает!",
+            "Это ненормально!"
+          ]
+        },
+        {
+          "q": "J’en ai ras le bol !",
+          "answers": [
+            "Сыт по горло!"
+          ],
+          "options": [
+            "Это чёрт знает что!",
+            "Сыт по горло!",
+            "Это выводит из себя!",
+            "Это тяжело, утомительно!"
+          ]
+        },
+        {
+          "q": "Ça commence à bien faire !",
+          "answers": [
+            "Хватит уже!"
+          ],
+          "options": [
+            "Это невыносимо!",
+            "Хватит уже!",
+            "Это ненормально!",
+            "Это недопустимо!"
+          ]
+        },
+        {
+          "q": "Ça ne peut plus durer !",
+          "answers": [
+            "Так больше продолжаться не может!"
+          ],
+          "options": [
+            "Это раздражает!",
+            "Так больше продолжаться не может!",
+            "Это тяжело, утомительно!",
+            "Сыт по горло!"
+          ]
+        },
+        {
+          "q": "C’est n’importe quoi !",
+          "answers": [
+            "Это чёрт знает что!"
+          ],
+          "options": [
+            "Это выводит из себя!",
+            "Это чёрт знает что!",
+            "Это недопустимо!",
+            "Хватит уже!"
+          ]
+        },
+        {
+          "q": "C’est insupportable !",
+          "answers": [
+            "Это невыносимо!"
+          ],
+          "options": [
+            "Это ненормально!",
+            "Это невыносимо!",
+            "Сыт по горло!",
+            "Так больше продолжаться не может!"
+          ]
+        },
+        {
+          "q": "C’est agaçant !",
+          "answers": [
+            "Это раздражает!"
+          ],
+          "options": [
+            "Это тяжело, утомительно!",
+            "Это раздражает!",
+            "Хватит уже!",
+            "Это чёрт знает что!"
+          ]
+        },
+        {
+          "q": "C’est exaspérant !",
+          "answers": [
+            "Это выводит из себя!"
+          ],
+          "options": [
+            "Это недопустимо!",
+            "Это выводит из себя!",
+            "Так больше продолжаться не может!",
+            "Это невыносимо!"
+          ]
+        },
+        {
+          "q": "C’est pas normal !",
+          "answers": [
+            "Это ненормально!"
+          ],
+          "options": [
+            "Сыт по горло!",
+            "Это ненормально!",
+            "Это чёрт знает что!",
+            "Это раздражает!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civic-translation",
+      "title": "От жалобы к решению",
+      "instruction": "Переведите реплики на французский.",
+      "items": [
+        {
+          "q": "Жители квартала требуют расширения тротуаров.",
+          "answers": [
+            "Les riverains du quartier réclament l’élargissement des trottoirs.",
+            "Les riverains du quartier exigent l’élargissement des trottoirs."
+          ]
+        },
+        {
+          "q": "Информационные табло скорости побуждают водителей снижать скорость.",
+          "answers": [
+            "Les radars pédagogiques incitent les conducteurs à ralentir.",
+            "Les radars pédagogiques incitent les usagers à ralentir.",
+            "Les radars pédagogiques incitent les automobilistes à ralentir."
+          ]
+        },
+        {
+          "q": "Люди паркуются на тротуаре, и детские коляски не могут проехать.",
+          "answers": [
+            "Les gens se garent sur le trottoir et les poussettes ne peuvent pas passer."
+          ]
+        },
+        {
+          "q": "Мэрия хочет превратить площадь в пешеходную зону.",
+          "answers": [
+            "La mairie veut piétonniser la place."
+          ]
+        },
+        {
+          "q": "Надоел этот шум! Это выводит из себя!",
+          "answers": [
+            "J’en ai marre de ce bruit ! C’est exaspérant !",
+            "J’en ai ras le bol de ce bruit ! C’est exaspérant !"
+          ]
+        },
+        {
+          "q": "Жители квартала хотят жить спокойно.",
+          "answers": [
+            "Les riverains du quartier veulent vivre sereinement.",
+            "Les riverains veulent vivre sereinement."
+          ]
+        },
+        {
+          "q": "Муниципальную полицию предупредили.",
+          "answers": [
+            "La police municipale a été alertée.",
+            "On a alerté la police municipale."
+          ]
+        },
+        {
+          "q": "Пешеходы спускаются на проезжую часть.",
+          "answers": [
+            "Les piétons descendent sur la route."
+          ]
+        },
+        {
+          "q": "Жители квартала хотят сообщить о проблемах с движением транспорта в муниципалитет.",
+          "answers": [
+            "Les riverains veulent signaler les problèmes de circulation à la municipalité.",
+            "Les riverains du quartier veulent signaler les problèmes de circulation à la municipalité."
+          ]
+        },
+        {
+          "q": "Жители квартала хотят начать коллективную акцию.",
+          "answers": [
+            "Les riverains veulent lancer une action collective.",
+            "Les riverains du quartier veulent lancer une action collective."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "indirect",
+      "title": "Косвенный вопрос",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Как передать вопрос",
+          "text": "После je me demande, j’aimerais savoir, je ne comprends pas и подобных оборотов убираем est-ce que и инверсию. Порядок слов прямой. Для вопроса «да или нет» ставим [[si]] (s’il, s’ils, но si elle, si on). Qu’est-ce que, que, quoi переходят в [[ce que]], qu’est-ce qui — в [[ce qui]]. Остальные вопросительные слова сохраняются. Если всё предложение утвердительное, вопросительного знака нет.",
+          "examples": [
+            [
+              "Est-ce qu’on peut obtenir des réponses ? → J’aimerais savoir [[si on peut obtenir des réponses]].",
+              "Можно ли получить ответы? → Хотелось бы узнать, можно ли получить ответы."
+            ],
+            [
+              "Qu’est-ce que la mairie attend pour agir ? → Je ne comprends pas [[ce que la mairie attend pour agir]].",
+              "Чего ждёт мэрия, чтобы начать действовать? → Я не понимаю, чего ждёт мэрия, чтобы начать действовать."
+            ],
+            [
+              "Qu’est-ce qui se passe ? → Dites-moi [[ce qui se passe]].",
+              "Что происходит? → Скажите мне, что происходит."
+            ],
+            [
+              "Pourquoi ne font-ils rien ? → Je me demande [[pourquoi ils ne font rien]].",
+              "Почему они ничего не делают? → Мне интересно, почему они ничего не делают."
+            ],
+            [
+              "Combien de personnes y a-t-il à la réunion ? → J’aimerais savoir [[combien de personnes il y a à la réunion]].",
+              "Сколько человек на собрании? → Хотелось бы узнать, сколько человек на собрании."
+            ],
+            [
+              "À qui devons-nous parler ? → J’aimerais savoir [[à qui nous devons parler]].",
+              "С кем мы должны поговорить? → Хотелось бы узнать, с кем мы должны поговорить."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "indirect-practice",
+          "title": "Косвенный вопрос",
+          "instruction": "Перепишите прямой вопрос как косвенный. Начните фразу с указанного оборота.",
+          "items": [
+            {
+              "q": "J’aimerais savoir… · Est-ce que la police va intervenir ?",
+              "answers": [
+                "J’aimerais savoir si la police va intervenir."
+              ]
+            },
+            {
+              "q": "Je me demande… · Qu’est-ce que les élus vont décider ?",
+              "answers": [
+                "Je me demande ce que les élus vont décider."
+              ]
+            },
+            {
+              "q": "J’aimerais savoir… · Quand la réunion aura-t-elle lieu ?",
+              "answers": [
+                "J’aimerais savoir quand la réunion aura lieu."
+              ]
+            },
+            {
+              "q": "Je me demande… · Combien de voitures passent dans cette rue ?",
+              "answers": [
+                "Je me demande combien de voitures passent dans cette rue."
+              ]
+            },
+            {
+              "q": "Je ne comprends pas… · Pourquoi les conducteurs roulent-ils si vite ?",
+              "answers": [
+                "Je ne comprends pas pourquoi les conducteurs roulent si vite."
+              ]
+            },
+            {
+              "q": "Je me demande… · Qu’est-ce qui dérange les riverains ?",
+              "answers": [
+                "Je me demande ce qui dérange les riverains."
+              ]
+            },
+            {
+              "q": "J’aimerais savoir… · Est-ce qu’il y a des radars dans votre quartier ?",
+              "answers": [
+                "J’aimerais savoir s’il y a des radars dans votre quartier."
+              ]
+            },
+            {
+              "q": "Je me demande… · Que demandent les habitants ?",
+              "answers": [
+                "Je me demande ce que les habitants demandent.",
+                "Je me demande ce que demandent les habitants."
+              ]
+            },
+            {
+              "q": "Je voudrais bien savoir… · Quand vont-ils se décider à agir ?",
+              "answers": [
+                "Je voudrais bien savoir quand ils vont se décider à agir."
+              ]
+            },
+            {
+              "q": "J’aimerais savoir… · À qui devons-nous parler ?",
+              "answers": [
+                "J’aimerais savoir à qui nous devons parler."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "title": "Три формы прямого вопроса",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Инверсия, est-ce que и разговорная форма",
+          "text": "В высоком регистре используем [[инверсию]], в нейтральном — [[est-ce que]]. В разговорном вопросе сохраняем порядок подлежащее + глагол и можем поставить вопросительное слово в конец. В этой позиции [[que]] принимает форму [[quoi]].",
+          "examples": [
+            [
+              "Que [[penses-tu]] ?",
+              "Что ты думаешь? (инверсия)"
+            ],
+            [
+              "[[Qu’est-ce que]] tu penses ?",
+              "Что ты думаешь? (нейтрально)"
+            ],
+            [
+              "Tu penses [[quoi]] ?",
+              "Что ты думаешь? (разговорно)"
+            ],
+            [
+              "Quand la mairie [[prendra-t-elle]] des décisions ?",
+              "Когда мэрия примет решения? (инверсия)"
+            ],
+            [
+              "Quand [[est-ce que]] la mairie prendra des décisions ?",
+              "Когда мэрия примет решения? (нейтрально)"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Один вопрос в трёх регистрах",
+              "columns": [
+                {
+                  "label": "Инверсия",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Est-ce que",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Разговорная форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Que penses-tu ?",
+                  "Qu’est-ce que tu penses ?",
+                  "Tu penses quoi ?"
+                ],
+                [
+                  "Où se garent-ils ?",
+                  "Où est-ce qu’ils se garent ?",
+                  "Ils se garent où ?"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "direct-practice",
+          "title": "Три формы прямого вопроса",
+          "instruction": "Задайте вопрос в указанной форме. В последнем задании соберите вопрос из фрагментов.",
+          "items": [
+            {
+              "q": "que / vous / faire / ce soir · инверсия",
+              "answers": [
+                "Que faites-vous ce soir ?"
+              ]
+            },
+            {
+              "q": "que / vous / faire / ce soir · est-ce que",
+              "answers": [
+                "Qu’est-ce que vous faites ce soir ?"
+              ]
+            },
+            {
+              "q": "que / vous / faire / ce soir · разговорная форма",
+              "answers": [
+                "Vous faites quoi ce soir ?",
+                "Vous faites ce soir quoi ?"
+              ]
+            },
+            {
+              "q": "où / ils / se garer · инверсия",
+              "answers": [
+                "Où se garent-ils ?"
+              ]
+            },
+            {
+              "q": "où / ils / se garer · est-ce que",
+              "answers": [
+                "Où est-ce qu’ils se garent ?"
+              ]
+            },
+            {
+              "q": "où / ils / se garer · разговорная форма, вопросительное слово в конце",
+              "answers": [
+                "Ils se garent où ?"
+              ]
+            },
+            {
+              "q": "quand / la mairie / agir · инверсия",
+              "answers": [
+                "Quand la mairie agira-t-elle ?",
+                "Quand la mairie va-t-elle agir ?"
+              ]
+            },
+            {
+              "q": "quand / la mairie / agir · est-ce que",
+              "answers": [
+                "Quand est-ce que la mairie va agir ?",
+                "Quand est-ce que la mairie agira ?"
+              ]
+            },
+            {
+              "q": "quand / la mairie / agir · разговорная форма, вопросительное слово в конце",
+              "answers": [
+                "La mairie va agir quand ?",
+                "La mairie agira quand ?"
+              ]
+            },
+            {
+              "q": "que / tu / penser · разговорная форма, вопросительное слово в конце",
+              "answers": [
+                "Tu penses quoi ?"
+              ],
+              "pieces": [
+                "Tu",
+                "penses",
+                "quoi ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faillir",
+      "title": "Faillir + инфинитив",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Действие чуть не произошло",
+          "text": "[[Faillir + инфинитив]] означает «чуть не сделать что-то». Чаще всего faillir стоит в passé composé. Следующий инфинитив присоединяется без предлога.",
+          "examples": [
+            [
+              "Il [[a failli renverser]] M. Marceau.",
+              "Он чуть не сбил месье Марсо."
+            ],
+            [
+              "J’[[ai failli tomber]].",
+              "Я чуть не упала."
+            ],
+            [
+              "J’[[ai failli rater]] le bus.",
+              "Я чуть не опоздала на автобус."
+            ],
+            [
+              "Nous [[avons failli rater]] le train.",
+              "Мы чуть не опоздали на поезд."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "faillir-practice",
+          "title": "Faillir + инфинитив",
+          "instruction": "Переведите реплику или заполните пропуск всей конструкцией с faillir.",
+          "items": [
+            {
+              "q": "Машина чуть не сбила мальчика.",
+              "answers": [
+                "La voiture a failli renverser un garçon.",
+                "La voiture a failli renverser le garçon."
+              ]
+            },
+            {
+              "q": "Я чуть не забыла свой телефон.",
+              "answers": [
+                "J’ai failli oublier mon téléphone."
+              ]
+            },
+            {
+              "q": "Мы чуть не опоздали на поезд.",
+              "answers": [
+                "Nous avons failli rater le train.",
+                "On a failli rater le train."
+              ]
+            },
+            {
+              "q": "J’___ (чуть не упала).",
+              "answers": [
+                "ai failli tomber"
+              ]
+            },
+            {
+              "q": "Il ___ (чуть не сбил) M. Marceau.",
+              "answers": [
+                "a failli renverser"
+              ]
+            },
+            {
+              "q": "Она чуть не опоздала на автобус.",
+              "answers": [
+                "Elle a failli rater le bus."
+              ]
+            },
+            {
+              "q": "Ils ___ (чуть не опоздали на поезд).",
+              "answers": [
+                "ont failli rater le train"
+              ]
+            },
+            {
+              "q": "Vous ___ (чуть не забыли свой телефон).",
+              "answers": [
+                "avez failli oublier votre téléphone"
+              ]
+            },
+            {
+              "q": "Le conducteur ___ (чуть не сбил пешехода).",
+              "answers": [
+                "a failli renverser un piéton",
+                "a failli renverser le piéton"
+              ]
+            },
+            {
+              "q": "Les automobilistes ___ (чуть не стали причиной аварии).",
+              "answers": [
+                "ont failli causer un accident"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "se-faire",
+      "title": "Se faire + инфинитив",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Действие выполняет другой человек",
+          "text": "В конструкции [[se faire + инфинитив]] действие совершает кто-то другой. Так говорят, например, о стрижке или о том, что человека сбила машина. В passé composé используем être. Перед инфинитивом пишем [[fait]] и при женском подлежащем, и при множественном числе.",
+          "examples": [
+            [
+              "Je [[me suis fait vacciner]].",
+              "Мне сделали прививку."
+            ],
+            [
+              "Elle [[s’est fait couper]] les cheveux.",
+              "Она подстриглась у парикмахера."
+            ],
+            [
+              "Mon voisin [[s’est fait renverser]] par une voiture.",
+              "Моего соседа сбила машина."
+            ],
+            [
+              "Elle [[s’est fait faire]] un tatouage.",
+              "Она сделала татуировку в салоне."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "se-faire-practice",
+          "title": "Se faire + инфинитив",
+          "instruction": "Переведите реплику или заполните пропуск всей конструкцией с se faire.",
+          "items": [
+            {
+              "q": "Вчера я подстриглась в парикмахерской.",
+              "answers": [
+                "Hier, je me suis fait couper les cheveux.",
+                "Je me suis fait couper les cheveux hier."
+              ]
+            },
+            {
+              "q": "Мой сосед попал под машину.",
+              "answers": [
+                "Mon voisin s’est fait renverser par une voiture.",
+                "Mon voisin s’est fait renverser."
+              ]
+            },
+            {
+              "q": "Она сделала себе татуировку в салоне.",
+              "answers": [
+                "Elle s’est fait faire un tatouage."
+              ]
+            },
+            {
+              "q": "Je ___ (сделал прививку у специалиста).",
+              "answers": [
+                "me suis fait vacciner"
+              ]
+            },
+            {
+              "q": "Nous ___ (подстриглись у парикмахера).",
+              "answers": [
+                "nous sommes fait couper les cheveux"
+              ]
+            },
+            {
+              "q": "Ils ___ (сделали прививки у специалиста).",
+              "answers": [
+                "se sont fait vacciner"
+              ]
+            },
+            {
+              "q": "Vous ___ (сделали татуировку в салоне).",
+              "answers": [
+                "vous êtes fait faire un tatouage"
+              ]
+            },
+            {
+              "q": "Les piétons ___ (попали под машину).",
+              "answers": [
+                "se sont fait renverser par une voiture",
+                "se sont fait renverser"
+              ]
+            },
+            {
+              "q": "Elle ___ (покрасила волосы у парикмахера).",
+              "answers": [
+                "s’est fait colorer les cheveux",
+                "s’est fait teindre les cheveux"
+              ]
+            },
+            {
+              "q": "Я чуть не попала под машину.",
+              "answers": [
+                "J’ai failli me faire renverser.",
+                "J’ai failli me faire renverser par une voiture."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "complaints",
+      "title": "Недовольство с c’est, ça и j’en ai",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Три способа выразить недовольство",
+          "text": "После [[c’est]] обычно стоит прилагательное. [[Ça]] служит подлежащим перед другими глаголами. Разговорные [[j’en ai marre]] и [[j’en ai ras le bol]] употребляются сами по себе или с de, когда указываем, что надоело. Нейтральная форма отрицания — ce n’est pas normal.",
+          "examples": [
+            [
+              "[[C’est pénible]] !",
+              "Это тяжело, утомительно!"
+            ],
+            [
+              "[[C’est n’importe quoi]] !",
+              "Это чёрт знает что!"
+            ],
+            [
+              "[[Ça commence à bien faire]] !",
+              "Хватит уже!"
+            ],
+            [
+              "[[Ça ne peut plus durer]] !",
+              "Так больше продолжаться не может!"
+            ],
+            [
+              "[[J’en ai marre du bruit]].",
+              "Мне надоел шум."
+            ],
+            [
+              "[[On en a ras le bol des voitures]] qui bloquent le passage.",
+              "Нам надоели машины, которые перекрывают проход."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "complaints-practice",
+          "title": "Недовольство с c’est, ça и j’en ai",
+          "instruction": "Впишите французское выражение целиком.",
+          "items": [
+            {
+              "q": "___ (это тяжело, утомительно) !",
+              "answers": [
+                "C’est pénible"
+              ]
+            },
+            {
+              "q": "___ (это раздражает) !",
+              "answers": [
+                "C’est agaçant"
+              ]
+            },
+            {
+              "q": "___ (так больше не может продолжаться) !",
+              "answers": [
+                "Ça ne peut plus durer"
+              ]
+            },
+            {
+              "q": "___ (хватит уже) !",
+              "answers": [
+                "Ça commence à bien faire"
+              ]
+            },
+            {
+              "q": "___ (мне надоел шум) !",
+              "answers": [
+                "J’en ai marre du bruit",
+                "J’en ai ras le bol du bruit"
+              ]
+            },
+            {
+              "q": "___ (нам надоели машины, которые перекрывают проход) !",
+              "answers": [
+                "On en a ras le bol des voitures qui bloquent le passage",
+                "On en a marre des voitures qui bloquent le passage",
+                "Nous en avons ras le bol des voitures qui bloquent le passage",
+                "Nous en avons marre des voitures qui bloquent le passage"
+              ]
+            },
+            {
+              "q": "___ (надоело, безличная фраза) !",
+              "answers": [
+                "Il y en a marre",
+                "Y en a marre"
+              ]
+            },
+            {
+              "q": "___ (это недопустимо) !",
+              "answers": [
+                "C’est inadmissible"
+              ]
+            },
+            {
+              "q": "___ (это чёрт знает что) !",
+              "answers": [
+                "C’est n’importe quoi"
+              ]
+            },
+            {
+              "q": "___ (это ненормально, нейтральная форма) !",
+              "answers": [
+                "Ce n’est pas normal"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-verbs",
+      "title": "Se plaindre de и s’agacer de",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Что ставить после глагола",
+          "text": "[[Se plaindre de]] — «жаловаться на кого-то или что-то». [[S’agacer de]] — «раздражаться из-за чего-то». После de может стоять существительное или инфинитив. С артиклями le и les получаются du и des.",
+          "examples": [
+            [
+              "Ils [[se plaignent des conducteurs]] qui roulent trop vite.",
+              "Они жалуются на водителей, которые ездят слишком быстро."
+            ],
+            [
+              "Ils [[s’agacent de ne pas obtenir]] de réponses.",
+              "Их раздражает, что они не получают ответов."
+            ],
+            [
+              "Ils [[se plaignent des problèmes]] de circulation.",
+              "Они жалуются на проблемы с движением транспорта."
+            ],
+            [
+              "Les riverains [[se plaignent du bruit]] des scooters.",
+              "Жители квартала жалуются на шум скутеров."
+            ],
+            [
+              "Les habitants [[s’agacent de l’inaction]] de la municipalité.",
+              "Жителей раздражает бездействие муниципалитета."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "de-verbs-practice",
+          "title": "Se plaindre de и s’agacer de",
+          "instruction": "Впишите французское выражение целиком.",
+          "items": [
+            {
+              "q": "Les riverains ___ (жалуются на шум скутеров).",
+              "answers": [
+                "se plaignent du bruit des scooters"
+              ]
+            },
+            {
+              "q": "Ils ___ (раздражаются из-за того, что не получают ответов).",
+              "answers": [
+                "s’agacent de ne pas obtenir de réponses"
+              ]
+            },
+            {
+              "q": "Nous ___ (жалуемся на неправильную парковку).",
+              "answers": [
+                "nous plaignons du stationnement anarchique",
+                "nous plaignons du stationnement sauvage"
+              ]
+            },
+            {
+              "q": "Elle ___ (раздражается из-за чрезмерной скорости).",
+              "answers": [
+                "s’agace de la vitesse excessive",
+                "s’agace de l’excès de vitesse"
+              ]
+            },
+            {
+              "q": "Les habitants ___ (жалуются на бездействие муниципалитета).",
+              "answers": [
+                "se plaignent de l’inaction de la municipalité"
+              ]
+            },
+            {
+              "q": "Je ___ (раздражаюсь из-за шума скутеров).",
+              "answers": [
+                "m’agace du bruit des scooters"
+              ]
+            },
+            {
+              "q": "Vous ___ (жалуетесь на проблемы с движением транспорта).",
+              "answers": [
+                "vous plaignez des problèmes de circulation"
+              ]
+            },
+            {
+              "q": "Les piétons ___ (раздражаются из-за машин, которые перекрывают проход).",
+              "answers": [
+                "s’agacent des voitures qui bloquent le passage"
+              ]
+            },
+            {
+              "q": "Les riverains ___ (жалуются на водителей, которые ездят слишком быстро).",
+              "answers": [
+                "se plaignent des conducteurs qui roulent trop vite"
+              ]
+            },
+            {
+              "q": "Nous ___ (раздражаемся из-за неправильной парковки).",
+              "answers": [
+                "nous agaçons du stationnement anarchique",
+                "nous agaçons du stationnement sauvage"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demands",
+      "title": "Требование с demander, réclamer, exiger",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Глагол требования + существительное",
+          "text": "Назовите то, чего хотите, существительным: [[demander]] — просить, [[réclamer]] — требовать того, что считают положенным, [[exiger]] — категорически требовать.",
+          "examples": [
+            [
+              "Nous [[réclamons l’installation de ralentisseurs]].",
+              "Мы требуем установки лежачих полицейских."
+            ],
+            [
+              "Il faut [[demander une limitation de vitesse à 30 km/h]].",
+              "Нужно попросить ограничить скорость до 30 км/ч."
+            ],
+            [
+              "Les riverains du quartier [[réclament l’élargissement des trottoirs]].",
+              "Жители квартала требуют расширения тротуаров."
+            ],
+            [
+              "Les habitants [[exigent une limitation de vitesse à 30 km/h]].",
+              "Жители категорически требуют ограничения скорости до 30 км/ч."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "demands-practice",
+          "title": "Требование с demander, réclamer, exiger",
+          "instruction": "Впишите французское выражение целиком.",
+          "items": [
+            {
+              "q": "Les riverains du quartier ___ (требуют расширения тротуаров).",
+              "answers": [
+                "réclament l’élargissement des trottoirs",
+                "exigent l’élargissement des trottoirs"
+              ]
+            },
+            {
+              "q": "Nous ___ (требуем установки лежачих полицейских).",
+              "answers": [
+                "réclamons l’installation de ralentisseurs",
+                "exigeons l’installation de ralentisseurs"
+              ]
+            },
+            {
+              "q": "Il faut ___ (попросить об ограничении скорости до 30 км/ч).",
+              "answers": [
+                "demander une limitation de vitesse à 30 km/h"
+              ]
+            },
+            {
+              "q": "Les habitants ___ (категорически требуют ограничения скорости до 30 км/ч).",
+              "answers": [
+                "exigent une limitation de vitesse à 30 km/h"
+              ]
+            },
+            {
+              "q": "L’association de riverains ___ (просит об обустройстве велодорожки).",
+              "answers": [
+                "demande l’aménagement d’une piste cyclable"
+              ]
+            },
+            {
+              "q": "Les riverains ___ (требуют озеленения площади).",
+              "answers": [
+                "réclament la végétalisation de la place",
+                "exigent la végétalisation de la place"
+              ]
+            },
+            {
+              "q": "L’association ___ (категорически требует установки информационного табло скорости).",
+              "answers": [
+                "exige l’installation d’un radar pédagogique"
+              ]
+            },
+            {
+              "q": "Les habitants ___ (просят о расширении тротуаров).",
+              "answers": [
+                "demandent l’élargissement des trottoirs"
+              ]
+            },
+            {
+              "q": "Nous ___ (просим о превращении улицы в пешеходную зону).",
+              "answers": [
+                "demandons la piétonnisation de la rue"
+              ]
+            },
+            {
+              "q": "Les riverains ___ (категорически требуют установки камеры наблюдения).",
+              "answers": [
+                "exigent l’installation d’une caméra de surveillance"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    [
+      "se garer",
+      "припарковаться"
+    ],
+    [
+      "trouver une place pour se garer",
+      "найти место для парковки"
+    ],
+    [
+      "les riverains",
+      "жители близлежащих домов"
+    ],
+    [
+      "l’inaction (f)",
+      "бездействие"
+    ],
+    [
+      "l’accessibilité (f)",
+      "доступность"
+    ],
+    [
+      "le fauteuil roulant",
+      "инвалидная коляска"
+    ],
+    [
+      "n’importe quoi",
+      "чёрт знает что, всё что угодно"
+    ]
+  ],
+  "homework": {
+    "title": "Письмо в мэрию",
+    "instruction": "Напишите письмо в мэрию своего района из 10–12 предложений. Используйте выражения недовольства и косвенные вопросы из урока. Отправьте работу преподавателю на проверку.",
+    "prompts": [
+      "Опишите проблему, которая вас раздражает.",
+      "Объясните, как она влияет на жизнь жителей.",
+      "Предложите решение."
+    ]
+  },
+  "final": {
+    "title": "Жители квартала Renard обращаются в мэрию",
+    "paragraphs": [
+      "À Chauvigny, {{0}} (жители квартала Renard) sont mécontents. Ils {{1}} (жалуются на проблемы с движением) et veulent {{2}} (сообщить об этих проблемах в муниципалитет). {{3}} (чрезмерная скорость) peut {{4}} (приводить к авариям). Un voisin {{5}} (чуть не попал под машину).",
+      "{{6}} (шум скутеров) est insupportable. « {{7}} (мне надоел этот шум) ! {{8}} (так больше продолжаться не может) ! » Les voitures {{9}} (паркуются, заехав колёсами на тротуар). {{10}} (эта неправильная парковка) gêne {{11}} (людей с ограниченной подвижностью). À vélo aussi, on voudrait {{12}} (безопасную велодорожку).",
+      "Les habitants {{13}} (раздражаются из-за бездействия муниципалитета). « J’aimerais savoir {{14}} (вмешается ли полиция). Je me demande {{15}} (что решат избранные депутаты). »",
+      "Les riverains veulent {{16}} (объединить усилия) et {{17}} (начать коллективную акцию). Ils {{18}} (требуют расширения тротуаров). Un radar pédagogique peut {{19}} (побуждать участников движения снижать скорость)."
+    ],
+    "gaps": [
+      {
+        "answer": "les riverains du quartier Renard",
+        "options": [
+          "les riverains du quartier Renard",
+          "les élus du quartier Renard",
+          "les automobilistes du quartier Renard"
+        ]
+      },
+      {
+        "answer": "se plaignent des problèmes de circulation",
+        "options": [
+          "se plaignent de l’inaction de la municipalité",
+          "se plaignent du bruit des scooters",
+          "se plaignent des problèmes de circulation"
+        ]
+      },
+      {
+        "answer": "signaler ces problèmes à la municipalité",
+        "options": [
+          "mettre en cause la municipalité",
+          "signaler ces problèmes à la municipalité",
+          "subir ces problèmes au quotidien"
+        ]
+      },
+      {
+        "answer": "La vitesse excessive",
+        "options": [
+          "La vitesse excessive",
+          "La limitation de vitesse",
+          "La végétalisation"
+        ]
+      },
+      {
+        "answer": "causer des accidents",
+        "options": [
+          "sécuriser les déplacements",
+          "élargir les trottoirs",
+          "causer des accidents"
+        ]
+      },
+      {
+        "answer": "a failli se faire renverser",
+        "options": [
+          "a failli rater le bus",
+          "a failli se faire renverser",
+          "s’est fait renverser"
+        ]
+      },
+      {
+        "answer": "Le bruit des scooters",
+        "options": [
+          "Le bruit des scooters",
+          "Le bruit des voitures",
+          "Le stationnement anarchique"
+        ]
+      },
+      {
+        "answer": "J’en ai marre de ce bruit",
+        "options": [
+          "C’est n’importe quoi",
+          "J’en ai marre de l’inaction",
+          "J’en ai marre de ce bruit"
+        ]
+      },
+      {
+        "answer": "Ça ne peut plus durer",
+        "options": [
+          "C’est agaçant",
+          "Ça ne peut plus durer",
+          "C’est inadmissible"
+        ]
+      },
+      {
+        "answer": "se garent à cheval sur le trottoir",
+        "options": [
+          "se garent à cheval sur le trottoir",
+          "se garent dans une autre rue",
+          "roulent trop vite"
+        ]
+      },
+      {
+        "answer": "Ce stationnement anarchique",
+        "options": [
+          "Cet excès de vitesse",
+          "Cet aménagement",
+          "Ce stationnement anarchique"
+        ]
+      },
+      {
+        "answer": "les personnes à mobilité réduite",
+        "options": [
+          "les chauffards",
+          "les personnes à mobilité réduite",
+          "les élus"
+        ]
+      },
+      {
+        "answer": "une piste cyclable sécurisée",
+        "options": [
+          "une piste cyclable sécurisée",
+          "une rue piétonne",
+          "une caméra de surveillance"
+        ]
+      },
+      {
+        "answer": "s’agacent de l’inaction de la municipalité",
+        "options": [
+          "se plaignent du bruit des scooters",
+          "réclament l’installation de ralentisseurs",
+          "s’agacent de l’inaction de la municipalité"
+        ]
+      },
+      {
+        "answer": "si la police va intervenir",
+        "options": [
+          "quand la réunion aura lieu",
+          "si la police va intervenir",
+          "ce que les élus vont décider"
+        ]
+      },
+      {
+        "answer": "ce que les élus vont décider",
+        "options": [
+          "ce que les élus vont décider",
+          "ce qui dérange les riverains",
+          "si la police va intervenir"
+        ]
+      },
+      {
+        "answer": "se mobiliser",
+        "options": [
+          "se garer",
+          "vivre sereinement",
+          "se mobiliser"
+        ]
+      },
+      {
+        "answer": "lancer une action collective",
+        "options": [
+          "aménager une rue piétonne",
+          "lancer une action collective",
+          "alerter la police municipale"
+        ]
+      },
+      {
+        "answer": "réclament l’élargissement des trottoirs",
+        "options": [
+          "réclament l’élargissement des trottoirs",
+          "demandent une limitation de vitesse",
+          "réclament l’installation de ralentisseurs"
+        ]
+      },
+      {
+        "answer": "inciter les usagers à ralentir",
+        "options": [
+          "élargir les trottoirs",
+          "piétonniser la place",
+          "inciter les usagers à ralentir"
+        ]
+      }
+    ]
+  }
+}

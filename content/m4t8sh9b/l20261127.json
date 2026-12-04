@@ -1,0 +1,1788 @@
+{
+  "sortDate": "2026-11-27",
+  "id": "l20261127",
+  "date": "27 ноября",
+  "art": "house",
+  "title": "Родители и подростки",
+  "subtitle": "Вы потренируетесь говорить о доверии и семейных конфликтах, заменять дополнения местоимениями и формулировать пожелания.",
+  "book": "Mon alter ego 3 · Dossier 4 «Bien vivre ses relations» · Leçon 2 «Rapporter des situations relationnelles» · с. 82–83",
+  "vocab": [
+    [
+      "ça se passe (très) bien entre nous",
+      "у нас всё (очень) хорошо"
+    ],
+    [
+      "ça ne se passe pas (très) bien entre nous",
+      "у нас не всё (так уж) хорошо"
+    ],
+    [
+      "ça ne va pas / ça ne va plus entre nous",
+      "у нас не ладится / больше не ладится"
+    ],
+    [
+      "être à l’aise avec qqn",
+      "чувствовать себя свободно с кем-то"
+    ],
+    [
+      "faire confiance à qqn",
+      "доверять кому-то"
+    ],
+    [
+      "être mal à l’aise avec qqn",
+      "чувствовать себя неловко с кем-то"
+    ],
+    [
+      "se méfier de qqn",
+      "не доверять, остерегаться кого-то"
+    ],
+    [
+      "se confier à qqn",
+      "довериться, поделиться сокровенным"
+    ],
+    [
+      "s’entendre (bien) / ne pas s’entendre",
+      "ладить / не ладить"
+    ],
+    [
+      "se mettre d’accord",
+      "договориться"
+    ],
+    [
+      "se disputer",
+      "ссориться"
+    ],
+    [
+      "discuter, communiquer, dialoguer",
+      "обсуждать, общаться, вести диалог"
+    ],
+    [
+      "rétablir la communication",
+      "восстановить общение"
+    ],
+    [
+      "être sur la même longueur d’onde",
+      "быть на одной волне"
+    ],
+    [
+      "être dans l’opposition / s’opposer à qqn",
+      "всё время противиться / противостоять кому-то"
+    ],
+    [
+      "une relation fluide / tendue",
+      "лёгкие / напряжённые отношения"
+    ],
+    [
+      "l’adolescence (f) / un(e) adolescent(e), un(e) ado",
+      "подростковый возраст / подросток"
+    ],
+    [
+      "la crise d’adolescence",
+      "подростковый кризис"
+    ],
+    [
+      "surmonter une crise / les difficultés",
+      "преодолеть кризис / трудности"
+    ],
+    [
+      "se libérer de l’autorité des parents",
+      "освободиться от власти родителей"
+    ],
+    [
+      "donner du sens à sa vie",
+      "придать смысл своей жизни"
+    ],
+    [
+      "se sentir désorienté(e) / pas à sa place",
+      "чувствовать себя потерянным / не на своём месте"
+    ],
+    [
+      "accompagner nos ados",
+      "сопровождать, поддерживать наших подростков"
+    ],
+    [
+      "une incompréhension",
+      "непонимание"
+    ],
+    [
+      "un comportement / une attitude",
+      "поведение / отношение, позиция"
+    ],
+    [
+      "qui nous dépasse",
+      "что выше нашего понимания, с чем мы не справляемся"
+    ],
+    [
+      "un(e) pédopsychiatre",
+      "детский психиатр"
+    ],
+    [
+      "un témoignage / témoigner",
+      "свидетельство, рассказ / рассказать о пережитом"
+    ],
+    [
+      "ranger sa chambre / mettre la table",
+      "убирать свою комнату / накрывать на стол"
+    ],
+    [
+      "respecter les règles",
+      "соблюдать правила"
+    ],
+    [
+      "l’autonomie (f), le besoin de liberté",
+      "самостоятельность, потребность в свободе"
+    ],
+    [
+      "ça m’épuisait",
+      "это меня изматывало"
+    ],
+    [
+      "manifester son mal-être",
+      "проявлять своё плохое душевное состояние"
+    ],
+    [
+      "se montrer compréhensif / compréhensive",
+      "проявлять понимание"
+    ],
+    [
+      "rester à l’écoute de son enfant",
+      "быть внимательным к ребёнку, прислушиваться к нему"
+    ],
+    [
+      "gérer une situation",
+      "справляться с ситуацией"
+    ],
+    [
+      "faire appel à un psy",
+      "обратиться к психологу"
+    ],
+    [
+      "laisser qqn tranquille",
+      "оставить кого-то в покое"
+    ],
+    [
+      "les résultats baissent",
+      "оценки снижаются"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Отношения и общение",
+      "size": 16
+    },
+    {
+      "title": "Подростки и родители",
+      "size": 23
+    }
+  ],
+  "notes": [
+    [
+      "s’engager (intensément) dans",
+      "активно включаться, погружаться в"
+    ],
+    [
+      "s’interroger sur",
+      "задаваться вопросами о"
+    ],
+    [
+      "apaiser",
+      "успокоить, смягчить, сгладить"
+    ],
+    [
+      "dépasser",
+      "превосходить; быть выше (понимания, сил)"
+    ],
+    [
+      "inhabituel / inhabituelle",
+      "необычный"
+    ],
+    [
+      "s’adresser à",
+      "обращаться к; быть адресованным (Ce podcast s’adresse aux parents.)"
+    ],
+    [
+      "une onde / une vague",
+      "волна (физическая, радиоволна) / волна (на воде)"
+    ],
+    [
+      "la longueur d’onde",
+      "длина волны"
+    ],
+    [
+      "se fermer / se renfermer",
+      "закрыться / замкнуться в себе"
+    ],
+    [
+      "se fier / fier, fière",
+      "доверять / гордый"
+    ],
+    [
+      "Grand bien vous fasse !",
+      "На здоровье! Пусть это пойдёт вам на пользу!"
+    ]
+  ],
+  "errors": [],
+  "vocabularyExercises": [
+    {
+      "id": "relations-climat",
+      "title": "Какие у них отношения?",
+      "instruction": "Выберите «+» для хороших отношений и «–» для напряжённых.",
+      "items": [
+        {
+          "q": "On est sur la même longueur d’onde.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "–",
+            "+"
+          ]
+        },
+        {
+          "q": "Il se méfie de moi.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Ça ne va plus entre nous.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Je suis à l’aise avec elle.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "–",
+            "+"
+          ]
+        },
+        {
+          "q": "Il se renferme et ne dit rien.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Elle se confie à sa mère.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "–",
+            "+"
+          ]
+        },
+        {
+          "q": "Ils se disputent en permanence.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "La communication est fluide.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "–",
+            "+"
+          ]
+        },
+        {
+          "q": "Ils se mettent d’accord sans se disputer.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "–",
+            "+"
+          ]
+        },
+        {
+          "q": "La relation est tendue et ils ne se parlent plus.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relations-actions",
+      "title": "Восстановить общение",
+      "instruction": "Впишите выражение целиком, включая глагол и нужный предлог. Ориентируйтесь на подсказку в скобках.",
+      "items": [
+        {
+          "q": "Quand on aborde le sujet de l’école, il ___ (замыкается в себе) et ne veut rien dire.",
+          "answers": [
+            "se renferme"
+          ]
+        },
+        {
+          "q": "Il faut ___ (проявлять понимание) et rester à l’écoute de son enfant.",
+          "answers": [
+            "se montrer compréhensif",
+            "se montrer compréhensive"
+          ]
+        },
+        {
+          "q": "Il faut se montrer compréhensif et ___ (прислушиваться к) son enfant.",
+          "answers": [
+            "rester à l’écoute de"
+          ]
+        },
+        {
+          "q": "Un psy peut aider à ___ (восстановить общение) dans la famille.",
+          "answers": [
+            "rétablir la communication"
+          ]
+        },
+        {
+          "q": "Ils ont respecté les règles, alors j’ai pu ___ (доверять им).",
+          "answers": [
+            "leur faire confiance",
+            "me fier à eux"
+          ]
+        },
+        {
+          "q": "Comment ___ (сгладить конфликты) entre parents et ados ?",
+          "answers": [
+            "apaiser les conflits"
+          ]
+        },
+        {
+          "q": "Il est important de dialoguer pour ___ (вместе преодолеть трудности).",
+          "answers": [
+            "surmonter ensemble les difficultés",
+            "surmonter les difficultés ensemble",
+            "ensemble surmonter les difficultés"
+          ]
+        },
+        {
+          "q": "Quand la situation nous dépasse, on peut ___ (обратиться к психологу).",
+          "answers": [
+            "faire appel à un psy",
+            "faire appel à un psychologue"
+          ]
+        },
+        {
+          "q": "Avant la dispute, elles arrivaient toujours à ___ (договориться).",
+          "answers": [
+            "se mettre d’accord"
+          ]
+        },
+        {
+          "q": "Si votre fils vous demande de ___ (оставить его в покое), que faites-vous ?",
+          "answers": [
+            "le laisser tranquille"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relations-traduction",
+      "title": "Скажите по-французски",
+      "instruction": "Переведите фразы, используя лексику урока, или соберите ответ из фрагментов.",
+      "items": [
+        {
+          "q": "Переведите: «Я ему доверяю, а он мне не доверяет.».",
+          "answers": [
+            "Je lui fais confiance, mais il ne me fait pas confiance.",
+            "Je lui fais confiance, mais il se méfie de moi.",
+            "Je me fie à lui, mais il ne se fie pas à moi.",
+            "Je me fie à lui, mais il se méfie de moi."
+          ]
+        },
+        {
+          "q": "Переведите: «Подростки часто замыкаются в себе и не доверяют родителям.».",
+          "answers": [
+            "Les ados se renferment souvent et se méfient de leurs parents.",
+            "Les adolescents se renferment souvent et se méfient de leurs parents.",
+            "Les ados se renferment souvent et ne font pas confiance à leurs parents.",
+            "Les adolescents se renferment souvent et ne font pas confiance à leurs parents."
+          ]
+        },
+        {
+          "q": "Переведите: «Нам с ней легко: мы на одной волне.».",
+          "answers": [
+            "Je suis à l’aise avec elle : nous sommes sur la même longueur d’onde.",
+            "Je suis à l’aise avec elle : on est sur la même longueur d’onde.",
+            "On est à l’aise ensemble : on est sur la même longueur d’onde.",
+            "Nous sommes à l’aise ensemble : nous sommes sur la même longueur d’onde."
+          ]
+        },
+        {
+          "q": "Переведите: «Мне трудно с ним общаться.».",
+          "answers": [
+            "J’ai du mal à communiquer avec lui.",
+            "J’ai du mal à dialoguer avec lui."
+          ]
+        },
+        {
+          "q": "Переведите: «Я часто думаю о нём.».",
+          "answers": [
+            "Je pense souvent à lui.",
+            "Je songe souvent à lui.",
+            "Souvent, je pense à lui.",
+            "Souvent, je songe à lui."
+          ]
+        },
+        {
+          "q": "Переведите: «Этот подкаст адресован родителям подростков.».",
+          "answers": [
+            "Ce podcast s’adresse aux parents d’adolescents.",
+            "Ce podcast s’adresse aux parents d’ados."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Она доверяется своей матери».",
+          "pieces": [
+            "Elle",
+            "se confie à",
+            "sa mère."
+          ],
+          "answers": [
+            "Elle se confie à sa mère."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Нам нужно соблюдать правила».",
+          "pieces": [
+            "Nous devons",
+            "respecter",
+            "les règles."
+          ],
+          "answers": [
+            "Nous devons respecter les règles."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Его оценки снижаются, и он замыкается в себе».",
+          "pieces": [
+            "Ses résultats baissent",
+            "et il",
+            "se renferme."
+          ],
+          "answers": [
+            "Ses résultats baissent et il se renferme."
+          ]
+        },
+        {
+          "q": "Соберите фразу «После подросткового кризиса они восстановили общение».",
+          "pieces": [
+            "Après la crise d’adolescence,",
+            "ils ont rétabli",
+            "la communication."
+          ],
+          "answers": [
+            "Après la crise d’adolescence, ils ont rétabli la communication."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "pronoms-indirects",
+      "title": "Местоимения при глаголах с à и de",
+      "rules": [
+        "С parler à, demander à, téléphoner à, faire confiance à и donner à дополнение à + человек заменяется формой me, te, lui, nous, vous или leur. Ставьте её перед глаголом, к которому она относится.",
+        "После местоименных глаголов с à, а также после penser à, songer à, faire attention à, faire appel à и tenir à сохраняйте à перед ударным местоимением.",
+        "Если глагол управляет de и речь о человеке, сохраняйте de перед ударным местоимением. Перед eux и elles пишите d’.",
+        "В конструкциях s’intéresser à и penser à заменяйте à + предмет или идею на y. В s’occuper de заменяйте de + предмет или идею на en. Ставьте y или en перед глаголом, после возвратного местоимения, если оно есть."
+      ],
+      "examples": [
+        [
+          "Je [[lui]] fais confiance.",
+          "Я ему доверяю."
+        ],
+        [
+          "Je me fie [[à lui]].",
+          "Я ему доверяю."
+        ],
+        [
+          "Il se méfie [[d’eux]].",
+          "Он им не доверяет."
+        ],
+        [
+          "Je [[m’y intéresse]].",
+          "Я этим интересуюсь."
+        ],
+        [
+          "Je [[m’en occupe]].",
+          "Я этим занимаюсь."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимение перед глаголом",
+          "kind": "rule",
+          "text": "С parler à, demander à, téléphoner à, faire confiance à и donner à дополнение à + человек заменяется формой me, te, lui, nous, vous или leur. Ставьте её перед глаголом, к которому она относится.",
+          "examples": [
+            [
+              "Je [[lui]] fais confiance.",
+              "Я ему доверяю."
+            ],
+            [
+              "Il ne [[nous]] parle plus.",
+              "Он с нами больше не разговаривает."
+            ],
+            [
+              "Vous pourriez [[leur]] demander.",
+              "Вы могли бы у них спросить."
+            ],
+            [
+              "Elle [[me]] téléphone.",
+              "Она мне звонит."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы местоимений",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Перед глаголом",
+                  "lang": "fr"
+                },
+                {
+                  "label": "После à или de",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "1-е, ед. ч.",
+                  "me",
+                  "moi"
+                ],
+                [
+                  "2-е, ед. ч.",
+                  "te",
+                  "toi"
+                ],
+                [
+                  "3-е, ед. ч.",
+                  "lui",
+                  "lui / elle"
+                ],
+                [
+                  "1-е, мн. ч.",
+                  "nous",
+                  "nous"
+                ],
+                [
+                  "2-е, мн. ч.",
+                  "vous",
+                  "vous"
+                ],
+                [
+                  "3-е, мн. ч.",
+                  "leur",
+                  "eux / elles"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "À и ударное местоимение",
+          "kind": "note",
+          "text": "После местоименных глаголов с à, а также после penser à, songer à, faire attention à, faire appel à и tenir à сохраняйте à перед ударным местоимением.",
+          "examples": [
+            [
+              "Il s’oppose [[à nous]].",
+              "Он нам противостоит."
+            ],
+            [
+              "Je me fie [[à lui]].",
+              "Я ему доверяю."
+            ],
+            [
+              "Elle se confie [[à moi]].",
+              "Она делится со мной сокровенным."
+            ],
+            [
+              "Je pense [[à lui]].",
+              "Я думаю о нём."
+            ]
+          ]
+        },
+        {
+          "title": "De и ударное местоимение",
+          "kind": "rule",
+          "text": "Если глагол управляет de и речь о человеке, сохраняйте de перед ударным местоимением. Перед eux и elles пишите d’.",
+          "examples": [
+            [
+              "Il se méfie [[d’eux]].",
+              "Он им не доверяет."
+            ],
+            [
+              "On ne s’occupe pas [[de lui]].",
+              "О нём не заботятся."
+            ],
+            [
+              "Je me suis séparée [[de lui]].",
+              "Я с ним рассталась."
+            ],
+            [
+              "Il a besoin [[de vous]].",
+              "Вы ему нужны."
+            ]
+          ]
+        },
+        {
+          "title": "Y и en для предметов и идей",
+          "kind": "note",
+          "text": "В конструкциях s’intéresser à и penser à заменяйте à + предмет или идею на y. В s’occuper de заменяйте de + предмет или идею на en. Ставьте y или en перед глаголом, после возвратного местоимения, если оно есть.",
+          "examples": [
+            [
+              "Je [[m’y]] intéresse.",
+              "Я этим интересуюсь."
+            ],
+            [
+              "J’[[y]] pense.",
+              "Я об этом думаю."
+            ],
+            [
+              "Je [[m’en]] occupe.",
+              "Я этим занимаюсь."
+            ],
+            [
+              "Elle [[s’en]] occupe.",
+              "Она этим занимается."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "pronoms-remplacement",
+          "title": "Замените дополнение местоимением",
+          "instruction": "Замените выделенное дополнение местоимением и запишите предложение целиком.",
+          "items": [
+            {
+              "q": "Je fais confiance [[à mon fils]].",
+              "answers": [
+                "Je lui fais confiance."
+              ]
+            },
+            {
+              "q": "Il se méfie [[de ses parents]].",
+              "answers": [
+                "Il se méfie d’eux."
+              ]
+            },
+            {
+              "q": "Elle se confie [[à sa meilleure amie]].",
+              "answers": [
+                "Elle se confie à elle."
+              ]
+            },
+            {
+              "q": "Je pense souvent [[à ma grand-mère]].",
+              "answers": [
+                "Je pense souvent à elle."
+              ]
+            },
+            {
+              "q": "Je pense souvent [[à ce voyage]].",
+              "answers": [
+                "J’y pense souvent."
+              ]
+            },
+            {
+              "q": "Il ne parle plus [[à ses parents]].",
+              "answers": [
+                "Il ne leur parle plus."
+              ]
+            },
+            {
+              "q": "Nous nous occupons [[de notre petit-fils]].",
+              "answers": [
+                "Nous nous occupons de lui."
+              ]
+            },
+            {
+              "q": "Elle s’occupe [[des devoirs]].",
+              "answers": [
+                "Elle s’en occupe."
+              ]
+            },
+            {
+              "q": "Les ados s’opposent souvent [[à leurs parents]].",
+              "answers": [
+                "Les ados s’opposent souvent à eux."
+              ]
+            },
+            {
+              "q": "Faites attention [[à cet enfant]] !",
+              "answers": [
+                "Faites attention à lui !"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pronoms-contexte",
+          "title": "К кому или к чему?",
+          "instruction": "Выберите, переведите или соберите фразу. Учитывайте, о ком или о чём идёт речь.",
+          "items": [
+            {
+              "q": "О двух девочках: Les parents s’adressent souvent ___ .",
+              "answers": [
+                "à elles"
+              ],
+              "options": [
+                "leur",
+                "à elles",
+                "d’elles"
+              ]
+            },
+            {
+              "q": "О музыке: Il ___ intéresse.",
+              "answers": [
+                "s’y"
+              ],
+              "options": [
+                "s’en",
+                "s’y",
+                "y s’"
+              ]
+            },
+            {
+              "q": "О матери: Elle se confie ___ .",
+              "answers": [
+                "à elle"
+              ],
+              "options": [
+                "lui",
+                "à elle",
+                "d’elle"
+              ]
+            },
+            {
+              "q": "О поведении сына: Elle ___ parle.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "y",
+                "en",
+                "à lui"
+              ]
+            },
+            {
+              "q": "О младшей сестре: On ne s’occupe pas ___ .",
+              "answers": [
+                "d’elle"
+              ],
+              "options": [
+                "à elle",
+                "d’elle",
+                "lui"
+              ]
+            },
+            {
+              "q": "Переведите: «Вы могли бы у них спросить.».",
+              "answers": [
+                "Vous pourriez leur demander."
+              ]
+            },
+            {
+              "q": "Переведите: «Мы им доверяем. Используйте faire confiance.».",
+              "answers": [
+                "Nous leur faisons confiance.",
+                "On leur fait confiance."
+              ]
+            },
+            {
+              "q": "Переведите: «Я к ней привязан. Используйте tenir.».",
+              "answers": [
+                "Je tiens à elle."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы обратимся к ним за помощью».",
+              "pieces": [
+                "Nous ferons",
+                "appel",
+                "à eux."
+              ],
+              "answers": [
+                "Nous ferons appel à eux."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она думает об этом».",
+              "pieces": [
+                "Elle",
+                "y",
+                "pense."
+              ],
+              "answers": [
+                "Elle y pense."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinitif-passe",
+      "title": "Прошедший инфинитив",
+      "rules": [
+        "Прошедший инфинитив показывает, что действие произошло раньше основного. Образуется из avoir или être в инфинитиве и причастия. После après употребляйте эту форму, когда у действий один исполнитель. После avant de ставьте простой инфинитив.",
+        "После merci de, remercier de, être désolé de, regretter de и s’excuser de выбирайте прошедший инфинитив для уже совершившегося действия. Для текущего или будущего действия употребляйте простой инфинитив.",
+        "С être причастие обычно согласуется с тем, кто выполнил действие. С avoir оно согласуется с прямым дополнением, если то стоит перед причастием.",
+        "Ставьте ne pas перед вспомогательным инфинитивом. Возможен также порядок n’avoir pas + причастие."
+      ],
+      "examples": [
+        [
+          "Après [[avoir terminé]] le dossier, il a envoyé un courriel.",
+          "Закончив работу над документами, он отправил письмо."
+        ],
+        [
+          "Merci [[d’être venu]] si vite.",
+          "Спасибо, что вы так быстро пришли."
+        ],
+        [
+          "Je suis désolée de [[ne pas avoir répondu]].",
+          "Простите, что я не ответила."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предшествующее действие",
+          "kind": "rule",
+          "text": "Прошедший инфинитив показывает, что действие произошло раньше основного. Образуется из avoir или être в инфинитиве и причастия. После après употребляйте эту форму, когда у действий один исполнитель. После avant de ставьте простой инфинитив.",
+          "examples": [
+            [
+              "Après [[avoir terminé]] le dossier, il a envoyé un courriel.",
+              "Закончив работу над документами, он отправил письмо."
+            ],
+            [
+              "Après [[être arrivée]] au lycée, Clara a voulu plus d’autonomie.",
+              "Поступив в лицей, Клара захотела больше самостоятельности."
+            ],
+            [
+              "Après [[s’être disputés]], ils se sont réconciliés.",
+              "После ссоры они помирились."
+            ],
+            [
+              "Avant de [[partir]], il a rangé sa chambre.",
+              "Перед уходом он убрал свою комнату."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как образовать прошедший инфинитив",
+              "columns": [
+                {
+                  "label": "Тип"
+                },
+                {
+                  "label": "Вспомогательный глагол",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "С avoir",
+                  "avoir",
+                  "avoir terminé, avoir dit"
+                ],
+                [
+                  "С être",
+                  "être",
+                  "être venu(e)(s), être arrivé(e)(s)"
+                ],
+                [
+                  "Возвратная форма",
+                  "être",
+                  "s’être disputé(e)(s)"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Благодарность, сожаление и извинение",
+          "kind": "note",
+          "text": "После merci de, remercier de, être désolé de, regretter de и s’excuser de выбирайте прошедший инфинитив для уже совершившегося действия. Для текущего или будущего действия употребляйте простой инфинитив.",
+          "examples": [
+            [
+              "Merci [[d’être venu]] si vite.",
+              "Спасибо, что так быстро пришли."
+            ],
+            [
+              "Je regrette de lui [[avoir dit]] ça.",
+              "Жаль, что я ему это сказал."
+            ],
+            [
+              "Merci de [[m’aider]].",
+              "Спасибо, что помогаете мне."
+            ],
+            [
+              "Merci de [[répondre]] rapidement.",
+              "Пожалуйста, ответьте быстро."
+            ]
+          ]
+        },
+        {
+          "title": "Форма причастия",
+          "kind": "note",
+          "text": "С être причастие обычно согласуется с тем, кто выполнил действие. С avoir оно согласуется с прямым дополнением, если то стоит перед причастием.",
+          "examples": [
+            [
+              "Merci d’être [[venues]], mesdames.",
+              "Спасибо, что пришли, дамы."
+            ],
+            [
+              "Merci de nous avoir [[invités]].",
+              "Спасибо, что вы нас пригласили."
+            ],
+            [
+              "Après être [[arrivée]] au lycée, Clara a voulu plus d’autonomie.",
+              "Поступив в лицей, Клара захотела больше самостоятельности."
+            ],
+            [
+              "Elle regrette de les avoir [[punis]].",
+              "Она сожалеет, что наказала их."
+            ]
+          ]
+        },
+        {
+          "title": "Отрицание",
+          "kind": "note",
+          "text": "Ставьте ne pas перед вспомогательным инфинитивом. Возможен также порядок n’avoir pas + причастие.",
+          "examples": [
+            [
+              "Je suis désolée de [[ne pas avoir répondu]].",
+              "Простите, что я не ответила."
+            ],
+            [
+              "Je suis désolée de [[n’avoir pas répondu]].",
+              "Простите, что я не ответила."
+            ],
+            [
+              "Il regrette de [[ne pas être venu]].",
+              "Он сожалеет, что не пришёл."
+            ],
+            [
+              "Elle s’excuse de [[ne pas avoir mis]] la table.",
+              "Она извиняется за то, что не накрыла на стол."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "infinitif-formes",
+          "title": "Какой инфинитив выбрать?",
+          "instruction": "Впишите форму инфинитива. В заданиях на согласование учитывайте уточнение в скобках.",
+          "items": [
+            {
+              "q": "Merci ___ si vite. (venir, обращение к одному человеку)",
+              "answers": [
+                "d’être venu",
+                "d’être venue"
+              ]
+            },
+            {
+              "q": "Après ___ le dossier, il l’a envoyé. (terminer)",
+              "answers": [
+                "avoir terminé"
+              ]
+            },
+            {
+              "q": "Avant de ___, elle a rangé sa chambre. (partir)",
+              "answers": [
+                "partir"
+              ]
+            },
+            {
+              "q": "Je suis désolée de ___ hier. (ne pas répondre)",
+              "answers": [
+                "ne pas avoir répondu",
+                "n’avoir pas répondu"
+              ]
+            },
+            {
+              "q": "Après ___, ils se sont réconciliés. (se disputer)",
+              "answers": [
+                "s’être disputés"
+              ]
+            },
+            {
+              "q": "Je vous remercie de nous ___ dimanche dernier. (inviter, речь о смешанной компании)",
+              "answers": [
+                "avoir invités"
+              ]
+            },
+            {
+              "q": "Après ___ au lycée, Clara a voulu plus d’autonomie. (arriver)",
+              "answers": [
+                "être arrivée"
+              ]
+            },
+            {
+              "q": "Merci de ___ rapidement à ce message. (répondre)",
+              "answers": [
+                "répondre"
+              ]
+            },
+            {
+              "q": "Mesdames, merci ___ au lycée hier. (venir)",
+              "answers": [
+                "d’être venues"
+              ]
+            },
+            {
+              "q": "Il regrette de ___ ça à son fils. (dire)",
+              "answers": [
+                "avoir dit"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjonctif-souhait",
+      "title": "Subjonctif в пожеланиях",
+      "rules": [
+        "Самостоятельное предложение с que и subjonctif выражает пожелание. Перед гласной que сокращается до qu’.",
+        "В устойчивых формулах que может опускаться. Grand bien vous fasse ! иногда произносится с иронией."
+      ],
+      "examples": [
+        [
+          "Que tout [[se passe]] bien !",
+          "Пусть всё пройдёт хорошо!"
+        ],
+        [
+          "Qu’il [[vienne]] !",
+          "Пусть он придёт!"
+        ],
+        [
+          "Grand bien vous [[fasse]] !",
+          "Пусть это пойдёт вам на пользу!"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Пожелание с que",
+          "kind": "rule",
+          "text": "Самостоятельное предложение с que и subjonctif выражает пожелание. Перед гласной que сокращается до qu’.",
+          "examples": [
+            [
+              "Que tout [[se passe]] bien !",
+              "Пусть всё пройдёт хорошо!"
+            ],
+            [
+              "Qu’il [[vienne]] !",
+              "Пусть он придёт!"
+            ],
+            [
+              "Que vos relations [[deviennent]] plus fluides !",
+              "Пусть ваши отношения станут легче!"
+            ],
+            [
+              "Que la communication [[soit]] rétablie !",
+              "Пусть общение восстановится!"
+            ]
+          ]
+        },
+        {
+          "title": "Устойчивые пожелания",
+          "kind": "note",
+          "text": "В устойчивых формулах que может опускаться. Grand bien vous fasse ! иногда произносится с иронией.",
+          "examples": [
+            [
+              "[[Vive]] la France !",
+              "Да здравствует Франция!"
+            ],
+            [
+              "Ainsi [[soit]]-il !",
+              "Да будет так!"
+            ],
+            [
+              "Grand bien vous [[fasse]] !",
+              "Пусть это пойдёт вам на пользу!"
+            ],
+            [
+              "[[Vivent]] les ados !",
+              "Да здравствуют подростки!"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "souhait-formes",
+          "title": "Сформулируйте пожелание",
+          "instruction": "Впишите форму subjonctif, выберите реплику по ситуации или соберите её из фрагментов.",
+          "items": [
+            {
+              "q": "Que tout ___ bien pour ton fils ! (se passer)",
+              "answers": [
+                "se passe"
+              ]
+            },
+            {
+              "q": "Qu’il ___ nous voir quand il veut ! (venir)",
+              "answers": [
+                "vienne"
+              ]
+            },
+            {
+              "q": "Que vos relations ___ plus fluides ! (devenir)",
+              "answers": [
+                "deviennent"
+              ]
+            },
+            {
+              "q": "Que la communication ___ rétablie ! (être)",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "Que vous ___ sur la même longueur d’onde ! (être)",
+              "answers": [
+                "soyez"
+              ]
+            },
+            {
+              "q": "Qu’elles ___ cette crise ensemble ! (surmonter)",
+              "answers": [
+                "surmontent"
+              ]
+            },
+            {
+              "q": "Вы хотите сказать «Да будет так!».",
+              "answers": [
+                "Ainsi soit-il !"
+              ],
+              "options": [
+                "Ainsi est-il !",
+                "Ainsi soit-il !",
+                "Qu’il vienne !"
+              ]
+            },
+            {
+              "q": "Вы хотите сказать «Пусть это пойдёт вам на пользу!».",
+              "answers": [
+                "Grand bien vous fasse !"
+              ],
+              "options": [
+                "Grand bien vous fait !",
+                "Grand bien vous fasse !",
+                "Que tout se passe bien !"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Пусть мы договоримся».",
+              "pieces": [
+                "Que nous",
+                "nous mettions",
+                "d’accord !"
+              ],
+              "answers": [
+                "Que nous nous mettions d’accord !"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Пусть он придёт».",
+              "pieces": [
+                "Qu’il",
+                "vienne !"
+              ],
+              "answers": [
+                "Qu’il vienne !"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "relations-etat",
+      "title": "Как описать, что в отношениях не ладится",
+      "rules": [
+        "Ça ne va pas описывает нынешнюю проблему. Ça ne va plus показывает перемену. Прежде всё ладилось. Ça se passe bien entre nous означает «у нас всё хорошо».",
+        "Для неловкости рядом с кем-то используйте être mal à l’aise avec + человек. Когда трудно что-то сделать, используйте avoir du mal à + инфинитив."
+      ],
+      "examples": [
+        [
+          "[[Ça ne va plus]] entre nous.",
+          "У нас больше не ладится."
+        ],
+        [
+          "Il est [[mal à l’aise avec]] ses parents.",
+          "Ему неловко с родителями."
+        ],
+        [
+          "J’[[ai du mal à]] communiquer avec lui.",
+          "Мне трудно с ним общаться."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ça ne va pas и ça ne va plus",
+          "kind": "rule",
+          "text": "Ça ne va pas описывает нынешнюю проблему. Ça ne va plus показывает перемену. Прежде всё ладилось. Ça se passe bien entre nous означает «у нас всё хорошо».",
+          "examples": [
+            [
+              "Ça [[se passe bien]] entre nous.",
+              "У нас всё хорошо."
+            ],
+            [
+              "Ça [[ne se passe pas bien]] entre nous.",
+              "У нас не всё хорошо."
+            ],
+            [
+              "Ça [[ne va pas]] entre nous.",
+              "У нас не ладится."
+            ],
+            [
+              "Ça [[ne va plus]] entre nous.",
+              "У нас больше не ладится."
+            ]
+          ]
+        },
+        {
+          "title": "Неловкость и затруднение",
+          "kind": "note",
+          "text": "Для неловкости рядом с кем-то используйте être mal à l’aise avec + человек. Когда трудно что-то сделать, используйте avoir du mal à + инфинитив.",
+          "examples": [
+            [
+              "Il [[est mal à l’aise avec]] ses parents.",
+              "Ему неловко с родителями."
+            ],
+            [
+              "J’[[ai du mal à]] communiquer avec lui.",
+              "Мне трудно с ним общаться."
+            ],
+            [
+              "Elle [[est mal à l’aise avec]] son père.",
+              "Ей неловко с отцом."
+            ],
+            [
+              "Ils [[ont du mal à]] se mettre d’accord.",
+              "Им трудно договориться."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "relations-etat-contextes",
+          "title": "Назовите проблему",
+          "instruction": "Впишите выражение целиком, выберите реплику по ситуации, переведите или соберите фразу.",
+          "items": [
+            {
+              "q": "Il ___ (чувствует себя неловко с) ses parents.",
+              "answers": [
+                "est mal à l’aise avec"
+              ]
+            },
+            {
+              "q": "Ils ___ (с трудом) se mettre d’accord.",
+              "answers": [
+                "ont du mal à"
+              ]
+            },
+            {
+              "q": "Tu ___ (с трудом) communiquer avec ta fille ?",
+              "answers": [
+                "as du mal à"
+              ]
+            },
+            {
+              "q": "Elles ___ (чувствуют себя свободно с) leur mère.",
+              "answers": [
+                "sont à l’aise avec"
+              ]
+            },
+            {
+              "q": "Раньше вы ладили, а теперь нет.",
+              "answers": [
+                "Ça ne va plus entre nous."
+              ],
+              "options": [
+                "Ça se passe bien entre nous.",
+                "Ça ne va plus entre nous.",
+                "On est sur la même longueur d’onde."
+              ]
+            },
+            {
+              "q": "Вы хотите сказать, что вам неловко с ним.",
+              "answers": [
+                "Je suis mal à l’aise avec lui."
+              ],
+              "options": [
+                "J’ai du mal à lui parler.",
+                "Je suis mal à l’aise avec lui.",
+                "Je suis à l’aise avec lui."
+              ]
+            },
+            {
+              "q": "Переведите: «Ей трудно соблюдать правила.».",
+              "answers": [
+                "Elle a du mal à respecter les règles."
+              ]
+            },
+            {
+              "q": "Переведите: «Вам трудно с ним разговаривать?».",
+              "answers": [
+                "Vous avez du mal à lui parler ?",
+                "Avez-vous du mal à lui parler ?",
+                "Est-ce que vous avez du mal à lui parler ?",
+                "Vous avez du mal à parler avec lui ?",
+                "Avez-vous du mal à parler avec lui ?",
+                "Est-ce que vous avez du mal à parler avec lui ?"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мне неловко с ней».",
+              "pieces": [
+                "Je suis",
+                "mal à l’aise",
+                "avec elle."
+              ],
+              "answers": [
+                "Je suis mal à l’aise avec elle."
+              ]
+            },
+            {
+              "q": "Соберите фразу «У нас не всё хорошо».",
+              "pieces": [
+                "Ça ne se passe",
+                "pas bien",
+                "entre nous."
+              ],
+              "answers": [
+                "Ça ne se passe pas bien entre nous."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formation-noms",
+      "title": "От глагола или прилагательного к существительному",
+      "rules": [
+        "Запоминайте словообразовательные пары вместе с родом существительного. У слов одного семейства может меняться основа или добавляться суффикс.",
+        "Frustration и tension называют состояния и употребляются в женском роде. Во множественном числе des tensions часто означает напряжённость между людьми."
+      ],
+      "examples": [
+        [
+          "mentir → [[un mensonge]]",
+          "лгать → ложь"
+        ],
+        [
+          "punir → [[une punition]]",
+          "наказывать → наказание"
+        ],
+        [
+          "être tendu(e) → [[une tension]]",
+          "быть напряжённым → напряжение"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Существительные от глаголов",
+          "kind": "rule",
+          "text": "Запоминайте словообразовательные пары вместе с родом существительного. У слов одного семейства может меняться основа или добавляться суффикс.",
+          "examples": [
+            [
+              "mentir → [[un mensonge]]",
+              "лгать → ложь"
+            ],
+            [
+              "punir → [[une punition]]",
+              "наказывать → наказание"
+            ],
+            [
+              "crier → [[un cri]]",
+              "кричать → крик"
+            ],
+            [
+              "menacer → [[une menace]]",
+              "угрожать → угроза"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Семейства слов",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Исходная форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Существительное",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "ложь",
+                  "mentir",
+                  "un mensonge"
+                ],
+                [
+                  "наказание",
+                  "punir",
+                  "une punition"
+                ],
+                [
+                  "крик",
+                  "crier",
+                  "un cri"
+                ],
+                [
+                  "угроза",
+                  "menacer",
+                  "une menace"
+                ],
+                [
+                  "чувство неудовлетворённости",
+                  "être frustré(e)",
+                  "une frustration"
+                ],
+                [
+                  "напряжение",
+                  "être tendu(e)",
+                  "une tension"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Состояние и его название",
+          "kind": "note",
+          "text": "Frustration и tension называют состояния и употребляются в женском роде. Во множественном числе des tensions часто означает напряжённость между людьми.",
+          "examples": [
+            [
+              "être frustré(e) → [[une frustration]]",
+              "испытывать неудовлетворённость → чувство неудовлетворённости"
+            ],
+            [
+              "être tendu(e) → [[une tension]]",
+              "быть напряжённым → напряжение"
+            ],
+            [
+              "Elle m’a parlé de ses [[frustrations]].",
+              "Она рассказала мне о том, что её огорчало."
+            ],
+            [
+              "Il y avait des [[tensions]] entre la mère et la fille.",
+              "В отношениях матери и дочери была напряжённость."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "formation-emploi",
+          "title": "Подберите существительное",
+          "instruction": "Образуйте существительное от слова в скобках и впишите его в нужном числе. В последних заданиях выберите или соберите ответ.",
+          "items": [
+            {
+              "q": "(mentir) Il a dit un ___ à ses parents.",
+              "answers": [
+                "mensonge"
+              ]
+            },
+            {
+              "q": "(punir) Les ___ ne servent souvent à rien.",
+              "answers": [
+                "punitions"
+              ]
+            },
+            {
+              "q": "(crier) On entendait des ___ dans la maison.",
+              "answers": [
+                "cris"
+              ]
+            },
+            {
+              "q": "(menacer) La discussion, les ___ : rien ne marchait.",
+              "answers": [
+                "menaces"
+              ]
+            },
+            {
+              "q": "(frustré) Elle m’a parlé de ses ___.",
+              "answers": [
+                "frustrations"
+              ]
+            },
+            {
+              "q": "(tendu) Il y avait des ___ entre la mère et la fille.",
+              "answers": [
+                "tensions"
+              ]
+            },
+            {
+              "q": "(menacer) Il s’est opposé à ses parents sans aucune ___.",
+              "answers": [
+                "menace"
+              ]
+            },
+            {
+              "q": "Подростка наказали за то, что он нарушил правила. Как назвать наказание?",
+              "answers": [
+                "une punition"
+              ],
+              "options": [
+                "une tension",
+                "une punition",
+                "un cri"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она услышала крик».",
+              "pieces": [
+                "Elle",
+                "a entendu",
+                "un cri."
+              ],
+              "answers": [
+                "Elle a entendu un cri."
+              ]
+            },
+            {
+              "q": "Переведите: «Он рассказал мне о напряжённости в семье. Используйте les tensions.».",
+              "answers": [
+                "Il m’a parlé des tensions dans la famille.",
+                "Il m’a parlé des tensions au sein de la famille."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Трудный период в отношениях",
+    "instruction": "Расскажите по-французски о трудном периоде в отношениях с близким человеком. Напишите 10–12 предложений о причине напряжения, вашем поведении и о том, как вы преодолели трудности. Отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "С кем у вас возникло напряжение?",
+      "Какими были ваши отношения до этого периода?",
+      "Из-за чего возникло непонимание?",
+      "Как вы себя чувствовали в тот момент?",
+      "Как вы вели себя во время разногласий?",
+      "Как реагировал близкий человек?",
+      "Что мешало вам договориться?",
+      "Что вы сделали, чтобы восстановить общение?",
+      "Что помогло вам преодолеть трудности?",
+      "Какими стали отношения после этого?"
+    ]
+  },
+  "final": {
+    "title": "Une famille qui retrouve le dialogue",
+    "paragraphs": [
+      "Pendant plusieurs mois, les résultats de notre fils baissaient. Quand nous lui parlions de ses notes, il {{0}} (замыкался в себе). Il {{1}} (чувствовал себя неловко с) nous et nous {{2}} (было трудно) communiquer avec lui. Après {{3}} un soir, nous avons compris que {{4}} entre nous (у нас больше не ладится). Il tenait à son {{5}} (самостоятельность) et nous ne savions plus comment {{6}} (справиться с ситуацией).",
+      "Nous avons décidé de {{7}} (обратиться к психологу). « Je suis désolée de {{8}} (не ответила) plus tôt », a dit sa mère à notre fils. Le psy nous a conseillé de {{9}} (прислушиваться к) notre fils. Nous {{10}} avons demandé ce qu’il voulait changer. Il voulait plus de liberté. Nous {{11}} avons pensé avant de lui répondre. Il a parlé de ses frustrations à sa sœur et s’est confié {{12}}. Après {{13}} ses parents, il a proposé de respecter les règles de la maison.",
+      "Aujourd’hui, les {{14}} (напряжённость) diminuent et nous {{15}} plus facilement (договариваемся). Notre fils respecte ses engagements et nous {{16}} (доверяем ему). Nous nous occupons ensemble des tâches à la maison : par exemple, le soir, il {{17}} (накрывает на стол). Quand il veut discuter de ses difficultés, nous {{18}} parlons sans nous disputer. Que tout {{19}} bien pour lui !"
+    ],
+    "gaps": [
+      {
+        "answer": "se renfermait",
+        "options": [
+          "se renfermait",
+          "se renfermer",
+          "se renfermaient"
+        ]
+      },
+      {
+        "answer": "était mal à l’aise avec",
+        "options": [
+          "était du mal à",
+          "était mal à l’aise avec",
+          "était mal à l’aise de"
+        ]
+      },
+      {
+        "answer": "avions du mal à",
+        "options": [
+          "avions du mal de",
+          "étions du mal à",
+          "avions du mal à"
+        ]
+      },
+      {
+        "answer": "nous être disputés",
+        "options": [
+          "nous être disputés",
+          "nous avoir disputés",
+          "nous être disputer"
+        ]
+      },
+      {
+        "answer": "ça ne va plus",
+        "options": [
+          "ça ne va pas encore",
+          "ça ne va plus",
+          "ça va très bien"
+        ]
+      },
+      {
+        "answer": "autonomie",
+        "options": [
+          "incompréhension",
+          "tension",
+          "autonomie"
+        ]
+      },
+      {
+        "answer": "gérer la situation",
+        "options": [
+          "gérer la situation",
+          "gérée la situation",
+          "gérer de la situation"
+        ]
+      },
+      {
+        "answer": "faire appel à un psy",
+        "options": [
+          "faire appel d’un psy",
+          "faire appel à un psy",
+          "faire confiance d’un psy"
+        ]
+      },
+      {
+        "answer": "ne pas avoir répondu",
+        "options": [
+          "ne pas être répondu",
+          "ne pas avoir répondre",
+          "ne pas avoir répondu"
+        ]
+      },
+      {
+        "answer": "rester à l’écoute de",
+        "options": [
+          "rester à l’écoute de",
+          "rester de l’écoute à",
+          "rester à l’écoute à"
+        ]
+      },
+      {
+        "answer": "lui",
+        "options": [
+          "à lui",
+          "lui",
+          "d’eux"
+        ]
+      },
+      {
+        "answer": "y",
+        "options": [
+          "en",
+          "lui",
+          "y"
+        ]
+      },
+      {
+        "answer": "à elle",
+        "options": [
+          "à elle",
+          "elle",
+          "d’elle"
+        ]
+      },
+      {
+        "answer": "avoir écouté",
+        "options": [
+          "être écouté",
+          "avoir écouté",
+          "écouter"
+        ]
+      },
+      {
+        "answer": "tensions",
+        "options": [
+          "punitions",
+          "menaces",
+          "tensions"
+        ]
+      },
+      {
+        "answer": "nous mettons d’accord",
+        "options": [
+          "nous mettons d’accord",
+          "nous mettons à l’accord",
+          "nous mettons à d’accord"
+        ]
+      },
+      {
+        "answer": "lui faisons confiance",
+        "options": [
+          "faisons confiance de lui",
+          "lui faisons confiance",
+          "le faisons confiance"
+        ]
+      },
+      {
+        "answer": "met la table",
+        "options": [
+          "mettre la table",
+          "met à la table",
+          "met la table"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "y",
+          "lui"
+        ]
+      },
+      {
+        "answer": "se passe",
+        "options": [
+          "se passer",
+          "se passe",
+          "se passent"
+        ]
+      }
+    ]
+  }
+}

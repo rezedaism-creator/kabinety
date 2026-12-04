@@ -1,0 +1,1262 @@
+{
+  "id": "l1023",
+  "date": "23 октября",
+  "title": "Voyager et faire voyager",
+  "subtitle": "Расскажите об отпуске, посоветуйте прогулку и объясните, как искусство помогает сменить обстановку.",
+  "book": "Mon alter ego 3 · Dossier 2 · Voyages et art",
+  "art": "gallery",
+  "vocab": [
+    [
+      "en plein cœur de",
+      "в самом центре"
+    ],
+    [
+      "aux alentours de",
+      "в окрестностях"
+    ],
+    [
+      "à l'écart de",
+      "в стороне от"
+    ],
+    [
+      "au milieu de",
+      "посреди"
+    ],
+    [
+      "ailleurs",
+      "в другом месте"
+    ],
+    [
+      "sortir des sentiers battus",
+      "сойти с проторённых дорог"
+    ],
+    [
+      "le dépaysement",
+      "смена привычной обстановки"
+    ],
+    [
+      "une œuvre d'art",
+      "произведение искусства"
+    ],
+    [
+      "se plonger dans",
+      "погрузиться в"
+    ],
+    [
+      "s'évader du quotidien",
+      "отвлечься от повседневности"
+    ],
+    [
+      "la contemplation",
+      "созерцание"
+    ],
+    [
+      "être bouleversé",
+      "быть глубоко взволнованным"
+    ],
+    [
+      "impressionnant",
+      "впечатляющий"
+    ],
+    [
+      "être impressionné",
+      "быть под впечатлением"
+    ],
+    [
+      "ça vaut le détour",
+      "ради этого стоит свернуть с пути"
+    ],
+    [
+      "faire une croisière",
+      "отправиться в круиз"
+    ],
+    [
+      "se baigner",
+      "купаться"
+    ],
+    [
+      "un parasol",
+      "пляжный зонт"
+    ],
+    [
+      "la météo",
+      "прогноз погоды; погода"
+    ],
+    [
+      "recommander de visiter",
+      "советовать посетить"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Музей находится в самом центре города.",
+          "answers": [
+            "Le musée est en plein cœur de la ville."
+          ],
+          "hint": "Используйте: en plein cœur de"
+        },
+        {
+          "q": "Мы осматриваем деревни в окрестностях Брюсселя.",
+          "answers": [
+            "Nous visitons les villages aux alentours de Bruxelles."
+          ],
+          "hint": "Используйте: aux alentours de"
+        },
+        {
+          "q": "Отель находится в стороне от больших дорог.",
+          "answers": [
+            "L'hôtel est à l'écart des grandes routes."
+          ],
+          "hint": "Используйте: à l'écart de"
+        },
+        {
+          "q": "Посреди площади есть сад.",
+          "answers": [
+            "Il y a un jardin au milieu de la place."
+          ],
+          "hint": "Используйте: au milieu de"
+        },
+        {
+          "q": "Я хотела бы поехать в другое место.",
+          "answers": [
+            "Je voudrais aller ailleurs."
+          ],
+          "hint": "Используйте: ailleurs"
+        },
+        {
+          "q": "Мы любим сходить с проторённых дорог.",
+          "answers": [
+            "Nous aimons sortir des sentiers battus."
+          ],
+          "hint": "Используйте: sortir des sentiers battus"
+        },
+        {
+          "q": "Эта поездка даёт настоящую смену обстановки.",
+          "answers": [
+            "Ce voyage offre un vrai dépaysement."
+          ],
+          "hint": "Используйте: le dépaysement"
+        },
+        {
+          "q": "Я созерцаю произведение искусства.",
+          "answers": [
+            "Je contemple une œuvre d'art."
+          ],
+          "hint": "Используйте: une œuvre d'art"
+        },
+        {
+          "q": "Я люблю погружаться в книгу.",
+          "answers": [
+            "J'aime me plonger dans un livre."
+          ],
+          "hint": "Используйте: se plonger dans"
+        },
+        {
+          "q": "Искусство позволяет отвлечься от повседневности.",
+          "answers": [
+            "L'art permet de s'évader du quotidien."
+          ],
+          "hint": "Используйте: s'évader du quotidien"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "Созерцание приносит спокойствие.",
+          "answers": [
+            "La contemplation apporte du calme."
+          ],
+          "options": [
+            "La contemplation apporte du calme.",
+            "Je suis impressionnée par cette exposition.",
+            "Nous avons loué un parasol.",
+            "Nous visitons les villages aux alentours de Bruxelles."
+          ]
+        },
+        {
+          "q": "Я глубоко взволнована этой картиной.",
+          "answers": [
+            "Je suis bouleversée par ce tableau."
+          ],
+          "options": [
+            "Je suis bouleversée par ce tableau.",
+            "Ce petit musée vaut le détour.",
+            "La météo était bonne.",
+            "L'hôtel est à l'écart des grandes routes."
+          ]
+        },
+        {
+          "q": "Этот памятник впечатляет.",
+          "answers": [
+            "Ce monument est impressionnant."
+          ],
+          "options": [
+            "Ce monument est impressionnant.",
+            "Nous voulons faire une croisière.",
+            "Je recommande de visiter ce quartier.",
+            "Il y a un jardin au milieu de la place."
+          ]
+        },
+        {
+          "q": "Я под впечатлением от этой выставки.",
+          "answers": [
+            "Je suis impressionnée par cette exposition."
+          ],
+          "options": [
+            "Je suis impressionnée par cette exposition.",
+            "Je me suis baignée hier.",
+            "Le musée est en plein cœur de la ville.",
+            "Je voudrais aller ailleurs."
+          ]
+        },
+        {
+          "q": "Ради этого маленького музея стоит свернуть с пути.",
+          "answers": [
+            "Ce petit musée vaut le détour."
+          ],
+          "options": [
+            "Ce petit musée vaut le détour.",
+            "Nous avons loué un parasol.",
+            "Nous visitons les villages aux alentours de Bruxelles.",
+            "Nous aimons sortir des sentiers battus."
+          ]
+        },
+        {
+          "q": "Мы хотим отправиться в круиз.",
+          "answers": [
+            "Nous voulons faire une croisière."
+          ],
+          "options": [
+            "Nous voulons faire une croisière.",
+            "La météo était bonne.",
+            "L'hôtel est à l'écart des grandes routes.",
+            "Ce voyage offre un vrai dépaysement."
+          ]
+        },
+        {
+          "q": "Я купалась вчера.",
+          "answers": [
+            "Je me suis baignée hier."
+          ],
+          "options": [
+            "Je me suis baignée hier.",
+            "Je recommande de visiter ce quartier.",
+            "Il y a un jardin au milieu de la place.",
+            "Je contemple une œuvre d'art."
+          ]
+        },
+        {
+          "q": "Мы арендовали пляжный зонт.",
+          "answers": [
+            "Nous avons loué un parasol."
+          ],
+          "options": [
+            "Nous avons loué un parasol.",
+            "Le musée est en plein cœur de la ville.",
+            "Je voudrais aller ailleurs.",
+            "J'aime me plonger dans un livre."
+          ]
+        },
+        {
+          "q": "Погода была хорошей.",
+          "answers": [
+            "La météo était bonne."
+          ],
+          "options": [
+            "La météo était bonne.",
+            "Nous visitons les villages aux alentours de Bruxelles.",
+            "Nous aimons sortir des sentiers battus.",
+            "L'art permet de s'évader du quotidien."
+          ]
+        },
+        {
+          "q": "Я советую посетить этот район.",
+          "answers": [
+            "Je recommande de visiter ce quartier."
+          ],
+          "options": [
+            "Je recommande de visiter ce quartier.",
+            "L'hôtel est à l'écart des grandes routes.",
+            "Ce voyage offre un vrai dépaysement.",
+            "La contemplation apporte du calme."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "Созерцание приносит спокойствие.",
+          "answers": [
+            "La contemplation apporte du calme."
+          ],
+          "pieces": [
+            "La",
+            "contemplation",
+            "apporte",
+            "du",
+            "calme."
+          ]
+        },
+        {
+          "q": "Я глубоко взволнована этой картиной.",
+          "answers": [
+            "Je suis bouleversée par ce tableau."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "bouleversée",
+            "par",
+            "ce",
+            "tableau."
+          ]
+        },
+        {
+          "q": "Этот памятник впечатляет.",
+          "answers": [
+            "Ce monument est impressionnant."
+          ],
+          "pieces": [
+            "Ce",
+            "monument",
+            "est",
+            "impressionnant."
+          ]
+        },
+        {
+          "q": "Я под впечатлением от этой выставки.",
+          "answers": [
+            "Je suis impressionnée par cette exposition."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "impressionnée",
+            "par",
+            "cette",
+            "exposition."
+          ]
+        },
+        {
+          "q": "Ради этого маленького музея стоит свернуть с пути.",
+          "answers": [
+            "Ce petit musée vaut le détour."
+          ],
+          "pieces": [
+            "Ce",
+            "petit",
+            "musée",
+            "vaut",
+            "le",
+            "détour."
+          ]
+        },
+        {
+          "q": "Мы хотим отправиться в круиз.",
+          "answers": [
+            "Nous voulons faire une croisière."
+          ],
+          "pieces": [
+            "Nous",
+            "voulons",
+            "faire",
+            "une",
+            "croisière."
+          ]
+        },
+        {
+          "q": "Я купалась вчера.",
+          "answers": [
+            "Je me suis baignée hier."
+          ],
+          "pieces": [
+            "Je",
+            "me",
+            "suis",
+            "baignée",
+            "hier."
+          ]
+        },
+        {
+          "q": "Мы арендовали пляжный зонт.",
+          "answers": [
+            "Nous avons loué un parasol."
+          ],
+          "pieces": [
+            "Nous",
+            "avons",
+            "loué",
+            "un",
+            "parasol."
+          ]
+        },
+        {
+          "q": "Погода была хорошей.",
+          "answers": [
+            "La météo était bonne."
+          ],
+          "pieces": [
+            "La",
+            "météo",
+            "était",
+            "bonne."
+          ]
+        },
+        {
+          "q": "Я советую посетить этот район.",
+          "answers": [
+            "Je recommande de visiter ce quartier."
+          ],
+          "pieces": [
+            "Je",
+            "recommande",
+            "de",
+            "visiter",
+            "ce",
+            "quartier."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "en plein cœur de",
+          "answers": [
+            "в самом центре"
+          ],
+          "options": [
+            "в самом центре",
+            "посреди",
+            "произведение искусства",
+            "быть глубоко взволнованным"
+          ]
+        },
+        {
+          "q": "aux alentours de",
+          "answers": [
+            "в окрестностях"
+          ],
+          "options": [
+            "в окрестностях",
+            "в другом месте",
+            "погрузиться в",
+            "впечатляющий"
+          ]
+        },
+        {
+          "q": "à l'écart de",
+          "answers": [
+            "в стороне от"
+          ],
+          "options": [
+            "в стороне от",
+            "сойти с проторённых дорог",
+            "отвлечься от повседневности",
+            "быть под впечатлением"
+          ]
+        },
+        {
+          "q": "au milieu de",
+          "answers": [
+            "посреди"
+          ],
+          "options": [
+            "посреди",
+            "смена привычной обстановки",
+            "созерцание",
+            "ради этого стоит свернуть с пути"
+          ]
+        },
+        {
+          "q": "ailleurs",
+          "answers": [
+            "в другом месте"
+          ],
+          "options": [
+            "в другом месте",
+            "произведение искусства",
+            "быть глубоко взволнованным",
+            "отправиться в круиз"
+          ]
+        },
+        {
+          "q": "sortir des sentiers battus",
+          "answers": [
+            "сойти с проторённых дорог"
+          ],
+          "options": [
+            "сойти с проторённых дорог",
+            "погрузиться в",
+            "впечатляющий",
+            "купаться"
+          ]
+        },
+        {
+          "q": "le dépaysement",
+          "answers": [
+            "смена привычной обстановки"
+          ],
+          "options": [
+            "смена привычной обстановки",
+            "отвлечься от повседневности",
+            "быть под впечатлением",
+            "пляжный зонт"
+          ]
+        },
+        {
+          "q": "une œuvre d'art",
+          "answers": [
+            "произведение искусства"
+          ],
+          "options": [
+            "произведение искусства",
+            "созерцание",
+            "ради этого стоит свернуть с пути",
+            "прогноз погоды; погода"
+          ]
+        },
+        {
+          "q": "se plonger dans",
+          "answers": [
+            "погрузиться в"
+          ],
+          "options": [
+            "погрузиться в",
+            "быть глубоко взволнованным",
+            "отправиться в круиз",
+            "советовать посетить"
+          ]
+        },
+        {
+          "q": "s'évader du quotidien",
+          "answers": [
+            "отвлечься от повседневности"
+          ],
+          "options": [
+            "отвлечься от повседневности",
+            "впечатляющий",
+            "купаться",
+            "в самом центре"
+          ]
+        },
+        {
+          "q": "la contemplation",
+          "answers": [
+            "созерцание"
+          ],
+          "options": [
+            "созерцание",
+            "быть под впечатлением",
+            "пляжный зонт",
+            "в окрестностях"
+          ]
+        },
+        {
+          "q": "être bouleversé",
+          "answers": [
+            "быть глубоко взволнованным"
+          ],
+          "options": [
+            "быть глубоко взволнованным",
+            "ради этого стоит свернуть с пути",
+            "прогноз погоды; погода",
+            "в стороне от"
+          ]
+        },
+        {
+          "q": "impressionnant",
+          "answers": [
+            "впечатляющий"
+          ],
+          "options": [
+            "впечатляющий",
+            "отправиться в круиз",
+            "советовать посетить",
+            "посреди"
+          ]
+        },
+        {
+          "q": "être impressionné",
+          "answers": [
+            "быть под впечатлением"
+          ],
+          "options": [
+            "быть под впечатлением",
+            "купаться",
+            "в самом центре",
+            "в другом месте"
+          ]
+        },
+        {
+          "q": "ça vaut le détour",
+          "answers": [
+            "ради этого стоит свернуть с пути"
+          ],
+          "options": [
+            "ради этого стоит свернуть с пути",
+            "пляжный зонт",
+            "в окрестностях",
+            "сойти с проторённых дорог"
+          ]
+        },
+        {
+          "q": "faire une croisière",
+          "answers": [
+            "отправиться в круиз"
+          ],
+          "options": [
+            "отправиться в круиз",
+            "прогноз погоды; погода",
+            "в стороне от",
+            "смена привычной обстановки"
+          ]
+        },
+        {
+          "q": "se baigner",
+          "answers": [
+            "купаться"
+          ],
+          "options": [
+            "купаться",
+            "советовать посетить",
+            "посреди",
+            "произведение искусства"
+          ]
+        },
+        {
+          "q": "un parasol",
+          "answers": [
+            "пляжный зонт"
+          ],
+          "options": [
+            "пляжный зонт",
+            "в самом центре",
+            "в другом месте",
+            "погрузиться в"
+          ]
+        },
+        {
+          "q": "la météo",
+          "answers": [
+            "прогноз погоды; погода"
+          ],
+          "options": [
+            "прогноз погоды; погода",
+            "в окрестностях",
+            "сойти с проторённых дорог",
+            "отвлечься от повседневности"
+          ]
+        },
+        {
+          "q": "recommander de visiter",
+          "answers": [
+            "советовать посетить"
+          ],
+          "options": [
+            "советовать посетить",
+            "в стороне от",
+            "смена привычной обстановки",
+            "созерцание"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "location",
+      "title": "Описать место и посоветовать маршрут",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Для точного расположения: [[en plein cœur de]] — в самом центре, [[aux alentours de]] — в окрестностях, [[à l’écart de]] — в стороне от. После этих выражений сохраняется de: de + le → du, de + les → des. Посетить город: [[visiter + прямое дополнение]]; посоветовать действие: [[recommander de + infinitif]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "Le musée est en plein cœur de la ville.",
+              "Музей находится в самом центре города."
+            ],
+            [
+              "Un château se trouve aux alentours du village.",
+              "Замок расположен в окрестностях деревни."
+            ],
+            [
+              "Je recommande de visiter ce quartier.",
+              "Я советую посетить этот район."
+            ],
+            [
+              "La maison est à l'écart des routes.",
+              "Дом находится в стороне от дорог."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Не смешивайте visiter une ville и [[rendre visite à une personne]]. С visiter предлог à перед объектом не нужен. [[Ailleurs]] означает «в другом месте», а aux alentours — «поблизости». Прилагательное impressionnant описывает впечатляющий объект; impressionné — человека под впечатлением.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je visite Bruxelles.",
+              "Я осматриваю Брюссель."
+            ],
+            [
+              "Je rends visite à une amie.",
+              "Я навещаю подругу."
+            ],
+            [
+              "Nous voulons aller ailleurs.",
+              "Мы хотим поехать в другое место."
+            ],
+            [
+              "Ce monument est impressionnant ; je suis impressionnée.",
+              "Этот памятник впечатляет; я под впечатлением."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "location-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Je recommande ___ visiter le centre. · Посоветовать действие.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Посоветовать действие."
+            },
+            {
+              "q": "Nous visitons ___. · Осматриваем Брюссель: без à.",
+              "answers": [
+                "Bruxelles"
+              ],
+              "hint": "Осматриваем Брюссель: без à."
+            },
+            {
+              "q": "Le parc est en plein cœur ___ quartier. · de + le quartier.",
+              "answers": [
+                "du"
+              ],
+              "hint": "de + le quartier."
+            },
+            {
+              "q": "Il y a des villages aux alentours ___ Bruxelles. · Название города.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Название города."
+            },
+            {
+              "q": "La maison est à l'écart ___ grands axes. · de + les grands axes.",
+              "answers": [
+                "des"
+              ],
+              "hint": "de + les grands axes."
+            },
+            {
+              "q": "Je rends visite ___ ma sœur. · Навещаю человека.",
+              "answers": [
+                "à"
+              ],
+              "hint": "Навещаю человека."
+            },
+            {
+              "q": "Ce musée est ___. · Впечатляющий музей.",
+              "answers": [
+                "impressionnant"
+              ],
+              "hint": "Впечатляющий музей."
+            },
+            {
+              "q": "Après la visite, je suis ___. · Говорит женщина под впечатлением.",
+              "answers": [
+                "impressionnée"
+              ],
+              "hint": "Говорит женщина под впечатлением."
+            },
+            {
+              "q": "Nous voulons aller ___. · В другое место.",
+              "answers": [
+                "ailleurs"
+              ],
+              "hint": "В другое место."
+            },
+            {
+              "q": "Le jardin se trouve au milieu ___ la place. · Посреди площади.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Посреди площади."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "title": "Рассказать об отпуске: фон и события",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "[[Imparfait]] описывает фон, погоду, состояние и повторявшуюся привычку в прошлом: il faisait beau. [[Passé composé]] представляет завершённое событие или итог ограниченного периода: il a plu deux jours. Для se baigner: je [[me suis baignée]] (говорит женщина); вспомогательный глагол être.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il faisait chaud quand nous sommes arrivés.",
+              "Когда мы приехали, было жарко."
+            ],
+            [
+              "La mer était calme.",
+              "Море было спокойным."
+            ],
+            [
+              "J'ai visité le musée samedi.",
+              "Я посетила музей в субботу."
+            ],
+            [
+              "Je me suis baignée tous les jours pendant ce séjour.",
+              "Во время этой поездки я купалась каждый день."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Выбор времени зависит от смысла, а не только от слова «вчера». [[Il faisait 28 degrés]] — описание погоды; [[il a fait beau toute la semaine]] — итог недели. Количество: [[beaucoup de / d’]], без des. Направление в страну женского рода: [[en Laponie, en Norvège]], в Данию — au Danemark.",
+          "kind": "note",
+          "examples": [
+            [
+              "Il a fait beau pendant tout le séjour.",
+              "Всю поездку погода была хорошей."
+            ],
+            [
+              "Il y avait beaucoup de monde.",
+              "Было много людей."
+            ],
+            [
+              "J'ai beaucoup d'idées de voyage.",
+              "У меня много идей для поездок."
+            ],
+            [
+              "Je voudrais partir en Norvège et au Danemark.",
+              "Я хотела бы поехать в Норвегию и Данию."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "past-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Quand nous sommes arrivés, il ___ chaud. · Фон: faire в imparfait.",
+              "answers": [
+                "faisait"
+              ],
+              "hint": "Фон: faire в imparfait."
+            },
+            {
+              "q": "Hier, nous ___ un musée. · Завершённое событие: visiter.",
+              "answers": [
+                "avons visité"
+              ],
+              "hint": "Завершённое событие: visiter."
+            },
+            {
+              "q": "La mer ___ calme le matin. · Описание: être.",
+              "answers": [
+                "était"
+              ],
+              "hint": "Описание: être."
+            },
+            {
+              "q": "Il ___ deux jours pendant le séjour. · Итог: pleuvoir.",
+              "answers": [
+                "a plu"
+              ],
+              "hint": "Итог: pleuvoir."
+            },
+            {
+              "q": "Je ___ dans la mer hier. · Говорит женщина: se baigner.",
+              "answers": [
+                "me suis baignée"
+              ],
+              "hint": "Говорит женщина: se baigner."
+            },
+            {
+              "q": "Il y avait beaucoup ___ touristes. · Количество.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Количество."
+            },
+            {
+              "q": "J'ai beaucoup ___idées pour les vacances. · Перед гласной.",
+              "answers": [
+                "d'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Je voudrais aller ___ Norvège. · Страна женского рода.",
+              "answers": [
+                "en"
+              ],
+              "hint": "Страна женского рода."
+            },
+            {
+              "q": "Le bateau part ___ Danemark. · de + le Danemark.",
+              "answers": [
+                "du"
+              ],
+              "hint": "de + le Danemark."
+            },
+            {
+              "q": "Nous ___ dimanche. · Группа смешанного состава: partir.",
+              "answers": [
+                "sommes partis"
+              ],
+              "hint": "Группа смешанного состава: partir."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Je recommande à visiter le centre-ville.",
+      "answers": [
+        "Je recommande de visiter le centre-ville."
+      ],
+      "rule": "Recommander de + infinitif."
+    },
+    {
+      "from": "En plein cœur de le centre-ville.",
+      "answers": [
+        "En plein cœur du centre-ville."
+      ],
+      "rule": "de + le = du."
+    },
+    {
+      "from": "Il y a beaucoup des villes en Belgique.",
+      "answers": [
+        "Il y a beaucoup de villes en Belgique."
+      ],
+      "rule": "После beaucoup ставится de, если речь идёт о количестве городов вообще."
+    }
+  ],
+  "homework": {
+    "title": "Маршрут для гостя",
+    "instruction": "Напишите 10–12 предложений: коротко расскажите об одной поездке и предложите маршрут гостю вашего города. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Опишите погоду и одно завершённое событие.",
+      "Используйте en plein cœur de и aux alentours de.",
+      "Посоветуйте два места через recommander de.",
+      "Добавьте впечатление от искусства или пейзажа."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "La galerie se trouve en plein cœur {{0}} centre-ville.",
+      "Je recommande {{1}} commencer par le parc.",
+      "Nous allons visiter {{2}}.",
+      "Il y a des promenades aux alentours {{3}} la ville.",
+      "La maison est à l'écart {{4}} immeubles.",
+      "Cette sculpture est {{5}}.",
+      "Après cette visite, nous sommes {{6}}.",
+      "Il {{7}} frais quand le bateau est arrivé.",
+      "Samedi, j'{{8}} une croisière.",
+      "La plage {{9}} presque vide.",
+      "Pendant cette semaine, je {{10}} trois fois.",
+      "Nous avons beaucoup {{11}}idées.",
+      "Il n'y avait pas beaucoup {{12}} monde.",
+      "Je rêve de partir {{13}} Laponie.",
+      "Le voyage commence {{14}} Danemark.",
+      "Nous avons choisi {{15}}.",
+      "Pour changer de destination, nous allons {{16}}.",
+      "Ce tableau est une {{17}}.",
+      "La lecture permet de s'évader {{18}} quotidien.",
+      "Ce château vaut {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "de",
+          "faisait",
+          "d'"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "des",
+          "ai fait"
+        ]
+      },
+      {
+        "answer": "Anvers",
+        "options": [
+          "Anvers",
+          "impressionnante",
+          "était",
+          "en"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "impressionnés",
+          "me suis baignée",
+          "au"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "faisait",
+          "d'",
+          "un parasol"
+        ]
+      },
+      {
+        "answer": "impressionnante",
+        "options": [
+          "impressionnante",
+          "ai fait",
+          "de",
+          "ailleurs"
+        ]
+      },
+      {
+        "answer": "impressionnés",
+        "options": [
+          "impressionnés",
+          "était",
+          "en",
+          "œuvre d'art"
+        ]
+      },
+      {
+        "answer": "faisait",
+        "options": [
+          "faisait",
+          "me suis baignée",
+          "au",
+          "du"
+        ]
+      },
+      {
+        "answer": "ai fait",
+        "options": [
+          "ai fait",
+          "d'",
+          "un parasol",
+          "le détour"
+        ]
+      },
+      {
+        "answer": "était",
+        "options": [
+          "était",
+          "de",
+          "ailleurs",
+          "du"
+        ]
+      },
+      {
+        "answer": "me suis baignée",
+        "options": [
+          "me suis baignée",
+          "en",
+          "œuvre d'art",
+          "de"
+        ]
+      },
+      {
+        "answer": "d'",
+        "options": [
+          "d'",
+          "au",
+          "du",
+          "Anvers"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "un parasol",
+          "le détour"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "en",
+          "ailleurs",
+          "du",
+          "des"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "œuvre d'art",
+          "de",
+          "impressionnante"
+        ]
+      },
+      {
+        "answer": "un parasol",
+        "options": [
+          "un parasol",
+          "du",
+          "Anvers",
+          "impressionnés"
+        ]
+      },
+      {
+        "answer": "ailleurs",
+        "options": [
+          "ailleurs",
+          "le détour",
+          "de",
+          "faisait"
+        ]
+      },
+      {
+        "answer": "œuvre d'art",
+        "options": [
+          "œuvre d'art",
+          "du",
+          "des",
+          "ai fait"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "de",
+          "impressionnante",
+          "était"
+        ]
+      },
+      {
+        "answer": "le détour",
+        "options": [
+          "le détour",
+          "Anvers",
+          "impressionnés",
+          "me suis baignée"
+        ]
+      }
+    ]
+  },
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправления и закрепление",
+      "instruction": "В репликах урока найдите ошибку и перепишите фразу правильно. Пункты «Тренировка по теме» — новые задания: заполните пропуск.",
+      "items": [
+        {
+          "q": "Реплика урока: Je recommande à visiter le centre-ville.",
+          "answers": [
+            "Je recommande de visiter le centre-ville."
+          ],
+          "explanation": "Recommander de + infinitif."
+        },
+        {
+          "q": "Реплика урока: En plein cœur de le centre-ville.",
+          "answers": [
+            "En plein cœur du centre-ville."
+          ],
+          "explanation": "de + le = du."
+        },
+        {
+          "q": "Реплика урока: Il y a beaucoup des villes en Belgique.",
+          "answers": [
+            "Il y a beaucoup de villes en Belgique."
+          ],
+          "explanation": "После beaucoup ставится de, если речь идёт о количестве городов вообще."
+        },
+        {
+          "q": "Тренировка по теме: La galerie se trouve en plein cœur ___ centre-ville. · de + le.",
+          "answers": [
+            "du"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Je recommande ___ commencer par le parc. · Советую начать.",
+          "answers": [
+            "de"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Nous allons visiter ___. · Посетить Антверпен: без à.",
+          "answers": [
+            "Anvers"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Il y a des promenades aux alentours ___ la ville. · В окрестностях.",
+          "answers": [
+            "de"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: La maison est à l'écart ___ immeubles. · de + les.",
+          "answers": [
+            "des"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Cette sculpture est ___. · Согласуйте с une sculpture.",
+          "answers": [
+            "impressionnante"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Après cette visite, nous sommes ___. · Группа под впечатлением.",
+          "answers": [
+            "impressionnés"
+          ]
+        }
+      ]
+    }
+  ],
+  "sortDate": "2026-10-23"
+}

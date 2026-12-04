@@ -1,0 +1,2614 @@
+{
+  "id": "l1611",
+  "date": "16 ноября",
+  "title": "Жизнь квартала",
+  "subtitle": "Прочитайте о жителях квартала Renard и выразите недовольство в подходящем регистре.",
+  "book": "Dossier 3 · Leçon 2 · с. 64–65",
+  "art": "street",
+  "vocab": [
+    [
+      "les riverains",
+      "жители близлежащих домов"
+    ],
+    [
+      "être mécontent",
+      "быть недовольным"
+    ],
+    [
+      "se plaindre de",
+      "жаловаться на"
+    ],
+    [
+      "des problèmes liés à la circulation",
+      "проблемы, связанные с дорожным движением"
+    ],
+    [
+      "se mobiliser",
+      "объединить усилия"
+    ],
+    [
+      "signaler un problème à la municipalité",
+      "сообщить о проблеме в мэрию"
+    ],
+    [
+      "subir au quotidien",
+      "испытывать на себе каждый день"
+    ],
+    [
+      "s’agacer de",
+      "раздражаться из-за"
+    ],
+    [
+      "la vitesse excessive",
+      "чрезмерная скорость"
+    ],
+    [
+      "respecter la limitation de vitesse",
+      "соблюдать ограничение скорости"
+    ],
+    [
+      "être excédé",
+      "быть крайне недовольным"
+    ],
+    [
+      "faillir se faire renverser",
+      "чуть не попасть под машину"
+    ],
+    [
+      "vivre sereinement",
+      "жить спокойно"
+    ],
+    [
+      "les nuisances sonores",
+      "шум, причиняющий неудобства"
+    ],
+    [
+      "la tranquillité des citoyens",
+      "спокойствие горожан"
+    ],
+    [
+      "la largeur des trottoirs",
+      "ширина тротуаров"
+    ],
+    [
+      "le stationnement anarchique",
+      "беспорядочная парковка"
+    ],
+    [
+      "se garer à cheval sur le trottoir",
+      "парковаться с частичным заездом на тротуар"
+    ],
+    [
+      "les personnes à mobilité réduite",
+      "маломобильные люди"
+    ],
+    [
+      "lancer une action collective",
+      "начать коллективную акцию"
+    ],
+    [
+      "C’est pénible !",
+      "Это тягостно!"
+    ],
+    [
+      "C’est inadmissible !",
+      "Это недопустимо!"
+    ],
+    [
+      "C’est insupportable !",
+      "Это невыносимо!"
+    ],
+    [
+      "C’est exaspérant !",
+      "Это возмутительно!"
+    ],
+    [
+      "C’est agaçant !",
+      "Это раздражает!"
+    ],
+    [
+      "J’en ai marre !",
+      "Мне надоело! (разговорное)"
+    ],
+    [
+      "J’en ai ras le bol !",
+      "С меня хватит! (разговорное)"
+    ],
+    [
+      "Ça commence à bien faire !",
+      "Хватит уже! (разговорное)"
+    ],
+    [
+      "Ça ne peut plus durer !",
+      "Так больше продолжаться не может!"
+    ],
+    [
+      "C’est n’importe quoi !",
+      "Это ни в какие ворота не лезет! (разговорное)"
+    ],
+    [
+      "Je n’en peux plus.",
+      "Я больше не могу."
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "translation",
+      "title": "Перевод фраз в контексте",
+      "instruction": "Переведите короткую фразу целиком. После проверки можно открыть образец; другие правильные варианты может оценить преподаватель.",
+      "items": [
+        {
+          "q": "Жители жалуются на шум.",
+          "answers": [
+            "Les riverains se plaignent du bruit."
+          ]
+        },
+        {
+          "q": "Мы недовольны движением транспорта.",
+          "answers": [
+            "Nous sommes mécontents de la circulation."
+          ]
+        },
+        {
+          "q": "Соседи решили объединить усилия.",
+          "answers": [
+            "Les voisins ont décidé de se mobiliser."
+          ]
+        },
+        {
+          "q": "Я сообщил о проблеме в мэрию.",
+          "answers": [
+            "J’ai signalé le problème à la municipalité."
+          ]
+        },
+        {
+          "q": "Мы каждый день страдаем от шума.",
+          "answers": [
+            "Nous subissons le bruit au quotidien."
+          ]
+        },
+        {
+          "q": "Их раздражает отсутствие ответа.",
+          "answers": [
+            "Ils s’agacent de ne pas obtenir de réponse."
+          ]
+        },
+        {
+          "q": "Чрезмерная скорость опасна.",
+          "answers": [
+            "La vitesse excessive est dangereuse."
+          ]
+        },
+        {
+          "q": "Водители должны соблюдать ограничение скорости.",
+          "answers": [
+            "Les conducteurs doivent respecter la limitation de vitesse."
+          ]
+        },
+        {
+          "q": "Жители крайне недовольны.",
+          "answers": [
+            "Les riverains sont excédés."
+          ]
+        },
+        {
+          "q": "Моего соседа чуть не сбила машина.",
+          "answers": [
+            "Mon voisin a failli se faire renverser."
+          ]
+        },
+        {
+          "q": "Мы хотим жить спокойно.",
+          "answers": [
+            "Nous voulons vivre sereinement."
+          ]
+        },
+        {
+          "q": "Шум мешает нам спать.",
+          "answers": [
+            "Les nuisances sonores nous empêchent de dormir."
+          ]
+        },
+        {
+          "q": "Нужно защищать спокойствие горожан.",
+          "answers": [
+            "Il faut protéger la tranquillité des citoyens."
+          ]
+        },
+        {
+          "q": "Ширина тротуаров недостаточна.",
+          "answers": [
+            "La largeur des trottoirs est insuffisante."
+          ]
+        },
+        {
+          "q": "Беспорядочная парковка мешает пешеходам.",
+          "answers": [
+            "Le stationnement anarchique gêne les piétons."
+          ]
+        },
+        {
+          "q": "Эта машина припаркована с частичным заездом на тротуар.",
+          "answers": [
+            "Cette voiture est garée à cheval sur le trottoir."
+          ]
+        },
+        {
+          "q": "Нужно подумать о маломобильных людях.",
+          "answers": [
+            "Il faut penser aux personnes à mobilité réduite."
+          ]
+        },
+        {
+          "q": "Мы собираемся начать коллективную акцию.",
+          "answers": [
+            "Nous allons lancer une action collective."
+          ]
+        },
+        {
+          "q": "Эти проблемы связаны с дорожным движением.",
+          "answers": [
+            "Ces problèmes sont liés à la circulation."
+          ]
+        },
+        {
+          "q": "Жители хотят получить ответ.",
+          "answers": [
+            "Les riverains veulent obtenir une réponse."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "register",
+      "title": "Как сказать в этой ситуации",
+      "instruction": "Выберите фразу, подходящую по смыслу и регистру.",
+      "items": [
+        {
+          "q": "В письме мэру: «Эта ситуация недопустима».",
+          "answers": [
+            "Cette situation est inadmissible."
+          ],
+          "options": [
+            "J’en ai marre !",
+            "Cette situation est inadmissible.",
+            "On s’en fiche !"
+          ]
+        },
+        {
+          "q": "Подруге, разговорно: «Мне надоел этот шум!»",
+          "answers": [
+            "J’en ai marre de ce bruit !"
+          ],
+          "options": [
+            "Le bruit est agréable.",
+            "J’en ai marre de ce bruit !",
+            "Je souhaite vous informer."
+          ]
+        },
+        {
+          "q": "В официальном обращении: «Шум стал невыносимым».",
+          "answers": [
+            "Le bruit est devenu insupportable."
+          ],
+          "options": [
+            "C’est n’importe quoi !",
+            "Le bruit est devenu insupportable.",
+            "J’en ai ras le bol !"
+          ]
+        },
+        {
+          "q": "Соседу, разговорно: «С меня хватит!»",
+          "answers": [
+            "J’en ai ras le bol !"
+          ],
+          "options": [
+            "Je vous prie d’agréer…",
+            "J’en ai ras le bol !",
+            "Veuillez trouver ci-joint…"
+          ]
+        },
+        {
+          "q": "Назовите ситуацию раздражающей.",
+          "answers": [
+            "C’est agaçant !"
+          ],
+          "options": [
+            "C’est agaçant !",
+            "C’est agréable !",
+            "C’est rassurant !"
+          ]
+        },
+        {
+          "q": "Выразите, что так больше продолжаться не может.",
+          "answers": [
+            "Ça ne peut plus durer !"
+          ],
+          "options": [
+            "Ça va beaucoup mieux.",
+            "Ça ne peut plus durer !",
+            "Tout est réglé."
+          ]
+        },
+        {
+          "q": "Разговорно: «Хватит уже!»",
+          "answers": [
+            "Ça commence à bien faire !"
+          ],
+          "options": [
+            "Ça commence à bien faire !",
+            "Ça fait plaisir !",
+            "Ça marche très bien !"
+          ]
+        },
+        {
+          "q": "Разговорно выразите крайнюю усталость от ситуации.",
+          "answers": [
+            "Je n’en peux plus."
+          ],
+          "options": [
+            "Je n’en peux plus.",
+            "Je n’y suis jamais allé.",
+            "Je n’en ai pas besoin."
+          ]
+        },
+        {
+          "q": "Эмоциональная реплика: «Это ни в какие ворота не лезет!»",
+          "answers": [
+            "C’est n’importe quoi !"
+          ],
+          "options": [
+            "C’est très aimable.",
+            "C’est n’importe quoi !",
+            "C’est tout à fait normal."
+          ]
+        },
+        {
+          "q": "Сосед описывает тягостную ситуацию: «Жить с этим шумом тяжело».",
+          "answers": [
+            "Vivre avec ce bruit, c’est pénible."
+          ],
+          "options": [
+            "Vivre avec ce bruit, c’est pénible.",
+            "Ce bruit est charmant.",
+            "Nous apprécions le bruit."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matching",
+      "title": "Сопоставьте лексику",
+      "instruction": "Для каждого выражения выберите подходящий перевод. Здесь вся лексика из карточек: 31 выражение.",
+      "items": [
+        {
+          "q": "les riverains",
+          "answers": [
+            "жители близлежащих домов"
+          ],
+          "options": [
+            "жители близлежащих домов",
+            "сообщить о проблеме в мэрию",
+            "чуть не попасть под машину",
+            "парковаться с частичным заездом на тротуар"
+          ]
+        },
+        {
+          "q": "être mécontent",
+          "answers": [
+            "быть недовольным"
+          ],
+          "options": [
+            "быть недовольным",
+            "испытывать на себе каждый день",
+            "жить спокойно",
+            "маломобильные люди"
+          ]
+        },
+        {
+          "q": "se plaindre de",
+          "answers": [
+            "жаловаться на"
+          ],
+          "options": [
+            "жаловаться на",
+            "раздражаться из-за",
+            "шум, причиняющий неудобства",
+            "начать коллективную акцию"
+          ]
+        },
+        {
+          "q": "des problèmes liés à la circulation",
+          "answers": [
+            "проблемы, связанные с дорожным движением"
+          ],
+          "options": [
+            "проблемы, связанные с дорожным движением",
+            "чрезмерная скорость",
+            "спокойствие горожан",
+            "Это тягостно!"
+          ]
+        },
+        {
+          "q": "se mobiliser",
+          "answers": [
+            "объединить усилия"
+          ],
+          "options": [
+            "объединить усилия",
+            "соблюдать ограничение скорости",
+            "ширина тротуаров",
+            "Это недопустимо!"
+          ]
+        },
+        {
+          "q": "signaler un problème à la municipalité",
+          "answers": [
+            "сообщить о проблеме в мэрию"
+          ],
+          "options": [
+            "сообщить о проблеме в мэрию",
+            "быть крайне недовольным",
+            "беспорядочная парковка",
+            "Это невыносимо!"
+          ]
+        },
+        {
+          "q": "subir au quotidien",
+          "answers": [
+            "испытывать на себе каждый день"
+          ],
+          "options": [
+            "испытывать на себе каждый день",
+            "чуть не попасть под машину",
+            "парковаться с частичным заездом на тротуар",
+            "Это возмутительно!"
+          ]
+        },
+        {
+          "q": "s’agacer de",
+          "answers": [
+            "раздражаться из-за"
+          ],
+          "options": [
+            "раздражаться из-за",
+            "жить спокойно",
+            "маломобильные люди",
+            "Это раздражает!"
+          ]
+        },
+        {
+          "q": "la vitesse excessive",
+          "answers": [
+            "чрезмерная скорость"
+          ],
+          "options": [
+            "чрезмерная скорость",
+            "шум, причиняющий неудобства",
+            "начать коллективную акцию",
+            "Мне надоело! (разговорное)"
+          ]
+        },
+        {
+          "q": "respecter la limitation de vitesse",
+          "answers": [
+            "соблюдать ограничение скорости"
+          ],
+          "options": [
+            "соблюдать ограничение скорости",
+            "спокойствие горожан",
+            "Это тягостно!",
+            "С меня хватит! (разговорное)"
+          ]
+        },
+        {
+          "q": "être excédé",
+          "answers": [
+            "быть крайне недовольным"
+          ],
+          "options": [
+            "быть крайне недовольным",
+            "ширина тротуаров",
+            "Это недопустимо!",
+            "Хватит уже! (разговорное)"
+          ]
+        },
+        {
+          "q": "faillir se faire renverser",
+          "answers": [
+            "чуть не попасть под машину"
+          ],
+          "options": [
+            "чуть не попасть под машину",
+            "беспорядочная парковка",
+            "Это невыносимо!",
+            "Так больше продолжаться не может!"
+          ]
+        },
+        {
+          "q": "vivre sereinement",
+          "answers": [
+            "жить спокойно"
+          ],
+          "options": [
+            "жить спокойно",
+            "парковаться с частичным заездом на тротуар",
+            "Это возмутительно!",
+            "Это ни в какие ворота не лезет! (разговорное)"
+          ]
+        },
+        {
+          "q": "les nuisances sonores",
+          "answers": [
+            "шум, причиняющий неудобства"
+          ],
+          "options": [
+            "шум, причиняющий неудобства",
+            "маломобильные люди",
+            "Это раздражает!",
+            "Я больше не могу."
+          ]
+        },
+        {
+          "q": "la tranquillité des citoyens",
+          "answers": [
+            "спокойствие горожан"
+          ],
+          "options": [
+            "спокойствие горожан",
+            "начать коллективную акцию",
+            "Мне надоело! (разговорное)",
+            "жители близлежащих домов"
+          ]
+        },
+        {
+          "q": "la largeur des trottoirs",
+          "answers": [
+            "ширина тротуаров"
+          ],
+          "options": [
+            "ширина тротуаров",
+            "Это тягостно!",
+            "С меня хватит! (разговорное)",
+            "быть недовольным"
+          ]
+        },
+        {
+          "q": "le stationnement anarchique",
+          "answers": [
+            "беспорядочная парковка"
+          ],
+          "options": [
+            "беспорядочная парковка",
+            "Это недопустимо!",
+            "Хватит уже! (разговорное)",
+            "жаловаться на"
+          ]
+        },
+        {
+          "q": "se garer à cheval sur le trottoir",
+          "answers": [
+            "парковаться с частичным заездом на тротуар"
+          ],
+          "options": [
+            "парковаться с частичным заездом на тротуар",
+            "Это невыносимо!",
+            "Так больше продолжаться не может!",
+            "проблемы, связанные с дорожным движением"
+          ]
+        },
+        {
+          "q": "les personnes à mobilité réduite",
+          "answers": [
+            "маломобильные люди"
+          ],
+          "options": [
+            "маломобильные люди",
+            "Это возмутительно!",
+            "Это ни в какие ворота не лезет! (разговорное)",
+            "объединить усилия"
+          ]
+        },
+        {
+          "q": "lancer une action collective",
+          "answers": [
+            "начать коллективную акцию"
+          ],
+          "options": [
+            "начать коллективную акцию",
+            "Это раздражает!",
+            "Я больше не могу.",
+            "сообщить о проблеме в мэрию"
+          ]
+        },
+        {
+          "q": "C’est pénible !",
+          "answers": [
+            "Это тягостно!"
+          ],
+          "options": [
+            "Это тягостно!",
+            "Мне надоело! (разговорное)",
+            "жители близлежащих домов",
+            "испытывать на себе каждый день"
+          ]
+        },
+        {
+          "q": "C’est inadmissible !",
+          "answers": [
+            "Это недопустимо!"
+          ],
+          "options": [
+            "Это недопустимо!",
+            "С меня хватит! (разговорное)",
+            "быть недовольным",
+            "раздражаться из-за"
+          ]
+        },
+        {
+          "q": "C’est insupportable !",
+          "answers": [
+            "Это невыносимо!"
+          ],
+          "options": [
+            "Это невыносимо!",
+            "Хватит уже! (разговорное)",
+            "жаловаться на",
+            "чрезмерная скорость"
+          ]
+        },
+        {
+          "q": "C’est exaspérant !",
+          "answers": [
+            "Это возмутительно!"
+          ],
+          "options": [
+            "Это возмутительно!",
+            "Так больше продолжаться не может!",
+            "проблемы, связанные с дорожным движением",
+            "соблюдать ограничение скорости"
+          ]
+        },
+        {
+          "q": "C’est agaçant !",
+          "answers": [
+            "Это раздражает!"
+          ],
+          "options": [
+            "Это раздражает!",
+            "Это ни в какие ворота не лезет! (разговорное)",
+            "объединить усилия",
+            "быть крайне недовольным"
+          ]
+        },
+        {
+          "q": "J’en ai marre !",
+          "answers": [
+            "Мне надоело! (разговорное)"
+          ],
+          "options": [
+            "Мне надоело! (разговорное)",
+            "Я больше не могу.",
+            "сообщить о проблеме в мэрию",
+            "чуть не попасть под машину"
+          ]
+        },
+        {
+          "q": "J’en ai ras le bol !",
+          "answers": [
+            "С меня хватит! (разговорное)"
+          ],
+          "options": [
+            "С меня хватит! (разговорное)",
+            "жители близлежащих домов",
+            "испытывать на себе каждый день",
+            "жить спокойно"
+          ]
+        },
+        {
+          "q": "Ça commence à bien faire !",
+          "answers": [
+            "Хватит уже! (разговорное)"
+          ],
+          "options": [
+            "Хватит уже! (разговорное)",
+            "быть недовольным",
+            "раздражаться из-за",
+            "шум, причиняющий неудобства"
+          ]
+        },
+        {
+          "q": "Ça ne peut plus durer !",
+          "answers": [
+            "Так больше продолжаться не может!"
+          ],
+          "options": [
+            "Так больше продолжаться не может!",
+            "жаловаться на",
+            "чрезмерная скорость",
+            "спокойствие горожан"
+          ]
+        },
+        {
+          "q": "C’est n’importe quoi !",
+          "answers": [
+            "Это ни в какие ворота не лезет! (разговорное)"
+          ],
+          "options": [
+            "Это ни в какие ворота не лезет! (разговорное)",
+            "проблемы, связанные с дорожным движением",
+            "соблюдать ограничение скорости",
+            "ширина тротуаров"
+          ]
+        },
+        {
+          "q": "Je n’en peux plus.",
+          "answers": [
+            "Я больше не могу."
+          ],
+          "options": [
+            "Я больше не могу.",
+            "объединить усилия",
+            "быть крайне недовольным",
+            "беспорядочная парковка"
+          ]
+        }
+      ],
+      "matching": true
+    },
+    {
+      "id": "construction",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке. Чтобы убрать фрагмент, нажмите на него в собранной фразе.",
+      "items": [
+        {
+          "q": "Жители жалуются на шум.",
+          "answers": [
+            "Les riverains se plaignent du bruit."
+          ],
+          "pieces": [
+            "Les riverains",
+            "se plaignent",
+            "du bruit."
+          ]
+        },
+        {
+          "q": "Мы сообщили о проблеме в мэрию.",
+          "answers": [
+            "Nous avons signalé le problème à la municipalité."
+          ],
+          "pieces": [
+            "Nous avons signalé",
+            "le problème",
+            "à la municipalité."
+          ]
+        },
+        {
+          "q": "Я сожалею, что не ответил(а).",
+          "answers": [
+            "Je regrette de ne pas avoir répondu."
+          ],
+          "pieces": [
+            "Je regrette",
+            "de ne pas",
+            "avoir répondu."
+          ]
+        },
+        {
+          "q": "Она чуть не упала.",
+          "answers": [
+            "Elle a failli tomber."
+          ],
+          "pieces": [
+            "Elle",
+            "a failli",
+            "tomber."
+          ]
+        },
+        {
+          "q": "У неё украли велосипед.",
+          "answers": [
+            "Elle s’est fait voler son vélo."
+          ],
+          "pieces": [
+            "Elle",
+            "s’est fait",
+            "voler",
+            "son vélo."
+          ]
+        },
+        {
+          "q": "Это недопустимо.",
+          "answers": [
+            "C’est inadmissible."
+          ],
+          "pieces": [
+            "C’est",
+            "inadmissible."
+          ]
+        },
+        {
+          "q": "Не думаю, что здесь много шума.",
+          "answers": [
+            "Je ne trouve pas qu’il y ait beaucoup de bruit."
+          ],
+          "pieces": [
+            "Je ne trouve pas",
+            "qu’il y ait",
+            "beaucoup de bruit."
+          ]
+        },
+        {
+          "q": "Мы решили объединить усилия.",
+          "answers": [
+            "Nous avons décidé de nous mobiliser."
+          ],
+          "pieces": [
+            "Nous avons décidé",
+            "de nous mobiliser."
+          ]
+        },
+        {
+          "q": "Нужно соблюдать ограничение скорости.",
+          "answers": [
+            "Il faut respecter la limitation de vitesse."
+          ],
+          "pieces": [
+            "Il faut",
+            "respecter",
+            "la limitation de vitesse."
+          ]
+        },
+        {
+          "q": "Жители хотят жить спокойно.",
+          "answers": [
+            "Les riverains veulent vivre sereinement."
+          ],
+          "pieces": [
+            "Les riverains",
+            "veulent",
+            "vivre sereinement."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quartier",
+      "title": "Домашнее задание «Votre quartier»",
+      "instruction": "Напишите связный текст о своём районе: примерно 120–160 слов. Используйте вопросы как план.",
+      "items": [
+        {
+          "q": "Dans le quartier où vous habitez, est-ce que la circulation est aussi problématique que dans le quartier Renard ? Pourquoi ?",
+          "answers": []
+        },
+        {
+          "q": "Est-ce que les conducteurs respectent la limitation de vitesse ? Quelle est la vitesse autorisée dans votre ville ?",
+          "answers": []
+        },
+        {
+          "q": "Qu’est-ce qui se passe si on dépasse la vitesse autorisée ?",
+          "answers": []
+        },
+        {
+          "q": "Est-ce qu’il y a des nuisances sonores dans votre quartier ? Est-ce que la police intervient ?",
+          "answers": []
+        },
+        {
+          "q": "Est-ce que les trottoirs sont suffisamment larges pour les poussettes, les fauteuils roulants, les personnes à mobilité réduite ?",
+          "answers": []
+        },
+        {
+          "q": "Est-ce qu’il y a des problèmes de stationnement ?",
+          "answers": []
+        },
+        {
+          "q": "Quels sont les motifs de mécontentement récurrents dans votre quartier ? Quels sont les impacts sur la vie quotidienne des habitants ? (activité 6, p. 65)",
+          "answers": []
+        },
+        {
+          "q": "Qu’est-ce que vous aimez particulièrement dans votre quartier ?",
+          "answers": []
+        },
+        {
+          "q": "Quelles améliorations proposeriez-vous à la mairie ?",
+          "answers": []
+        },
+        {
+          "q": "Quelle action collective pourriez-vous organiser avec vos voisins ?",
+          "answers": []
+        }
+      ],
+      "free": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "regime",
+      "title": "Управление в статье",
+      "rules": [
+        "Запоминайте глагол вместе с его управлением: se plaindre de и s’agacer de; lié à; signaler quelque chose à quelqu’un. У signaler предмет сообщения — прямое дополнение.",
+        "de + le = du, de + les = des, à + le = au, à + les = aux. С la и l’ слияния нет. Это изменение формы артикля, а не новый предлог."
+      ],
+      "examples": [
+        [
+          "Les habitants se plaignent du bruit.",
+          "Жители жалуются на шум."
+        ],
+        [
+          "Ils s’agacent de ce retard.",
+          "Их раздражает эта задержка."
+        ],
+        [
+          "Ces difficultés sont liées à la circulation.",
+          "Эти трудности связаны с движением."
+        ],
+        [
+          "Nous signalons le problème à la mairie.",
+          "Мы сообщаем о проблеме в мэрию."
+        ],
+        [
+          "Elle se plaint du stationnement.",
+          "Она жалуется на парковку."
+        ],
+        [
+          "Ils parlent des trottoirs.",
+          "Они говорят о тротуарах."
+        ],
+        [
+          "J’ai écrit au maire.",
+          "Я написал(а) мэру."
+        ],
+        [
+          "Nous avons signalé le danger aux autorités.",
+          "Мы сообщили властям об опасности."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-regime",
+          "title": "Предлоги и управление",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Les riverains se plaignent ___ bruit.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Nous sommes mécontents ___ cette réponse.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Ce problème est lié ___ la circulation.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Elle a signalé le danger ___ maire.",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "Ils s’agacent ___ ne pas recevoir de réponse.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous avons parlé ___ problèmes de stationnement.",
+              "answers": [
+                "des"
+              ]
+            },
+            {
+              "q": "La mairie répond ___ habitants.",
+              "answers": [
+                "aux"
+              ]
+            },
+            {
+              "q": "Je signale ___ problème à la mairie. (le / au)",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Ils se plaignent ___ voitures garées sur le trottoir.",
+              "answers": [
+                "des"
+              ]
+            },
+            {
+              "q": "Cette difficulté est liée ___ travaux. (à + les)",
+              "answers": [
+                "aux"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Как связать слова в предложении",
+          "text": "Запоминайте глагол вместе с его управлением: [[se plaindre de]] и [[s’agacer de]]; [[lié à]]; [[signaler quelque chose à quelqu’un]]. У signaler предмет сообщения — прямое дополнение.",
+          "examples": [
+            [
+              "Les habitants [[se plaignent du bruit]].",
+              "Жители жалуются на шум."
+            ],
+            [
+              "Ils [[s’agacent de ce retard]].",
+              "Их раздражает эта задержка."
+            ],
+            [
+              "Ces difficultés sont [[liées à la circulation]].",
+              "Эти трудности связаны с движением."
+            ],
+            [
+              "Nous [[signalons le problème à la mairie]].",
+              "Мы сообщаем о проблеме в мэрию."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Слияния предлогов с артиклями",
+          "text": "[[de + le = du]], [[de + les = des]], [[à + le = au]], [[à + les = aux]]. С la и l’ слияния нет. Это изменение формы артикля, а не новый предлог.",
+          "examples": [
+            [
+              "Elle se plaint [[du stationnement]].",
+              "Она жалуется на парковку."
+            ],
+            [
+              "Ils parlent [[des trottoirs]].",
+              "Они говорят о тротуарах."
+            ],
+            [
+              "J’ai écrit [[au maire]].",
+              "Я написал(а) мэру."
+            ],
+            [
+              "Nous avons signalé le danger [[aux autorités]].",
+              "Мы сообщили властям об опасности."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Артикли и род существительного",
+      "rules": [
+        "После beaucoup перед существительным — de / d’. При отрицании отсутствия неопределённый или частичный артикль прямого дополнения обычно заменяется на de / d’. Перед гласной употребляется d’.",
+        "После être артикль обычно сохраняется. Определённые le, la, les при отрицании не меняются. При явном противопоставлении неопределённый/частичный артикль также может сохраняться.",
+        "Запоминайте существительное с артиклем: le problème, la circulation, la rue, le trottoir. Окончание -e само по себе не означает женский род."
+      ],
+      "examples": [
+        [
+          "Il y a beaucoup de bruit.",
+          "Здесь много шума."
+        ],
+        [
+          "Il y a beaucoup d’accidents.",
+          "Здесь много аварий."
+        ],
+        [
+          "Nous n’avons pas de réponse.",
+          "У нас нет ответа."
+        ],
+        [
+          "Il n’y a pas d’accident.",
+          "Аварии нет."
+        ],
+        [
+          "Ce n’est pas un problème.",
+          "Это не проблема."
+        ],
+        [
+          "Je n’aime pas le bruit.",
+          "Я не люблю шум."
+        ],
+        [
+          "Ce ne sont pas des voisins.",
+          "Это не соседи."
+        ],
+        [
+          "Je ne veux pas du bruit, mais du calme.",
+          "Я хочу не шума, а спокойствия."
+        ],
+        [
+          "Le problème est sérieux.",
+          "Проблема серьёзная."
+        ],
+        [
+          "La circulation est dense.",
+          "Движение интенсивное."
+        ],
+        [
+          "Une petite rue traverse le quartier.",
+          "Маленькая улица пересекает квартал."
+        ],
+        [
+          "Les trottoirs sont larges.",
+          "Тротуары широкие."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-articles",
+          "title": "Артикли и род",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Il n’y a pas beaucoup ___ accidents.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Nous n’avons pas ___ réponse.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Ce n’est pas ___ problème. (un / de)",
+              "answers": [
+                "un"
+              ]
+            },
+            {
+              "q": "Je n’aime pas ___ bruit. (le / de)",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Il y a ___ circulation. (du / de la)",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "___ problème est sérieux. (Le / La)",
+              "answers": [
+                "Le"
+              ]
+            },
+            {
+              "q": "C’est ___ rue calme. (un / une)",
+              "answers": [
+                "une"
+              ]
+            },
+            {
+              "q": "Ils ne font pas ___ bruit.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Il y a beaucoup ___ voitures.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je ne veux pas ___ bruit, mais du calme. (du / de)",
+              "answers": [
+                "du"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Количество и отрицание",
+          "text": "После [[beaucoup]] перед существительным — [[de / d’]]. При отрицании отсутствия неопределённый или частичный артикль прямого дополнения обычно заменяется на [[de / d’]]. Перед гласной употребляется d’.",
+          "examples": [
+            [
+              "Il y a [[beaucoup de bruit]].",
+              "Здесь много шума."
+            ],
+            [
+              "Il y a [[beaucoup d’accidents]].",
+              "Здесь много аварий."
+            ],
+            [
+              "Nous n’avons [[pas de réponse]].",
+              "У нас нет ответа."
+            ],
+            [
+              "Il n’y a [[pas d’accident]].",
+              "Аварии нет."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Когда артикль сохраняется",
+          "text": "После [[être]] артикль обычно сохраняется. Определённые [[le, la, les]] при отрицании не меняются. При явном противопоставлении неопределённый/частичный артикль также может сохраняться.",
+          "examples": [
+            [
+              "Ce n’est [[pas un problème]].",
+              "Это не проблема."
+            ],
+            [
+              "Je n’aime [[pas le bruit]].",
+              "Я не люблю шум."
+            ],
+            [
+              "Ce ne sont [[pas des voisins]].",
+              "Это не соседи."
+            ],
+            [
+              "Je ne veux pas [[du bruit, mais du calme]].",
+              "Я хочу не шума, а спокойствия."
+            ]
+          ],
+          "kind": "note"
+        },
+        {
+          "title": "Род не определяется только окончанием",
+          "text": "Запоминайте существительное с артиклем: [[le problème]], [[la circulation]], [[la rue]], [[le trottoir]]. Окончание -e само по себе не означает женский род.",
+          "examples": [
+            [
+              "[[Le problème]] est sérieux.",
+              "Проблема серьёзная."
+            ],
+            [
+              "[[La circulation]] est dense.",
+              "Движение интенсивное."
+            ],
+            [
+              "[[Une petite rue]] traverse le quartier.",
+              "Маленькая улица пересекает квартал."
+            ],
+            [
+              "[[Les trottoirs]] sont larges.",
+              "Тротуары широкие."
+            ]
+          ],
+          "kind": "rule"
+        }
+      ]
+    },
+    {
+      "id": "infinitif",
+      "title": "Прошедший инфинитив",
+      "rules": [
+        "avoir / être + participe passé выражает действие, завершённое раньше действия главного глагола. В этом обороте исполнитель главного действия и инфинитива обычно один. Для отрицания ставьте ne pas перед вспомогательным глаголом.",
+        "Выбор avoir/être тот же, что в passé composé. С être в примерах ниже причастие согласуется с подлежащим. Если исполнитель меняется, используйте придаточное с que. С avoir возможны отдельные правила согласования при предшествующем прямом дополнении; их здесь не отрабатываем."
+      ],
+      "examples": [
+        [
+          "Je regrette d’avoir oublié la réunion.",
+          "Я сожалею, что забыл(а) о собрании."
+        ],
+        [
+          "Elle est contente d’avoir trouvé une solution.",
+          "Она рада, что нашла решение."
+        ],
+        [
+          "Nous sommes désolés de ne pas avoir répondu.",
+          "Мы сожалеем, что не ответили."
+        ],
+        [
+          "Il est heureux d’être venu.",
+          "Он рад, что пришёл."
+        ],
+        [
+          "Elle est heureuse d’être arrivée.",
+          "Она рада, что приехала."
+        ],
+        [
+          "Ils regrettent d’être partis.",
+          "Они сожалеют, что уехали."
+        ],
+        [
+          "Elles sont contentes d’être venues.",
+          "Они рады, что пришли."
+        ],
+        [
+          "Je regrette que tu sois parti.",
+          "Я сожалею, что ты уехал."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-infinitif",
+          "title": "Прошедший инфинитив",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Je regrette de ne pas ___ le problème. (signaler)",
+              "answers": [
+                "avoir signalé"
+              ]
+            },
+            {
+              "q": "Elle est contente d’___ une solution. (trouver)",
+              "answers": [
+                "avoir trouvé"
+              ]
+            },
+            {
+              "q": "Nous sommes désolés de ne pas ___ à la réunion. (venir ; groupe mixte)",
+              "answers": [
+                "être venus"
+              ]
+            },
+            {
+              "q": "Les habitants sont fâchés de ne pas ___ informés. (être)",
+              "answers": [
+                "avoir été"
+              ]
+            },
+            {
+              "q": "Il est heureux d’___ à temps. (arriver)",
+              "answers": [
+                "être arrivé"
+              ]
+            },
+            {
+              "q": "Elles sont contentes d’___ le maire. (rencontrer)",
+              "answers": [
+                "avoir rencontré"
+              ]
+            },
+            {
+              "q": "Elle regrette d’___ trop tôt. (partir)",
+              "answers": [
+                "être partie"
+              ]
+            },
+            {
+              "q": "Nous sommes heureux d’___ une réponse. (obtenir)",
+              "answers": [
+                "avoir obtenu"
+              ]
+            },
+            {
+              "q": "Ils regrettent de ne pas ___ le danger. (voir)",
+              "answers": [
+                "avoir vu"
+              ]
+            },
+            {
+              "q": "Vous êtes contents d’___ au débat. (participer)",
+              "answers": [
+                "avoir participé"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Действие произошло раньше",
+          "text": "[[avoir / être + participe passé]] выражает действие, завершённое раньше действия главного глагола. В этом обороте исполнитель главного действия и инфинитива обычно один. Для отрицания ставьте [[ne pas]] перед вспомогательным глаголом.",
+          "examples": [
+            [
+              "Je regrette [[d’avoir oublié]] la réunion.",
+              "Я сожалею, что забыл(а) о собрании."
+            ],
+            [
+              "Elle est contente [[d’avoir trouvé]] une solution.",
+              "Она рада, что нашла решение."
+            ],
+            [
+              "Nous sommes désolés [[de ne pas avoir répondu]].",
+              "Мы сожалеем, что не ответили."
+            ],
+            [
+              "Il est heureux [[d’être venu]].",
+              "Он рад, что пришёл."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Être, согласование и разные исполнители",
+          "text": "Выбор avoir/être тот же, что в passé composé. С être в примерах ниже причастие согласуется с подлежащим. Если исполнитель меняется, используйте придаточное с [[que]]. С avoir возможны отдельные правила согласования при предшествующем прямом дополнении; их здесь не отрабатываем.",
+          "examples": [
+            [
+              "Elle est heureuse [[d’être arrivée]].",
+              "Она рада, что приехала."
+            ],
+            [
+              "Ils regrettent [[d’être partis]].",
+              "Они сожалеют, что уехали."
+            ],
+            [
+              "Elles sont contentes [[d’être venues]].",
+              "Они рады, что пришли."
+            ],
+            [
+              "Je regrette [[que tu sois parti]].",
+              "Я сожалею, что ты уехал."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "faillir",
+      "title": "Faillir + инфинитив",
+      "rules": [
+        "В passé composé: avoir + failli + infinitif. Оборот обозначает событие, которое едва не произошло. В обычном употреблении подразумевается, что в итоге оно не случилось.",
+        "В изучаемой современной конструкции между failli и инфинитивом не ставят предлог. Не смешивайте с похожим оборотом manquer de + infinitif. Failli не согласуется с подлежащим в этих примерах с avoir."
+      ],
+      "examples": [
+        [
+          "J’ai failli tomber.",
+          "Я чуть не упал(а)."
+        ],
+        [
+          "Elle a failli rater le bus.",
+          "Она чуть не опоздала на автобус."
+        ],
+        [
+          "Nous avons failli oublier la réunion.",
+          "Мы чуть не забыли о собрании."
+        ],
+        [
+          "Il a failli se faire renverser.",
+          "Его чуть не сбила машина."
+        ],
+        [
+          "Elle a failli glisser.",
+          "Она чуть не поскользнулась."
+        ],
+        [
+          "Elles ont failli tomber.",
+          "Они чуть не упали."
+        ],
+        [
+          "Il a failli oublier son sac.",
+          "Он чуть не забыл сумку."
+        ],
+        [
+          "Il a manqué de tomber.",
+          "Он чуть не упал."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-faillir",
+          "title": "Faillir + инфинитив",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "J’ai ___ tomber. (faillir)",
+              "answers": [
+                "failli"
+              ]
+            },
+            {
+              "q": "Elle ___ failli rater le bus.",
+              "answers": [
+                "a"
+              ]
+            },
+            {
+              "q": "Nous ___ failli oublier la réunion.",
+              "answers": [
+                "avons"
+              ]
+            },
+            {
+              "q": "Ils ont failli ___ le train. (rater)",
+              "answers": [
+                "rater"
+              ]
+            },
+            {
+              "q": "Mon voisin a failli ___ faire renverser.",
+              "answers": [
+                "se"
+              ]
+            },
+            {
+              "q": "Elles ont ___ tomber. (failli / faillies)",
+              "answers": [
+                "failli"
+              ]
+            },
+            {
+              "q": "Vous ___ failli arriver en retard.",
+              "answers": [
+                "avez"
+              ]
+            },
+            {
+              "q": "Tu ___ failli perdre tes clés.",
+              "answers": [
+                "as"
+              ]
+            },
+            {
+              "q": "Il a failli ___ la réunion. (oublier / d’oublier)",
+              "answers": [
+                "oublier"
+              ]
+            },
+            {
+              "q": "J’ai manqué ___ tomber.",
+              "answers": [
+                "de"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "«Чуть не…»",
+          "text": "В [[passé composé]]: [[avoir + failli + infinitif]]. Оборот обозначает событие, которое едва не произошло. В обычном употреблении подразумевается, что в итоге оно не случилось.",
+          "examples": [
+            [
+              "J’[[ai failli tomber]].",
+              "Я чуть не упал(а)."
+            ],
+            [
+              "Elle [[a failli rater]] le bus.",
+              "Она чуть не опоздала на автобус."
+            ],
+            [
+              "Nous [[avons failli oublier]] la réunion.",
+              "Мы чуть не забыли о собрании."
+            ],
+            [
+              "Il [[a failli se faire renverser]].",
+              "Его чуть не сбила машина."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Без предлога после faillir",
+          "text": "В изучаемой современной конструкции между [[failli]] и инфинитивом не ставят предлог. Не смешивайте с похожим оборотом [[manquer de + infinitif]]. Failli не согласуется с подлежащим в этих примерах с avoir.",
+          "examples": [
+            [
+              "Elle a failli [[glisser]].",
+              "Она чуть не поскользнулась."
+            ],
+            [
+              "Elles ont failli [[tomber]].",
+              "Они чуть не упали."
+            ],
+            [
+              "Il a failli [[oublier]] son sac.",
+              "Он чуть не забыл сумку."
+            ],
+            [
+              "Il a [[manqué de tomber]].",
+              "Он чуть не упал."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "faire",
+      "title": "Se faire + инфинитив",
+      "rules": [
+        "se faire + infinitif может обозначать действие, которому подвергается человек: его сбили, у него украли вещь. Оборот также может обозначать действие, которое человек организует для себя. Значение зависит от контекста.",
+        "Fait, за которым непосредственно следует инфинитив, не согласуется: ни faite, ни faits, ни faites. Возвратное местоимение меняется по лицам: me, te, se, nous, vous, se."
+      ],
+      "examples": [
+        [
+          "Il s’est fait renverser par une voiture.",
+          "Его сбила машина."
+        ],
+        [
+          "Elle s’est fait voler son vélo.",
+          "У неё украли велосипед."
+        ],
+        [
+          "Nous nous sommes fait contrôler.",
+          "Нас проверили."
+        ],
+        [
+          "Je me suis fait couper les cheveux.",
+          "Я подстригся/подстриглась у парикмахера."
+        ],
+        [
+          "Elle s’est fait aider.",
+          "Ей помогли."
+        ],
+        [
+          "Elles se sont fait accompagner.",
+          "Их сопроводили."
+        ],
+        [
+          "Ils se sont fait arrêter.",
+          "Их задержали."
+        ],
+        [
+          "Vous vous êtes fait photographier.",
+          "Вас сфотографировали."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-faire",
+          "title": "Se faire + инфинитив",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Elle s’est ___ voler son vélo. (fait / faite)",
+              "answers": [
+                "fait"
+              ]
+            },
+            {
+              "q": "Ils se sont ___ arrêter. (fait / faits)",
+              "answers": [
+                "fait"
+              ]
+            },
+            {
+              "q": "Je ___ suis fait couper les cheveux.",
+              "answers": [
+                "me"
+              ]
+            },
+            {
+              "q": "Tu ___ es fait aider.",
+              "answers": [
+                "t’"
+              ]
+            },
+            {
+              "q": "Nous ___ sommes fait contrôler.",
+              "answers": [
+                "nous"
+              ]
+            },
+            {
+              "q": "Il a failli ___ faire renverser.",
+              "answers": [
+                "se"
+              ]
+            },
+            {
+              "q": "Elles se sont ___ accompagner. (fait / faites)",
+              "answers": [
+                "fait"
+              ]
+            },
+            {
+              "q": "Vous ___ êtes fait photographier.",
+              "answers": [
+                "vous"
+              ]
+            },
+            {
+              "q": "Mon voisin ___ fait voler son sac. (passé composé)",
+              "answers": [
+                "s’est"
+              ]
+            },
+            {
+              "q": "Elle se ___ aider aujourd’hui. (faire, présent)",
+              "answers": [
+                "fait"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Действие, которое затрагивает человека",
+          "text": "[[se faire + infinitif]] может обозначать действие, которому подвергается человек: его сбили, у него украли вещь. Оборот также может обозначать действие, которое человек организует для себя. Значение зависит от контекста.",
+          "examples": [
+            [
+              "Il [[s’est fait renverser]] par une voiture.",
+              "Его сбила машина."
+            ],
+            [
+              "Elle [[s’est fait voler]] son vélo.",
+              "У неё украли велосипед."
+            ],
+            [
+              "Nous [[nous sommes fait contrôler]].",
+              "Нас проверили."
+            ],
+            [
+              "Je [[me suis fait couper]] les cheveux.",
+              "Я подстригся/подстриглась у парикмахера."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Fait перед инфинитивом неизменно",
+          "text": "[[Fait]], за которым непосредственно следует инфинитив, [[не согласуется]]: ни faite, ни faits, ни faites. Возвратное местоимение меняется по лицам: me, te, se, nous, vous, se.",
+          "examples": [
+            [
+              "Elle s’est [[fait]] aider.",
+              "Ей помогли."
+            ],
+            [
+              "Elles se sont [[fait]] accompagner.",
+              "Их сопроводили."
+            ],
+            [
+              "Ils se sont [[fait]] arrêter.",
+              "Их задержали."
+            ],
+            [
+              "Vous vous êtes [[fait]] photographier.",
+              "Вас сфотографировали."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "adjectif",
+      "title": "Прилагательное после c’est",
+      "rules": [
+        "Когда ce обозначает ситуацию или действие в целом, после c’est ставится прилагательное в мужском роде единственного числа. Для оценки нужен rare, а не наречие rarement.",
+        "Прилагательное при существительном согласуется с ним. Не переносите правило оценки ситуации на конструкцию c’est une rue calme или на les accidents sont rares. Наречие rarement относится к действию."
+      ],
+      "examples": [
+        [
+          "C’est rare.",
+          "Это редко случается."
+        ],
+        [
+          "C’est agaçant.",
+          "Это раздражает."
+        ],
+        [
+          "C’est inadmissible.",
+          "Это недопустимо."
+        ],
+        [
+          "C’est fatigant.",
+          "Это утомительно."
+        ],
+        [
+          "C’est une petite rue.",
+          "Это маленькая улица."
+        ],
+        [
+          "Les accidents sont rares.",
+          "Аварии редки."
+        ],
+        [
+          "Cette situation est agaçante.",
+          "Эта ситуация раздражает."
+        ],
+        [
+          "Les accidents arrivent rarement.",
+          "Аварии случаются редко."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-adjectif",
+          "title": "Прилагательное после c’est",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "C’est ___. (rare / rarement)",
+              "answers": [
+                "rare"
+              ]
+            },
+            {
+              "q": "Les accidents sont ___. (rare / rares)",
+              "answers": [
+                "rares"
+              ]
+            },
+            {
+              "q": "Cette situation est ___. (agaçant / agaçante)",
+              "answers": [
+                "agaçante"
+              ]
+            },
+            {
+              "q": "C’est une ___ rue. (petit / petite)",
+              "answers": [
+                "petite"
+              ]
+            },
+            {
+              "q": "Les voitures sont ___. (bruyant / bruyantes)",
+              "answers": [
+                "bruyantes"
+              ]
+            },
+            {
+              "q": "C’est ___. (fatigant / fatigante)",
+              "answers": [
+                "fatigant"
+              ]
+            },
+            {
+              "q": "Les accidents arrivent ___. (rare / rarement)",
+              "answers": [
+                "rarement"
+              ]
+            },
+            {
+              "q": "C’est ___. (inadmissible / inadmissibles)",
+              "answers": [
+                "inadmissible"
+              ]
+            },
+            {
+              "q": "Les rues sont ___. (calme / calmes)",
+              "answers": [
+                "calmes"
+              ]
+            },
+            {
+              "q": "C’est un quartier ___. (tranquille / tranquilles)",
+              "answers": [
+                "tranquille"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Оценка ситуации",
+          "text": "Когда [[ce]] обозначает ситуацию или действие в целом, после [[c’est]] ставится прилагательное в мужском роде единственного числа. Для оценки нужен [[rare]], а не наречие rarement.",
+          "examples": [
+            [
+              "[[C’est rare]].",
+              "Это редко случается."
+            ],
+            [
+              "[[C’est agaçant]].",
+              "Это раздражает."
+            ],
+            [
+              "[[C’est inadmissible]].",
+              "Это недопустимо."
+            ],
+            [
+              "[[C’est fatigant]].",
+              "Это утомительно."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Когда есть конкретное существительное",
+          "text": "Прилагательное при существительном согласуется с ним. Не переносите правило оценки ситуации на конструкцию [[c’est une rue calme]] или на [[les accidents sont rares]]. Наречие rarement относится к действию.",
+          "examples": [
+            [
+              "C’est [[une petite rue]].",
+              "Это маленькая улица."
+            ],
+            [
+              "Les accidents sont [[rares]].",
+              "Аварии редки."
+            ],
+            [
+              "Cette situation est [[agaçante]].",
+              "Эта ситуация раздражает."
+            ],
+            [
+              "Les accidents arrivent [[rarement]].",
+              "Аварии случаются редко."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "title": "Отрицательное мнение и subjonctif",
+      "rules": [
+        "После je ne pense pas que / je ne trouve pas que при сомнении обычно употребляется subjonctif. В этом упражнении тренируем именно это значение. Частые формы: soit, soient, ait, aient, fasse, fassent, puisse, puissent.",
+        "После утвердительного мнения, представленного как факт, обычно indicatif. После отрицательного мнения выбор тоже зависит от смысла: indicatif возможен, если факт подчёркивают как реальный. Поэтому не заучивайте формулу «любое отрицание = subjonctif»."
+      ],
+      "examples": [
+        [
+          "Je ne pense pas qu’il y ait un danger.",
+          "Не думаю, что есть опасность."
+        ],
+        [
+          "Je ne trouve pas que cette rue soit bruyante.",
+          "Не считаю эту улицу шумной."
+        ],
+        [
+          "Je ne pense pas que les voisins aient tort.",
+          "Не думаю, что соседи неправы."
+        ],
+        [
+          "Je ne crois pas que cela puisse durer.",
+          "Не думаю, что это может продолжаться."
+        ],
+        [
+          "Je pense que la rue est calme.",
+          "Я думаю, что улица тихая."
+        ],
+        [
+          "Je trouve que les trottoirs sont larges.",
+          "Я считаю тротуары широкими."
+        ],
+        [
+          "Je sais qu’il y a un problème.",
+          "Я знаю, что проблема есть."
+        ],
+        [
+          "Je constate que les voitures roulent trop vite.",
+          "Я замечаю, что машины едут слишком быстро."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "grammar-opinion",
+          "title": "Мнение и subjonctif",
+          "instruction": "Впишите пропущенную форму. Если пропусков два, разделите ответы запятой.",
+          "items": [
+            {
+              "q": "Je ne pense pas qu’il y ___ un danger. (subjonctif)",
+              "answers": [
+                "ait"
+              ]
+            },
+            {
+              "q": "Je ne trouve pas que la rue ___ bruyante. (être, subjonctif)",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "Je ne crois pas que les trottoirs ___ assez larges. (être, subjonctif)",
+              "answers": [
+                "soient"
+              ]
+            },
+            {
+              "q": "Je ne pense pas que les voisins ___ tort. (avoir, subjonctif)",
+              "answers": [
+                "aient"
+              ]
+            },
+            {
+              "q": "Je ne crois pas que cela ___ durer. (pouvoir, subjonctif)",
+              "answers": [
+                "puisse"
+              ]
+            },
+            {
+              "q": "Je ne pense pas que nous ___ en sécurité. (être, subjonctif)",
+              "answers": [
+                "soyons"
+              ]
+            },
+            {
+              "q": "Je pense que cette rue ___ calme. (être, indicatif)",
+              "answers": [
+                "est"
+              ]
+            },
+            {
+              "q": "Je trouve que ces trottoirs ___ larges. (être, indicatif)",
+              "answers": [
+                "sont"
+              ]
+            },
+            {
+              "q": "Je sais qu’il y ___ un problème. (avoir, indicatif)",
+              "answers": [
+                "a"
+              ]
+            },
+            {
+              "q": "Je ne crois pas qu’ils ___ nous aider. (pouvoir, subjonctif)",
+              "answers": [
+                "puissent"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицательное мнение с сомнением",
+          "text": "После [[je ne pense pas que / je ne trouve pas que]] при сомнении обычно употребляется [[subjonctif]]. В этом упражнении тренируем именно это значение. Частые формы: soit, soient, ait, aient, fasse, fassent, puisse, puissent.",
+          "examples": [
+            [
+              "Je ne pense pas qu’il [[y ait]] un danger.",
+              "Не думаю, что есть опасность."
+            ],
+            [
+              "Je ne trouve pas que cette rue [[soit]] bruyante.",
+              "Не считаю эту улицу шумной."
+            ],
+            [
+              "Je ne pense pas que les voisins [[aient]] tort.",
+              "Не думаю, что соседи неправы."
+            ],
+            [
+              "Je ne crois pas que cela [[puisse]] durer.",
+              "Не думаю, что это может продолжаться."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Не любое que требует subjonctif",
+          "text": "После утвердительного мнения, представленного как факт, обычно [[indicatif]]. После отрицательного мнения выбор тоже зависит от смысла: indicatif возможен, если факт подчёркивают как реальный. Поэтому не заучивайте формулу «любое отрицание = subjonctif».",
+          "examples": [
+            [
+              "Je pense que la rue [[est]] calme.",
+              "Я думаю, что улица тихая."
+            ],
+            [
+              "Je trouve que les trottoirs [[sont]] larges.",
+              "Я считаю тротуары широкими."
+            ],
+            [
+              "Je sais qu’il [[y a]] un problème.",
+              "Я знаю, что проблема есть."
+            ],
+            [
+              "Je constate que les voitures [[roulent]] trop vite.",
+              "Я замечаю, что машины едут слишком быстро."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "En France, la situation est meilleure parce qu’il y a l’énergie nucléaire."
+      ],
+      "rule": "Нужна связка est. Перед il союз parce que принимает форму parce qu’.",
+      "from": "En France, la situation meilleure parce que il y a l’atomie"
+    },
+    {
+      "answers": [
+        "le problème"
+      ],
+      "rule": "Problème мужского рода.",
+      "from": "la problème"
+    },
+    {
+      "answers": [
+        "Je ne trouve pas qu’il y ait beaucoup de problèmes de circulation dans notre ville."
+      ],
+      "rule": "После отрицательного мнения здесь употребляется il y ait.",
+      "from": "Je ne trouve pas qu’il y a beaucoup de problèmes avec la circulation"
+    },
+    {
+      "answers": [
+        "J’habite dans une rue très calme."
+      ],
+      "rule": "Жить на какой-либо улице — habiter dans une rue.",
+      "from": "J’habite sur la route / sur la rue"
+    },
+    {
+      "answers": [
+        "C’est une petite rue, elle est très calme : c’est une impasse."
+      ],
+      "rule": "Rue женского рода. С ним согласуются une, petite и elle.",
+      "from": "C’est le petit rue, il est très calme"
+    },
+    {
+      "answers": [
+        "Il y a de la circulation"
+      ],
+      "rule": "Circulation женского рода.",
+      "from": "Il y a du circulation"
+    },
+    {
+      "answers": [
+        "J’ai remarqué que dans beaucoup de villes…"
+      ],
+      "rule": "После remarquer содержание наблюдения вводится через que.",
+      "from": "Mais qui j’ai remarqué qui dans beaucoup de villes…"
+    },
+    {
+      "answers": [
+        "également"
+      ],
+      "rule": "В значении «тоже» употребляется également.",
+      "from": "Notamment",
+      "prompt": "тоже"
+    },
+    {
+      "answers": [
+        "La limitation de vitesse est de 30 km/h"
+      ],
+      "rule": "После est перед числом в этой конструкции ставится de.",
+      "from": "La limitation de vitesse est 30 km/h"
+    },
+    {
+      "answers": [
+        "Si vous dépassez la vitesse autorisée"
+      ],
+      "rule": "Превысить разрешённую скорость — dépasser la vitesse autorisée.",
+      "from": "Si vous augmentez à la vitesse"
+    },
+    {
+      "answers": [
+        "Il y a deux sanctions : d’abord l’amende, qu’on doit payer, et ça coûte cher ; ensuite, on vous retire des points sur votre permis.",
+        "Il y a une amende et on vous retire des points sur votre permis."
+      ],
+      "rule": "Штраф обозначается словом amende. Снятие баллов выражают через retirer des points.",
+      "from": "Vous étiez puni par les points"
+    },
+    {
+      "answers": [
+        "Quelques fois, j’ai vu la police arrêter des conducteurs de scooter. C’étaient toujours des jeunes."
+      ],
+      "rule": "После voir действие можно передать инфинитивом. В этом контексте речь о водителях скутеров.",
+      "from": "J’ai vu la police qui ont arrêté le chauffeur que conduit le scooter"
+    },
+    {
+      "answers": [
+        "des jeunes"
+      ],
+      "rule": "Des jeunes обозначает молодых людей.",
+      "from": "quelqu’un de gens"
+    },
+    {
+      "answers": [
+        "Il n’y a pas beaucoup d’accidents."
+      ],
+      "rule": "После beaucoup употребляется de, перед гласной — d’.",
+      "from": "Il n’y a pas beaucoup de accident"
+    },
+    {
+      "answers": [
+        "C’est rare.",
+        "Les accidents sont rares en ville et sur l’autoroute."
+      ],
+      "rule": "После c’est употребляется прилагательное rare.",
+      "from": "C’est vraiment rarement que vous pouvez avoir l’accident"
+    },
+    {
+      "answers": [
+        "Les trottoirs sont suffisamment larges pour marcher facilement."
+      ],
+      "rule": "Перед прилагательным употребляется наречие suffisamment. Пройти без затруднений — marcher facilement.",
+      "from": "Suffisant pour marcher légèrement"
+    },
+    {
+      "answers": [
+        "Il y a beaucoup de place pour se déplacer.",
+        "pour se déplacer"
+      ],
+      "rule": "Передвигаться — se déplacer.",
+      "from": "Il y a beaucoup de place pour remplacer"
+    },
+    {
+      "answers": [
+        "signaler le problème à la municipalité"
+      ],
+      "rule": "Signaler присоединяет прямое дополнение, адресата вводит à.",
+      "from": "signaler à la problème"
+    },
+    {
+      "answers": [
+        "riverains"
+      ],
+      "rule": "В конце riverains произносится носовой [ɛ̃].",
+      "from": "révérends"
+    },
+    {
+      "answers": [
+        "prochainement"
+      ],
+      "rule": "Наречие образовано от prochain.",
+      "from": "prochement"
+    },
+    {
+      "answers": [
+        "impact"
+      ],
+      "rule": "В начале impact произносится носовой гласный.",
+      "from": "pacte"
+    }
+  ],
+  "notes": [
+    [
+      "les riverains",
+      "Носовой [ɛ̃] в конце; не заменяйте слово на révérends."
+    ],
+    [
+      "ils se plaignent",
+      "В конце plaignent — [ɲ], как французское gn."
+    ],
+    [
+      "inadmissible",
+      "В начале отдельные [i] и [n], а не носовой гласный."
+    ],
+    [
+      "prochainement",
+      "Сохраните основу prochain; не prochement."
+    ],
+    [
+      "un impact",
+      "В начале носовой гласный, в конце слышится [kt]."
+    ],
+    [
+      "la largeur",
+      "Звук [ʒ] перед окончанием -eur."
+    ],
+    [
+      "la circulation",
+      "В сочетании -tion звучит [sjɔ̃]."
+    ],
+    [
+      "le stationnement",
+      "Сочетание -tion- произносится с [s], окончание -ment — носовое."
+    ],
+    [
+      "ils exagèrent",
+      "В конце глагола -ent не читается; звук [ʒ] в основе."
+    ],
+    [
+      "à la municipalité",
+      "Буква c перед i читается как [s]."
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В каждой реплике есть ошибка или неудачная формулировка в заданном контексте. Найдите её и перепишите фразу правильно. Затем сравните с образцом и прочитайте объяснение.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: En France, la situation meilleure parce que il y a l’atomie",
+          "answers": [
+            "En France, la situation est meilleure parce qu’il y a l’énergie nucléaire."
+          ],
+          "explanation": "Нужна связка est. Перед il союз parce que принимает форму parce qu’."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: la problème",
+          "answers": [
+            "le problème"
+          ],
+          "explanation": "Problème мужского рода."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Je ne trouve pas qu’il y a beaucoup de problèmes avec la circulation",
+          "answers": [
+            "Je ne trouve pas qu’il y ait beaucoup de problèmes de circulation dans notre ville."
+          ],
+          "explanation": "После отрицательного мнения здесь употребляется il y ait."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: J’habite sur la route / sur la rue",
+          "answers": [
+            "J’habite dans une rue très calme."
+          ],
+          "explanation": "Жить на какой-либо улице — habiter dans une rue."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: C’est le petit rue, il est très calme",
+          "answers": [
+            "C’est une petite rue, elle est très calme : c’est une impasse."
+          ],
+          "explanation": "Rue женского рода. С ним согласуются une, petite и elle."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Il y a du circulation",
+          "answers": [
+            "Il y a de la circulation"
+          ],
+          "explanation": "Circulation женского рода."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Mais qui j’ai remarqué qui dans beaucoup de villes…",
+          "answers": [
+            "J’ai remarqué que dans beaucoup de villes…"
+          ],
+          "explanation": "После remarquer содержание наблюдения вводится через que."
+        },
+        {
+          "q": "Нужно сказать «тоже», а не «в частности». Замените слово: notamment.",
+          "answers": [
+            "également"
+          ],
+          "explanation": "В значении «тоже» употребляется également."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: La limitation de vitesse est 30 km/h",
+          "answers": [
+            "La limitation de vitesse est de 30 km/h"
+          ],
+          "explanation": "После est перед числом в этой конструкции ставится de."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Si vous augmentez à la vitesse",
+          "answers": [
+            "Si vous dépassez la vitesse autorisée"
+          ],
+          "explanation": "Превысить разрешённую скорость — dépasser la vitesse autorisée."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Vous étiez puni par les points",
+          "answers": [
+            "Il y a deux sanctions : d’abord l’amende, qu’on doit payer, et ça coûte cher ; ensuite, on vous retire des points sur votre permis.",
+            "Il y a une amende et on vous retire des points sur votre permis."
+          ],
+          "explanation": "Штраф обозначается словом amende. Снятие баллов выражают через retirer des points."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: J’ai vu la police qui ont arrêté le chauffeur que conduit le scooter",
+          "answers": [
+            "Quelques fois, j’ai vu la police arrêter des conducteurs de scooter. C’étaient toujours des jeunes."
+          ],
+          "explanation": "После voir действие можно передать инфинитивом. В этом контексте речь о водителях скутеров."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: quelqu’un de gens",
+          "answers": [
+            "des jeunes"
+          ],
+          "explanation": "Des jeunes обозначает молодых людей."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Il n’y a pas beaucoup de accident",
+          "answers": [
+            "Il n’y a pas beaucoup d’accidents."
+          ],
+          "explanation": "После beaucoup употребляется de, перед гласной — d’."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: C’est vraiment rarement que vous pouvez avoir l’accident",
+          "answers": [
+            "C’est rare.",
+            "Les accidents sont rares en ville et sur l’autoroute."
+          ],
+          "explanation": "После c’est употребляется прилагательное rare."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Suffisant pour marcher légèrement",
+          "answers": [
+            "Les trottoirs sont suffisamment larges pour marcher facilement."
+          ],
+          "explanation": "Перед прилагательным употребляется наречие suffisamment. Пройти без затруднений — marcher facilement."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Il y a beaucoup de place pour remplacer",
+          "answers": [
+            "Il y a beaucoup de place pour se déplacer.",
+            "pour se déplacer"
+          ],
+          "explanation": "Передвигаться — se déplacer."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: signaler à la problème",
+          "answers": [
+            "signaler le problème à la municipalité"
+          ],
+          "explanation": "Signaler присоединяет прямое дополнение, адресата вводит à."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: révérends",
+          "answers": [
+            "riverains"
+          ],
+          "explanation": "В конце riverains произносится носовой [ɛ̃]."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: prochement",
+          "answers": [
+            "prochainement"
+          ],
+          "explanation": "Наречие образовано от prochain."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: pacte",
+          "answers": [
+            "impact"
+          ],
+          "explanation": "В начале impact произносится носовой гласный."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Dans le quartier Renard",
+    "paragraphs": [
+      "À Chauvigny, les {{0}} du quartier Renard se plaignent {{1}} problèmes de circulation. Les scooters font du bruit et les voitures roulent trop vite. Un voisin a {{2}} se faire renverser.",
+      "Les habitants ont signalé {{3}} à la municipalité. Ils s’agacent de ne pas {{4}} de réponse. « Le bruit est devenu insupportable. J’en ai {{5}} ! »",
+      "Certaines voitures se garent à cheval sur le trottoir. « C’est {{6}} ! » Les habitants veulent se réunir et lancer une action {{7}}.",
+      "Les habitants veulent {{8}} sereinement.",
+      "Nous avons signalé le danger {{9}} maire.",
+      "Elle s’est {{10}} voler son sac.",
+      "Ils sont contents d’{{11}} une réponse.",
+      "Il n’y a pas beaucoup {{12}} accidents.",
+      "Je ne trouve pas que la rue {{13}} calme.",
+      "Le stationnement {{14}} gêne les piétons.",
+      "Les voitures se garent à cheval {{15}} le trottoir.",
+      "Il faut respecter la limitation {{16}} vitesse.",
+      "Les riverains ont décidé de lancer une action {{17}}."
+    ],
+    "gaps": [
+      {
+        "answer": "riverains",
+        "options": [
+          "révérends",
+          "trottoirs",
+          "riverains"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "aux",
+          "les"
+        ]
+      },
+      {
+        "answer": "failli",
+        "options": [
+          "fait",
+          "failli",
+          "fallu"
+        ]
+      },
+      {
+        "answer": "le problème",
+        "options": [
+          "la problème",
+          "au problème",
+          "le problème"
+        ]
+      },
+      {
+        "answer": "avoir obtenu",
+        "options": [
+          "avoir obtenu",
+          "ont obtenu",
+          "obtenaient"
+        ]
+      },
+      {
+        "answer": "marre",
+        "options": [
+          "peu",
+          "marre",
+          "mal"
+        ]
+      },
+      {
+        "answer": "inadmissible",
+        "options": [
+          "inadmissiblement",
+          "inadmissibles",
+          "inadmissible"
+        ]
+      },
+      {
+        "answer": "collective",
+        "options": [
+          "collective",
+          "collectif",
+          "collectifs"
+        ]
+      },
+      {
+        "answer": "vivre",
+        "options": [
+          "vivre",
+          "vivent",
+          "vécu"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "du",
+          "le"
+        ]
+      },
+      {
+        "answer": "fait",
+        "options": [
+          "fait",
+          "faite",
+          "faits"
+        ]
+      },
+      {
+        "answer": "avoir obtenu",
+        "options": [
+          "avoir obtenu",
+          "obtenir",
+          "ont obtenu"
+        ]
+      },
+      {
+        "answer": "d’",
+        "options": [
+          "d’",
+          "des",
+          "les"
+        ]
+      },
+      {
+        "answer": "soit",
+        "options": [
+          "soit",
+          "est",
+          "être"
+        ]
+      },
+      {
+        "answer": "anarchique",
+        "options": [
+          "anarchique",
+          "anarchiquement",
+          "anarchiques"
+        ]
+      },
+      {
+        "answer": "sur",
+        "options": [
+          "sur",
+          "dans",
+          "de"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "à",
+          "en"
+        ]
+      },
+      {
+        "answer": "collective",
+        "options": [
+          "collective",
+          "collectif",
+          "collectifs"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "Votre quartier · Мой район",
+    "instruction": "Напишите связный текст о своём районе объёмом примерно 120–160 слов: преимущества, трудности и предложения по улучшению.",
+    "prompts": [
+      "Dans le quartier où vous habitez, est-ce que la circulation est aussi problématique que dans le quartier Renard ? Pourquoi ?",
+      "Est-ce que les conducteurs respectent la limitation de vitesse ? Quelle est la vitesse autorisée dans votre ville ?",
+      "Qu’est-ce qui se passe si on dépasse la vitesse autorisée ?",
+      "Est-ce qu’il y a des nuisances sonores dans votre quartier ? Est-ce que la police intervient ?",
+      "Est-ce que les trottoirs sont suffisamment larges pour les poussettes, les fauteuils roulants, les personnes à mobilité réduite ?",
+      "Est-ce qu’il y a des problèmes de stationnement ?",
+      "Quels sont les motifs de mécontentement récurrents dans votre quartier ? Quels sont les impacts sur la vie quotidienne des habitants ? (activité 6, p. 65)",
+      "Qu’est-ce que vous aimez particulièrement dans votre quartier ?",
+      "Quelles améliorations proposeriez-vous à la mairie ?",
+      "Quelle action collective pourriez-vous organiser avec vos voisins ?"
+    ]
+  },
+  "sortDate": "2026-11-16"
+}

@@ -1,0 +1,1157 @@
+{
+  "id": "l20261023",
+  "date": "23 октября",
+  "title": "Se présenter et comprendre",
+  "subtitle": "Знакомство, семья, профессии и полные отрицательные фразы.",
+  "book": "Édito A1 · Présentations et compréhension",
+  "art": "street",
+  "vocab": [
+    [
+      "être étudiant",
+      "быть студентом"
+    ],
+    [
+      "être professeur",
+      "быть преподавателем"
+    ],
+    [
+      "un infirmier",
+      "медбрат"
+    ],
+    [
+      "une infirmière",
+      "медсестра"
+    ],
+    [
+      "un acteur",
+      "актёр"
+    ],
+    [
+      "une actrice",
+      "актриса"
+    ],
+    [
+      "un coiffeur",
+      "парикмахер"
+    ],
+    [
+      "la famille",
+      "семья"
+    ],
+    [
+      "les parents",
+      "родители"
+    ],
+    [
+      "le frère",
+      "брат"
+    ],
+    [
+      "la sœur",
+      "сестра"
+    ],
+    [
+      "les amis",
+      "друзья"
+    ],
+    [
+      "habiter",
+      "жить, проживать"
+    ],
+    [
+      "le quartier",
+      "район"
+    ],
+    [
+      "l'appartement",
+      "квартира"
+    ],
+    [
+      "grand",
+      "большой"
+    ],
+    [
+      "calme",
+      "тихий"
+    ],
+    [
+      "aimer la musique",
+      "любить музыку"
+    ],
+    [
+      "Quel âge avez-vous ?",
+      "Сколько вам лет?"
+    ],
+    [
+      "Quelle est votre profession ?",
+      "Кем вы работаете?"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я студент.",
+          "answers": [
+            "Je suis étudiant."
+          ],
+          "hint": "Используйте: être étudiant"
+        },
+        {
+          "q": "Она преподаватель.",
+          "answers": [
+            "Elle est professeur."
+          ],
+          "hint": "Используйте: être professeur"
+        },
+        {
+          "q": "Мой брат медбрат.",
+          "answers": [
+            "Mon frère est infirmier."
+          ],
+          "hint": "Используйте: un infirmier"
+        },
+        {
+          "q": "Моя сестра медсестра.",
+          "answers": [
+            "Ma sœur est infirmière."
+          ],
+          "hint": "Используйте: une infirmière"
+        },
+        {
+          "q": "Он актёр.",
+          "answers": [
+            "Il est acteur."
+          ],
+          "hint": "Используйте: un acteur"
+        },
+        {
+          "q": "Она актриса.",
+          "answers": [
+            "Elle est actrice."
+          ],
+          "hint": "Используйте: une actrice"
+        },
+        {
+          "q": "Мой отец парикмахер.",
+          "answers": [
+            "Mon père est coiffeur."
+          ],
+          "hint": "Используйте: un coiffeur"
+        },
+        {
+          "q": "Моя семья живёт здесь.",
+          "answers": [
+            "Ma famille habite ici."
+          ],
+          "hint": "Используйте: la famille"
+        },
+        {
+          "q": "Мои родители живут в Париже.",
+          "answers": [
+            "Mes parents habitent à Paris."
+          ],
+          "hint": "Используйте: les parents"
+        },
+        {
+          "q": "У меня есть брат.",
+          "answers": [
+            "J'ai un frère."
+          ],
+          "hint": "Используйте: le frère"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "У меня есть сестра.",
+          "answers": [
+            "J'ai une sœur."
+          ],
+          "options": [
+            "J'ai une sœur.",
+            "Je n'habite pas dans ce quartier.",
+            "J'aime la musique.",
+            "Elle est professeur."
+          ]
+        },
+        {
+          "q": "Мои друзья французы.",
+          "answers": [
+            "Mes amis sont français."
+          ],
+          "options": [
+            "Mes amis sont français.",
+            "Mon appartement est grand.",
+            "Quel âge avez-vous ?",
+            "Mon frère est infirmier."
+          ]
+        },
+        {
+          "q": "Где вы живёте?",
+          "answers": [
+            "Vous habitez où ?"
+          ],
+          "options": [
+            "Vous habitez où ?",
+            "Ce quartier est calme.",
+            "Quelle est votre profession ?",
+            "Ma sœur est infirmière."
+          ]
+        },
+        {
+          "q": "Я не живу в этом районе.",
+          "answers": [
+            "Je n'habite pas dans ce quartier."
+          ],
+          "options": [
+            "Je n'habite pas dans ce quartier.",
+            "Nous sommes étudiants.",
+            "Je suis étudiant.",
+            "Il est acteur."
+          ]
+        },
+        {
+          "q": "Моя квартира большая.",
+          "answers": [
+            "Mon appartement est grand."
+          ],
+          "options": [
+            "Mon appartement est grand.",
+            "J'aime la musique.",
+            "Elle est professeur.",
+            "Elle est actrice."
+          ]
+        },
+        {
+          "q": "Этот район тихий.",
+          "answers": [
+            "Ce quartier est calme."
+          ],
+          "options": [
+            "Ce quartier est calme.",
+            "Quel âge avez-vous ?",
+            "Mon frère est infirmier.",
+            "Mon père est coiffeur."
+          ]
+        },
+        {
+          "q": "Мы студенты.",
+          "answers": [
+            "Nous sommes étudiants."
+          ],
+          "options": [
+            "Nous sommes étudiants.",
+            "Quelle est votre profession ?",
+            "Ma sœur est infirmière.",
+            "Ma famille habite ici."
+          ]
+        },
+        {
+          "q": "Я люблю музыку.",
+          "answers": [
+            "J'aime la musique."
+          ],
+          "options": [
+            "J'aime la musique.",
+            "Je suis étudiant.",
+            "Il est acteur.",
+            "Mes parents habitent à Paris."
+          ]
+        },
+        {
+          "q": "Сколько вам лет?",
+          "answers": [
+            "Quel âge avez-vous ?"
+          ],
+          "options": [
+            "Quel âge avez-vous ?",
+            "Elle est professeur.",
+            "Elle est actrice.",
+            "J'ai un frère."
+          ]
+        },
+        {
+          "q": "Кем вы работаете?",
+          "answers": [
+            "Quelle est votre profession ?"
+          ],
+          "options": [
+            "Quelle est votre profession ?",
+            "Mon frère est infirmier.",
+            "Mon père est coiffeur.",
+            "J'ai une sœur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "У меня есть сестра.",
+          "answers": [
+            "J'ai une sœur."
+          ],
+          "pieces": [
+            "J'ai",
+            "une",
+            "sœur."
+          ]
+        },
+        {
+          "q": "Мои друзья французы.",
+          "answers": [
+            "Mes amis sont français."
+          ],
+          "pieces": [
+            "Mes",
+            "amis",
+            "sont",
+            "français."
+          ]
+        },
+        {
+          "q": "Где вы живёте?",
+          "answers": [
+            "Vous habitez où ?"
+          ],
+          "pieces": [
+            "Vous",
+            "habitez",
+            "où",
+            "?"
+          ]
+        },
+        {
+          "q": "Я не живу в этом районе.",
+          "answers": [
+            "Je n'habite pas dans ce quartier."
+          ],
+          "pieces": [
+            "Je",
+            "n'habite",
+            "pas",
+            "dans",
+            "ce",
+            "quartier."
+          ]
+        },
+        {
+          "q": "Моя квартира большая.",
+          "answers": [
+            "Mon appartement est grand."
+          ],
+          "pieces": [
+            "Mon",
+            "appartement",
+            "est",
+            "grand."
+          ]
+        },
+        {
+          "q": "Этот район тихий.",
+          "answers": [
+            "Ce quartier est calme."
+          ],
+          "pieces": [
+            "Ce",
+            "quartier",
+            "est",
+            "calme."
+          ]
+        },
+        {
+          "q": "Мы студенты.",
+          "answers": [
+            "Nous sommes étudiants."
+          ],
+          "pieces": [
+            "Nous",
+            "sommes",
+            "étudiants."
+          ]
+        },
+        {
+          "q": "Я люблю музыку.",
+          "answers": [
+            "J'aime la musique."
+          ],
+          "pieces": [
+            "J'aime",
+            "la",
+            "musique."
+          ]
+        },
+        {
+          "q": "Сколько вам лет?",
+          "answers": [
+            "Quel âge avez-vous ?"
+          ],
+          "pieces": [
+            "Quel",
+            "âge",
+            "avez-vous",
+            "?"
+          ]
+        },
+        {
+          "q": "Кем вы работаете?",
+          "answers": [
+            "Quelle est votre profession ?"
+          ],
+          "pieces": [
+            "Quelle",
+            "est",
+            "votre",
+            "profession",
+            "?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "être étudiant",
+          "answers": [
+            "быть студентом"
+          ],
+          "options": [
+            "быть студентом",
+            "медсестра",
+            "семья",
+            "друзья"
+          ]
+        },
+        {
+          "q": "être professeur",
+          "answers": [
+            "быть преподавателем"
+          ],
+          "options": [
+            "быть преподавателем",
+            "актёр",
+            "родители",
+            "жить, проживать"
+          ]
+        },
+        {
+          "q": "un infirmier",
+          "answers": [
+            "медбрат"
+          ],
+          "options": [
+            "медбрат",
+            "актриса",
+            "брат",
+            "район"
+          ]
+        },
+        {
+          "q": "une infirmière",
+          "answers": [
+            "медсестра"
+          ],
+          "options": [
+            "медсестра",
+            "парикмахер",
+            "сестра",
+            "квартира"
+          ]
+        },
+        {
+          "q": "un acteur",
+          "answers": [
+            "актёр"
+          ],
+          "options": [
+            "актёр",
+            "семья",
+            "друзья",
+            "большой"
+          ]
+        },
+        {
+          "q": "une actrice",
+          "answers": [
+            "актриса"
+          ],
+          "options": [
+            "актриса",
+            "родители",
+            "жить, проживать",
+            "тихий"
+          ]
+        },
+        {
+          "q": "un coiffeur",
+          "answers": [
+            "парикмахер"
+          ],
+          "options": [
+            "парикмахер",
+            "брат",
+            "район",
+            "любить музыку"
+          ]
+        },
+        {
+          "q": "la famille",
+          "answers": [
+            "семья"
+          ],
+          "options": [
+            "семья",
+            "сестра",
+            "квартира",
+            "Сколько вам лет?"
+          ]
+        },
+        {
+          "q": "les parents",
+          "answers": [
+            "родители"
+          ],
+          "options": [
+            "родители",
+            "друзья",
+            "большой",
+            "Кем вы работаете?"
+          ]
+        },
+        {
+          "q": "le frère",
+          "answers": [
+            "брат"
+          ],
+          "options": [
+            "брат",
+            "жить, проживать",
+            "тихий",
+            "быть студентом"
+          ]
+        },
+        {
+          "q": "la sœur",
+          "answers": [
+            "сестра"
+          ],
+          "options": [
+            "сестра",
+            "район",
+            "любить музыку",
+            "быть преподавателем"
+          ]
+        },
+        {
+          "q": "les amis",
+          "answers": [
+            "друзья"
+          ],
+          "options": [
+            "друзья",
+            "квартира",
+            "Сколько вам лет?",
+            "медбрат"
+          ]
+        },
+        {
+          "q": "habiter",
+          "answers": [
+            "жить, проживать"
+          ],
+          "options": [
+            "жить, проживать",
+            "большой",
+            "Кем вы работаете?",
+            "медсестра"
+          ]
+        },
+        {
+          "q": "le quartier",
+          "answers": [
+            "район"
+          ],
+          "options": [
+            "район",
+            "тихий",
+            "быть студентом",
+            "актёр"
+          ]
+        },
+        {
+          "q": "l'appartement",
+          "answers": [
+            "квартира"
+          ],
+          "options": [
+            "квартира",
+            "любить музыку",
+            "быть преподавателем",
+            "актриса"
+          ]
+        },
+        {
+          "q": "grand",
+          "answers": [
+            "большой"
+          ],
+          "options": [
+            "большой",
+            "Сколько вам лет?",
+            "медбрат",
+            "парикмахер"
+          ]
+        },
+        {
+          "q": "calme",
+          "answers": [
+            "тихий"
+          ],
+          "options": [
+            "тихий",
+            "Кем вы работаете?",
+            "медсестра",
+            "семья"
+          ]
+        },
+        {
+          "q": "aimer la musique",
+          "answers": [
+            "любить музыку"
+          ],
+          "options": [
+            "любить музыку",
+            "быть студентом",
+            "актёр",
+            "родители"
+          ]
+        },
+        {
+          "q": "Quel âge avez-vous ?",
+          "answers": [
+            "Сколько вам лет?"
+          ],
+          "options": [
+            "Сколько вам лет?",
+            "быть преподавателем",
+            "актриса",
+            "брат"
+          ]
+        },
+        {
+          "q": "Quelle est votre profession ?",
+          "answers": [
+            "Кем вы работаете?"
+          ],
+          "options": [
+            "Кем вы работаете?",
+            "медбрат",
+            "парикмахер",
+            "сестра"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "present",
+      "title": "Представиться и задать вопрос",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Состояние, происхождение и профессия: [[être]] — je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont. Возраст: [[avoir]] — j’ai, tu as, il a, nous avons, vous avez, ils ont. Обычная профессия после être — [[без артикля]]: je suis étudiant. Вопрос: [[Vous êtes étudiant ?]] или [[Est-ce que vous êtes étudiant ?]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je suis étudiant.",
+              "Я студент."
+            ],
+            [
+              "Vous êtes professeur ?",
+              "Вы преподаватель?"
+            ],
+            [
+              "J'ai vingt ans.",
+              "Мне двадцать лет."
+            ],
+            [
+              "Est-ce que vous habitez ici ?",
+              "Вы живёте здесь?"
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Не переносите русское «мне … лет» на être: [[j’ai vingt ans]]. Перед гласной je → j’ (j’ai), но je suis. При уточнении профессии артикль возможен: [[C’est un excellent professeur]]. В вопросе с est-ce que обычный порядок: sujet + verbe.",
+          "kind": "note",
+          "examples": [
+            [
+              "Il a trente ans.",
+              "Ему тридцать лет."
+            ],
+            [
+              "Je suis infirmier.",
+              "Я медбрат."
+            ],
+            [
+              "C'est une excellente infirmière.",
+              "Это прекрасная медсестра."
+            ],
+            [
+              "Nous sommes étudiants.",
+              "Мы студенты."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "present-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Je ___ étudiant. · être.",
+              "answers": [
+                "suis"
+              ],
+              "hint": "être."
+            },
+            {
+              "q": "Vous ___ professeur ? · être.",
+              "answers": [
+                "êtes"
+              ],
+              "hint": "être."
+            },
+            {
+              "q": "Elle ___ infirmière. · être.",
+              "answers": [
+                "est"
+              ],
+              "hint": "être."
+            },
+            {
+              "q": "Nous ___ français. · être.",
+              "answers": [
+                "sommes"
+              ],
+              "hint": "être."
+            },
+            {
+              "q": "Ils ___ acteurs. · être.",
+              "answers": [
+                "sont"
+              ],
+              "hint": "être."
+            },
+            {
+              "q": "J'___ vingt ans. · avoir.",
+              "answers": [
+                "ai"
+              ],
+              "hint": "avoir."
+            },
+            {
+              "q": "Tu ___ quel âge ? · avoir.",
+              "answers": [
+                "as"
+              ],
+              "hint": "avoir."
+            },
+            {
+              "q": "Il ___ un frère. · avoir.",
+              "answers": [
+                "a"
+              ],
+              "hint": "avoir."
+            },
+            {
+              "q": "Vous ___ des enfants ? · avoir.",
+              "answers": [
+                "avez"
+              ],
+              "hint": "avoir."
+            },
+            {
+              "q": "Elles ___ une grande famille. · avoir.",
+              "answers": [
+                "ont"
+              ],
+              "hint": "avoir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "title": "Отрицание и слова перед существительным",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "Письменное отрицание: [[ne + verbe + pas]]. Перед гласной ne → [[n’]]: je n’habite pas ici. Притяжательные формы: mon/ma/mes — мой/моя/мои; son/sa/ses — его или её. Выбор зависит от [[рода и числа предмета]], а не владельца.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je ne suis pas professeur.",
+              "Я не преподаватель."
+            ],
+            [
+              "Je n'habite pas ici.",
+              "Я не живу здесь."
+            ],
+            [
+              "Mon frère est étudiant.",
+              "Мой брат студент."
+            ],
+            [
+              "Mes amis habitent à Paris.",
+              "Мои друзья живут в Париже."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Перед женским существительным с гласной употребляется [[mon amie, son adresse]], чтобы избежать двух гласных подряд. В разговоре ne нередко опускают, но здесь тренируем полную форму. В произношении mes amis содержит liaison [z]; [[et]] никогда не связывается с последующим словом.",
+          "kind": "note",
+          "examples": [
+            [
+              "Mon amie est française.",
+              "Моя подруга француженка."
+            ],
+            [
+              "Son adresse est ici.",
+              "Его/её адрес здесь."
+            ],
+            [
+              "Marie et Anne sont amies.",
+              "Мари и Анн — подруги; после et нет liaison."
+            ],
+            [
+              "Elle n'aime pas le rock.",
+              "Она не любит рок."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negative-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Je ___ suis pas marié. · Полное отрицание.",
+              "answers": [
+                "ne"
+              ],
+              "hint": "Полное отрицание."
+            },
+            {
+              "q": "Je ___habite pas à Paris. · Перед гласной.",
+              "answers": [
+                "n'"
+              ],
+              "hint": "Перед гласной."
+            },
+            {
+              "q": "Il ne parle ___ italien. · Вторая часть отрицания.",
+              "answers": [
+                "pas"
+              ],
+              "hint": "Вторая часть отрицания."
+            },
+            {
+              "q": "___ frère est étudiant. · Мой брат.",
+              "answers": [
+                "Mon"
+              ],
+              "hint": "Мой брат."
+            },
+            {
+              "q": "___ sœur est actrice. · Моя сестра.",
+              "answers": [
+                "Ma"
+              ],
+              "hint": "Моя сестра."
+            },
+            {
+              "q": "___ parents habitent ici. · Мои родители.",
+              "answers": [
+                "Mes"
+              ],
+              "hint": "Мои родители."
+            },
+            {
+              "q": "Voici ___ amie. · Моя подруга: перед гласной.",
+              "answers": [
+                "mon"
+              ],
+              "hint": "Моя подруга: перед гласной."
+            },
+            {
+              "q": "C'est ___ adresse. · Его/её адрес.",
+              "answers": [
+                "son"
+              ],
+              "hint": "Его/её адрес."
+            },
+            {
+              "q": "Nous ___ sommes pas français. · Отрицание.",
+              "answers": [
+                "ne"
+              ],
+              "hint": "Отрицание."
+            },
+            {
+              "q": "Elle ___aime pas le rock. · Перед гласной.",
+              "answers": [
+                "n'"
+              ],
+              "hint": "Перед гласной."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Моя визитка",
+    "instruction": "Напишите 8–10 простых предложений о себе или вымышленном персонаже. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Имя, возраст, профессия.",
+      "Семья и место проживания.",
+      "Что нравится; одна фраза с ne…pas."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Bonjour, je {{0}} Paul.",
+      "J'{{1}} dix-neuf ans.",
+      "Ma sœur {{2}} étudiante.",
+      "Mes parents {{3}} français.",
+      "Nous {{4}} à Lyon.",
+      "Vous {{5}} médecin ?",
+      "Il {{6}} deux frères.",
+      "Je {{7}} suis pas acteur.",
+      "Elle {{8}}habite pas ici.",
+      "Je n'aime {{9}} le rock.",
+      "{{10}} appartement est calme.",
+      "{{11}} famille est grande.",
+      "{{12}} amis sont ici.",
+      "Voici {{13}} amie Léa.",
+      "C'est {{14}} adresse.",
+      "Nous {{15}} trois enfants.",
+      "Elles {{16}} vingt ans.",
+      "Est-ce que vous {{17}} dans ce quartier ?",
+      "Tu {{18}} étudiant ?",
+      "Mon frère est {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "suis",
+        "options": [
+          "suis",
+          "sont",
+          "ne",
+          "Ma"
+        ]
+      },
+      {
+        "answer": "ai",
+        "options": [
+          "ai",
+          "habitons",
+          "n'",
+          "Mes"
+        ]
+      },
+      {
+        "answer": "est",
+        "options": [
+          "est",
+          "êtes",
+          "pas",
+          "mon"
+        ]
+      },
+      {
+        "answer": "sont",
+        "options": [
+          "sont",
+          "a",
+          "Mon",
+          "son"
+        ]
+      },
+      {
+        "answer": "habitons",
+        "options": [
+          "habitons",
+          "ne",
+          "Ma",
+          "avons"
+        ]
+      },
+      {
+        "answer": "êtes",
+        "options": [
+          "êtes",
+          "n'",
+          "Mes",
+          "ont"
+        ]
+      },
+      {
+        "answer": "a",
+        "options": [
+          "a",
+          "pas",
+          "mon",
+          "habitez"
+        ]
+      },
+      {
+        "answer": "ne",
+        "options": [
+          "ne",
+          "Mon",
+          "son",
+          "es"
+        ]
+      },
+      {
+        "answer": "n'",
+        "options": [
+          "n'",
+          "Ma",
+          "avons",
+          "infirmier"
+        ]
+      },
+      {
+        "answer": "pas",
+        "options": [
+          "pas",
+          "Mes",
+          "ont",
+          "suis"
+        ]
+      },
+      {
+        "answer": "Mon",
+        "options": [
+          "Mon",
+          "mon",
+          "habitez",
+          "ai"
+        ]
+      },
+      {
+        "answer": "Ma",
+        "options": [
+          "Ma",
+          "son",
+          "es",
+          "est"
+        ]
+      },
+      {
+        "answer": "Mes",
+        "options": [
+          "Mes",
+          "avons",
+          "infirmier",
+          "sont"
+        ]
+      },
+      {
+        "answer": "mon",
+        "options": [
+          "mon",
+          "ont",
+          "suis",
+          "habitons"
+        ]
+      },
+      {
+        "answer": "son",
+        "options": [
+          "son",
+          "habitez",
+          "ai",
+          "êtes"
+        ]
+      },
+      {
+        "answer": "avons",
+        "options": [
+          "avons",
+          "es",
+          "est",
+          "a"
+        ]
+      },
+      {
+        "answer": "ont",
+        "options": [
+          "ont",
+          "infirmier",
+          "sont",
+          "ne"
+        ]
+      },
+      {
+        "answer": "habitez",
+        "options": [
+          "habitez",
+          "suis",
+          "habitons",
+          "n'"
+        ]
+      },
+      {
+        "answer": "es",
+        "options": [
+          "es",
+          "ai",
+          "êtes",
+          "pas"
+        ]
+      },
+      {
+        "answer": "infirmier",
+        "options": [
+          "infirmier",
+          "est",
+          "a",
+          "Mon"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-10-23"
+}

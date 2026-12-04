@@ -1,0 +1,1853 @@
+{
+  "id": "l20261110",
+  "date": "10 ноября",
+  "title": "Passé composé: глаголы 3-й группы",
+  "subtitle": "Причастия, avoir или être, согласование, il y a eu, j'ai dû",
+  "book": "Материалы урока",
+  "art": "street",
+  "vocab": [
+    [
+      "lire → j'ai lu",
+      "читать → я прочитала"
+    ],
+    [
+      "voir → j'ai vu",
+      "видеть → я увидела"
+    ],
+    [
+      "boire → j'ai bu",
+      "пить → я выпила"
+    ],
+    [
+      "prendre → j'ai pris",
+      "брать → я взяла"
+    ],
+    [
+      "apprendre → j'ai appris",
+      "учить → я выучила"
+    ],
+    [
+      "comprendre → j'ai compris",
+      "понимать → я поняла"
+    ],
+    [
+      "vivre → j'ai vécu",
+      "жить → я жила (прожила)"
+    ],
+    [
+      "mettre → j'ai mis",
+      "класть, надевать → я положила, надела"
+    ],
+    [
+      "écrire → j'ai écrit",
+      "писать → я написала"
+    ],
+    [
+      "devoir → j'ai dû",
+      "быть должным → мне пришлось"
+    ],
+    [
+      "perdre → j'ai perdu",
+      "терять → я потеряла"
+    ],
+    [
+      "descendre → je suis descendu(e)",
+      "спускаться → я спустилась"
+    ],
+    [
+      "naître → je suis né(e)",
+      "родиться → я родилась"
+    ],
+    [
+      "mourir → il est mort",
+      "умирать → он умер"
+    ],
+    [
+      "ce matin, cet après-midi",
+      "сегодня утром, сегодня днём"
+    ],
+    [
+      "prendre le métro, l'autobus",
+      "поехать на метро, на автобусе"
+    ],
+    [
+      "se déplacer",
+      "передвигаться"
+    ],
+    [
+      "pas tous les jours",
+      "не каждый день"
+    ],
+    [
+      "le journal",
+      "газета"
+    ],
+    [
+      "une annonce",
+      "объявление"
+    ],
+    [
+      "un imperméable",
+      "плащ"
+    ],
+    [
+      "un parapluie",
+      "зонт"
+    ],
+    [
+      "poster une lettre",
+      "отправить письмо по почте"
+    ],
+    [
+      "une grève des transports",
+      "забастовка транспорта"
+    ],
+    [
+      "rentrer à pied",
+      "вернуться домой пешком"
+    ],
+    [
+      "le ciel gris",
+      "серое небо"
+    ],
+    [
+      "au bord de la mer",
+      "на берегу моря"
+    ],
+    [
+      "tomber amoureux, amoureuse",
+      "влюбиться"
+    ],
+    [
+      "commander une pizza",
+      "заказать пиццу"
+    ],
+    [
+      "beaucoup de choses à faire",
+      "много дел"
+    ],
+    [
+      "avoir → j'ai eu",
+      "иметь"
+    ],
+    [
+      "être → j'ai été",
+      "быть"
+    ],
+    [
+      "faire → j'ai fait",
+      "делать"
+    ],
+    [
+      "dire → j'ai dit",
+      "сказать"
+    ],
+    [
+      "pouvoir → j'ai pu",
+      "мочь"
+    ],
+    [
+      "vouloir → j'ai voulu",
+      "хотеть"
+    ],
+    [
+      "savoir → j'ai su",
+      "знать, узнать"
+    ],
+    [
+      "connaître → j'ai connu",
+      "знать (кого-то), познакомиться"
+    ],
+    [
+      "recevoir → j'ai reçu",
+      "получить"
+    ],
+    [
+      "courir → j'ai couru",
+      "бежать"
+    ],
+    [
+      "attendre → j'ai attendu",
+      "ждать"
+    ],
+    [
+      "entendre → j'ai entendu",
+      "слышать"
+    ],
+    [
+      "répondre → j'ai répondu",
+      "отвечать"
+    ],
+    [
+      "vendre → j'ai vendu",
+      "продавать"
+    ],
+    [
+      "ouvrir → j'ai ouvert",
+      "открывать"
+    ],
+    [
+      "offrir → j'ai offert",
+      "дарить"
+    ],
+    [
+      "aller → je suis allé(e)",
+      "идти, ехать"
+    ],
+    [
+      "venir → je suis venu(e)",
+      "приходить (и devenir, revenir)"
+    ],
+    [
+      "arriver → je suis arrivé(e)",
+      "прибывать"
+    ],
+    [
+      "partir → je suis parti(e)",
+      "уходить, уезжать"
+    ],
+    [
+      "entrer → je suis entré(e)",
+      "входить (и rentrer — возвращаться домой)"
+    ],
+    [
+      "sortir → je suis sorti(e)",
+      "выходить"
+    ],
+    [
+      "monter → je suis monté(e)",
+      "подниматься"
+    ],
+    [
+      "rester → je suis resté(e)",
+      "оставаться"
+    ],
+    [
+      "retourner → je suis retourné(e)",
+      "возвращаться"
+    ],
+    [
+      "tomber → je suis tombé(e)",
+      "падать"
+    ],
+    [
+      "passer → je suis passé(e)",
+      "проходить мимо, заходить"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "l20261110-vocab",
+      "title": "Сопоставьте слова и переводы",
+      "instruction": "Выберите русский перевод каждого выражения.",
+      "items": [
+        {
+          "q": "lire → j'ai lu",
+          "answers": [
+            "читать → я прочитала"
+          ],
+          "options": [
+            "читать → я прочитала",
+            "видеть → я увидела",
+            "учить → я выучила",
+            "быть должным → мне пришлось"
+          ]
+        },
+        {
+          "q": "voir → j'ai vu",
+          "answers": [
+            "видеть → я увидела"
+          ],
+          "options": [
+            "видеть → я увидела",
+            "пить → я выпила",
+            "понимать → я поняла",
+            "терять → я потеряла"
+          ]
+        },
+        {
+          "q": "boire → j'ai bu",
+          "answers": [
+            "пить → я выпила"
+          ],
+          "options": [
+            "пить → я выпила",
+            "брать → я взяла",
+            "жить → я жила (прожила)",
+            "спускаться → я спустилась"
+          ]
+        },
+        {
+          "q": "prendre → j'ai pris",
+          "answers": [
+            "брать → я взяла"
+          ],
+          "options": [
+            "брать → я взяла",
+            "учить → я выучила",
+            "класть, надевать → я положила, надела",
+            "родиться → я родилась"
+          ]
+        },
+        {
+          "q": "apprendre → j'ai appris",
+          "answers": [
+            "учить → я выучила"
+          ],
+          "options": [
+            "учить → я выучила",
+            "понимать → я поняла",
+            "писать → я написала",
+            "умирать → он умер"
+          ]
+        },
+        {
+          "q": "comprendre → j'ai compris",
+          "answers": [
+            "понимать → я поняла"
+          ],
+          "options": [
+            "понимать → я поняла",
+            "жить → я жила (прожила)",
+            "быть должным → мне пришлось",
+            "сегодня утром, сегодня днём"
+          ]
+        },
+        {
+          "q": "vivre → j'ai vécu",
+          "answers": [
+            "жить → я жила (прожила)"
+          ],
+          "options": [
+            "жить → я жила (прожила)",
+            "класть, надевать → я положила, надела",
+            "терять → я потеряла",
+            "поехать на метро, на автобусе"
+          ]
+        },
+        {
+          "q": "mettre → j'ai mis",
+          "answers": [
+            "класть, надевать → я положила, надела"
+          ],
+          "options": [
+            "класть, надевать → я положила, надела",
+            "писать → я написала",
+            "спускаться → я спустилась",
+            "передвигаться"
+          ]
+        },
+        {
+          "q": "écrire → j'ai écrit",
+          "answers": [
+            "писать → я написала"
+          ],
+          "options": [
+            "писать → я написала",
+            "быть должным → мне пришлось",
+            "родиться → я родилась",
+            "не каждый день"
+          ]
+        },
+        {
+          "q": "devoir → j'ai dû",
+          "answers": [
+            "быть должным → мне пришлось"
+          ],
+          "options": [
+            "быть должным → мне пришлось",
+            "терять → я потеряла",
+            "умирать → он умер",
+            "газета"
+          ]
+        },
+        {
+          "q": "perdre → j'ai perdu",
+          "answers": [
+            "терять → я потеряла"
+          ],
+          "options": [
+            "терять → я потеряла",
+            "спускаться → я спустилась",
+            "сегодня утром, сегодня днём",
+            "объявление"
+          ]
+        },
+        {
+          "q": "descendre → je suis descendu(e)",
+          "answers": [
+            "спускаться → я спустилась"
+          ],
+          "options": [
+            "спускаться → я спустилась",
+            "родиться → я родилась",
+            "поехать на метро, на автобусе",
+            "плащ"
+          ]
+        },
+        {
+          "q": "naître → je suis né(e)",
+          "answers": [
+            "родиться → я родилась"
+          ],
+          "options": [
+            "родиться → я родилась",
+            "умирать → он умер",
+            "передвигаться",
+            "зонт"
+          ]
+        },
+        {
+          "q": "mourir → il est mort",
+          "answers": [
+            "умирать → он умер"
+          ],
+          "options": [
+            "умирать → он умер",
+            "сегодня утром, сегодня днём",
+            "не каждый день",
+            "отправить письмо по почте"
+          ]
+        },
+        {
+          "q": "ce matin, cet après-midi",
+          "answers": [
+            "сегодня утром, сегодня днём"
+          ],
+          "options": [
+            "сегодня утром, сегодня днём",
+            "поехать на метро, на автобусе",
+            "газета",
+            "забастовка транспорта"
+          ]
+        },
+        {
+          "q": "prendre le métro, l'autobus",
+          "answers": [
+            "поехать на метро, на автобусе"
+          ],
+          "options": [
+            "поехать на метро, на автобусе",
+            "передвигаться",
+            "объявление",
+            "вернуться домой пешком"
+          ]
+        },
+        {
+          "q": "se déplacer",
+          "answers": [
+            "передвигаться"
+          ],
+          "options": [
+            "передвигаться",
+            "не каждый день",
+            "плащ",
+            "серое небо"
+          ]
+        },
+        {
+          "q": "pas tous les jours",
+          "answers": [
+            "не каждый день"
+          ],
+          "options": [
+            "не каждый день",
+            "газета",
+            "зонт",
+            "на берегу моря"
+          ]
+        },
+        {
+          "q": "le journal",
+          "answers": [
+            "газета"
+          ],
+          "options": [
+            "газета",
+            "объявление",
+            "отправить письмо по почте",
+            "влюбиться"
+          ]
+        },
+        {
+          "q": "une annonce",
+          "answers": [
+            "объявление"
+          ],
+          "options": [
+            "объявление",
+            "плащ",
+            "забастовка транспорта",
+            "заказать пиццу"
+          ]
+        },
+        {
+          "q": "un imperméable",
+          "answers": [
+            "плащ"
+          ],
+          "options": [
+            "плащ",
+            "зонт",
+            "вернуться домой пешком",
+            "много дел"
+          ]
+        },
+        {
+          "q": "un parapluie",
+          "answers": [
+            "зонт"
+          ],
+          "options": [
+            "зонт",
+            "отправить письмо по почте",
+            "серое небо",
+            "иметь"
+          ]
+        },
+        {
+          "q": "poster une lettre",
+          "answers": [
+            "отправить письмо по почте"
+          ],
+          "options": [
+            "отправить письмо по почте",
+            "забастовка транспорта",
+            "на берегу моря",
+            "быть"
+          ]
+        },
+        {
+          "q": "une grève des transports",
+          "answers": [
+            "забастовка транспорта"
+          ],
+          "options": [
+            "забастовка транспорта",
+            "вернуться домой пешком",
+            "влюбиться",
+            "делать"
+          ]
+        },
+        {
+          "q": "rentrer à pied",
+          "answers": [
+            "вернуться домой пешком"
+          ],
+          "options": [
+            "вернуться домой пешком",
+            "серое небо",
+            "заказать пиццу",
+            "сказать"
+          ]
+        },
+        {
+          "q": "le ciel gris",
+          "answers": [
+            "серое небо"
+          ],
+          "options": [
+            "серое небо",
+            "на берегу моря",
+            "много дел",
+            "мочь"
+          ]
+        },
+        {
+          "q": "au bord de la mer",
+          "answers": [
+            "на берегу моря"
+          ],
+          "options": [
+            "на берегу моря",
+            "влюбиться",
+            "иметь",
+            "хотеть"
+          ]
+        },
+        {
+          "q": "tomber amoureux, amoureuse",
+          "answers": [
+            "влюбиться"
+          ],
+          "options": [
+            "влюбиться",
+            "заказать пиццу",
+            "быть",
+            "знать, узнать"
+          ]
+        },
+        {
+          "q": "commander une pizza",
+          "answers": [
+            "заказать пиццу"
+          ],
+          "options": [
+            "заказать пиццу",
+            "много дел",
+            "делать",
+            "знать (кого-то), познакомиться"
+          ]
+        },
+        {
+          "q": "beaucoup de choses à faire",
+          "answers": [
+            "много дел"
+          ],
+          "options": [
+            "много дел",
+            "иметь",
+            "сказать",
+            "получить"
+          ]
+        },
+        {
+          "q": "avoir → j'ai eu",
+          "answers": [
+            "иметь"
+          ],
+          "options": [
+            "иметь",
+            "быть",
+            "мочь",
+            "бежать"
+          ]
+        },
+        {
+          "q": "être → j'ai été",
+          "answers": [
+            "быть"
+          ],
+          "options": [
+            "быть",
+            "делать",
+            "хотеть",
+            "ждать"
+          ]
+        },
+        {
+          "q": "faire → j'ai fait",
+          "answers": [
+            "делать"
+          ],
+          "options": [
+            "делать",
+            "сказать",
+            "знать, узнать",
+            "слышать"
+          ]
+        },
+        {
+          "q": "dire → j'ai dit",
+          "answers": [
+            "сказать"
+          ],
+          "options": [
+            "сказать",
+            "мочь",
+            "знать (кого-то), познакомиться",
+            "отвечать"
+          ]
+        },
+        {
+          "q": "pouvoir → j'ai pu",
+          "answers": [
+            "мочь"
+          ],
+          "options": [
+            "мочь",
+            "хотеть",
+            "получить",
+            "продавать"
+          ]
+        },
+        {
+          "q": "vouloir → j'ai voulu",
+          "answers": [
+            "хотеть"
+          ],
+          "options": [
+            "хотеть",
+            "знать, узнать",
+            "бежать",
+            "открывать"
+          ]
+        },
+        {
+          "q": "savoir → j'ai su",
+          "answers": [
+            "знать, узнать"
+          ],
+          "options": [
+            "знать, узнать",
+            "знать (кого-то), познакомиться",
+            "ждать",
+            "дарить"
+          ]
+        },
+        {
+          "q": "connaître → j'ai connu",
+          "answers": [
+            "знать (кого-то), познакомиться"
+          ],
+          "options": [
+            "знать (кого-то), познакомиться",
+            "получить",
+            "слышать",
+            "идти, ехать"
+          ]
+        },
+        {
+          "q": "recevoir → j'ai reçu",
+          "answers": [
+            "получить"
+          ],
+          "options": [
+            "получить",
+            "бежать",
+            "отвечать",
+            "приходить (и devenir, revenir)"
+          ]
+        },
+        {
+          "q": "courir → j'ai couru",
+          "answers": [
+            "бежать"
+          ],
+          "options": [
+            "бежать",
+            "ждать",
+            "продавать",
+            "прибывать"
+          ]
+        },
+        {
+          "q": "attendre → j'ai attendu",
+          "answers": [
+            "ждать"
+          ],
+          "options": [
+            "ждать",
+            "слышать",
+            "открывать",
+            "уходить, уезжать"
+          ]
+        },
+        {
+          "q": "entendre → j'ai entendu",
+          "answers": [
+            "слышать"
+          ],
+          "options": [
+            "слышать",
+            "отвечать",
+            "дарить",
+            "входить (и rentrer — возвращаться домой)"
+          ]
+        },
+        {
+          "q": "répondre → j'ai répondu",
+          "answers": [
+            "отвечать"
+          ],
+          "options": [
+            "отвечать",
+            "продавать",
+            "идти, ехать",
+            "выходить"
+          ]
+        },
+        {
+          "q": "vendre → j'ai vendu",
+          "answers": [
+            "продавать"
+          ],
+          "options": [
+            "продавать",
+            "открывать",
+            "приходить (и devenir, revenir)",
+            "подниматься"
+          ]
+        },
+        {
+          "q": "ouvrir → j'ai ouvert",
+          "answers": [
+            "открывать"
+          ],
+          "options": [
+            "открывать",
+            "дарить",
+            "прибывать",
+            "оставаться"
+          ]
+        },
+        {
+          "q": "offrir → j'ai offert",
+          "answers": [
+            "дарить"
+          ],
+          "options": [
+            "дарить",
+            "идти, ехать",
+            "уходить, уезжать",
+            "возвращаться"
+          ]
+        },
+        {
+          "q": "aller → je suis allé(e)",
+          "answers": [
+            "идти, ехать"
+          ],
+          "options": [
+            "идти, ехать",
+            "приходить (и devenir, revenir)",
+            "входить (и rentrer — возвращаться домой)",
+            "падать"
+          ]
+        },
+        {
+          "q": "venir → je suis venu(e)",
+          "answers": [
+            "приходить (и devenir, revenir)"
+          ],
+          "options": [
+            "приходить (и devenir, revenir)",
+            "прибывать",
+            "выходить",
+            "проходить мимо, заходить"
+          ]
+        },
+        {
+          "q": "arriver → je suis arrivé(e)",
+          "answers": [
+            "прибывать"
+          ],
+          "options": [
+            "прибывать",
+            "уходить, уезжать",
+            "подниматься",
+            "читать → я прочитала"
+          ]
+        },
+        {
+          "q": "partir → je suis parti(e)",
+          "answers": [
+            "уходить, уезжать"
+          ],
+          "options": [
+            "уходить, уезжать",
+            "входить (и rentrer — возвращаться домой)",
+            "оставаться",
+            "видеть → я увидела"
+          ]
+        },
+        {
+          "q": "entrer → je suis entré(e)",
+          "answers": [
+            "входить (и rentrer — возвращаться домой)"
+          ],
+          "options": [
+            "входить (и rentrer — возвращаться домой)",
+            "выходить",
+            "возвращаться",
+            "пить → я выпила"
+          ]
+        },
+        {
+          "q": "sortir → je suis sorti(e)",
+          "answers": [
+            "выходить"
+          ],
+          "options": [
+            "выходить",
+            "подниматься",
+            "падать",
+            "брать → я взяла"
+          ]
+        },
+        {
+          "q": "monter → je suis monté(e)",
+          "answers": [
+            "подниматься"
+          ],
+          "options": [
+            "подниматься",
+            "оставаться",
+            "проходить мимо, заходить",
+            "учить → я выучила"
+          ]
+        },
+        {
+          "q": "rester → je suis resté(e)",
+          "answers": [
+            "оставаться"
+          ],
+          "options": [
+            "оставаться",
+            "возвращаться",
+            "читать → я прочитала",
+            "понимать → я поняла"
+          ]
+        },
+        {
+          "q": "retourner → je suis retourné(e)",
+          "answers": [
+            "возвращаться"
+          ],
+          "options": [
+            "возвращаться",
+            "падать",
+            "видеть → я увидела",
+            "жить → я жила (прожила)"
+          ]
+        },
+        {
+          "q": "tomber → je suis tombé(e)",
+          "answers": [
+            "падать"
+          ],
+          "options": [
+            "падать",
+            "проходить мимо, заходить",
+            "пить → я выпила",
+            "класть, надевать → я положила, надела"
+          ]
+        },
+        {
+          "q": "passer → je suis passé(e)",
+          "answers": [
+            "проходить мимо, заходить"
+          ],
+          "options": [
+            "проходить мимо, заходить",
+            "читать → я прочитала",
+            "брать → я взяла",
+            "писать → я написала"
+          ]
+        }
+      ],
+      "matching": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "participes",
+      "title": "Причастия третьей группы",
+      "rules": [
+        "В passé composé используйте [[avoir или être в настоящем времени + причастие]]. У глаголов третьей группы причастия запоминайте вместе с инфинитивом: [[-u]] (lu, vu, bu, vécu, dû, perdu), [[-is]] (pris, appris, compris, mis), [[-it]] (écrit, dit, fait). Встречаются и другие формы: été, né, mort, ouvert. В [[dû]] пишите циркумфлекс. Сравните с артиклем du в du café.",
+        "Passé composé подходит для завершённых действий, даже длительных, если период ограничен: [[pendant trois ans]], de 2020 à 2023. Для описания обстановки в прошлом в примере урока используется imparfait. Оборот [[il y a]] в passé composé принимает форму [[il y a eu]]."
+      ],
+      "examples": [
+        [
+          "J'ai [[lu]] le journal.",
+          "Я прочитала газету."
+        ],
+        [
+          "J'ai [[vu]] une annonce intéressante.",
+          "Я увидела интересное объявление."
+        ],
+        [
+          "Elle a [[pris]] un parapluie.",
+          "Она взяла зонт."
+        ],
+        [
+          "Tu as [[écrit]] à tes amis.",
+          "Ты написал друзьям."
+        ],
+        [
+          "J'ai [[dû]] rentrer à pied.",
+          "Мне пришлось вернуться домой пешком."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как запоминать причастия",
+          "text": "В passé composé используйте [[avoir или être в настоящем времени + причастие]]. У глаголов третьей группы причастия запоминайте вместе с инфинитивом: [[-u]] (lu, vu, bu, vécu, dû, perdu), [[-is]] (pris, appris, compris, mis), [[-it]] (écrit, dit, fait). Встречаются и другие формы: été, né, mort, ouvert. В [[dû]] пишите циркумфлекс. Сравните с артиклем du в du café.",
+          "examples": [
+            [
+              "J'ai [[lu]] le journal.",
+              "Я прочитала газету."
+            ],
+            [
+              "J'ai [[vu]] une annonce intéressante.",
+              "Я увидела интересное объявление."
+            ],
+            [
+              "Elle a [[pris]] un parapluie.",
+              "Она взяла зонт."
+            ],
+            [
+              "Tu as [[écrit]] à tes amis.",
+              "Ты написал друзьям."
+            ],
+            [
+              "J'ai [[dû]] rentrer à pied.",
+              "Мне пришлось вернуться домой пешком."
+            ]
+          ]
+        },
+        {
+          "title": "Завершённое действие и длительность",
+          "text": "Passé composé подходит для завершённых действий, даже длительных, если период ограничен: [[pendant trois ans]], de 2020 à 2023. Для описания обстановки в прошлом в примере урока используется imparfait. Оборот [[il y a]] в passé composé принимает форму [[il y a eu]].",
+          "kind": "note",
+          "examples": [
+            [
+              "[[J'ai travaillé]] à Dubaï pendant trois ans.",
+              "Я работала в Дубае три года."
+            ],
+            [
+              "À cette époque, je [[travaillais]] à Dubaï.",
+              "В то время я работала в Дубае."
+            ],
+            [
+              "[[Il y a eu]] une grève des transports.",
+              "Была забастовка транспорта."
+            ],
+            [
+              "[[Il y a eu]] beaucoup de monde.",
+              "Было много народу."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov10-participes",
+          "title": "Напишите причастие",
+          "instruction": "Напишите только причастие прошедшего времени.",
+          "items": [
+            {
+              "q": "lire — ___",
+              "answers": [
+                "lu"
+              ],
+              "hint": "читать"
+            },
+            {
+              "q": "voir — ___",
+              "answers": [
+                "vu"
+              ],
+              "hint": "видеть"
+            },
+            {
+              "q": "boire — ___",
+              "answers": [
+                "bu"
+              ],
+              "hint": "пить"
+            },
+            {
+              "q": "prendre — ___",
+              "answers": [
+                "pris"
+              ],
+              "hint": "брать"
+            },
+            {
+              "q": "mettre — ___",
+              "answers": [
+                "mis"
+              ],
+              "hint": "класть, надевать"
+            },
+            {
+              "q": "écrire — ___",
+              "answers": [
+                "écrit"
+              ],
+              "hint": "писать"
+            },
+            {
+              "q": "devoir — ___",
+              "answers": [
+                "dû"
+              ],
+              "hint": "быть должным"
+            },
+            {
+              "q": "vivre — ___",
+              "answers": [
+                "vécu"
+              ],
+              "hint": "жить"
+            },
+            {
+              "q": "naître — ___",
+              "answers": [
+                "né"
+              ],
+              "hint": "родиться"
+            },
+            {
+              "q": "mourir — ___",
+              "answers": [
+                "mort"
+              ],
+              "hint": "умирать"
+            }
+          ]
+        },
+        {
+          "id": "nov10-transform",
+          "title": "Предложения в passé composé",
+          "instruction": "Перепишите всё предложение в passé composé.",
+          "items": [
+            {
+              "q": "Paul lit le journal et il prend le métro.",
+              "answers": [
+                "Paul a lu le journal et il a pris le métro."
+              ],
+              "hint": "Поль читает газету и едет на метро."
+            },
+            {
+              "q": "Nous buvons un café.",
+              "answers": [
+                "Nous avons bu un café."
+              ],
+              "hint": "Мы пьём чашку кофе."
+            },
+            {
+              "q": "Elle met un imperméable.",
+              "answers": [
+                "Elle a mis un imperméable."
+              ],
+              "hint": "Она надевает плащ."
+            },
+            {
+              "q": "Je vois une annonce intéressante.",
+              "answers": [
+                "J'ai vu une annonce intéressante."
+              ],
+              "hint": "Я вижу интересное объявление."
+            },
+            {
+              "q": "Ils apprennent l'anglais à l'école.",
+              "answers": [
+                "Ils ont appris l'anglais à l'école."
+              ],
+              "hint": "Они учат английский в школе."
+            },
+            {
+              "q": "Il y a une grève et je dois rentrer à pied.",
+              "answers": [
+                "Il y a eu une grève et j'ai dû rentrer à pied."
+              ],
+              "hint": "Забастовка, и мне нужно вернуться домой пешком."
+            },
+            {
+              "q": "Tu finis ton travail et tu écris à tes amis.",
+              "answers": [
+                "Tu as fini ton travail et tu as écrit à tes amis."
+              ],
+              "hint": "Ты заканчиваешь работу и пишешь друзьям."
+            },
+            {
+              "q": "Elle perd son parapluie.",
+              "answers": [
+                "Elle a perdu son parapluie."
+              ]
+            },
+            {
+              "q": "Nous écrivons une lettre.",
+              "answers": [
+                "Nous avons écrit une lettre."
+              ]
+            },
+            {
+              "q": "Vous comprenez la règle ?",
+              "answers": [
+                "Vous avez compris la règle ?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nov10-avoir",
+          "title": "Тренировка с avoir",
+          "instruction": "Впишите вспомогательный глагол и причастие.",
+          "items": [
+            {
+              "q": "Hier, j'(attendre) ___ le bus pendant vingt minutes.",
+              "answers": [
+                "ai attendu"
+              ],
+              "hint": "Вчера я ждала автобус двадцать минут."
+            },
+            {
+              "q": "Nous (recevoir) ___ une lettre de Paris.",
+              "answers": [
+                "avons reçu"
+              ],
+              "hint": "Мы получили письмо из Парижа."
+            },
+            {
+              "q": "Vous (comprendre) ___ la règle ?",
+              "answers": [
+                "avez compris"
+              ],
+              "hint": "Вы поняли правило?"
+            },
+            {
+              "q": "Elle (ouvrir) ___ la fenêtre.",
+              "answers": [
+                "a ouvert"
+              ],
+              "hint": "Она открыла окно."
+            },
+            {
+              "q": "Ils (faire) ___ du sport ce matin.",
+              "answers": [
+                "ont fait"
+              ],
+              "hint": "Сегодня утром они занимались спортом."
+            },
+            {
+              "q": "Tu (dire) ___ bonjour à ta mère ?",
+              "answers": [
+                "as dit"
+              ],
+              "hint": "Ты поздоровался с мамой?"
+            },
+            {
+              "q": "J'(avoir) ___ beaucoup de travail aujourd'hui.",
+              "answers": [
+                "ai eu"
+              ],
+              "hint": "Сегодня у меня было много работы."
+            },
+            {
+              "q": "Ce matin, nous (lire) ___ le journal.",
+              "answers": [
+                "avons lu"
+              ]
+            },
+            {
+              "q": "Elle (mettre) ___ un imperméable.",
+              "answers": [
+                "a mis"
+              ]
+            },
+            {
+              "q": "Ils (perdre) ___ leur parapluie.",
+              "answers": [
+                "ont perdu"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auxiliaires",
+      "title": "Выбор вспомогательного глагола",
+      "rules": [
+        "С [[être]] спрягаются возвратные глаголы и ряд глаголов движения и смены состояния (в третьей группе это aller, venir, partir, sortir, descendre, naître, mourir). Aller — неправильный: je vais → je suis allé(e). С être причастие согласуется с подлежащим: [[-e, -s, -es]]. Обычно окончания слышны одинаково. Исключение из примеров: mort и morte произносятся по-разному. С avoir пол подлежащего сам по себе форму причастия не меняет.",
+        "В passé composé [[ne … pas]] окружает вспомогательный глагол. Avoir или être остаётся тем же, что в утвердительной форме. С кофе в значении какого-то количества употребляйте [[du]], а для одной чашки [[un]]. После pas в примере [[pas de livre]] употребляйте de."
+      ],
+      "examples": [
+        [
+          "Une femme [[est sortie]] sous la pluie.",
+          "Женщина вышла под дождь."
+        ],
+        [
+          "Des enfants [[sont allés]] au bord de la mer.",
+          "Дети поехали на берег моря."
+        ],
+        [
+          "Elles [[sont descendues]] du taxi.",
+          "Они вышли из такси."
+        ],
+        [
+          "Elle [[a pris]] un parapluie.",
+          "Она взяла зонт."
+        ],
+        [
+          "Je [[me suis levée]].",
+          "Я встала."
+        ],
+        [
+          "Elle [[s’est promenée]].",
+          "Она погуляла."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Être и согласование",
+          "text": "С [[être]] спрягаются возвратные глаголы и ряд глаголов движения и смены состояния (в третьей группе это aller, venir, partir, sortir, descendre, naître, mourir). Aller — неправильный: je vais → je suis allé(e). С être причастие согласуется с подлежащим: [[-e, -s, -es]]. Обычно окончания слышны одинаково. Исключение из примеров: mort и morte произносятся по-разному. С avoir пол подлежащего сам по себе форму причастия не меняет.",
+          "examples": [
+            [
+              "Une femme [[est sortie]] sous la pluie.",
+              "Женщина вышла под дождь."
+            ],
+            [
+              "Des enfants [[sont allés]] au bord de la mer.",
+              "Дети поехали на берег моря."
+            ],
+            [
+              "Elles [[sont descendues]] du taxi.",
+              "Они вышли из такси."
+            ],
+            [
+              "Elle [[a pris]] un parapluie.",
+              "Она взяла зонт."
+            ],
+            [
+              "Je [[me suis levée]].",
+              "Я встала."
+            ],
+            [
+              "Elle [[s’est promenée]].",
+              "Она погуляла."
+            ]
+          ]
+        },
+        {
+          "title": "Отрицание и артикли",
+          "text": "В passé composé [[ne … pas]] окружает вспомогательный глагол. Avoir или être остаётся тем же, что в утвердительной форме. С кофе в значении какого-то количества употребляйте [[du]], а для одной чашки [[un]]. После pas в примере [[pas de livre]] употребляйте de.",
+          "kind": "note",
+          "examples": [
+            [
+              "Il [[n'a pas pris]] l'autobus.",
+              "Он не поехал на автобусе."
+            ],
+            [
+              "Je [[ne suis pas allée]] au bureau.",
+              "Я не ходила в офис."
+            ],
+            [
+              "Je [[n'ai pas lu]] de livre.",
+              "Я не читала книгу."
+            ],
+            [
+              "J'ai bu [[du café]].",
+              "Я выпила кофе."
+            ],
+            [
+              "J'ai bu [[un café]].",
+              "Я выпила чашку кофе."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "nov10-agreement",
+          "title": "Avoir или être и согласование",
+          "instruction": "Впишите вспомогательный глагол и причастие. Добавьте отрицание, если в скобках есть ne pas.",
+          "items": [
+            {
+              "q": "Une femme (sortir) ___ sous la pluie.",
+              "answers": [
+                "est sortie"
+              ],
+              "hint": "Женщина вышла под дождь."
+            },
+            {
+              "q": "Des enfants (aller) ___ au bord de la mer.",
+              "answers": [
+                "sont allés"
+              ],
+              "hint": "Дети поехали на берег моря."
+            },
+            {
+              "q": "Elle (prendre) ___ un parapluie.",
+              "answers": [
+                "a pris"
+              ],
+              "hint": "Мари взяла зонт."
+            },
+            {
+              "q": "Un bébé (naître) ___ dans une maternité.",
+              "answers": [
+                "est né"
+              ],
+              "hint": "В роддоме родился ребёнок."
+            },
+            {
+              "q": "Elles (descendre) ___ du taxi.",
+              "answers": [
+                "sont descendues"
+              ],
+              "hint": "Они (ж.) вышли из такси."
+            },
+            {
+              "q": "Georges (ne pas acheter) ___ le journal.",
+              "answers": [
+                "n'a pas acheté"
+              ],
+              "hint": "Жорж не купил газету."
+            },
+            {
+              "q": "Je (ne pas aller) ___ au bureau aujourd'hui. (говорит женщина)",
+              "answers": [
+                "ne suis pas allée"
+              ],
+              "hint": "Сегодня я не ходила в офис."
+            },
+            {
+              "q": "Elle (mourir) ___ en juin.",
+              "answers": [
+                "est morte"
+              ]
+            },
+            {
+              "q": "Elles (venir) ___ chez moi.",
+              "answers": [
+                "sont venues"
+              ]
+            },
+            {
+              "q": "Nous (ne pas prendre) ___ le métro.",
+              "answers": [
+                "n’avons pas pris"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nov10-aux-choice",
+          "title": "Тренировка с avoir и être",
+          "instruction": "Впишите вспомогательный глагол и причастие.",
+          "items": [
+            {
+              "q": "Ma sœur (venir) ___ chez moi.",
+              "answers": [
+                "est venue"
+              ],
+              "hint": "Моя сестра пришла ко мне."
+            },
+            {
+              "q": "Nous (voir) ___ un bon film.",
+              "answers": [
+                "avons vu"
+              ],
+              "hint": "Мы посмотрели хороший фильм."
+            },
+            {
+              "q": "Elles (partir) ___ en vacances.",
+              "answers": [
+                "sont parties"
+              ],
+              "hint": "Они (ж.) уехали в отпуск."
+            },
+            {
+              "q": "Il (tomber) ___ dans la rue.",
+              "answers": [
+                "est tombé"
+              ],
+              "hint": "Он упал на улице."
+            },
+            {
+              "q": "Je (boire) ___ un thé.",
+              "answers": [
+                "ai bu"
+              ],
+              "hint": "Я выпила чашку чая."
+            },
+            {
+              "q": "Mes parents (rester) ___ à Moscou.",
+              "answers": [
+                "sont restés"
+              ],
+              "hint": "Мои родители остались в Москве."
+            },
+            {
+              "q": "Elle (naître) ___ en 2000.",
+              "answers": [
+                "est née"
+              ],
+              "hint": "Она родилась в 2000 году."
+            },
+            {
+              "q": "Elle (arriver) ___ au bureau.",
+              "answers": [
+                "est arrivée"
+              ]
+            },
+            {
+              "q": "Elles (sortir) ___ sous la pluie.",
+              "answers": [
+                "sont sorties"
+              ]
+            },
+            {
+              "q": "Tu (boire) ___ du café.",
+              "answers": [
+                "as bu"
+              ]
+            },
+            {
+              "q": "Nous (devoir) ___ rentrer à pied.",
+              "answers": [
+                "avons dû"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "nov10-negative",
+          "title": "Отрицание в passé composé",
+          "instruction": "Перепишите всё предложение с ne … pas.",
+          "items": [
+            {
+              "q": "J'ai lu ce livre.",
+              "answers": [
+                "Je n'ai pas lu ce livre."
+              ],
+              "hint": "Я прочитала эту книгу."
+            },
+            {
+              "q": "Elle est sortie hier soir.",
+              "answers": [
+                "Elle n'est pas sortie hier soir."
+              ],
+              "hint": "Она выходила вчера вечером."
+            },
+            {
+              "q": "Nous avons pris le métro.",
+              "answers": [
+                "Nous n'avons pas pris le métro."
+              ],
+              "hint": "Мы поехали на метро."
+            },
+            {
+              "q": "Ils sont allés au bureau.",
+              "answers": [
+                "Ils ne sont pas allés au bureau."
+              ],
+              "hint": "Они пошли в офис."
+            },
+            {
+              "q": "Tu as écrit à tes amis.",
+              "answers": [
+                "Tu n'as pas écrit à tes amis."
+              ],
+              "hint": "Ты написал друзьям."
+            },
+            {
+              "q": "Il a compris la règle.",
+              "answers": [
+                "Il n’a pas compris la règle."
+              ]
+            },
+            {
+              "q": "Elle est venue chez moi.",
+              "answers": [
+                "Elle n’est pas venue chez moi."
+              ]
+            },
+            {
+              "q": "Il a mis un imperméable.",
+              "answers": [
+                "Il n’a pas mis d’imperméable."
+              ]
+            },
+            {
+              "q": "Vous avez vu une annonce.",
+              "answers": [
+                "Vous n’avez pas vu d’annonce."
+              ]
+            },
+            {
+              "q": "Elles sont descendues du taxi.",
+              "answers": [
+                "Elles ne sont pas descendues du taxi."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "il n'est pas pris",
+      "answers": [
+        "il n'a pas pris"
+      ],
+      "rule": "Prendre спрягается с avoir; в отрицании вспомогательный глагол остаётся тем же: il a pris → il n'a pas pris."
+    },
+    {
+      "from": "je n'ai pas allé",
+      "answers": [
+        "je ne suis pas allée"
+      ],
+      "rule": "Aller — глагол перемещения, спрягается с être; причастие согласуется с подлежащим: говорит женщина — allée."
+    },
+    {
+      "from": "je ne veux pas",
+      "prompt": "Ответ на вопрос о прочитанной книге.",
+      "answers": [
+        "je n'ai pas lu",
+        "Je n’ai pas lu de livre."
+      ],
+      "rule": "На вопрос в passé composé отвечаем в passé composé: ne … pas вокруг avoir и после него обязательно причастие: Je n'ai pas lu de livre."
+    },
+    {
+      "from": "j'ai bu mon café",
+      "answers": [
+        "j'ai bu du café"
+      ],
+      "rule": "Кофе «сколько-то» — частичный артикль du; чашка кофе — un café."
+    },
+    {
+      "from": "en croissant",
+      "answers": [
+        "un croissant"
+      ],
+      "rule": "Один круассан — неопределённый артикль un."
+    }
+  ],
+  "notes": [
+    [
+      "l'écran, partager l'écran",
+      "экран, показать (расшарить) экран"
+    ],
+    [
+      "un goût spécial",
+      "особый вкус"
+    ],
+    [
+      "le poivre / le poivron",
+      "чёрный перец / болгарский перец"
+    ],
+    [
+      "les épices, une épicerie",
+      "специи, продуктовый магазинчик"
+    ],
+    [
+      "une période, pendant cette période",
+      "период, в этот период"
+    ],
+    [
+      "travailler à distance",
+      "работать удалённо"
+    ],
+    [
+      "une lettre / un e-mail",
+      "бумажное письмо / электронное письмо"
+    ],
+    [
+      "les pompiers",
+      "пожарные"
+    ],
+    [
+      "une grève",
+      "забастовка"
+    ],
+    [
+      "une maternité",
+      "роддом"
+    ],
+    [
+      "une cigogne",
+      "аист"
+    ],
+    [
+      "le ciel",
+      "небо"
+    ],
+    [
+      "passer (dans le ciel)",
+      "пролететь, пройти мимо"
+    ],
+    [
+      "un voleur, un cambrioleur",
+      "вор, грабитель"
+    ],
+    [
+      "un homme d'État",
+      "государственный деятель"
+    ],
+    [
+      "un écrivain",
+      "писатель"
+    ],
+    [
+      "sous la pluie",
+      "под дождём"
+    ],
+    [
+      "un client",
+      "клиент, заказчик"
+    ],
+    [
+      "les devoirs",
+      "домашние задания"
+    ],
+    [
+      "les travaux",
+      "работы (ремонт, задания)"
+    ],
+    [
+      "le ménage",
+      "уборка"
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправьте реплики",
+      "instruction": "Найдите ошибку и перепишите правильно. Помета «Тренировка» отмечает дополнительные фразы.",
+      "items": [
+        {
+          "q": "il n'est pas pris",
+          "answers": [
+            "il n'a pas pris"
+          ],
+          "explanation": "Prendre спрягается с avoir; в отрицании вспомогательный глагол остаётся тем же: il a pris → il n'a pas pris."
+        },
+        {
+          "q": "je n'ai pas allé",
+          "answers": [
+            "je ne suis pas allée"
+          ],
+          "explanation": "Aller — глагол перемещения, спрягается с être; причастие согласуется с подлежащим: говорит женщина — allée."
+        },
+        {
+          "q": "je ne veux pas (Ответ на вопрос о прочитанной книге.)",
+          "answers": [
+            "je n'ai pas lu",
+            "Je n’ai pas lu de livre."
+          ],
+          "explanation": "На вопрос в passé composé отвечаем в passé composé: ne … pas вокруг avoir и после него обязательно причастие: Je n'ai pas lu de livre."
+        },
+        {
+          "q": "j'ai bu mon café",
+          "answers": [
+            "j'ai bu du café"
+          ],
+          "explanation": "Кофе «сколько-то» — частичный артикль du; чашка кофе — un café."
+        },
+        {
+          "q": "en croissant",
+          "answers": [
+            "un croissant"
+          ],
+          "explanation": "Один круассан — неопределённый артикль un."
+        },
+        {
+          "q": "Тренировка. Elle a venue chez moi.",
+          "answers": [
+            "Elle est venue chez moi."
+          ]
+        },
+        {
+          "q": "Тренировка. Elles sont descendu du taxi.",
+          "answers": [
+            "Elles sont descendues du taxi."
+          ]
+        },
+        {
+          "q": "Тренировка. Il n’a pris pas le métro.",
+          "answers": [
+            "Il n’a pas pris le métro."
+          ]
+        },
+        {
+          "q": "Тренировка. Nous avons boire un café.",
+          "answers": [
+            "Nous avons bu un café."
+          ]
+        },
+        {
+          "q": "Тренировка. J’ai bu de café. (Я выпила немного кофе.)",
+          "answers": [
+            "J’ai bu du café."
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Une journée de grève",
+    "paragraphs": [
+      "Ce matin, j’{{0}} le journal et j’{{1}} un café. J’{{2}} une annonce. Puis j’{{3}} un imperméable et je {{4}} sous la pluie.",
+      "Il y a {{5}} une grève des transports. Je n’{{6}} le métro. J’ai {{7}} rentrer à pied. Ma sœur {{8}} chez moi. Nous {{9}} une pizza."
+    ],
+    "gaps": [
+      {
+        "answer": "ai lu",
+        "options": [
+          "ai lu",
+          "a lu",
+          "ai lire"
+        ]
+      },
+      {
+        "answer": "ai bu",
+        "options": [
+          "as bu",
+          "ai bu",
+          "ai boire"
+        ]
+      },
+      {
+        "answer": "ai vu",
+        "options": [
+          "ai voir",
+          "a vu",
+          "ai vu"
+        ]
+      },
+      {
+        "answer": "ai mis",
+        "options": [
+          "ai mis",
+          "ai mettre",
+          "a mis"
+        ]
+      },
+      {
+        "answer": "suis sortie",
+        "options": [
+          "suis sorti",
+          "suis sortie",
+          "ai sortie"
+        ]
+      },
+      {
+        "answer": "eu",
+        "options": [
+          "été",
+          "dû",
+          "eu"
+        ]
+      },
+      {
+        "answer": "ai pas pris",
+        "options": [
+          "ai pas pris",
+          "ai pris",
+          "ai pas prendre"
+        ]
+      },
+      {
+        "answer": "dû",
+        "options": [
+          "pu",
+          "dû",
+          "voulu"
+        ]
+      },
+      {
+        "answer": "est venue",
+        "options": [
+          "a venue",
+          "sont venues",
+          "est venue"
+        ]
+      },
+      {
+        "answer": "avons commandé",
+        "options": [
+          "avons commandé",
+          "sommes commandé",
+          "ont commandé"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-10"
+}

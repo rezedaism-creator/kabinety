@@ -1,0 +1,2554 @@
+{
+  "sortDate": "2026-11-30",
+  "id": "l20261130",
+  "date": "30 ноября",
+  "art": "phone",
+  "title": "Отношения и поддержка",
+  "subtitle": "Вы потренируетесь рассказывать об отношениях, поддерживать собеседника и заменять дополнения местоимениями.",
+  "book": "Mon alter ego 3 · Dossier 4 · Leçon 2 · с. 84, 86–87 · рабочая тетрадь",
+  "errors": [],
+  "homework": {
+    "title": "Ответ подруге после ссоры",
+    "instruction": "Подруга пишет вам, что поссорилась с близким человеком и не хочет никого видеть. Напишите ей ответ из 6–8 предложений. Выразите сочувствие, успокойте её и предложите встретиться. Используйте выражения урока и местоимения при глаголах с à и de. Отправьте письмо преподавателю на проверку.",
+    "prompts": [
+      "Как вы обратитесь к подруге?",
+      "Как вы покажете, что прочитали её сообщение?",
+      "Как вы выразите сочувствие?",
+      "Как вы отреагируете на её нежелание кого-либо видеть?",
+      "Какой фразой вы её успокоите?",
+      "Как вы скажете, что всё может наладиться?",
+      "Какое дополнение с à вы можете заменить местоимением?",
+      "Какое дополнение с de вы можете заменить местоимением?",
+      "Как вы предложите встретиться?",
+      "Как вы предложите ей позвонить, когда она захочет поговорить?"
+    ]
+  },
+  "vocab": [
+    [
+      "la confiance",
+      "доверие"
+    ],
+    [
+      "faire confiance à qqn",
+      "доверять кому-то"
+    ],
+    [
+      "se fier à qqn",
+      "доверять, полагаться на кого-то"
+    ],
+    [
+      "la méfiance",
+      "недоверие"
+    ],
+    [
+      "se méfier de qqn",
+      "не доверять, остерегаться"
+    ],
+    [
+      "la confidence",
+      "откровенность, признание"
+    ],
+    [
+      "se confier à qqn",
+      "довериться, поделиться"
+    ],
+    [
+      "confier un secret à qqn",
+      "доверить секрет"
+    ],
+    [
+      "garder un secret",
+      "хранить секрет"
+    ],
+    [
+      "être d’accord",
+      "быть согласным"
+    ],
+    [
+      "se mettre d’accord",
+      "договориться"
+    ],
+    [
+      "l’opposition",
+      "противостояние"
+    ],
+    [
+      "s’opposer à qqn",
+      "противиться, возражать кому-то"
+    ],
+    [
+      "un mensonge",
+      "ложь"
+    ],
+    [
+      "mentir",
+      "лгать"
+    ],
+    [
+      "être mal à l’aise",
+      "чувствовать себя неловко"
+    ],
+    [
+      "un malaise",
+      "неловкость, недомогание"
+    ],
+    [
+      "se taire (Taisez-vous !)",
+      "замолчать, молчать (Замолчите!)"
+    ],
+    [
+      "la communication",
+      "общение"
+    ],
+    [
+      "communiquer",
+      "общаться"
+    ],
+    [
+      "la tension",
+      "напряжение"
+    ],
+    [
+      "être tendu(e)",
+      "быть напряжённым"
+    ],
+    [
+      "la détente",
+      "расслабление"
+    ],
+    [
+      "être détendu(e)",
+      "быть расслабленным"
+    ],
+    [
+      "se détendre",
+      "расслабиться"
+    ],
+    [
+      "la dispute",
+      "ссора"
+    ],
+    [
+      "se disputer",
+      "ссориться"
+    ],
+    [
+      "s’entendre bien avec qqn",
+      "хорошо ладить с кем-то"
+    ],
+    [
+      "être sur la même longueur d’onde",
+      "быть на одной волне"
+    ],
+    [
+      "faire le premier pas",
+      "сделать первый шаг"
+    ],
+    [
+      "rétablir la communication",
+      "восстановить общение"
+    ],
+    [
+      "une relation tendue / compliquée",
+      "напряжённые / сложные отношения"
+    ],
+    [
+      "Ne t’en fais pas.",
+      "Не переживай. Не расстраивайся."
+    ],
+    [
+      "Ne t’inquiète pas.",
+      "Не беспокойся."
+    ],
+    [
+      "Rassure-toi.",
+      "Успокойся (не волнуйся)."
+    ],
+    [
+      "Ça va s’arranger. / Tout va s’arranger.",
+      "Всё наладится."
+    ],
+    [
+      "Je suis sûr(e) que ça va s’arranger.",
+      "Я уверен(а), что всё наладится."
+    ],
+    [
+      "Je suis désolé(e) de lire ça.",
+      "Мне очень жаль это читать."
+    ],
+    [
+      "Je compatis.",
+      "Я сочувствую (более книжно, официально)."
+    ],
+    [
+      "Passe à la maison, on en discute.",
+      "Загляни ко мне, обсудим."
+    ],
+    [
+      "Appelle-moi quand tu voudras parler.",
+      "Позвони, когда захочешь поговорить."
+    ],
+    [
+      "Il est distant depuis quelques jours.",
+      "Он отдалился (холоден) последние дни."
+    ],
+    [
+      "Je n’ai envie de voir personne.",
+      "Я никого не хочу видеть."
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Отношения",
+      "size": 32
+    },
+    {
+      "title": "Как успокоить и выразить сочувствие",
+      "size": 11
+    }
+  ],
+  "notes": [
+    [
+      "avoir un coup de foudre pour qqch / qqn",
+      "влюбиться с первого взгляда"
+    ],
+    [
+      "une horloge ancienne",
+      "старинные часы"
+    ],
+    [
+      "dans la majorité des magasins",
+      "в большинстве магазинов"
+    ],
+    [
+      "un objet / une pièce unique",
+      "предмет / уникальный экземпляр"
+    ],
+    [
+      "accrocher au mur",
+      "повесить на стену"
+    ],
+    [
+      "Ça doit coûter une fortune.",
+      "Это, наверное, стоит целое состояние."
+    ],
+    [
+      "d’ingénierie",
+      "инженерный (об обучении, университете)"
+    ],
+    [
+      "les anciens élèves se retrouvent",
+      "бывшие ученики (выпускники) встречаются"
+    ],
+    [
+      "saluer qqn",
+      "поприветствовать кого-то (Salut ! — «Привет!»)"
+    ],
+    [
+      "féliciter qqn",
+      "поздравить кого-то"
+    ],
+    [
+      "une arrière-grand-mère",
+      "прабабушка"
+    ],
+    [
+      "les ancêtres (m)",
+      "предки"
+    ],
+    [
+      "une famille aristocratique",
+      "аристократическая семья"
+    ],
+    [
+      "détruire / supprimer",
+      "уничтожить / удалить, ликвидировать"
+    ],
+    [
+      "se protéger",
+      "защитить себя"
+    ],
+    [
+      "repartir de zéro",
+      "начать с нуля"
+    ],
+    [
+      "entretenir une bonne relation avec ses proches",
+      "поддерживать хорошие отношения с близкими"
+    ],
+    [
+      "la barrière de la langue",
+      "языковой барьер"
+    ],
+    [
+      "en partie",
+      "отчасти"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "familles",
+      "title": "Слова одной семьи",
+      "instruction": "Впишите недостающее слово или выражение. В последних заданиях выберите ответ или соберите фразу.",
+      "items": [
+        {
+          "q": "se confier → la ___",
+          "answers": [
+            "confidence"
+          ]
+        },
+        {
+          "q": "___ (не доверять, остерегаться) qqn → la méfiance",
+          "answers": [
+            "se méfier de"
+          ]
+        },
+        {
+          "q": "mentir → un ___",
+          "answers": [
+            "mensonge"
+          ]
+        },
+        {
+          "q": "se disputer → une ___",
+          "answers": [
+            "dispute"
+          ]
+        },
+        {
+          "q": "être tendu(e) → la ___",
+          "answers": [
+            "tension"
+          ]
+        },
+        {
+          "q": "se détendre → la ___",
+          "answers": [
+            "détente"
+          ]
+        },
+        {
+          "q": "s’opposer → l’___",
+          "answers": [
+            "opposition"
+          ]
+        },
+        {
+          "q": "communiquer → la ___",
+          "answers": [
+            "communication"
+          ]
+        },
+        {
+          "q": "Вы хотите назвать чувство неловкости, возникшее в разговоре.",
+          "answers": [
+            "un malaise"
+          ],
+          "options": [
+            "une dispute",
+            "un malaise",
+            "un mensonge"
+          ]
+        },
+        {
+          "q": "Соберите фразу «Они договорились».",
+          "pieces": [
+            "Ils",
+            "se sont mis",
+            "d’accord."
+          ],
+          "answers": [
+            "Ils se sont mis d’accord."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reconfort",
+      "title": "Сочувствие или успокоение",
+      "instruction": "Выберите цель реплики или ответьте по ситуации.",
+      "items": [
+        {
+          "q": "Je compatis.",
+          "answers": [
+            "S — сочувствие"
+          ],
+          "options": [
+            "R — успокоить",
+            "S — сочувствие"
+          ]
+        },
+        {
+          "q": "Ne t’en fais pas, ça va s’arranger.",
+          "answers": [
+            "R — успокоить"
+          ],
+          "options": [
+            "S — сочувствие",
+            "R — успокоить"
+          ]
+        },
+        {
+          "q": "Je suis désolé(e) de lire ça.",
+          "answers": [
+            "S — сочувствие"
+          ],
+          "options": [
+            "R — успокоить",
+            "S — сочувствие"
+          ]
+        },
+        {
+          "q": "Rassure-toi, il est juste stressé à cause du travail.",
+          "answers": [
+            "R — успокоить"
+          ],
+          "options": [
+            "R — успокоить",
+            "S — сочувствие"
+          ]
+        },
+        {
+          "q": "Ne t’inquiète pas.",
+          "answers": [
+            "R — успокоить"
+          ],
+          "options": [
+            "S — сочувствие",
+            "R — успокоить"
+          ]
+        },
+        {
+          "q": "Je comprends tout à fait, c’est difficile.",
+          "answers": [
+            "S — сочувствие"
+          ],
+          "options": [
+            "R — успокоить",
+            "S — сочувствие"
+          ]
+        },
+        {
+          "q": "Подруге сейчас трудно говорить. Предложите ей позвонить, когда она будет готова.",
+          "answers": [
+            "Appelle-moi quand tu voudras parler."
+          ],
+          "options": [
+            "Il est distant depuis quelques jours.",
+            "Appelle-moi quand tu voudras parler.",
+            "Je n’ai envie de voir personne."
+          ]
+        },
+        {
+          "q": "Пригласите подругу к себе, чтобы вместе обсудить случившееся.",
+          "answers": [
+            "Passe à la maison, on en discute."
+          ],
+          "options": [
+            "Je compatis.",
+            "Je suis désolée de lire ça.",
+            "Passe à la maison, on en discute."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Я уверена, что всё наладится».",
+          "pieces": [
+            "Je suis sûre",
+            "que",
+            "ça va s’arranger."
+          ],
+          "answers": [
+            "Je suis sûre que ça va s’arranger."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Он отдалился в последние дни».",
+          "pieces": [
+            "Il est distant",
+            "depuis",
+            "quelques jours."
+          ],
+          "answers": [
+            "Il est distant depuis quelques jours."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traduction-relations",
+      "title": "Отношения в контексте",
+      "instruction": "Переведите фразы, используя лексику урока.",
+      "items": [
+        {
+          "q": "Я не могу доверить ей секрет: она не умеет хранить секреты.",
+          "answers": [
+            "Je ne peux pas lui confier un secret : elle ne sait pas garder les secrets.",
+            "Je ne peux pas lui confier de secret : elle ne sait pas garder les secrets."
+          ]
+        },
+        {
+          "q": "Мы с сыном хорошо ладим, мы на одной волне.",
+          "answers": [
+            "Je m’entends bien avec mon fils, nous sommes sur la même longueur d’onde.",
+            "Mon fils et moi, nous nous entendons bien et nous sommes sur la même longueur d’onde."
+          ]
+        },
+        {
+          "q": "После ссоры я делаю первый шаг, чтобы восстановить общение.",
+          "answers": [
+            "Après une dispute, je fais le premier pas pour rétablir la communication.",
+            "Je fais le premier pas après une dispute pour rétablir la communication."
+          ]
+        },
+        {
+          "q": "Отчасти это языковой барьер.",
+          "answers": [
+            "C’est en partie la barrière de la langue.",
+            "C’est la barrière de la langue, en partie.",
+            "C’est en partie dû à la barrière de la langue."
+          ]
+        },
+        {
+          "q": "Нам нужно поддерживать хорошие отношения с близкими.",
+          "answers": [
+            "Nous devons entretenir une bonne relation avec nos proches.",
+            "Nous devons entretenir de bonnes relations avec nos proches.",
+            "Il faut que nous entretenions de bonnes relations avec nos proches."
+          ]
+        },
+        {
+          "q": "Не переживай, всё наладится. Загляни ко мне, обсудим.",
+          "answers": [
+            "Ne t’en fais pas, ça va s’arranger. Passe à la maison, on en discute.",
+            "Ne t’inquiète pas, tout va s’arranger. Passe à la maison, on en discute.",
+            "Ne t’en fais pas, tout va s’arranger. Passe à la maison, on en discute.",
+            "Ne t’inquiète pas, ça va s’arranger. Passe à la maison, on en discute."
+          ]
+        },
+        {
+          "q": "После массажа я чувствую себя очень расслабленной.",
+          "answers": [
+            "Après le massage, je me sens très détendue.",
+            "Je me sens très détendue après le massage.",
+            "Après un massage, je me sens très détendue."
+          ]
+        },
+        {
+          "q": "Мы влюбились в эти старинные часы с первого взгляда.",
+          "answers": [
+            "Nous avons eu un coup de foudre pour cette horloge ancienne.",
+            "On a eu un coup de foudre pour cette horloge ancienne.",
+            "Nous avons eu le coup de foudre pour cette horloge ancienne."
+          ]
+        },
+        {
+          "q": "Мне очень жаль это читать. (Говорит женщина.)",
+          "answers": [
+            "Je suis désolée de lire ça.",
+            "Je suis désolée de lire cela.",
+            "Je suis vraiment désolée de lire ça."
+          ]
+        },
+        {
+          "q": "Они ссорятся, но хотят договориться.",
+          "answers": [
+            "Ils se disputent, mais ils veulent se mettre d’accord.",
+            "Elles se disputent, mais elles veulent se mettre d’accord."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "a-lui-leur",
+      "title": "À + человек: lui и leur",
+      "rules": [
+        "С parler à, répondre à, écrire à, téléphoner à, faire confiance à и donner à заменяйте адресата на lui в единственном числе или leur во множественном. Ставьте местоимение перед тем глаголом, к которому оно относится, в том числе перед инфинитивом."
+      ],
+      "examples": [
+        [
+          "Il [[leur]] répond.",
+          "Он им отвечает."
+        ],
+        [
+          "Elle va [[leur]] écrire.",
+          "Она им напишет."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "À + человек: lui и leur",
+          "text": "С parler à, répondre à, écrire à, téléphoner à, faire confiance à и donner à заменяйте адресата на lui в единственном числе или leur во множественном. Ставьте местоимение перед тем глаголом, к которому оно относится, в том числе перед инфинитивом.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il [[leur]] répond.",
+              "Он им отвечает."
+            ],
+            [
+              "Elle va [[leur]] écrire.",
+              "Она им напишет."
+            ],
+            [
+              "Elle [[lui]] téléphone tous les soirs.",
+              "Она звонит ей каждый вечер."
+            ],
+            [
+              "Je [[leur]] fais confiance.",
+              "Я им доверяю."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "À + человек: lui и leur",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Один человек",
+                  "lui"
+                ],
+                [
+                  "Несколько человек",
+                  "leur"
+                ],
+                [
+                  "Перед инфинитивом",
+                  "Elle va leur écrire."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "adressee",
+          "title": "Кому?",
+          "instruction": "Замените дополнение в скобках местоимением и запишите всю фразу. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Elle téléphone [à sa mère] tous les soirs.",
+              "answers": [
+                "Elle lui téléphone tous les soirs."
+              ]
+            },
+            {
+              "q": "Le professeur répond [aux étudiants].",
+              "answers": [
+                "Le professeur leur répond."
+              ]
+            },
+            {
+              "q": "Je fais confiance [à mes collègues].",
+              "answers": [
+                "Je leur fais confiance."
+              ]
+            },
+            {
+              "q": "Elle va écrire [à ses parents].",
+              "answers": [
+                "Elle va leur écrire."
+              ]
+            },
+            {
+              "q": "Nous parlons [à notre voisine].",
+              "answers": [
+                "Nous lui parlons."
+              ]
+            },
+            {
+              "q": "Il a écrit [à ses amis].",
+              "answers": [
+                "Il leur a écrit."
+              ]
+            },
+            {
+              "q": "Vous répondez [à votre sœur] ?",
+              "answers": [
+                "Vous lui répondez ?",
+                "Lui répondez-vous ?",
+                "Est-ce que vous lui répondez ?"
+              ]
+            },
+            {
+              "q": "Вы собираетесь им позвонить. Выберите фразу.",
+              "answers": [
+                "Vous allez leur téléphoner."
+              ],
+              "options": [
+                "Vous leur allez téléphoner.",
+                "Vous allez leur téléphoner.",
+                "Vous allez lui téléphoner."
+              ]
+            },
+            {
+              "q": "Переведите «Я ей отвечаю».",
+              "answers": [
+                "Je lui réponds."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она хочет ему написать».",
+              "pieces": [
+                "Elle veut",
+                "lui",
+                "écrire."
+              ],
+              "answers": [
+                "Elle veut lui écrire."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-tonique",
+      "title": "À + человек: ударное местоимение",
+      "rules": [
+        "При s’adresser à, s’opposer à, se fier à, se confier à, s’intéresser à, penser à, tenir à и faire attention à сохраняйте à перед ударным местоимением после глагола."
+      ],
+      "examples": [
+        [
+          "Il s’adresse [[à elle]].",
+          "Он обращается к ней."
+        ],
+        [
+          "Tu peux te fier [[à elle]].",
+          "Ты можешь на неё положиться."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "À + человек: ударное местоимение",
+          "text": "При s’adresser à, s’opposer à, se fier à, se confier à, s’intéresser à, penser à, tenir à и faire attention à сохраняйте à перед ударным местоимением после глагола.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il s’adresse [[à elle]].",
+              "Он обращается к ней."
+            ],
+            [
+              "Tu peux te fier [[à elle]].",
+              "Ты можешь на неё положиться."
+            ],
+            [
+              "Je pense [[à elle]].",
+              "Я думаю о ней."
+            ],
+            [
+              "Il se confie [[à lui]].",
+              "Он делится с ним сокровенным."
+            ],
+            [
+              "Il tient [[à elle]].",
+              "Она ему дорога."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "À + человек: ударное местоимение",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Я / ты",
+                  "à moi / à toi"
+                ],
+                [
+                  "Он / она",
+                  "à lui / à elle"
+                ],
+                [
+                  "Мы / вы",
+                  "à nous / à vous"
+                ],
+                [
+                  "Они",
+                  "à eux / à elles"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "personne-a",
+          "title": "О ком или к кому?",
+          "instruction": "Замените дополнение в скобках конструкцией à + ударное местоимение. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Il se confie [à son meilleur ami].",
+              "answers": [
+                "Il se confie à lui."
+              ]
+            },
+            {
+              "q": "Il tient [à sa grand-mère].",
+              "answers": [
+                "Il tient à elle."
+              ]
+            },
+            {
+              "q": "Je pense [à mon frère].",
+              "answers": [
+                "Je pense à lui."
+              ]
+            },
+            {
+              "q": "Tu peux te fier [à ta sœur].",
+              "answers": [
+                "Tu peux te fier à elle."
+              ]
+            },
+            {
+              "q": "Il s’adresse [à sa voisine].",
+              "answers": [
+                "Il s’adresse à elle."
+              ]
+            },
+            {
+              "q": "Elle s’intéresse [à ses ancêtres].",
+              "answers": [
+                "Elle s’intéresse à eux."
+              ]
+            },
+            {
+              "q": "Nous nous opposons [à nos voisins].",
+              "answers": [
+                "Nous nous opposons à eux."
+              ]
+            },
+            {
+              "q": "Обе сестры могут выслушать вас. Как сказать «Я доверяюсь им»?",
+              "answers": [
+                "Je me confie à elles."
+              ],
+              "options": [
+                "Je leur confie.",
+                "Je me confie à elles.",
+                "Je m’y confie."
+              ]
+            },
+            {
+              "q": "Переведите «Я думаю о них» (о подругах).",
+              "answers": [
+                "Je pense à elles."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы дорожим ею».",
+              "pieces": [
+                "Nous",
+                "tenons",
+                "à elle."
+              ],
+              "answers": [
+                "Nous tenons à elle."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a-y",
+      "title": "À + предмет или мысль: y",
+      "rules": [
+        "Заменяйте дополнение с à на y перед глаголом, когда речь о предмете, теме или решении. При местоименном глаголе y следует за возвратным местоимением. Для человека сохраняйте конструкцию, которую требует глагол."
+      ],
+      "examples": [
+        [
+          "Paul ne [[s’y]] oppose plus.",
+          "Поль больше не возражает против этого."
+        ],
+        [
+          "Il [[y]] tient beaucoup.",
+          "Он этим очень дорожит."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "À + предмет или мысль: y",
+          "text": "Заменяйте дополнение с à на y перед глаголом, когда речь о предмете, теме или решении. При местоименном глаголе y следует за возвратным местоимением. Для человека сохраняйте конструкцию, которую требует глагол.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Paul ne [[s’y]] oppose plus.",
+              "Поль больше не возражает против этого."
+            ],
+            [
+              "Il [[y]] tient beaucoup.",
+              "Он этим очень дорожит."
+            ],
+            [
+              "Nous [[y]] pensons souvent.",
+              "Мы часто об этом думаем."
+            ],
+            [
+              "Elle [[s’y]] intéresse.",
+              "Она этим интересуется."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "À + предмет или мысль: y",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Предмет, идея",
+                  "à cette décision → y"
+                ],
+                [
+                  "Местоименный глагол",
+                  "Il s’y oppose."
+                ],
+                [
+                  "Перед инфинитивом",
+                  "Il va y penser."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "chose-a",
+          "title": "Замените дополнение на y",
+          "instruction": "Замените дополнение в скобках на y и запишите фразу. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Nous pensons souvent [à nos vacances].",
+              "answers": [
+                "Nous y pensons souvent."
+              ]
+            },
+            {
+              "q": "Elle s’intéresse [à la peinture].",
+              "answers": [
+                "Elle s’y intéresse."
+              ]
+            },
+            {
+              "q": "Paul ne s’oppose plus [à cette décision].",
+              "answers": [
+                "Paul ne s’y oppose plus."
+              ]
+            },
+            {
+              "q": "Il tient beaucoup [à cette photo].",
+              "answers": [
+                "Il y tient beaucoup."
+              ]
+            },
+            {
+              "q": "Je pense [à cette dispute].",
+              "answers": [
+                "J’y pense."
+              ]
+            },
+            {
+              "q": "Ils s’opposent [à ce projet].",
+              "answers": [
+                "Ils s’y opposent."
+              ]
+            },
+            {
+              "q": "Elle fait attention [à la tension dans les relations].",
+              "answers": [
+                "Elle y fait attention."
+              ]
+            },
+            {
+              "q": "Увидев старинные часы, вы хотите сказать, что он ими дорожит.",
+              "answers": [
+                "Il y tient."
+              ],
+              "options": [
+                "Il tient à lui.",
+                "Il en tient.",
+                "Il y tient."
+              ]
+            },
+            {
+              "q": "Переведите «Мы об этом подумаем». Используйте futur proche.",
+              "answers": [
+                "Nous allons y penser.",
+                "On va y penser."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я этим интересуюсь».",
+              "pieces": [
+                "Je",
+                "m’y",
+                "intéresse."
+              ],
+              "answers": [
+                "Je m’y intéresse."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-tonique",
+      "title": "De + человек: ударное местоимение",
+      "rules": [
+        "Сохраняйте de перед ударным местоимением после глагола, если дополнение называет человека. Перед eux и elles пишите d’."
+      ],
+      "examples": [
+        [
+          "Je me souviens [[d’eux]].",
+          "Я помню о них."
+        ],
+        [
+          "Il se méfie [[de lui]].",
+          "Он ему не доверяет."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De + человек: ударное местоимение",
+          "text": "Сохраняйте de перед ударным местоимением после глагола, если дополнение называет человека. Перед eux и elles пишите d’.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je me souviens [[d’eux]].",
+              "Я помню о них."
+            ],
+            [
+              "Il se méfie [[de lui]].",
+              "Он ему не доверяет."
+            ],
+            [
+              "Nous parlons [[de lui]].",
+              "Мы говорим о нём."
+            ],
+            [
+              "Vous vous méfiez [[d’eux]] ?",
+              "Вы им не доверяете?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "De + человек: ударное местоимение",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Я / ты",
+                  "de moi / de toi"
+                ],
+                [
+                  "Он / она",
+                  "de lui / d’elle"
+                ],
+                [
+                  "Мы / вы",
+                  "de nous / de vous"
+                ],
+                [
+                  "Они",
+                  "d’eux / d’elles"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "personne-de",
+          "title": "О ком идёт речь?",
+          "instruction": "Замените дополнение в скобках конструкцией de + ударное местоимение. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Je me souviens [de mon grand-père].",
+              "answers": [
+                "Je me souviens de lui."
+              ]
+            },
+            {
+              "q": "Vous vous méfiez [de vos voisins] ?",
+              "answers": [
+                "Vous vous méfiez d’eux ?",
+                "Vous méfiez-vous d’eux ?",
+                "Est-ce que vous vous méfiez d’eux ?"
+              ]
+            },
+            {
+              "q": "Il se méfie [de cet homme].",
+              "answers": [
+                "Il se méfie de lui."
+              ]
+            },
+            {
+              "q": "Nous parlons [de Paul].",
+              "answers": [
+                "Nous parlons de lui.",
+                "On parle de lui."
+              ]
+            },
+            {
+              "q": "Elle parle [de ses sœurs].",
+              "answers": [
+                "Elle parle d’elles."
+              ]
+            },
+            {
+              "q": "Je me souviens [de mon arrière-grand-mère].",
+              "answers": [
+                "Je me souviens d’elle."
+              ]
+            },
+            {
+              "q": "Ils parlent [de leurs anciennes voisines] à leur fils.",
+              "answers": [
+                "Ils parlent d’elles à leur fils."
+              ]
+            },
+            {
+              "q": "Речь о подруге. Как сказать «Я говорю о ней»?",
+              "answers": [
+                "Je parle d’elle."
+              ],
+              "options": [
+                "Je lui parle.",
+                "Je parle d’elle.",
+                "Je parle d’eux."
+              ]
+            },
+            {
+              "q": "Переведите «Он помнит о них» (о предках).",
+              "answers": [
+                "Il se souvient d’eux."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы ей не доверяем», используя se méfier.",
+              "pieces": [
+                "Nous",
+                "nous méfions",
+                "d’elle."
+              ],
+              "answers": [
+                "Nous nous méfions d’elle."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-en",
+      "title": "De + предмет или мысль: en",
+      "rules": [
+        "С parler de, se souvenir de и avoir besoin de заменяйте предмет или мысль на en перед глаголом. В возвратной форме пишите m’en, t’en, s’en."
+      ],
+      "examples": [
+        [
+          "Je [[m’en]] souviens.",
+          "Я это помню."
+        ],
+        [
+          "Nous [[en]] parlons.",
+          "Мы об этом говорим."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De + предмет или мысль: en",
+          "text": "С parler de, se souvenir de и avoir besoin de заменяйте предмет или мысль на en перед глаголом. В возвратной форме пишите m’en, t’en, s’en.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[m’en]] souviens.",
+              "Я это помню."
+            ],
+            [
+              "Nous [[en]] parlons.",
+              "Мы об этом говорим."
+            ],
+            [
+              "Nous [[en]] avons besoin.",
+              "Нам это нужно."
+            ],
+            [
+              "Tu [[en]] as besoin ?",
+              "Тебе это нужно?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "De + предмет или мысль: en",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "parler de ce projet",
+                  "en parler"
+                ],
+                [
+                  "se souvenir de la fête",
+                  "s’en souvenir"
+                ],
+                [
+                  "avoir besoin de vos conseils",
+                  "en avoir besoin"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "chose-de",
+          "title": "О чём идёт речь?",
+          "instruction": "Замените дополнение в скобках на en. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Tu as besoin [de cette voiture] ?",
+              "answers": [
+                "Tu en as besoin ?",
+                "En as-tu besoin ?",
+                "Est-ce que tu en as besoin ?"
+              ]
+            },
+            {
+              "q": "Ils parlent [de leur voyage].",
+              "answers": [
+                "Ils en parlent."
+              ]
+            },
+            {
+              "q": "Je me souviens [de cette fête].",
+              "answers": [
+                "Je m’en souviens."
+              ]
+            },
+            {
+              "q": "Nous parlons [du projet].",
+              "answers": [
+                "Nous en parlons."
+              ]
+            },
+            {
+              "q": "Nous avons besoin [de vos conseils].",
+              "answers": [
+                "Nous en avons besoin."
+              ]
+            },
+            {
+              "q": "Elle parle [de la dispute].",
+              "answers": [
+                "Elle en parle."
+              ]
+            },
+            {
+              "q": "Il se souvient [de cette confidence].",
+              "answers": [
+                "Il s’en souvient."
+              ]
+            },
+            {
+              "q": "Вы имеете в виду проект. Как сказать «Мы хотим об этом поговорить»?",
+              "answers": [
+                "Nous voulons en parler."
+              ],
+              "options": [
+                "Nous en voulons parler.",
+                "Nous voulons en parler.",
+                "Nous voulons parler de lui."
+              ]
+            },
+            {
+              "q": "Переведите «Она об этом помнит», используя se souvenir.",
+              "answers": [
+                "Elle s’en souvient."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мне это нужно».",
+              "pieces": [
+                "J’en",
+                "ai",
+                "besoin."
+              ],
+              "answers": [
+                "J’en ai besoin."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-quantite",
+      "title": "En при указании количества",
+      "rules": [
+        "En может заменять существительное, обозначающее людей, если вы сообщаете их количество. Ставьте en перед глаголом, а числительное оставляйте после него."
+      ],
+      "examples": [
+        [
+          "J’[[en]] ai deux.",
+          "У меня их две (о сёстрах)."
+        ],
+        [
+          "Oui, j’[[en]] ai trois.",
+          "Да, у меня их трое (о детях)."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "En при указании количества",
+          "text": "En может заменять существительное, обозначающее людей, если вы сообщаете их количество. Ставьте en перед глаголом, а числительное оставляйте после него.",
+          "kind": "rule",
+          "examples": [
+            [
+              "J’[[en]] ai deux.",
+              "У меня их две (о сёстрах)."
+            ],
+            [
+              "Oui, j’[[en]] ai trois.",
+              "Да, у меня их трое (о детях)."
+            ],
+            [
+              "Nous [[en]] avons trois.",
+              "У нас их трое (о детях)."
+            ],
+            [
+              "Elle [[en]] a deux.",
+              "У неё их двое (о детях)."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "En при указании количества",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Существительное с количеством",
+                  "deux sœurs → J’en ai deux."
+                ],
+                [
+                  "Вопрос с des",
+                  "Vous avez des enfants ? → Oui, j’en ai trois."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantites",
+          "title": "Сколько их?",
+          "instruction": "Замените существительное на en и сохраните количество. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Nous avons trois enfants.",
+              "answers": [
+                "Nous en avons trois.",
+                "On en a trois."
+              ]
+            },
+            {
+              "q": "J’ai deux sœurs.",
+              "answers": [
+                "J’en ai deux."
+              ]
+            },
+            {
+              "q": "Elle a deux frères.",
+              "answers": [
+                "Elle en a deux."
+              ]
+            },
+            {
+              "q": "Il a trois photos.",
+              "answers": [
+                "Il en a trois."
+              ]
+            },
+            {
+              "q": "Vous avez des enfants ? Ответьте утвердительно: трое.",
+              "answers": [
+                "Oui, j’en ai trois.",
+                "Oui, nous en avons trois.",
+                "Oui, on en a trois."
+              ]
+            },
+            {
+              "q": "Combien de secrets a-t-elle confiés à sa sœur ? Ответьте от третьего лица: два.",
+              "answers": [
+                "Elle en a confié deux à sa sœur.",
+                "Elle en a confié deux."
+              ]
+            },
+            {
+              "q": "Tu as deux photos de famille ? Ответьте утвердительно с en.",
+              "answers": [
+                "Oui, j’en ai deux."
+              ]
+            },
+            {
+              "q": "Вы хотите сказать, что у них три фотографии.",
+              "answers": [
+                "Ils en ont trois."
+              ],
+              "options": [
+                "Ils les ont trois.",
+                "Ils ont en trois.",
+                "Ils en ont trois."
+              ]
+            },
+            {
+              "q": "Переведите «У меня их три» (о фотографиях).",
+              "answers": [
+                "J’en ai trois."
+              ]
+            },
+            {
+              "q": "Соберите фразу «У вас их два» (о документах).",
+              "pieces": [
+                "Vous",
+                "en avez",
+                "deux."
+              ],
+              "answers": [
+                "Vous en avez deux."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cod",
+      "title": "Прямое дополнение: le, la, l’, les",
+      "rules": [
+        "Если дополнение присоединяется без предлога, ставьте перед глаголом le или la для единственного числа и les для множественного. Перед гласной le и la сокращаются до l’."
+      ],
+      "examples": [
+        [
+          "Je [[le]] montre.",
+          "Я показываю его (рисунок)."
+        ],
+        [
+          "Je [[la]] garde.",
+          "Я храню её (фотографию)."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Прямое дополнение: le, la, l’, les",
+          "text": "Если дополнение присоединяется без предлога, ставьте перед глаголом le или la для единственного числа и les для множественного. Перед гласной le и la сокращаются до l’.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[le]] montre.",
+              "Я показываю его (рисунок)."
+            ],
+            [
+              "Je [[la]] garde.",
+              "Я храню её (фотографию)."
+            ],
+            [
+              "Je [[l’]]écoute.",
+              "Я слушаю её."
+            ],
+            [
+              "Je [[les]] montre.",
+              "Я показываю их (фотографии)."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Прямое дополнение: le, la, l’, les",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской род",
+                  "le"
+                ],
+                [
+                  "Женский род",
+                  "la"
+                ],
+                [
+                  "Единственное число перед гласной",
+                  "l’"
+                ],
+                [
+                  "Множественное число",
+                  "les"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "objet-direct",
+          "title": "Замените прямое дополнение",
+          "instruction": "Замените дополнение в скобках на le, la, l’ или les. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Je montre [mon dessin].",
+              "answers": [
+                "Je le montre."
+              ]
+            },
+            {
+              "q": "Elle garde [la photo].",
+              "answers": [
+                "Elle la garde."
+              ]
+            },
+            {
+              "q": "Nous écoutons [nos enfants].",
+              "answers": [
+                "Nous les écoutons.",
+                "On les écoute."
+              ]
+            },
+            {
+              "q": "Il salue [sa voisine].",
+              "answers": [
+                "Il la salue."
+              ]
+            },
+            {
+              "q": "Vous écoutez [votre sœur] ?",
+              "answers": [
+                "Vous l’écoutez ?",
+                "L’écoutez-vous ?",
+                "Est-ce que vous l’écoutez ?"
+              ]
+            },
+            {
+              "q": "Elle félicite [son fils].",
+              "answers": [
+                "Elle le félicite."
+              ]
+            },
+            {
+              "q": "Je veux montrer [les photos].",
+              "answers": [
+                "Je veux les montrer."
+              ]
+            },
+            {
+              "q": "Вы показываете старинные часы. Как сказать «Я показываю их» (une horloge)?",
+              "answers": [
+                "Je la montre."
+              ],
+              "options": [
+                "Je lui montre.",
+                "Je le montre.",
+                "Je la montre."
+              ]
+            },
+            {
+              "q": "Переведите «Я храню их» (о секретах).",
+              "answers": [
+                "Je les garde."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она его слушает».",
+              "pieces": [
+                "Elle",
+                "l’écoute."
+              ],
+              "answers": [
+                "Elle l’écoute."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deux-pronoms",
+      "title": "Два местоимения: le lui, les leur",
+      "rules": [
+        "Если прямое дополнение заменено на le, la или les, а адресат на lui или leur, сначала ставьте прямое местоимение, затем местоимение адресата. Оба стоят перед глаголом."
+      ],
+      "examples": [
+        [
+          "Je [[le lui]] montre.",
+          "Я показываю его ей (рисунок)."
+        ],
+        [
+          "Je [[les leur]] montre.",
+          "Я показываю их им (фотографии)."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Два местоимения: le lui, les leur",
+          "text": "Если прямое дополнение заменено на le, la или les, а адресат на lui или leur, сначала ставьте прямое местоимение, затем местоимение адресата. Оба стоят перед глаголом.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[le lui]] montre.",
+              "Я показываю его ей (рисунок)."
+            ],
+            [
+              "Je [[les leur]] montre.",
+              "Я показываю их им (фотографии)."
+            ],
+            [
+              "Elle [[la lui]] montre.",
+              "Она показывает её ему (фотографию)."
+            ],
+            [
+              "Il va [[le leur]] confier.",
+              "Он доверит его им (секрет)."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Два местоимения: le lui, les leur",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Прямое дополнение",
+                  "le, la, les"
+                ],
+                [
+                  "Косвенное дополнение",
+                  "lui, leur"
+                ],
+                [
+                  "Порядок",
+                  "Je le lui montre. / Je les leur montre."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ordre-pronoms",
+          "title": "Что и кому?",
+          "instruction": "Замените оба дополнения в скобках местоимениями. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Je montre [mon dessin] [à ma mère].",
+              "answers": [
+                "Je le lui montre."
+              ]
+            },
+            {
+              "q": "Je montre [les photos] [à mes amis].",
+              "answers": [
+                "Je les leur montre."
+              ]
+            },
+            {
+              "q": "Elle confie [son secret] [à sa sœur].",
+              "answers": [
+                "Elle le lui confie."
+              ]
+            },
+            {
+              "q": "Il montre [la photo] [à ses parents].",
+              "answers": [
+                "Il la leur montre."
+              ]
+            },
+            {
+              "q": "Nous donnons [ces documents] [à notre voisin].",
+              "answers": [
+                "Nous les lui donnons.",
+                "On les lui donne."
+              ]
+            },
+            {
+              "q": "Vous montrez [cette horloge] [aux anciens élèves] ?",
+              "answers": [
+                "Vous la leur montrez ?",
+                "La leur montrez-vous ?",
+                "Est-ce que vous la leur montrez ?"
+              ]
+            },
+            {
+              "q": "Tu vas montrer [les photos] [à ta sœur].",
+              "answers": [
+                "Tu vas les lui montrer."
+              ]
+            },
+            {
+              "q": "Вы показываете фотографии соседям. Выберите порядок местоимений.",
+              "answers": [
+                "Je les leur montre."
+              ],
+              "options": [
+                "Je leur les montre.",
+                "Je les leur montre.",
+                "Je le leur montre."
+              ]
+            },
+            {
+              "q": "Переведите «Он доверяет ей этот секрет». Используйте confier и замените оба дополнения местоимениями.",
+              "answers": [
+                "Il le lui confie."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она показывает её им» (о фотографии).",
+              "pieces": [
+                "Elle",
+                "la leur",
+                "montre."
+              ],
+              "answers": [
+                "Elle la leur montre."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leur-formes",
+      "title": "Leur и leurs",
+      "rules": [
+        "Местоимение leur означает «им», стоит перед глаголом и всегда пишется без s. Притяжательное leur или leurs стоит перед существительным и согласуется с ним в числе."
+      ],
+      "examples": [
+        [
+          "Je [[leur]] parle.",
+          "Я с ними разговариваю."
+        ],
+        [
+          "Il [[leur]] a écrit.",
+          "Он им написал."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Leur и leurs",
+          "text": "Местоимение leur означает «им», стоит перед глаголом и всегда пишется без s. Притяжательное leur или leurs стоит перед существительным и согласуется с ним в числе.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[leur]] parle.",
+              "Я с ними разговариваю."
+            ],
+            [
+              "Il [[leur]] a écrit.",
+              "Он им написал."
+            ],
+            [
+              "[[Leur]] maison.",
+              "Их дом."
+            ],
+            [
+              "[[Leurs]] enfants.",
+              "Их дети."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Leur и leurs",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Им, перед глаголом",
+                  "leur"
+                ],
+                [
+                  "Их + единственное число",
+                  "leur maison"
+                ],
+                [
+                  "Их + множественное число",
+                  "leurs parents"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "choisir-leur",
+          "title": "Leur или leurs?",
+          "instruction": "Впишите форму. Если пропусков два, запишите формы по порядку через точку с запятой. В последних заданиях выберите или соберите фразу.",
+          "items": [
+            {
+              "q": "Mes voisins ont vendu ___ maison.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "J’ai rencontré mes amis et je ___ ai donné ___ cadeaux.",
+              "answers": [
+                "leur ; leurs"
+              ]
+            },
+            {
+              "q": "Les parents doivent écouter ___ enfants.",
+              "answers": [
+                "leurs"
+              ]
+            },
+            {
+              "q": "Quand mes sœurs m’appellent, je ___ raconte tout.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Ils ont perdu ___ clés et ___ papiers.",
+              "answers": [
+                "leurs ; leurs"
+              ]
+            },
+            {
+              "q": "Ce sont mes élèves : je ___ explique la grammaire.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Elle va ___ téléphoner demain.",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Ils montrent ___ photos de famille.",
+              "answers": [
+                "leurs"
+              ]
+            },
+            {
+              "q": "Вы пишете их родителям. Выберите фразу.",
+              "answers": [
+                "J’écris à leurs parents."
+              ],
+              "options": [
+                "J’écris à leur parents.",
+                "J’écris à leurs parents.",
+                "Je leurs écris."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я им доверяю».",
+              "pieces": [
+                "Je",
+                "leur",
+                "fais confiance."
+              ],
+              "answers": [
+                "Je leur fais confiance."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passif",
+      "title": "Пассив в passé composé",
+      "rules": [
+        "Ставьте a été или ont été по числу подлежащего, затем причастие. Согласуйте причастие с подлежащим в роде и числе."
+      ],
+      "examples": [
+        [
+          "Beaucoup de documents [[ont été détruits]].",
+          "Много документов было уничтожено."
+        ],
+        [
+          "Les archives [[ont été détruites]].",
+          "Архивы были уничтожены."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Пассив в passé composé",
+          "text": "Ставьте a été или ont été по числу подлежащего, затем причастие. Согласуйте причастие с подлежащим в роде и числе.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Beaucoup de documents [[ont été détruits]].",
+              "Много документов было уничтожено."
+            ],
+            [
+              "Les archives [[ont été détruites]].",
+              "Архивы были уничтожены."
+            ],
+            [
+              "Les photos [[ont été supprimées]].",
+              "Фотографии были удалены."
+            ],
+            [
+              "La maison [[a été construite]] au XIXe siècle.",
+              "Дом был построен в XIX веке."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Пассив в passé composé",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской род, единственное число",
+                  "Le document a été détruit."
+                ],
+                [
+                  "Женский род, единственное число",
+                  "La photo a été détruite."
+                ],
+                [
+                  "Мужской род, множественное число",
+                  "Les documents ont été détruits."
+                ],
+                [
+                  "Женский род, множественное число",
+                  "Les photos ont été détruites."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "accord-passif",
+          "title": "Образуйте пассив",
+          "instruction": "Поставьте глагол в пассив в passé composé и запишите всю фразу. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "Beaucoup d’archives (détruire) pendant la guerre.",
+              "answers": [
+                "Beaucoup d’archives ont été détruites pendant la guerre."
+              ]
+            },
+            {
+              "q": "Ces documents (supprimer) par l’administration.",
+              "answers": [
+                "Ces documents ont été supprimés par l’administration."
+              ]
+            },
+            {
+              "q": "Cette horloge (fabriquer) au XIXe siècle.",
+              "answers": [
+                "Cette horloge a été fabriquée au XIXe siècle."
+              ]
+            },
+            {
+              "q": "Les anciens élèves (inviter) à la fête.",
+              "answers": [
+                "Les anciens élèves ont été invités à la fête."
+              ]
+            },
+            {
+              "q": "La décision (prendre) hier soir.",
+              "answers": [
+                "La décision a été prise hier soir."
+              ]
+            },
+            {
+              "q": "Les photos de famille (garder) par ma grand-mère.",
+              "answers": [
+                "Les photos de famille ont été gardées par ma grand-mère."
+              ]
+            },
+            {
+              "q": "Les lettres (détruire).",
+              "answers": [
+                "Les lettres ont été détruites."
+              ]
+            },
+            {
+              "q": "Фотографию удалили. Выберите форму пассива.",
+              "answers": [
+                "La photo a été supprimée."
+              ],
+              "options": [
+                "La photo a été supprimé.",
+                "La photo a été supprimée.",
+                "La photo ont été supprimées."
+              ]
+            },
+            {
+              "q": "Переведите в пассиве «Документ был уничтожен».",
+              "answers": [
+                "Le document a été détruit.",
+                "Un document a été détruit."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Дом был построен в XIX веке».",
+              "pieces": [
+                "La maison",
+                "a été construite",
+                "au XIXe siècle."
+              ],
+              "answers": [
+                "La maison a été construite au XIXe siècle."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personne",
+      "title": "Отрицание с personne",
+      "rules": [
+        "Ставьте ne перед спрягаемым глаголом. Если personne означает «никого», ставьте его после глагола, инфинитива или причастия, к которому оно относится. Если personne означает «никто» и служит подлежащим, ставьте его в начало фразы. В обеих конструкциях pas опускается."
+      ],
+      "examples": [
+        [
+          "Je [[n’]]ai envie de voir [[personne]].",
+          "Я никого не хочу видеть."
+        ],
+        [
+          "Je [[n’]]ai vu [[personne]].",
+          "Я никого не видел."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицание с personne",
+          "text": "Ставьте ne перед спрягаемым глаголом. Если personne означает «никого», ставьте его после глагола, инфинитива или причастия, к которому оно относится. Если personne означает «никто» и служит подлежащим, ставьте его в начало фразы. В обеих конструкциях pas опускается.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[n’]]ai envie de voir [[personne]].",
+              "Я никого не хочу видеть."
+            ],
+            [
+              "Je [[n’]]ai vu [[personne]].",
+              "Я никого не видел."
+            ],
+            [
+              "[[Personne ne]] m’a appelé.",
+              "Мне никто не позвонил."
+            ],
+            [
+              "Je [[ne]] salue [[personne]].",
+              "Я ни с кем не здороваюсь."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Отрицание с personne",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Никто, подлежащее",
+                  "Personne ne m’a appelé."
+                ],
+                [
+                  "Никого, после причастия",
+                  "Je n’ai vu personne."
+                ],
+                [
+                  "Никого, после инфинитива",
+                  "Je n’ai envie de voir personne."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negation-personne",
+          "title": "Никто или никого?",
+          "instruction": "Преобразуйте утверждения, используя personne. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "J’ai vu quelqu’un. → Я никого не видел.",
+              "answers": [
+                "Je n’ai vu personne."
+              ]
+            },
+            {
+              "q": "Quelqu’un m’a appelé. → Мне никто не позвонил.",
+              "answers": [
+                "Personne ne m’a appelé."
+              ]
+            },
+            {
+              "q": "J’ai envie de voir quelqu’un. → Я никого не хочу видеть. Сохраните avoir envie de.",
+              "answers": [
+                "Je n’ai envie de voir personne."
+              ]
+            },
+            {
+              "q": "Elle veut saluer quelqu’un. → Она не хочет ни с кем здороваться.",
+              "answers": [
+                "Elle ne veut saluer personne."
+              ]
+            },
+            {
+              "q": "Il a félicité quelqu’un. → Он никого не поздравил.",
+              "answers": [
+                "Il n’a félicité personne."
+              ]
+            },
+            {
+              "q": "Quelqu’un leur a répondu. → Никто им не ответил.",
+              "answers": [
+                "Personne ne leur a répondu."
+              ]
+            },
+            {
+              "q": "J’écoute quelqu’un. → Я никого не слушаю.",
+              "answers": [
+                "Je n’écoute personne."
+              ]
+            },
+            {
+              "q": "На ваше сообщение никто не ответил. Выберите фразу.",
+              "answers": [
+                "Personne ne m’a répondu."
+              ],
+              "options": [
+                "Personne ne m’a répondu.",
+                "Personne ne m’a pas répondu.",
+                "Je n’ai répondu à personne."
+              ]
+            },
+            {
+              "q": "Переведите «Я никого не хочу видеть».",
+              "answers": [
+                "Je ne veux voir personne.",
+                "Je n’ai envie de voir personne."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она никого не видела».",
+              "pieces": [
+                "Elle",
+                "n’a vu",
+                "personne."
+              ],
+              "answers": [
+                "Elle n’a vu personne."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "title": "Dont с avoir besoin de",
+      "rules": [
+        "В придаточной части dont заменяет de с существительным, от которого зависит avoir besoin. Дополнительное de или en в этой части не требуется."
+      ],
+      "examples": [
+        [
+          "des objets [[dont]] ils n’ont pas besoin",
+          "вещи, которые им не нужны"
+        ],
+        [
+          "les conseils [[dont]] nous avons besoin",
+          "советы, которые нам нужны"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Dont с avoir besoin de",
+          "text": "В придаточной части dont заменяет de с существительным, от которого зависит avoir besoin. Дополнительное de или en в этой части не требуется.",
+          "kind": "rule",
+          "examples": [
+            [
+              "des objets [[dont]] ils n’ont pas besoin",
+              "вещи, которые им не нужны"
+            ],
+            [
+              "les conseils [[dont]] nous avons besoin",
+              "советы, которые нам нужны"
+            ],
+            [
+              "la voiture [[dont]] tu as besoin",
+              "машина, которая тебе нужна"
+            ],
+            [
+              "les documents [[dont]] elle a besoin",
+              "документы, которые ей нужны"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Dont с avoir besoin de",
+              "columns": [
+                {
+                  "label": "Условие"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Самостоятельная фраза",
+                  "Ils n’ont pas besoin de ces objets."
+                ],
+                [
+                  "Относительная конструкция",
+                  "des objets dont ils n’ont pas besoin"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "relatif-dont",
+          "title": "Что вам нужно?",
+          "instruction": "Соедините части с dont. В последних заданиях выберите, переведите или соберите ответ.",
+          "items": [
+            {
+              "q": "les objets + Ils n’ont pas besoin de ces objets.",
+              "answers": [
+                "les objets dont ils n’ont pas besoin"
+              ]
+            },
+            {
+              "q": "les conseils + Nous avons besoin de ces conseils.",
+              "answers": [
+                "les conseils dont nous avons besoin"
+              ]
+            },
+            {
+              "q": "la voiture + Tu as besoin de cette voiture.",
+              "answers": [
+                "la voiture dont tu as besoin"
+              ]
+            },
+            {
+              "q": "les documents + Elle a besoin de ces documents.",
+              "answers": [
+                "les documents dont elle a besoin"
+              ]
+            },
+            {
+              "q": "la photo + J’ai besoin de cette photo.",
+              "answers": [
+                "la photo dont j’ai besoin"
+              ]
+            },
+            {
+              "q": "les papiers + Vous n’avez pas besoin de ces papiers.",
+              "answers": [
+                "les papiers dont vous n’avez pas besoin"
+              ]
+            },
+            {
+              "q": "Voilà les photos. Ils ont besoin de ces photos.",
+              "answers": [
+                "Voilà les photos dont ils ont besoin."
+              ]
+            },
+            {
+              "q": "Вы нашли нужные вам документы. Как назвать их с avoir besoin?",
+              "answers": [
+                "les documents dont j’ai besoin"
+              ],
+              "options": [
+                "les documents que j’ai besoin",
+                "les documents dont j’en ai besoin",
+                "les documents dont j’ai besoin"
+              ]
+            },
+            {
+              "q": "Переведите «Вот советы, которые ему нужны», используя avoir besoin.",
+              "answers": [
+                "Voici les conseils dont il a besoin.",
+                "Voilà les conseils dont il a besoin."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Вот машина, которая нам нужна».",
+              "pieces": [
+                "Voici",
+                "la voiture",
+                "dont nous avons besoin."
+              ],
+              "answers": [
+                "Voici la voiture dont nous avons besoin."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Reprendre le dialogue",
+    "paragraphs": [
+      "Depuis leur {{0}}, deux sœurs ne se parlent plus. La cadette {{1}} à son frère et lui raconte ce qui s’est passé. « Je {{2}} encore, dit-elle en parlant de la dispute. Je {{3}}. » Son frère {{4}} répond : « {{5}}. Ça va {{6}}. {{7}}, on {{8}} discute. »",
+      "Le lendemain, les deux sœurs repensent à une photo de famille. Elles {{9}} tiennent beaucoup, mais la photo {{10}} par erreur. L’aînée en retrouve une copie et décide de {{11}}. Elle écrit à sa sœur et {{12}} montre la photo : « Tu te souviens de cette fête ? Moi, je {{13}} très bien. » La cadette lit le message et pense à sa sœur : elle pense {{14}} toute la journée.",
+      "Le soir, l’aînée parle à {{15}} parents, puis elle {{16}} montre la photo à son tour. Les deux sœurs se retrouvent enfin et {{17}} sur un point : elles veulent {{18}}. Elles retrouvent le dialogue {{19}} elles avaient besoin."
+    ],
+    "gaps": [
+      {
+        "answer": "dispute",
+        "options": [
+          "dispute",
+          "détente",
+          "confiance"
+        ]
+      },
+      {
+        "answer": "se confie",
+        "options": [
+          "se confier",
+          "se confient",
+          "se confie"
+        ]
+      },
+      {
+        "answer": "y pense",
+        "options": [
+          "pense à elle",
+          "y pense",
+          "en pense"
+        ]
+      },
+      {
+        "answer": "n’ai envie de voir personne",
+        "options": [
+          "n’ai envie de voir personne",
+          "n’ai pas envie de voir personne",
+          "n’ai envie personne de voir"
+        ]
+      },
+      {
+        "answer": "lui",
+        "options": [
+          "à elle",
+          "leur",
+          "lui"
+        ]
+      },
+      {
+        "answer": "Ne t’en fais pas",
+        "options": [
+          "Ne t’en fais personne",
+          "Ne t’en fais pas",
+          "Ne t’y fais pas"
+        ]
+      },
+      {
+        "answer": "s’arranger",
+        "options": [
+          "s’arranger",
+          "s’arrangé",
+          "s’arrange"
+        ]
+      },
+      {
+        "answer": "Passe à la maison",
+        "options": [
+          "Passes à la maison",
+          "Passe de la maison",
+          "Passe à la maison"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "le",
+          "en",
+          "y"
+        ]
+      },
+      {
+        "answer": "y",
+        "options": [
+          "y",
+          "en",
+          "lui"
+        ]
+      },
+      {
+        "answer": "a été supprimée",
+        "options": [
+          "a été supprimé",
+          "ont été supprimées",
+          "a été supprimée"
+        ]
+      },
+      {
+        "answer": "faire le premier pas",
+        "options": [
+          "rétablir de la communication",
+          "faire le premier pas",
+          "se fier de sa sœur"
+        ]
+      },
+      {
+        "answer": "lui",
+        "options": [
+          "lui",
+          "à elle",
+          "leur"
+        ]
+      },
+      {
+        "answer": "m’en souviens",
+        "options": [
+          "m’y souviens",
+          "me souviens de lui",
+          "m’en souviens"
+        ]
+      },
+      {
+        "answer": "à elle",
+        "options": [
+          "à eux",
+          "à elle",
+          "en"
+        ]
+      },
+      {
+        "answer": "leurs",
+        "options": [
+          "leurs",
+          "leur",
+          "lui"
+        ]
+      },
+      {
+        "answer": "leur",
+        "options": [
+          "leurs",
+          "les",
+          "leur"
+        ]
+      },
+      {
+        "answer": "se mettent d’accord",
+        "options": [
+          "se mettent de l’accord",
+          "se mettent d’accord",
+          "se mettent à d’accord"
+        ]
+      },
+      {
+        "answer": "rétablir la communication",
+        "options": [
+          "rétablir la communication",
+          "rétablir de la communication",
+          "rétablie la communication"
+        ]
+      },
+      {
+        "answer": "dont",
+        "options": [
+          "que",
+          "où",
+          "dont"
+        ]
+      }
+    ]
+  }
+}

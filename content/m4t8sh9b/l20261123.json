@@ -1,0 +1,1808 @@
+{
+  "id": "l20261123",
+  "date": "23 ноября",
+  "art": "street",
+  "title": "Проблемы квартала и решения",
+  "subtitle": "Вы потренируетесь описывать проблемы квартала, задавать вопросы мэрии и предлагать меры.",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 2",
+  "vocab": [
+    [
+      "le cadre de vie",
+      "условия жизни, жизненная среда"
+    ],
+    [
+      "l’amélioration du cadre de vie",
+      "улучшение условий жизни"
+    ],
+    [
+      "sécuriser les environs de l’école",
+      "обезопасить окрестности школы"
+    ],
+    [
+      "un banc public",
+      "общественная скамейка"
+    ],
+    [
+      "se reposer, faire une pause",
+      "отдохнуть, сделать передышку"
+    ],
+    [
+      "entretenir les chemins",
+      "содержать дорожки в порядке"
+    ],
+    [
+      "les fortes pluies, les vents violents",
+      "сильные дожди, сильный ветер"
+    ],
+    [
+      "apporter des améliorations",
+      "внести улучшения"
+    ],
+    [
+      "stationner sur les trottoirs",
+      "парковаться на тротуарах"
+    ],
+    [
+      "les personnes à mobilité réduite",
+      "маломобильные люди"
+    ],
+    [
+      "la police municipale",
+      "муниципальная полиция"
+    ],
+    [
+      "intervenir plus souvent",
+      "вмешиваться чаще"
+    ],
+    [
+      "faire déplacer les voitures",
+      "заставить переставить машины"
+    ],
+    [
+      "prendre ses responsabilités",
+      "взять на себя ответственность"
+    ],
+    [
+      "un mécontentement, une demande d’intervention",
+      "недовольство, просьба вмешаться"
+    ],
+    [
+      "le stationnement sauvage",
+      "беспорядочная парковка"
+    ],
+    [
+      "les véhicules de livraison",
+      "машины доставки"
+    ],
+    [
+      "un espace réservé à",
+      "место, отведённое для"
+    ],
+    [
+      "déposer des produits",
+      "выгружать товар"
+    ],
+    [
+      "bloquer la rue, circuler correctement",
+      "перекрывать улицу, нормально проезжать"
+    ],
+    [
+      "une meilleure organisation de la circulation",
+      "лучшая организация движения"
+    ],
+    [
+      "le niveau de bruit, insupportable",
+      "уровень шума, невыносимый"
+    ],
+    [
+      "les nuisances sonores",
+      "шумовое загрязнение"
+    ],
+    [
+      "un radar sonore",
+      "шумовой радар"
+    ],
+    [
+      "des contrôles après 22 h",
+      "проверки после 22:00"
+    ],
+    [
+      "respecter les règles, trouver un moyen",
+      "соблюдать правила, найти способ"
+    ],
+    [
+      "lancer une pétition",
+      "запустить петицию"
+    ],
+    [
+      "sécuriser les passages piétons",
+      "обезопасить пешеходные переходы"
+    ],
+    [
+      "un ralentisseur",
+      "лежачий полицейский"
+    ],
+    [
+      "les parents d’élèves",
+      "родители учеников"
+    ],
+    [
+      "décider d’aménagements",
+      "принять решение о благоустройстве"
+    ],
+    [
+      "traverser sans surveillance",
+      "переходить без присмотра"
+    ],
+    [
+      "les panneaux de signalisation",
+      "дорожные знаки"
+    ],
+    [
+      "isoler les fenêtres",
+      "утеплить окна"
+    ],
+    [
+      "la peinture du salon",
+      "покраска гостиной"
+    ],
+    [
+      "commencer les travaux",
+      "начать ремонт"
+    ],
+    [
+      "refaire les fenêtres",
+      "заменить, переделать окна"
+    ],
+    [
+      "le devis",
+      "смета"
+    ],
+    [
+      "la rénovation énergétique",
+      "энергетическая реновация (ремонт для экономии энергии)"
+    ],
+    [
+      "installer des panneaux solaires",
+      "установить солнечные панели"
+    ],
+    [
+      "réduire les factures d’électricité",
+      "сократить счета за электричество"
+    ],
+    [
+      "améliorer l’isolation thermique",
+      "улучшить теплоизоляцию"
+    ],
+    [
+      "la copropriété",
+      "товарищество собственников жилья"
+    ],
+    [
+      "éviter les fuites d’eau",
+      "избежать протечек"
+    ],
+    [
+      "garantir le calme aux résidents",
+      "обеспечить жителям тишину"
+    ],
+    [
+      "un espace réservé aux piétons",
+      "пешеходная зона"
+    ],
+    [
+      "un passage piéton",
+      "пешеходный переход"
+    ],
+    [
+      "contrôler la vitesse",
+      "контролировать скорость"
+    ],
+    [
+      "se garer à cheval sur le trottoir",
+      "парковаться наполовину на тротуаре"
+    ],
+    [
+      "bloquer le passage des piétons",
+      "загораживать проход пешеходам"
+    ],
+    [
+      "une caméra de surveillance",
+      "камера видеонаблюдения"
+    ],
+    [
+      "prévenir les vols",
+      "предотвращать кражи"
+    ],
+    [
+      "signaler un problème",
+      "сообщить о проблеме"
+    ],
+    [
+      "inadmissible",
+      "недопустимо"
+    ],
+    [
+      "faillir se faire renverser",
+      "чуть не попасть под машину"
+    ],
+    [
+      "à la sortie des classes",
+      "после уроков, когда дети выходят из школы"
+    ],
+    [
+      "prendre des mesures",
+      "принять меры"
+    ],
+    [
+      "une mesure provisoire",
+      "временная мера"
+    ],
+    [
+      "à l’avenir",
+      "в будущем"
+    ],
+    [
+      "le carrefour",
+      "перекрёсток"
+    ],
+    [
+      "attirer l’attention des conducteurs",
+      "привлечь внимание водителей"
+    ],
+    [
+      "dépasser la vitesse autorisée",
+      "превышать разрешённую скорость"
+    ],
+    [
+      "se renseigner",
+      "навести справки, узнать"
+    ],
+    [
+      "un agent municipal",
+      "муниципальный служащий"
+    ],
+    [
+      "aider les enfants à traverser",
+      "помогать детям переходить дорогу"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Сообщения жителей: проблемы квартала",
+      "size": 33
+    },
+    {
+      "title": "Ремонт и энергосбережение",
+      "size": 13
+    },
+    {
+      "title": "Проблемы на фотографиях и диалог с мэрией",
+      "size": 19
+    }
+  ],
+  "notes": [
+    [
+      "être sensible à (la météo)",
+      "быть чувствительным к (погоде)"
+    ],
+    [
+      "quotidiennement, de manière quotidienne",
+      "ежедневно"
+    ],
+    [
+      "un comprimé, un cachet",
+      "таблетка"
+    ],
+    [
+      "le cadre (le cadre de vie)",
+      "рамка (условия жизни)"
+    ],
+    [
+      "entretenir",
+      "поддерживать в хорошем состоянии"
+    ],
+    [
+      "poser problème",
+      "создавать проблему"
+    ],
+    [
+      "mettre en place",
+      "внедрить"
+    ],
+    [
+      "provisoire",
+      "временный"
+    ],
+    [
+      "sans surveillance",
+      "без присмотра"
+    ],
+    [
+      "un fauteuil roulant",
+      "инвалидное кресло"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "vocab-fill",
+      "title": "Слова в контексте",
+      "instruction": "Впишите подходящее слово или выражение. Вы можете использовать список: ralentisseur, à mobilité réduite, livraison, sonores, provisoire, carrefour, entretenir, à cheval, devis, fuites.",
+      "items": [
+        {
+          "q": "Les voitures garées sur les trottoirs sont dangereuses pour les personnes … .",
+          "answers": [
+            "à mobilité réduite"
+          ]
+        },
+        {
+          "q": "Le matin, les camions de … bloquent la rue devant le supermarché.",
+          "answers": [
+            "livraison"
+          ]
+        },
+        {
+          "q": "Il n’y a pas de … et les voitures roulent beaucoup trop vite.",
+          "answers": [
+            "ralentisseur"
+          ]
+        },
+        {
+          "q": "Les habitants se plaignent des nuisances … le soir.",
+          "answers": [
+            "sonores"
+          ]
+        },
+        {
+          "q": "Il faudrait … les chemins du parc après les fortes pluies.",
+          "answers": [
+            "entretenir"
+          ]
+        },
+        {
+          "q": "Les travaux ne peuvent pas commencer avant le printemps : il faut trouver une solution … .",
+          "answers": [
+            "provisoire"
+          ]
+        },
+        {
+          "q": "Les familles peuvent traverser un peu plus loin, au … .",
+          "answers": [
+            "carrefour"
+          ]
+        },
+        {
+          "q": "Beaucoup de conducteurs se garent … sur le trottoir.",
+          "answers": [
+            "à cheval"
+          ]
+        },
+        {
+          "q": "Avant de commencer les travaux, le propriétaire demande un … .",
+          "answers": [
+            "devis"
+          ]
+        },
+        {
+          "q": "La copropriété fait rénover le toit pour éviter les … d’eau.",
+          "answers": [
+            "fuites"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab-solutions",
+      "title": "От проблемы к решению",
+      "instruction": "Для каждой ситуации выберите подходящую меру.",
+      "items": [
+        {
+          "q": "Les voitures roulent trop vite devant l’école.",
+          "answers": [
+            "installer un ralentisseur"
+          ],
+          "options": [
+            "mettre des bancs publics",
+            "installer un ralentisseur",
+            "créer un espace réservé aux véhicules de livraison"
+          ]
+        },
+        {
+          "q": "Les camions bloquent la rue chaque matin.",
+          "answers": [
+            "créer un espace réservé aux véhicules de livraison"
+          ],
+          "options": [
+            "installer des radars sonores",
+            "créer un espace réservé aux véhicules de livraison",
+            "mettre des bancs publics"
+          ]
+        },
+        {
+          "q": "Les motos font trop de bruit le soir.",
+          "answers": [
+            "installer des radars sonores"
+          ],
+          "options": [
+            "demander à un agent municipal d’aider les enfants à traverser",
+            "installer des radars sonores",
+            "mettre des bancs publics"
+          ]
+        },
+        {
+          "q": "Les personnes âgées ne peuvent pas se reposer dans le parc.",
+          "answers": [
+            "mettre des bancs publics"
+          ],
+          "options": [
+            "installer des radars sonores",
+            "mettre des bancs publics",
+            "installer un ralentisseur"
+          ]
+        },
+        {
+          "q": "Il n’y a pas encore de passage piéton à la sortie des classes.",
+          "answers": [
+            "demander à un agent municipal d’aider les enfants à traverser"
+          ],
+          "options": [
+            "installer des radars sonores",
+            "demander à un agent municipal d’aider les enfants à traverser",
+            "créer un espace réservé aux véhicules de livraison"
+          ]
+        },
+        {
+          "q": "Des voitures stationnent toujours sur les trottoirs.",
+          "answers": [
+            "faire intervenir la police municipale"
+          ],
+          "options": [
+            "installer des radars sonores",
+            "faire intervenir la police municipale",
+            "mettre des bancs publics"
+          ]
+        },
+        {
+          "q": "Pour le moment, les enfants traversent sans surveillance. La mairie prévoit une solution en attendant les travaux.",
+          "answers": [
+            "prendre une mesure provisoire"
+          ],
+          "options": [
+            "refaire les fenêtres",
+            "prendre une mesure provisoire",
+            "installer des panneaux solaires"
+          ]
+        },
+        {
+          "q": "Les habitants veulent éviter les vols dans leur immeuble.",
+          "answers": [
+            "installer des caméras de surveillance"
+          ],
+          "options": [
+            "installer des radars sonores",
+            "installer des caméras de surveillance",
+            "mettre des bancs publics"
+          ]
+        },
+        {
+          "q": "Les fenêtres laissent passer le froid.",
+          "answers": [
+            "améliorer l’isolation thermique"
+          ],
+          "options": [
+            "sécuriser les passages piétons",
+            "améliorer l’isolation thermique",
+            "sécuriser les environs de l’école"
+          ]
+        },
+        {
+          "q": "La copropriété veut produire de l’électricité grâce au soleil.",
+          "answers": [
+            "installer des panneaux solaires"
+          ],
+          "options": [
+            "installer des panneaux de signalisation",
+            "installer des panneaux solaires",
+            "faire déplacer les voitures"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocab-phrases",
+      "title": "Жизнь квартала и ремонт",
+      "instruction": "Переведите короткие фразы, используя лексику урока, или соберите фразу из фрагментов.",
+      "items": [
+        {
+          "q": "По утрам машины доставки перекрывают улицу.",
+          "answers": [
+            "Le matin, les véhicules de livraison bloquent la rue.",
+            "Les véhicules de livraison bloquent la rue le matin.",
+            "Le matin, les camions de livraison bloquent la rue.",
+            "Les camions de livraison bloquent la rue le matin."
+          ]
+        },
+        {
+          "q": "Жители жалуются на шум.",
+          "answers": [
+            "Les habitants se plaignent du bruit."
+          ]
+        },
+        {
+          "q": "Мэрия хочет обезопасить окрестности школы.",
+          "answers": [
+            "La mairie veut sécuriser les environs de l’école.",
+            "La mairie souhaite sécuriser les environs de l’école."
+          ]
+        },
+        {
+          "q": "Солнечные панели сокращают счета за электричество.",
+          "answers": [
+            "Les panneaux solaires réduisent les factures d’électricité.",
+            "Les panneaux solaires permettent de réduire les factures d’électricité."
+          ]
+        },
+        {
+          "q": "Жители запускают петицию, чтобы улучшить условия жизни.",
+          "answers": [
+            "Les habitants lancent une pétition pour améliorer le cadre de vie.",
+            "Les habitants lancent une pétition pour améliorer leur cadre de vie."
+          ]
+        },
+        {
+          "q": "Мы хотим утеплить окна, чтобы улучшить теплоизоляцию.",
+          "answers": [
+            "Nous voulons isoler les fenêtres pour améliorer l’isolation thermique.",
+            "Nous souhaitons isoler les fenêtres pour améliorer l’isolation thermique.",
+            "On veut isoler les fenêtres pour améliorer l’isolation thermique."
+          ]
+        },
+        {
+          "q": "Соберите фразу о том, как ветер и дождь влияют на дорожки.",
+          "pieces": [
+            "Les fortes pluies",
+            "et les vents violents",
+            "abîment",
+            "les chemins."
+          ],
+          "answers": [
+            "Les fortes pluies et les vents violents abîment les chemins."
+          ]
+        },
+        {
+          "q": "Соберите фразу о внимании водителей к знакам.",
+          "pieces": [
+            "Les panneaux de signalisation",
+            "attirent",
+            "l’attention des conducteurs."
+          ],
+          "answers": [
+            "Les panneaux de signalisation attirent l’attention des conducteurs."
+          ]
+        },
+        {
+          "q": "Соберите фразу о помощи детям после уроков.",
+          "pieces": [
+            "Un agent municipal",
+            "aide les enfants",
+            "à traverser",
+            "à la sortie des classes."
+          ],
+          "answers": [
+            "Un agent municipal aide les enfants à traverser à la sortie des classes."
+          ]
+        },
+        {
+          "q": "Соберите фразу о временной мере на перекрёстке.",
+          "pieces": [
+            "La mairie",
+            "prend",
+            "une mesure provisoire",
+            "au carrefour."
+          ],
+          "answers": [
+            "La mairie prend une mesure provisoire au carrefour."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "indirect",
+      "title": "Косвенный вопрос",
+      "rules": [
+        "После savoir, demander, se demander, dire или vouloir savoir вопрос становится частью предложения.",
+        "Для вопроса «да или нет» используйте si. Qu’est-ce que и que заменяются на ce que, а qu’est-ce qui — на ce qui. Qui, où, quand, comment, pourquoi и combien сохраняются.",
+        "Уберите est-ce que и инверсию с местоимением. Вопросительный знак нужен, если всё предложение является вопросом."
+      ],
+      "examples": [
+        [
+          "Je voudrais savoir si le devis est prêt.",
+          "Я хотела бы узнать, готова ли смета."
+        ],
+        [
+          "Je voudrais savoir qui refait les fenêtres.",
+          "Я хотела бы узнать, кто заменяет окна."
+        ],
+        [
+          "Je voudrais savoir ce qui pose problème dans le quartier.",
+          "Я хотела бы узнать, что создаёт проблему в квартале."
+        ],
+        [
+          "Je voudrais savoir ce que vous pensez de cette solution.",
+          "Я хотела бы узнать, что вы думаете об этом решении."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Косвенный вопрос",
+          "text": "После savoir, demander, se demander, dire или vouloir savoir вопрос становится частью предложения. Для вопроса «да или нет» используйте si. Qu’est-ce que и que заменяются на ce que, а qu’est-ce qui — на ce qui. Qui, où, quand, comment, pourquoi и combien сохраняются. Уберите est-ce que и инверсию с местоимением. Вопросительный знак нужен, если всё предложение является вопросом.",
+          "examples": [
+            [
+              "Je voudrais savoir [[si le devis est prêt]].",
+              "Я хотела бы узнать, готова ли смета."
+            ],
+            [
+              "Je voudrais savoir [[qui refait les fenêtres]].",
+              "Я хотела бы узнать, кто заменяет окна."
+            ],
+            [
+              "Je voudrais savoir [[ce qui pose problème]] dans le quartier.",
+              "Я хотела бы узнать, что создаёт проблему в квартале."
+            ],
+            [
+              "Je voudrais savoir [[ce que vous pensez]] de cette solution.",
+              "Я хотела бы узнать, что вы думаете об этом решении."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "После ce que подлежащее-существительное может стоять перед глаголом или после него. Местоимение ставьте перед глаголом. Для вежливой просьбы подтвердить факт используйте confirmer que.",
+          "examples": [
+            [
+              "Je voudrais savoir [[ce que signifie la rénovation énergétique]].",
+              "Я хотела бы узнать, что означает энергетическая реновация."
+            ],
+            [
+              "Je voudrais savoir [[ce que la rénovation énergétique signifie]].",
+              "Я хотела бы узнать, что означает энергетическая реновация."
+            ],
+            [
+              "Je voudrais savoir [[ce qu’elle signifie]].",
+              "Я хотела бы узнать, что она означает."
+            ],
+            [
+              "Pourriez-vous me [[confirmer que]] le devis est prêt ?",
+              "Не могли бы вы подтвердить, что смета готова?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "indirect-rewrite",
+          "title": "От прямого вопроса к косвенному",
+          "instruction": "Перепишите вопрос, начиная с Je voudrais savoir.",
+          "items": [
+            {
+              "q": "Le devis est-il prêt ?",
+              "answers": [
+                "Je voudrais savoir si le devis est prêt."
+              ]
+            },
+            {
+              "q": "Que signifie « rénovation énergétique » ?",
+              "answers": [
+                "Je voudrais savoir ce que signifie « rénovation énergétique ».",
+                "Je voudrais savoir ce que « rénovation énergétique » signifie.",
+                "Je voudrais savoir ce que signifie la rénovation énergétique.",
+                "Je voudrais savoir ce que la rénovation énergétique signifie."
+              ]
+            },
+            {
+              "q": "Qui refait les fenêtres ?",
+              "answers": [
+                "Je voudrais savoir qui refait les fenêtres."
+              ]
+            },
+            {
+              "q": "Qu’est-ce qui pose problème dans le quartier ?",
+              "answers": [
+                "Je voudrais savoir ce qui pose problème dans le quartier."
+              ]
+            },
+            {
+              "q": "Est-ce que la mairie va installer des ralentisseurs ?",
+              "answers": [
+                "Je voudrais savoir si la mairie va installer des ralentisseurs."
+              ]
+            },
+            {
+              "q": "Que pensez-vous de cette solution ?",
+              "answers": [
+                "Je voudrais savoir ce que vous pensez de cette solution."
+              ]
+            },
+            {
+              "q": "Pourquoi les camions bloquent-ils la rue le matin ?",
+              "answers": [
+                "Je voudrais savoir pourquoi les camions bloquent la rue le matin."
+              ]
+            },
+            {
+              "q": "Quand commencent les travaux ?",
+              "answers": [
+                "Je voudrais savoir quand commencent les travaux.",
+                "Je voudrais savoir quand les travaux commencent."
+              ]
+            },
+            {
+              "q": "Où stationnent les véhicules de livraison ?",
+              "answers": [
+                "Je voudrais savoir où stationnent les véhicules de livraison.",
+                "Je voudrais savoir où les véhicules de livraison stationnent."
+              ]
+            },
+            {
+              "q": "Comment peut-on réduire les factures d’électricité ?",
+              "answers": [
+                "Je voudrais savoir comment on peut réduire les factures d’électricité."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "title": "Три формы вопроса «что»",
+      "rules": [
+        "В нейтральном вопросе после qu’est-ce que сохраняйте прямой порядок слов. В более формальном вопросе ставьте que перед глаголом с инверсией. В разговорном вопросе quoi стоит в конце."
+      ],
+      "examples": [
+        [
+          "Qu’est-ce que tu penses ?",
+          "Что ты думаешь?"
+        ],
+        [
+          "Que penses-tu ?",
+          "Что ты думаешь?"
+        ],
+        [
+          "Tu penses quoi ?",
+          "Что ты думаешь?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Три формы вопроса «что»",
+          "text": "В нейтральном вопросе после qu’est-ce que сохраняйте прямой порядок слов. В более формальном вопросе ставьте que перед глаголом с инверсией. В разговорном вопросе quoi стоит в конце.",
+          "examples": [
+            [
+              "[[Qu’est-ce que]] tu penses ?",
+              "Что ты думаешь?"
+            ],
+            [
+              "[[Que penses-tu]] ?",
+              "Что ты думаешь?"
+            ],
+            [
+              "Tu penses [[quoi]] ?",
+              "Что ты думаешь?"
+            ],
+            [
+              "[[Qu’est-ce que]] vous proposez ?",
+              "Что вы предлагаете?"
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Эти три формы употребляются, когда «что» является дополнением. В косвенном вопросе все три дают ce que, а местоимение ставится перед глаголом.",
+          "examples": [
+            [
+              "Je me demande [[ce que tu penses]].",
+              "Мне интересно, что ты думаешь."
+            ],
+            [
+              "Je voudrais savoir [[ce que vous pensez]] de cette solution.",
+              "Я хотела бы узнать, что вы думаете об этом решении."
+            ],
+            [
+              "Je voudrais savoir [[ce que vous proposez]].",
+              "Я хотела бы узнать, что вы предлагаете."
+            ],
+            [
+              "Je me demande [[ce que la mairie propose]].",
+              "Мне интересно, что предлагает мэрия."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "direct-register",
+          "title": "Выберите форму вопроса",
+          "instruction": "Выберите или соберите вопрос с указанной конструкцией.",
+          "items": [
+            {
+              "q": "Нейтрально спросите жителя, что он предлагает.",
+              "answers": [
+                "Qu’est-ce que vous proposez ?"
+              ],
+              "options": [
+                "Que proposez-vous ?",
+                "Qu’est-ce que vous proposez ?",
+                "Vous proposez quoi ?"
+              ]
+            },
+            {
+              "q": "С инверсией спросите, что блокирует машина.",
+              "answers": [
+                "Que bloque la voiture ?"
+              ],
+              "options": [
+                "Qu’est-ce que la voiture bloque ?",
+                "Que bloque la voiture ?",
+                "La voiture bloque quoi ?"
+              ]
+            },
+            {
+              "q": "Разговорно спросите, что собеседник думает об этой мере.",
+              "answers": [
+                "Tu penses quoi de cette mesure ?"
+              ],
+              "options": [
+                "Que penses-tu de cette mesure ?",
+                "Tu penses quoi de cette mesure ?",
+                "Qu’est-ce que tu penses de cette mesure ?"
+              ]
+            },
+            {
+              "q": "Соберите нейтральный вопрос о том, что мэрия установит.",
+              "pieces": [
+                "Qu’est-ce que",
+                "la mairie",
+                "va installer ?"
+              ],
+              "answers": [
+                "Qu’est-ce que la mairie va installer ?"
+              ]
+            },
+            {
+              "q": "Соберите вопрос с инверсией о том, что вы предлагаете сделать.",
+              "pieces": [
+                "Que",
+                "proposez-vous",
+                "de faire ?"
+              ],
+              "answers": [
+                "Que proposez-vous de faire ?"
+              ]
+            },
+            {
+              "q": "Соберите разговорный вопрос о том, что хотят жители.",
+              "pieces": [
+                "Les habitants",
+                "veulent",
+                "quoi ?"
+              ],
+              "answers": [
+                "Les habitants veulent quoi ?"
+              ]
+            },
+            {
+              "q": "Нейтрально: что вы хотите узнать?",
+              "answers": [
+                "Qu’est-ce que vous voulez savoir ?"
+              ]
+            },
+            {
+              "q": "С инверсией: что означает слово «devis»?",
+              "answers": [
+                "Que signifie le mot « devis » ?"
+              ]
+            },
+            {
+              "q": "С quoi в конце: что ты хочешь отремонтировать?",
+              "answers": [
+                "Tu veux rénover quoi ?"
+              ]
+            },
+            {
+              "q": "Скажите косвенно, начиная с Je me demande: Vous installez quoi ?",
+              "answers": [
+                "Je me demande ce que vous installez."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjunctive",
+      "title": "Пожелание и необходимость",
+      "rules": [
+        "Для просьбы, пожелания или необходимости употребляйте que + subjonctif после il faut, il faudrait, j’aimerais, je souhaiterais, nous avons besoin или ce serait bien, если дальше назван исполнитель действия."
+      ],
+      "examples": [
+        [
+          "Il faudrait que la mairie entretienne les chemins.",
+          "Нужно, чтобы мэрия содержала дорожки в порядке."
+        ],
+        [
+          "Il faut que la police municipale intervienne plus souvent.",
+          "Нужно, чтобы муниципальная полиция вмешивалась чаще."
+        ],
+        [
+          "Nous aimerions que les fenêtres soient isolées.",
+          "Мы хотели бы, чтобы окна утеплили."
+        ],
+        [
+          "Nous avons besoin qu’il commence les travaux.",
+          "Нам нужно, чтобы он начал ремонт."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Пожелание и необходимость",
+          "text": "Для просьбы, пожелания или необходимости употребляйте que + subjonctif после il faut, il faudrait, j’aimerais, je souhaiterais, nous avons besoin или ce serait bien, если дальше назван исполнитель действия.",
+          "examples": [
+            [
+              "Il faudrait que la mairie [[entretienne]] les chemins.",
+              "Нужно, чтобы мэрия содержала дорожки в порядке."
+            ],
+            [
+              "Il faut que la police municipale [[intervienne]] plus souvent.",
+              "Нужно, чтобы муниципальная полиция вмешивалась чаще."
+            ],
+            [
+              "Nous aimerions que les fenêtres [[soient isolées]].",
+              "Мы хотели бы, чтобы окна утеплили."
+            ],
+            [
+              "Nous avons besoin qu’il [[commence]] les travaux.",
+              "Нам нужно, чтобы он начал ремонт."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Если желающий сам выполняет действие, употребляйте инфинитив. Для общей необходимости без названного исполнителя подходят il faut + инфинитив и il serait nécessaire de + инфинитив.",
+          "examples": [
+            [
+              "[[J’aimerais savoir]] si le devis est prêt.",
+              "Я хотела бы узнать, готова ли смета."
+            ],
+            [
+              "[[Il serait nécessaire de créer]] un espace réservé aux véhicules de livraison.",
+              "Нужно было бы создать место для машин доставки."
+            ],
+            [
+              "[[Il faut créer]] un espace réservé aux piétons.",
+              "Нужно организовать пешеходную зону."
+            ],
+            [
+              "[[Nous aimerions isoler]] les fenêtres.",
+              "Мы хотели бы утеплить окна."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "subjunctive-forms",
+          "title": "Subjonctif или инфинитив",
+          "instruction": "Впишите форму глагола из скобок. Учитывайте, кто выполняет действие.",
+          "items": [
+            {
+              "q": "Il faut que la police municipale (intervenir) plus souvent.",
+              "answers": [
+                "intervienne"
+              ]
+            },
+            {
+              "q": "Ce serait bien que la mairie (prendre) ses responsabilités.",
+              "answers": [
+                "prenne"
+              ]
+            },
+            {
+              "q": "Je souhaiterais qu’il y (avoir) des contrôles après 22 h.",
+              "answers": [
+                "ait"
+              ]
+            },
+            {
+              "q": "Nous aimerions que les fenêtres (être) isolées.",
+              "answers": [
+                "soient"
+              ]
+            },
+            {
+              "q": "Il faut créer un espace réservé pour que les camions (pouvoir) déposer leurs produits.",
+              "answers": [
+                "puissent"
+              ]
+            },
+            {
+              "q": "On installe des caméras pour (prévenir) les vols.",
+              "answers": [
+                "prévenir"
+              ]
+            },
+            {
+              "q": "Il faudrait trouver un moyen pour que les jeunes (respecter) les règles.",
+              "answers": [
+                "respectent"
+              ]
+            },
+            {
+              "q": "Nous avons besoin qu’il (commencer) les travaux en mars.",
+              "answers": [
+                "commence"
+              ]
+            },
+            {
+              "q": "J’aimerais (se renseigner) sur le devis.",
+              "answers": [
+                "me renseigner"
+              ]
+            },
+            {
+              "q": "Il faudrait que la mairie (entretenir) les chemins après les fortes pluies.",
+              "answers": [
+                "entretienne"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "title": "Цель с pour и pour que",
+      "rules": [
+        "Употребляйте pour + инфинитив, когда исполнитель действия тот же или когда речь идёт о назначении предмета без указания исполнителя.",
+        "Когда для действия цели назван свой исполнитель, используйте pour que + подлежащее + subjonctif."
+      ],
+      "examples": [
+        [
+          "Installer des caméras pour prévenir les vols.",
+          "Установить камеры, чтобы предотвращать кражи."
+        ],
+        [
+          "Un ralentisseur pour contrôler la vitesse.",
+          "Лежачий полицейский для контроля скорости."
+        ],
+        [
+          "Créer un espace pour qu’ils puissent déposer leurs produits.",
+          "Создать место, чтобы они могли выгружать товар."
+        ],
+        [
+          "Trouver un moyen pour que ces personnes respectent les règles.",
+          "Найти способ, чтобы эти люди соблюдали правила."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Цель с pour и pour que",
+          "text": "Употребляйте pour + инфинитив, когда исполнитель действия тот же или когда речь идёт о назначении предмета без указания исполнителя. Когда для действия цели назван свой исполнитель, используйте pour que + подлежащее + subjonctif.",
+          "examples": [
+            [
+              "Installer des caméras [[pour prévenir]] les vols.",
+              "Установить камеры, чтобы предотвращать кражи."
+            ],
+            [
+              "Un ralentisseur [[pour contrôler]] la vitesse.",
+              "Лежачий полицейский для контроля скорости."
+            ],
+            [
+              "Créer un espace [[pour qu’ils puissent]] déposer leurs produits.",
+              "Создать место, чтобы они могли выгружать товар."
+            ],
+            [
+              "Trouver un moyen [[pour que ces personnes respectent]] les règles.",
+              "Найти способ, чтобы эти люди соблюдали правила."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Перед гласной или немым h que сокращается до qu’. В полной конструкции цели подлежащее стоит после pour que, а глагол принимает форму subjonctif.",
+          "examples": [
+            [
+              "Créer un espace [[pour qu’on puisse]] déposer des produits.",
+              "Создать место, чтобы можно было выгружать товар."
+            ],
+            [
+              "Installer un ralentisseur [[pour qu’il y ait]] moins de voitures qui dépassent la vitesse autorisée.",
+              "Установить лежачего полицейского, чтобы меньше машин превышали разрешённую скорость."
+            ],
+            [
+              "Il faut agir [[pour que les gens respectent]] les règles.",
+              "Нужно действовать, чтобы люди соблюдали правила."
+            ],
+            [
+              "Il faut sécuriser le carrefour [[pour que]] les enfants [[puissent]] traverser.",
+              "Нужно обезопасить перекрёсток, чтобы дети могли переходить дорогу."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "purpose-context",
+          "title": "Объясните цель меры",
+          "instruction": "Выберите, переведите или соберите выражение цели. В заданиях с переводом впишите только выделенный по смыслу оборот после тире.",
+          "items": [
+            {
+              "q": "La mairie installe un ralentisseur … la vitesse.",
+              "answers": [
+                "pour contrôler"
+              ],
+              "options": [
+                "pour que contrôler",
+                "pour contrôler",
+                "pour qu’on contrôle de"
+              ]
+            },
+            {
+              "q": "On crée un espace réservé … déposer leurs produits. (Действие выполняют водители.)",
+              "answers": [
+                "pour que les conducteurs puissent"
+              ],
+              "options": [
+                "pour les conducteurs pouvoir",
+                "pour que les conducteurs puissent",
+                "pour que les conducteurs peuvent"
+              ]
+            },
+            {
+              "q": "Les parents lancent une pétition … la mairie prenne des mesures.",
+              "answers": [
+                "pour que"
+              ],
+              "options": [
+                "pour",
+                "pour que",
+                "pour qu’"
+              ]
+            },
+            {
+              "q": "On met en place des contrôles … moins de nuisances sonores.",
+              "answers": [
+                "pour qu’il y ait"
+              ],
+              "options": [
+                "pour qu’il y a",
+                "pour qu’il y ait",
+                "pour il y avoir"
+              ]
+            },
+            {
+              "q": "Соберите решение, которое позволит детям переходить дорогу.",
+              "pieces": [
+                "Sécuriser le passage piéton",
+                "pour que",
+                "les enfants",
+                "puissent traverser."
+              ],
+              "answers": [
+                "Sécuriser le passage piéton pour que les enfants puissent traverser."
+              ]
+            },
+            {
+              "q": "Соберите решение для привлечения внимания водителей.",
+              "pieces": [
+                "Installer des panneaux",
+                "pour",
+                "attirer l’attention",
+                "des conducteurs."
+              ],
+              "answers": [
+                "Installer des panneaux pour attirer l’attention des conducteurs."
+              ]
+            },
+            {
+              "q": "Мэрия ставит камеры — чтобы предотвращать кражи.",
+              "answers": [
+                "pour prévenir les vols"
+              ]
+            },
+            {
+              "q": "Нужно освободить тротуар — чтобы пешеходы могли пройти.",
+              "answers": [
+                "pour que les piétons puissent passer"
+              ]
+            },
+            {
+              "q": "Жители хотят поставить скамейки — чтобы можно было отдохнуть.",
+              "answers": [
+                "pour qu’on puisse se reposer",
+                "pour qu’on puisse faire une pause"
+              ]
+            },
+            {
+              "q": "Нужна временная мера — чтобы люди соблюдали правила.",
+              "answers": [
+                "pour que les gens respectent les règles",
+                "pour que les personnes respectent les règles"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hypothesis",
+      "title": "Гипотеза с si",
+      "rules": [
+        "Когда вы представляете возможное условие в настоящем или будущем, ставьте imparfait после si. Результат выражайте в conditionnel présent.",
+        "Для conditionnel présent добавьте окончания imparfait к основе будущего времени. У глаголов на -er основа совпадает с инфинитивом. У réduire конечное e отпадает."
+      ],
+      "examples": [
+        [
+          "Si la mairie installait des panneaux solaires, cela réduirait les factures d’électricité.",
+          "Если бы мэрия установила солнечные панели, это сократило бы счета за электричество."
+        ],
+        [
+          "Si le propriétaire changeait les fenêtres, cela améliorerait l’isolation thermique.",
+          "Если бы собственник заменил окна, это улучшило бы теплоизоляцию."
+        ],
+        [
+          "Si on apportait quelques améliorations, ce parc pourrait devenir un endroit très agréable.",
+          "Если бы внесли несколько улучшений, этот парк мог бы стать очень приятным местом."
+        ],
+        [
+          "Si la copropriété rénovait le toit, cela éviterait les fuites d’eau.",
+          "Если бы товарищество собственников отремонтировало крышу, это позволило бы избежать протечек."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Гипотеза с si",
+          "text": "Когда вы представляете возможное условие в настоящем или будущем, ставьте imparfait после si. Результат выражайте в conditionnel présent. Для conditionnel présent добавьте окончания imparfait к основе будущего времени. У глаголов на -er основа совпадает с инфинитивом. У réduire конечное e отпадает.",
+          "examples": [
+            [
+              "Si la mairie [[installait]] des panneaux solaires, cela [[réduirait]] les factures d’électricité.",
+              "Если бы мэрия установила солнечные панели, это сократило бы счета за электричество."
+            ],
+            [
+              "Si le propriétaire [[changeait]] les fenêtres, cela [[améliorerait]] l’isolation thermique.",
+              "Если бы собственник заменил окна, это улучшило бы теплоизоляцию."
+            ],
+            [
+              "Si on [[apportait]] quelques améliorations, ce parc [[pourrait]] devenir un endroit très agréable.",
+              "Если бы внесли несколько улучшений, этот парк мог бы стать очень приятным местом."
+            ],
+            [
+              "Si la copropriété [[rénovait]] le toit, cela [[éviterait]] les fuites d’eau.",
+              "Если бы товарищество собственников отремонтировало крышу, это позволило бы избежать протечек."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Условие можно поставить в начале или в конце. В обоих случаях после si остаётся imparfait, а для результата используются, например, основы aur- от avoir и pourr- от pouvoir.",
+          "examples": [
+            [
+              "Il y [[aurait]] moins de pollution si tout le monde [[prenait]] le vélo.",
+              "Загрязнение было бы меньше, если бы все ездили на велосипеде."
+            ],
+            [
+              "Si la rue [[devenait]] un espace réservé aux piétons, on [[garantirait]] le calme aux résidents.",
+              "Если бы улица стала пешеходной зоной, можно было бы обеспечить жителям тишину."
+            ],
+            [
+              "Les enfants [[pourraient]] traverser si un agent municipal les [[aidait]].",
+              "Дети могли бы перейти дорогу, если бы им помог муниципальный служащий."
+            ],
+            [
+              "Si la mairie [[installait]] des radars sonores, il y [[aurait]] moins de nuisances sonores.",
+              "Если бы мэрия установила шумовые радары, шумовое загрязнение уменьшилось бы."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "hypothesis-forms",
+          "title": "Условие и результат",
+          "instruction": "Запишите обе формы через пробел в том порядке, в каком они стоят в предложении.",
+          "items": [
+            {
+              "q": "Si la mairie (installer) des panneaux solaires, cela (réduire) les factures d’électricité.",
+              "answers": [
+                "installait réduirait"
+              ]
+            },
+            {
+              "q": "Si le propriétaire (changer) les fenêtres, cela (améliorer) l’isolation thermique.",
+              "answers": [
+                "changeait améliorerait"
+              ]
+            },
+            {
+              "q": "Si la copropriété (rénover) le toit, cela (éviter) les fuites d’eau.",
+              "answers": [
+                "rénovait éviterait"
+              ]
+            },
+            {
+              "q": "Si la rue (devenir) un espace réservé aux piétons, on (garantir) le calme aux résidents.",
+              "answers": [
+                "devenait garantirait"
+              ]
+            },
+            {
+              "q": "Il y (avoir) moins de pollution si tout le monde (prendre) le vélo.",
+              "answers": [
+                "aurait prenait"
+              ]
+            },
+            {
+              "q": "Si on (apporter) quelques améliorations, ce parc (pouvoir) devenir un endroit très agréable.",
+              "answers": [
+                "apportait pourrait"
+              ]
+            },
+            {
+              "q": "Si la police municipale (intervenir), les piétons (pouvoir) circuler.",
+              "answers": [
+                "intervenait pourraient"
+              ]
+            },
+            {
+              "q": "Si les conducteurs (respecter) les règles, ils (éviter) de bloquer le passage.",
+              "answers": [
+                "respectaient éviteraient"
+              ]
+            },
+            {
+              "q": "La rue (être) plus calme si les camions (déposer) leurs produits ailleurs.",
+              "answers": [
+                "serait déposaient"
+              ]
+            },
+            {
+              "q": "Si un agent municipal (aider) les enfants, ils (pouvoir) traverser au carrefour.",
+              "answers": [
+                "aidait pourraient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "Devoir и пассивный инфинитив",
+      "rules": [
+        "Чтобы сказать, что с предметом или местом нужно что-то сделать, используйте devoir + être + participe passé. Форму devoir выбирайте по подлежащему, а причастие согласуйте с ним в роде и числе."
+      ],
+      "examples": [
+        [
+          "Qu’est-ce qui devrait être mis en place selon l’habitant ?",
+          "Что, по мнению жителя, следовало бы организовать?"
+        ],
+        [
+          "Des mesures devraient être mises en place.",
+          "Следовало бы принять меры."
+        ],
+        [
+          "Les fenêtres doivent être isolées.",
+          "Окна нужно утеплить."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Devoir и пассивный инфинитив",
+          "text": "Чтобы сказать, что с предметом или местом нужно что-то сделать, используйте devoir + être + participe passé. Форму devoir выбирайте по подлежащему, а причастие согласуйте с ним в роде и числе.",
+          "examples": [
+            [
+              "Qu’est-ce qui [[devrait être mis en place]] selon l’habitant ?",
+              "Что, по мнению жителя, следовало бы организовать?"
+            ],
+            [
+              "Des mesures [[devraient être mises en place]].",
+              "Следовало бы принять меры."
+            ],
+            [
+              "Les fenêtres [[doivent être isolées]].",
+              "Окна нужно утеплить."
+            ],
+            [
+              "Un ralentisseur [[doit être installé]].",
+              "Нужно установить лежачего полицейского."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Формы doit и doivent выражают необходимость. Devrait и devraient в этом контексте позволяют предложить меру мягче. После обеих форм être остаётся в инфинитиве.",
+          "examples": [
+            [
+              "La rue [[doit être sécurisée]].",
+              "Улицу нужно обезопасить."
+            ],
+            [
+              "La rue [[devrait être sécurisée]].",
+              "Улицу следовало бы обезопасить."
+            ],
+            [
+              "Les panneaux [[doivent être installés]].",
+              "Дорожные знаки нужно установить."
+            ],
+            [
+              "Les panneaux [[devraient être installés]].",
+              "Дорожные знаки следовало бы установить."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "passive-agreement",
+          "title": "Согласуйте причастие",
+          "instruction": "Впишите только причастие глагола в скобках.",
+          "items": [
+            {
+              "q": "Les fenêtres doivent être (isoler).",
+              "answers": [
+                "isolées"
+              ]
+            },
+            {
+              "q": "Un système de contrôle devrait être (mettre) en place.",
+              "answers": [
+                "mis"
+              ]
+            },
+            {
+              "q": "Des mesures provisoires devraient être (mettre) en place.",
+              "answers": [
+                "mises"
+              ]
+            },
+            {
+              "q": "Le passage piéton doit être (sécuriser).",
+              "answers": [
+                "sécurisé"
+              ]
+            },
+            {
+              "q": "Une caméra de surveillance devrait être (installer) au carrefour.",
+              "answers": [
+                "installée"
+              ]
+            },
+            {
+              "q": "Les panneaux de signalisation doivent être (installer) devant l’école.",
+              "answers": [
+                "installés"
+              ]
+            },
+            {
+              "q": "Les chemins doivent être (entretenir) après les fortes pluies.",
+              "answers": [
+                "entretenus"
+              ]
+            },
+            {
+              "q": "La vitesse devrait être (contrôler) à la sortie des classes.",
+              "answers": [
+                "contrôlée"
+              ]
+            },
+            {
+              "q": "Les travaux doivent être (commencer) en mars.",
+              "answers": [
+                "commencés"
+              ]
+            },
+            {
+              "q": "Le devis doit être (confirmer) avant les travaux.",
+              "answers": [
+                "confirmé"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": "Устойчивые обороты и предлоги",
+      "rules": [
+        "Poser (un) problème означает «создавать проблему». С мерами, системой и контролем употребляйте mettre en place, а с оборудованием — installer.",
+        "Жалобу вводит se plaindre de. Чтобы оценить действие, используйте c’est + прилагательное + de + инфинитив."
+      ],
+      "examples": [
+        [
+          "Les véhicules de livraison posent problème le matin.",
+          "Машины доставки создают проблему по утрам."
+        ],
+        [
+          "Les habitants se plaignent du bruit.",
+          "Жители жалуются на шум."
+        ],
+        [
+          "C’est dangereux de traverser la rue.",
+          "Переходить улицу опасно."
+        ],
+        [
+          "Merci d’avoir réagi.",
+          "Спасибо, что отреагировали."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Устойчивые обороты и предлоги",
+          "text": "Poser (un) problème означает «создавать проблему». С мерами, системой и контролем употребляйте mettre en place, а с оборудованием — installer. Жалобу вводит se plaindre de. Чтобы оценить действие, используйте c’est + прилагательное + de + инфинитив.",
+          "examples": [
+            [
+              "Les véhicules de livraison [[posent problème]] le matin.",
+              "Машины доставки создают проблему по утрам."
+            ],
+            [
+              "Les habitants [[se plaignent du bruit]].",
+              "Жители жалуются на шум."
+            ],
+            [
+              "[[C’est dangereux de traverser]] la rue.",
+              "Переходить улицу опасно."
+            ],
+            [
+              "[[Mettre en place]] un système de contrôle.",
+              "Организовать систему контроля."
+            ]
+          ]
+        },
+        {
+          "title": "Важный нюанс",
+          "kind": "note",
+          "text": "Les environs употребляется во множественном числе. В благодарности используйте merci de с существительным, а для уже выполненного действия — merci de с инфинитивом прошедшего времени. При инверсии с названным подлежащим повторите его местоимением после глагола.",
+          "examples": [
+            [
+              "Sécuriser [[les environs]] de l’école.",
+              "Обезопасить окрестности школы."
+            ],
+            [
+              "[[Merci de votre compréhension]].",
+              "Спасибо за понимание."
+            ],
+            [
+              "[[Merci d’avoir réagi]].",
+              "Спасибо, что отреагировали."
+            ],
+            [
+              "Pourquoi les gros véhicules de livraison [[posent-ils]] problème ?",
+              "Почему крупные машины доставки создают проблему?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "usage-context",
+          "title": "Сочетаемость слов",
+          "instruction": "Выберите выражение или соберите фразу из фрагментов.",
+          "items": [
+            {
+              "q": "Les habitants se plaignent … niveau de bruit.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "au",
+                "du",
+                "le"
+              ]
+            },
+            {
+              "q": "C’est dangereux … traverser sans surveillance.",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "à",
+                "de",
+                "pour que"
+              ]
+            },
+            {
+              "q": "Merci … signalé ce problème.",
+              "answers": [
+                "d’avoir"
+              ],
+              "options": [
+                "d’être",
+                "d’avoir",
+                "avoir"
+              ]
+            },
+            {
+              "q": "La mairie souhaite … un radar sonore.",
+              "answers": [
+                "installer"
+              ],
+              "options": [
+                "respecter",
+                "installer",
+                "entretenir"
+              ]
+            },
+            {
+              "q": "La mairie souhaite … un système de contrôle.",
+              "answers": [
+                "mettre en place"
+              ],
+              "options": [
+                "déposer",
+                "mettre en place",
+                "stationner"
+              ]
+            },
+            {
+              "q": "Il faut sécuriser … de l’école.",
+              "answers": [
+                "les environs"
+              ],
+              "options": [
+                "l’environ",
+                "les environs",
+                "les environ"
+              ]
+            },
+            {
+              "q": "Соберите фразу о том, что машины доставки создают проблему утром.",
+              "pieces": [
+                "Les véhicules de livraison",
+                "posent",
+                "problème",
+                "le matin."
+              ],
+              "answers": [
+                "Les véhicules de livraison posent problème le matin."
+              ]
+            },
+            {
+              "q": "Соберите вопрос с инверсией о том, почему машины перекрывают улицу.",
+              "pieces": [
+                "Pourquoi",
+                "les camions",
+                "bloquent-ils",
+                "la rue ?"
+              ],
+              "answers": [
+                "Pourquoi les camions bloquent-ils la rue ?"
+              ]
+            },
+            {
+              "q": "Соберите благодарность за понимание.",
+              "pieces": [
+                "Merci",
+                "de",
+                "votre compréhension."
+              ],
+              "answers": [
+                "Merci de votre compréhension."
+              ]
+            },
+            {
+              "q": "Соберите фразу о жалобе жителей на беспорядочную парковку.",
+              "pieces": [
+                "Les habitants",
+                "se plaignent",
+                "du stationnement sauvage."
+              ],
+              "answers": [
+                "Les habitants se plaignent du stationnement sauvage."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "final": {
+    "title": "Des mesures pour le quartier",
+    "paragraphs": [
+      "À la sortie des classes, les véhicules de livraison bloquent la rue. Les parents se plaignent {{0}} stationnement sauvage et se demandent {{1}} la mairie va prendre des mesures. Il faudrait que la police municipale {{2}} plus souvent. La mairie pourrait aussi créer un espace réservé {{3}} les conducteurs {{4}} déposer leurs produits sans bloquer la rue.",
+      "Le soir, ce sont les nuisances {{5}} qui inquiètent les habitants. Si la mairie {{6}} des radars sonores, elle {{7}} mieux contrôler le niveau de bruit. Près de l’école, les passages piétons devraient être {{8}}. En attendant, un agent municipal aide les enfants {{9}} traverser."
+    ],
+    "gaps": [
+      {
+        "answer": "du",
+        "options": [
+          "au",
+          "du",
+          "le"
+        ]
+      },
+      {
+        "answer": "si",
+        "options": [
+          "si",
+          "que",
+          "qu’est-ce que"
+        ]
+      },
+      {
+        "answer": "intervienne",
+        "options": [
+          "intervenir",
+          "intervienne",
+          "interviendrait"
+        ]
+      },
+      {
+        "answer": "pour que",
+        "options": [
+          "pour que",
+          "pour",
+          "pour qu’"
+        ]
+      },
+      {
+        "answer": "puissent",
+        "options": [
+          "peuvent",
+          "puissent",
+          "pouvoir"
+        ]
+      },
+      {
+        "answer": "sonores",
+        "options": [
+          "sonores",
+          "sonore",
+          "sonorité"
+        ]
+      },
+      {
+        "answer": "installait",
+        "options": [
+          "installerait",
+          "installait",
+          "installer"
+        ]
+      },
+      {
+        "answer": "pourrait",
+        "options": [
+          "pourrait",
+          "puisse",
+          "pouvoir"
+        ]
+      },
+      {
+        "answer": "sécurisés",
+        "options": [
+          "sécurisé",
+          "sécurisés",
+          "sécurisées"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "de",
+          "en"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-23"
+}

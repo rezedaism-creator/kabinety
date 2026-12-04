@@ -1,0 +1,2333 @@
+{
+  "id": "l20261127",
+  "sortDate": "2026-11-27",
+  "date": "27 ноября",
+  "art": "painting",
+  "title": "Ремонт и энергосбережение",
+  "subtitle": "Потренируйтесь описывать планы ремонта, выражать пожелания и объяснять, как сократить теплопотери.",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 1 · с. 58–59",
+  "vocab": [
+    [
+      "envisager des travaux / envisager de + инф.",
+      "планировать работы / собираться что-то сделать"
+    ],
+    [
+      "rénover entièrement",
+      "полностью отремонтировать"
+    ],
+    [
+      "moderniser certaines pièces",
+      "модернизировать некоторые комнаты"
+    ],
+    [
+      "faire des économies d’énergie",
+      "экономить энергию"
+    ],
+    [
+      "réorganiser les espaces",
+      "перепланировать пространство"
+    ],
+    [
+      "abattre une cloison",
+      "снести перегородку"
+    ],
+    [
+      "une cuisine ouverte",
+      "кухня, совмещённая с гостиной"
+    ],
+    [
+      "le séjour, la pièce de vie",
+      "гостиная, общая комната"
+    ],
+    [
+      "circuler (librement)",
+      "(свободно) передвигаться, проходить"
+    ],
+    [
+      "spacieux / spacieuse",
+      "просторный"
+    ],
+    [
+      "peindre / repeindre les murs",
+      "красить / перекрашивать стены"
+    ],
+    [
+      "la peinture / poser du papier peint",
+      "краска, покраска / клеить обои"
+    ],
+    [
+      "des murs lisses",
+      "ровные, гладкие стены"
+    ],
+    [
+      "le sol",
+      "пол"
+    ],
+    [
+      "la toiture",
+      "кровля"
+    ],
+    [
+      "le grenier",
+      "чердак"
+    ],
+    [
+      "les combles (m)",
+      "подкровельное пространство, мансарда"
+    ],
+    [
+      "une chambre d’amis",
+      "гостевая комната"
+    ],
+    [
+      "une pièce en plus, une pièce supplémentaire",
+      "дополнительная комната"
+    ],
+    [
+      "à l’étage / de plain-pied",
+      "на втором этаже / одноэтажный"
+    ],
+    [
+      "isoler / l’isolation (f)",
+      "утеплить, изолировать / утепление"
+    ],
+    [
+      "une fenêtre de toit",
+      "мансардное окно"
+    ],
+    [
+      "refaire le sol",
+      "переделать пол"
+    ],
+    [
+      "un maître d’œuvre",
+      "руководитель строительных работ (прораб)"
+    ],
+    [
+      "le chantier / réaliser des travaux",
+      "стройка / выполнить работы"
+    ],
+    [
+      "l’agrandissement (m)",
+      "расширение, пристройка"
+    ],
+    [
+      "la perte de chaleur",
+      "теплопотери"
+    ],
+    [
+      "le double vitrage",
+      "двойной стеклопакет"
+    ],
+    [
+      "les volets roulants",
+      "рольставни"
+    ],
+    [
+      "une chaudière (à gaz)",
+      "(газовый) котёл"
+    ],
+    [
+      "une pompe à chaleur",
+      "тепловой насос"
+    ],
+    [
+      "économiser l’énergie",
+      "экономить энергию"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Планы ремонта",
+      "size": 25
+    },
+    {
+      "title": "Энергосбережение",
+      "size": 7
+    }
+  ],
+  "notes": [
+    [
+      "une cloison",
+      "перегородка"
+    ],
+    [
+      "le rangement",
+      "места для хранения"
+    ],
+    [
+      "la vaisselle",
+      "посуда"
+    ],
+    [
+      "une vue sans vis-à-vis",
+      "вид без соседних окон напротив"
+    ],
+    [
+      "entretenir / l’entretien (m)",
+      "ухаживать, содержать в порядке / уход"
+    ],
+    [
+      "les espaces verts",
+      "зелёные насаждения, газоны"
+    ],
+    [
+      "un immeuble",
+      "многоквартирный дом"
+    ],
+    [
+      "un îlot central",
+      "кухонный остров"
+    ],
+    [
+      "une plaque de cuisson",
+      "варочная панель"
+    ],
+    [
+      "le sous-sol",
+      "подвал, цокольный этаж"
+    ],
+    [
+      "le toit / le plafond",
+      "крыша / потолок"
+    ],
+    [
+      "un lave-vaisselle, une machine à laver, un aspirateur robot",
+      "посудомоечная машина, стиральная машина, робот-пылесос"
+    ]
+  ],
+  "errors": [],
+  "topics": [
+    {
+      "id": "present-conditional",
+      "title": "Conditionnel présent",
+      "rules": [
+        "Для пожелания, предпочтения и вежливой просьбы используйте conditionnel présent.",
+        "Для запланированного будущего действия используйте futur simple."
+      ],
+      "examples": [
+        [
+          "Nous voudrions réorganiser les espaces.",
+          "Мы хотели бы перепланировать пространство."
+        ],
+        [
+          "Je préférerais une cuisine ouverte.",
+          "Я бы предпочла кухню, совмещённую с гостиной."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Пожелание и вежливая просьба",
+          "text": "К основе futur simple прибавьте окончания imparfait. У vouloir основа voudr-, у pouvoir — pourr-.",
+          "examples": [
+            [
+              "Nous [[voudrions]] réorganiser les espaces.",
+              "Мы хотели бы перепланировать пространство."
+            ],
+            [
+              "Nous [[aimerions]] rénover entièrement la maison.",
+              "Мы хотели бы полностью отремонтировать дом."
+            ],
+            [
+              "Je [[préférerais]] une cuisine ouverte.",
+              "Я бы предпочла кухню, совмещённую с гостиной."
+            ],
+            [
+              "[[Pourriez-vous]] me donner un devis ?",
+              "Не могли бы вы дать мне смету?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Окончания и формы",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "aimer",
+                  "lang": "fr"
+                },
+                {
+                  "label": "vouloir",
+                  "lang": "fr"
+                },
+                {
+                  "label": "pouvoir",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "aimerais",
+                  "voudrais",
+                  "pourrais"
+                ],
+                [
+                  "tu",
+                  "aimerais",
+                  "voudrais",
+                  "pourrais"
+                ],
+                [
+                  "il / elle / on",
+                  "aimerait",
+                  "voudrait",
+                  "pourrait"
+                ],
+                [
+                  "nous",
+                  "aimerions",
+                  "voudrions",
+                  "pourrions"
+                ],
+                [
+                  "vous",
+                  "aimeriez",
+                  "voudriez",
+                  "pourriez"
+                ],
+                [
+                  "ils / elles",
+                  "aimeraient",
+                  "voudraient",
+                  "pourraient"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Пожелание и будущее действие",
+          "text": "Futur simple обозначает будущее действие. Conditionnel présent смягчает пожелание. Особенно внимательно различайте -ai и -ais, -ons и -ions.",
+          "examples": [
+            [
+              "Nous [[aimerons]] cette maison.",
+              "Мы будем любить этот дом."
+            ],
+            [
+              "Nous [[aimerions]] avoir une cuisine ouverte.",
+              "Мы хотели бы иметь кухню, совмещённую с гостиной."
+            ],
+            [
+              "Nous [[referons]] la salle de bains l’année prochaine.",
+              "В следующем году мы переделаем ванную."
+            ],
+            [
+              "On [[voudrait]] avoir plus d’espace.",
+              "Хотелось бы иметь больше пространства."
+            ]
+          ],
+          "kind": "note"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "present-conditional-practice",
+          "title": "Conditionnel présent",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Nous (aimer) ___ bien avoir une cuisine ouverte, mais c’est trop cher.",
+              "answers": [
+                "aimerions"
+              ]
+            },
+            {
+              "q": "L’année prochaine, nous (refaire) ___ la salle de bains, c’est décidé.",
+              "answers": [
+                "referons"
+              ]
+            },
+            {
+              "q": "Je (préférer) ___ peindre les murs plutôt que poser du papier peint. Выразите предпочтение в conditionnel.",
+              "answers": [
+                "préférerais"
+              ]
+            },
+            {
+              "q": "___-vous me donner un devis, s’il vous plaît ? (pouvoir)",
+              "answers": [
+                "Pourriez"
+              ]
+            },
+            {
+              "q": "Ils (vouloir) ___ une pièce en plus. Передайте пожелание в conditionnel.",
+              "answers": [
+                "voudraient"
+              ]
+            },
+            {
+              "q": "Demain, le maître d’œuvre (venir) ___ voir le grenier.",
+              "answers": [
+                "viendra"
+              ]
+            },
+            {
+              "q": "Вежливо спросите, может ли собеседник осмотреть чердак. Используйте pouvoir и voir.",
+              "answers": [
+                "Pourriez-vous voir le grenier ?",
+                "Vous pourriez voir le grenier ?",
+                "Est-ce que vous pourriez voir le grenier ?"
+              ]
+            },
+            {
+              "q": "Я бы предпочла перекрасить потолок.",
+              "answers": [
+                "Je préférerais repeindre le plafond."
+              ]
+            },
+            {
+              "q": "Передайте пожелание. On (aimer) ___ moderniser certaines pièces.",
+              "answers": [
+                "aimerait"
+              ],
+              "options": [
+                "aimera",
+                "aimerait",
+                "aimeriez"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы хотели бы иметь больше пространства».",
+              "answers": [
+                "Nous voudrions avoir plus d’espace."
+              ],
+              "pieces": [
+                "Nous voudrions",
+                "avoir",
+                "plus d’espace."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-conditional",
+      "title": "Conditionnel passé",
+      "rules": [
+        "О несбывшемся желании или сожалении говорите в conditionnel passé. Поставьте avoir или être в conditionnel présent и добавьте причастие."
+      ],
+      "examples": [
+        [
+          "J’aurais bien voulu peindre les murs, mais il faut des murs bien lisses.",
+          "Я бы с удовольствием покрасила стены, но для этого нужны ровные стены."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Несбывшееся желание",
+          "text": "В конструкции avoir в conditionnel + voulu инфинитив называет действие, которое хотелось выполнить.",
+          "examples": [
+            [
+              "J’[[aurais bien voulu]] peindre les murs, mais il faut des murs bien lisses.",
+              "Я бы с удовольствием покрасила стены, но для этого нужны ровные стены."
+            ],
+            [
+              "Nous [[aurions voulu]] refaire le sol.",
+              "Мы хотели бы переделать пол, но не сделали этого."
+            ],
+            [
+              "Ils [[auraient voulu]] isoler la toiture.",
+              "Они хотели бы утеплить крышу, но не сделали этого."
+            ],
+            [
+              "Elle [[aurait aimé]] aménager le grenier.",
+              "Она хотела бы обустроить чердак, но не сделала этого."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "past-conditional-practice",
+          "title": "Conditionnel passé",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "J’___ peindre les murs, mais les murs n’étaient pas lisses. (bien vouloir)",
+              "answers": [
+                "aurais bien voulu"
+              ]
+            },
+            {
+              "q": "Nous ___ refaire le sol, mais les travaux ont été annulés. (vouloir)",
+              "answers": [
+                "aurions voulu"
+              ]
+            },
+            {
+              "q": "Ils ___ installer du double vitrage, mais c’était trop cher. (aimer)",
+              "answers": [
+                "auraient aimé"
+              ],
+              "options": [
+                "aimeront",
+                "auraient aimé",
+                "aimeraient"
+              ]
+            },
+            {
+              "q": "Elle ___ aménager le grenier, mais le sol était en mauvais état. (vouloir)",
+              "answers": [
+                "aurait voulu"
+              ]
+            },
+            {
+              "q": "Vous ___ peindre le plafond, mais il fallait d’abord refaire la toiture. (aimer)",
+              "answers": [
+                "auriez aimé"
+              ]
+            },
+            {
+              "q": "Tu ___ poser du papier peint, mais les murs n’étaient pas lisses. (vouloir)",
+              "answers": [
+                "aurais voulu"
+              ]
+            },
+            {
+              "q": "Переведите с vouloir в conditionnel passé. «Мне хотелось бы утеплить крышу, но это было слишком дорого».",
+              "answers": [
+                "J’aurais voulu isoler la toiture, mais c’était trop cher.",
+                "J’aurais voulu isoler le toit, mais c’était trop cher."
+              ]
+            },
+            {
+              "q": "Соберите сожаление о том, что перегородку не снесли.",
+              "answers": [
+                "On aurait voulu abattre la cloison."
+              ],
+              "pieces": [
+                "On aurait voulu",
+                "abattre",
+                "la cloison."
+              ]
+            },
+            {
+              "q": "Соберите сожаление о том, что прораб не смог прийти.",
+              "answers": [
+                "Le maître d’œuvre aurait aimé venir."
+              ],
+              "pieces": [
+                "Le maître d’œuvre",
+                "aurait aimé",
+                "venir."
+              ]
+            },
+            {
+              "q": "Какая форма передаёт сожаление о том, что стены так и не перекрасили? Nous ___ repeindre les murs, mais nous n’avons pas pu.",
+              "answers": [
+                "aurions aimé"
+              ],
+              "options": [
+                "aimerions",
+                "aurions aimé",
+                "aimerons"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wish-subjunctive",
+      "title": "Инфинитив или que + subjonctif",
+      "rules": [
+        "При общем подлежащем после souhaiter, vouloir и aimer употребляйте инфинитив.",
+        "При разных подлежащих используйте que + subjonctif."
+      ],
+      "examples": [
+        [
+          "Nous souhaitons moderniser certaines pièces.",
+          "Мы хотим модернизировать некоторые комнаты."
+        ],
+        [
+          "On souhaite que la cuisine soit plus spacieuse et que ce soit plus facile de circuler.",
+          "Мы хотим, чтобы кухня была просторнее и чтобы в ней было легче передвигаться."
+        ],
+        [
+          "On aimerait bien que ça devienne une chambre d’amis.",
+          "Нам бы хотелось, чтобы это помещение стало гостевой комнатой."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Общее и разные подлежащие",
+          "text": "В Nous souhaitons moderniser оба действия относятся к nous. В Nous souhaitons que la cuisine soit подлежащие разные.",
+          "examples": [
+            [
+              "Nous souhaitons [[moderniser]] certaines pièces.",
+              "Мы хотим модернизировать некоторые комнаты."
+            ],
+            [
+              "On a envie [[de transformer]] cette pièce.",
+              "Нам хочется переоборудовать эту комнату."
+            ],
+            [
+              "On souhaite [[que la cuisine soit]] plus spacieuse et que ce soit plus facile de circuler.",
+              "Мы хотим, чтобы кухня была просторнее и чтобы в ней было легче передвигаться."
+            ],
+            [
+              "On aimerait bien [[que ça devienne]] une chambre d’amis.",
+              "Нам бы хотелось, чтобы это помещение стало гостевой комнатой."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы из урока",
+              "columns": [
+                {
+                  "label": "Инфинитив"
+                },
+                {
+                  "label": "Форма с que",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "être",
+                  "que la cuisine soit"
+                ],
+                [
+                  "devenir",
+                  "que le grenier devienne"
+                ],
+                [
+                  "faire",
+                  "que vous fassiez"
+                ],
+                [
+                  "isoler",
+                  "que nous isolions"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "wish-subjunctive-practice",
+          "title": "Инфинитив или que + subjonctif",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Nous souhaitons (réorganiser) ___ les espaces.",
+              "answers": [
+                "réorganiser"
+              ]
+            },
+            {
+              "q": "Nous souhaitons que la cuisine (être) ___ plus spacieuse.",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "On aimerait bien que le grenier (devenir) ___ une chambre d’amis.",
+              "answers": [
+                "devienne"
+              ]
+            },
+            {
+              "q": "Ils voudraient (abattre) ___ la cloison.",
+              "answers": [
+                "abattre"
+              ]
+            },
+            {
+              "q": "Je voudrais que vous (faire) ___ un devis.",
+              "answers": [
+                "fassiez"
+              ]
+            },
+            {
+              "q": "Il faudra que nous (isoler) ___ la toiture.",
+              "answers": [
+                "isolions"
+              ]
+            },
+            {
+              "q": "Nous voulons que le maître d’œuvre (venir) ___ demain.",
+              "answers": [
+                "vienne"
+              ],
+              "options": [
+                "vienne",
+                "vient",
+                "venir"
+              ]
+            },
+            {
+              "q": "Vous souhaitez (refaire) ___ le sol vous-mêmes.",
+              "answers": [
+                "refaire"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я хотела бы, чтобы вы перекрасили потолок».",
+              "answers": [
+                "Je voudrais que vous repeigniez le plafond."
+              ],
+              "pieces": [
+                "Je voudrais",
+                "que vous repeigniez",
+                "le plafond."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Нам хотелось бы иметь кухню, совмещённую с гостиной».",
+              "answers": [
+                "On aimerait bien avoir une cuisine ouverte."
+              ],
+              "pieces": [
+                "On aimerait bien",
+                "avoir",
+                "une cuisine ouverte."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-necessity",
+      "title": "Il faudra + инфинитив",
+      "rules": [
+        "Для необходимого будущего действия употребляйте il faudra и инфинитив."
+      ],
+      "examples": [
+        [
+          "Il faudra isoler la pièce, créer une ouverture pour une fenêtre de toit et refaire le sol.",
+          "Нужно будет утеплить комнату, сделать проём для мансардного окна и переделать пол."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Что нужно будет сделать",
+          "text": "Faudra — форма futur simple от falloir. Одно il faudra может вводить несколько инфинитивов.",
+          "examples": [
+            [
+              "[[Il faudra]] isoler la pièce, créer une ouverture pour une fenêtre de toit et refaire le sol.",
+              "Нужно будет утеплить комнату, сделать проём для мансардного окна и переделать пол."
+            ],
+            [
+              "[[Il faudra]] isoler la toiture et installer le double vitrage.",
+              "Нужно будет утеплить крышу и поставить двойные стеклопакеты."
+            ],
+            [
+              "[[Il faudra]] abattre la cloison.",
+              "Нужно будет снести перегородку."
+            ],
+            [
+              "[[Il faudra]] repeindre le plafond.",
+              "Нужно будет перекрасить потолок."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "future-necessity-practice",
+          "title": "Il faudra + инфинитив",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Нужно будет утеплить комнату.",
+              "answers": [
+                "Il faudra isoler la pièce."
+              ]
+            },
+            {
+              "q": "Нужно будет переделать пол на чердаке.",
+              "answers": [
+                "Il faudra refaire le sol du grenier.",
+                "Il faudra refaire le sol dans le grenier."
+              ]
+            },
+            {
+              "q": "Для будущих работ выберите форму falloir. Demain, ___ repeindre le plafond.",
+              "answers": [
+                "il faudra"
+              ],
+              "options": [
+                "il faut",
+                "il faudra",
+                "il fallait"
+              ]
+            },
+            {
+              "q": "Перепишите в futur simple. Il faut aménager le grenier.",
+              "answers": [
+                "Il faudra aménager le grenier."
+              ]
+            },
+            {
+              "q": "Перепишите в futur simple. Il faut remplacer la chaudière.",
+              "answers": [
+                "Il faudra remplacer la chaudière."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Нужно будет сделать проём для мансардного окна».",
+              "answers": [
+                "Il faudra créer une ouverture pour une fenêtre de toit."
+              ],
+              "pieces": [
+                "Il faudra",
+                "créer une ouverture",
+                "pour une fenêtre de toit."
+              ]
+            },
+            {
+              "q": "Используйте il faudra. «Нужно будет перекрасить стены и потолок».",
+              "answers": [
+                "Il faudra repeindre les murs et le plafond."
+              ]
+            },
+            {
+              "q": "Используйте il faudra. «Нужно будет поставить тепловой насос».",
+              "answers": [
+                "Il faudra installer une pompe à chaleur.",
+                "Il faudra poser une pompe à chaleur."
+              ]
+            },
+            {
+              "q": "Il faudra (faire) ___ un devis avant les travaux.",
+              "answers": [
+                "faire"
+              ],
+              "options": [
+                "fait",
+                "faire",
+                "fera"
+              ]
+            },
+            {
+              "q": "Il faudra ___ (клеить обои) dans la chambre d’amis.",
+              "answers": [
+                "poser du papier peint"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prefix-re",
+      "title": "Приставка re-",
+      "rules": [
+        "Приставка re- или ré- в глаголах этого урока передаёт повторное действие или переделку."
+      ],
+      "examples": [
+        [
+          "refaire le sol",
+          "переделать пол"
+        ],
+        [
+          "peindre / repeindre les murs",
+          "красить / перекрашивать стены"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Сделать заново",
+          "text": "Запомните формы repeindre, refaire, réaménager и réorganiser.",
+          "examples": [
+            [
+              "Nous allons [[repeindre]] les murs.",
+              "Мы собираемся перекрасить стены."
+            ],
+            [
+              "Il faudra [[refaire]] le sol.",
+              "Нужно будет переделать пол."
+            ],
+            [
+              "On voudrait [[réaménager]] le grenier.",
+              "Мы хотели бы переоборудовать чердак."
+            ],
+            [
+              "Nous voudrions [[réorganiser]] les espaces.",
+              "Мы хотели бы перепланировать пространство."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Образование глаголов",
+              "columns": [
+                {
+                  "label": "Исходный глагол"
+                },
+                {
+                  "label": "Глагол с приставкой",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "peindre",
+                  "repeindre"
+                ],
+                [
+                  "faire",
+                  "refaire"
+                ],
+                [
+                  "aménager",
+                  "réaménager"
+                ],
+                [
+                  "organiser",
+                  "réorganiser"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "prefix-re-practice",
+          "title": "Приставка re-",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Le sol est déjà posé, mais il est en mauvais état. Il faudra ___ (переделать пол).",
+              "answers": [
+                "refaire le sol"
+              ],
+              "options": [
+                "refaire le sol",
+                "refaire le plafond",
+                "abattre la cloison"
+              ]
+            },
+            {
+              "q": "Les murs sont déjà peints. Nous voulons ___ (перекрасить стены).",
+              "answers": [
+                "repeindre les murs"
+              ]
+            },
+            {
+              "q": "Le grenier est déjà aménagé. On souhaite modifier son aménagement. On veut ___ (переоборудовать чердак).",
+              "answers": [
+                "réaménager le grenier"
+              ]
+            },
+            {
+              "q": "Как передать «перекрасить потолок»? Il faudra ___ (перекрасить потолок).",
+              "answers": [
+                "repeindre le plafond"
+              ],
+              "options": [
+                "peindre le plafond",
+                "repeindre le plafond",
+                "refaire le sol"
+              ]
+            },
+            {
+              "q": "Они хотят перекрасить стены. Используйте vouloir и ils.",
+              "answers": [
+                "Ils veulent repeindre les murs."
+              ]
+            },
+            {
+              "q": "Мы хотели бы переоборудовать гостиную. Используйте vouloir и nous.",
+              "answers": [
+                "Nous voudrions réaménager le séjour.",
+                "Nous voudrions réaménager la pièce de vie."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Нужно будет переделать пол в гостиной».",
+              "answers": [
+                "Il faudra refaire le sol du séjour."
+              ],
+              "pieces": [
+                "Il faudra",
+                "refaire le sol",
+                "du séjour."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Хочется перепланировать пространство».",
+              "answers": [
+                "On voudrait réorganiser les espaces."
+              ],
+              "pieces": [
+                "On voudrait",
+                "réorganiser",
+                "les espaces."
+              ]
+            },
+            {
+              "q": "Добавьте приставку со значением повторения. Tu vas peindre les murs une deuxième fois. → Tu vas ___ (перекрасить стены).",
+              "answers": [
+                "repeindre les murs"
+              ]
+            },
+            {
+              "q": "Выберите глагол со значением «сделать заново».",
+              "answers": [
+                "refaire"
+              ],
+              "options": [
+                "faire",
+                "refaire",
+                "isoler"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "peindre-forms",
+      "title": "Формы peindre и repeindre",
+      "rules": [
+        "В présent у peindre основа pein- в единственном числе и peign- во множественном.",
+        "Причастия для passé composé — peint и repeint."
+      ],
+      "examples": [
+        [
+          "Nous avons seulement repeint les murs et les plafonds.",
+          "Мы только перекрасили стены и потолки."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Настоящее время и причастие",
+          "text": "Repeindre спрягается так же, как peindre, с приставкой re-.",
+          "examples": [
+            [
+              "Je [[peins]] les murs.",
+              "Я крашу стены."
+            ],
+            [
+              "Nous [[peignons]] le plafond.",
+              "Мы красим потолок."
+            ],
+            [
+              "Vous [[repeignez]] le séjour.",
+              "Вы перекрашиваете гостиную."
+            ],
+            [
+              "Nous avons seulement [[repeint]] les murs et les plafonds.",
+              "Мы только перекрасили стены и потолки."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Présent и participe passé",
+              "columns": [
+                {
+                  "label": "Лицо или форма"
+                },
+                {
+                  "label": "peindre",
+                  "lang": "fr"
+                },
+                {
+                  "label": "repeindre",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "peins",
+                  "repeins"
+                ],
+                [
+                  "tu",
+                  "peins",
+                  "repeins"
+                ],
+                [
+                  "il / elle / on",
+                  "peint",
+                  "repeint"
+                ],
+                [
+                  "nous",
+                  "peignons",
+                  "repeignons"
+                ],
+                [
+                  "vous",
+                  "peignez",
+                  "repeignez"
+                ],
+                [
+                  "ils / elles",
+                  "peignent",
+                  "repeignent"
+                ],
+                [
+                  "Participe passé",
+                  "peint",
+                  "repeint"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "peindre-forms-practice",
+          "title": "Формы peindre и repeindre",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Nous avons seulement ___ les murs. (repeindre)",
+              "answers": [
+                "repeint"
+              ],
+              "options": [
+                "repeindu",
+                "repeint"
+              ]
+            },
+            {
+              "q": "Je (peindre, présent) ___ les murs du séjour.",
+              "answers": [
+                "peins"
+              ]
+            },
+            {
+              "q": "Tu (repeindre, présent) ___ le plafond.",
+              "answers": [
+                "repeins"
+              ]
+            },
+            {
+              "q": "On (peindre, présent) ___ la chambre d’amis.",
+              "answers": [
+                "peint"
+              ]
+            },
+            {
+              "q": "Nous (repeindre, présent) ___ les murs du grenier.",
+              "answers": [
+                "repeignons"
+              ]
+            },
+            {
+              "q": "Vous (peindre, présent) ___ le plafond de la cuisine.",
+              "answers": [
+                "peignez"
+              ]
+            },
+            {
+              "q": "Elles (peindre, présent) ___ les murs de la cuisine.",
+              "answers": [
+                "peignent"
+              ]
+            },
+            {
+              "q": "Ils ont (peindre) ___ les plafonds avant de refaire le sol.",
+              "answers": [
+                "peint"
+              ],
+              "options": [
+                "peignent",
+                "peint",
+                "peins"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы перекрасили потолок».",
+              "answers": [
+                "Nous avons repeint le plafond."
+              ],
+              "pieces": [
+                "Nous avons",
+                "repeint",
+                "le plafond."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Вы перекрашиваете стены».",
+              "answers": [
+                "Vous repeignez les murs."
+              ],
+              "pieces": [
+                "Vous",
+                "repeignez",
+                "les murs."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "housing-verbs",
+      "title": "Emménager, déménager, aménager",
+      "rules": [
+        "Emménager описывает въезд в жильё, déménager — переезд, aménager — обустройство помещения."
+      ],
+      "examples": [
+        [
+          "Quand nous avons emménagé, nous n’avons pas fait de travaux.",
+          "Когда мы въехали, мы не делали ремонт."
+        ],
+        [
+          "On envisage de déménager à l’étranger.",
+          "Мы планируем переехать за границу."
+        ],
+        [
+          "aménager le grenier",
+          "обустроить чердак"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Въезд, переезд и обустройство",
+          "text": "С emménager можно указать новое жильё через dans. После aménager сразу назовите помещение.",
+          "examples": [
+            [
+              "Quand nous avons [[emménagé]], nous n’avons pas fait de travaux.",
+              "Когда мы въехали, мы не делали ремонт."
+            ],
+            [
+              "On envisage de [[déménager]] à l’étranger.",
+              "Мы планируем переехать за границу."
+            ],
+            [
+              "On veut [[aménager le grenier]].",
+              "Мы хотим обустроить чердак."
+            ],
+            [
+              "Ils ont [[emménagé dans cette maison]].",
+              "Они въехали в этот дом."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как выбрать глагол",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Конструкция",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "въехать",
+                  "emménager dans une maison"
+                ],
+                [
+                  "переехать",
+                  "déménager à l’étranger"
+                ],
+                [
+                  "обустроить",
+                  "aménager le grenier"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "housing-verbs-practice",
+          "title": "Emménager, déménager, aménager",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Quand ils ont ___ dans cette maison, ils n’ont pas fait de travaux. Речь о въезде.",
+              "answers": [
+                "emménagé"
+              ],
+              "options": [
+                "emménagé",
+                "déménagé"
+              ]
+            },
+            {
+              "q": "Nous envisageons de ___ à l’étranger.",
+              "answers": [
+                "déménager"
+              ],
+              "options": [
+                "aménager",
+                "déménager"
+              ]
+            },
+            {
+              "q": "Ils veulent ___ le grenier.",
+              "answers": [
+                "aménager"
+              ],
+              "options": [
+                "emménager",
+                "aménager"
+              ]
+            },
+            {
+              "q": "Ils quittent leur ancien logement. Ils vont ___ (переехать).",
+              "answers": [
+                "déménager"
+              ],
+              "options": [
+                "aménager",
+                "déménager",
+                "rénover"
+              ]
+            },
+            {
+              "q": "Avant de refaire le sol, ils ont déjà ___ dans leur nouveau logement. Речь о въезде.",
+              "answers": [
+                "emménagé"
+              ]
+            },
+            {
+              "q": "Nous avons déjà un grenier. Nous voudrions y créer une chambre d’amis. Nous allons donc ___ (обустроить чердак).",
+              "answers": [
+                "aménager le grenier"
+              ]
+            },
+            {
+              "q": "Мы въехали в этот дом вчера. Используйте emménager.",
+              "answers": [
+                "Nous avons emménagé dans cette maison hier.",
+                "Hier, nous avons emménagé dans cette maison.",
+                "On a emménagé dans cette maison hier.",
+                "Hier, on a emménagé dans cette maison."
+              ]
+            },
+            {
+              "q": "Они хотели бы обустроить гостиную. Используйте vouloir.",
+              "answers": [
+                "Ils voudraient aménager le séjour.",
+                "Ils voudraient aménager la pièce de vie.",
+                "Elles voudraient aménager le séjour.",
+                "Elles voudraient aménager la pièce de vie."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы планируем переехать».",
+              "answers": [
+                "Nous envisageons de déménager."
+              ],
+              "pieces": [
+                "Nous envisageons",
+                "de",
+                "déménager."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Они обустроили гостевую комнату».",
+              "answers": [
+                "Ils ont aménagé une chambre d’amis."
+              ],
+              "pieces": [
+                "Ils ont",
+                "aménagé",
+                "une chambre d’amis."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visits",
+      "title": "Visiter, rendre visite à, aller voir",
+      "rules": [
+        "С visiter называйте место. Для визита к человеку используйте rendre visite à или aller voir."
+      ],
+      "examples": [
+        [
+          "visiter un musée",
+          "посетить музей"
+        ],
+        [
+          "visiter une maison",
+          "осмотреть дом"
+        ],
+        [
+          "Nous sommes allés les voir.",
+          "Мы сходили к ним."
+        ],
+        [
+          "Nous leur avons rendu visite.",
+          "Мы их навестили."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Место или человек",
+          "text": "В rendre visite à перед именем человека ставьте à. В aller voir имя человека следует сразу за voir.",
+          "examples": [
+            [
+              "Nous allons [[visiter une maison]].",
+              "Мы пойдём осматривать дом."
+            ],
+            [
+              "Nous voulons [[visiter un musée]].",
+              "Мы хотим посетить музей."
+            ],
+            [
+              "Nous sommes allés [[les voir]].",
+              "Мы сходили к ним."
+            ],
+            [
+              "Nous [[leur]] avons [[rendu visite]].",
+              "Мы их навестили."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Дополнение",
+              "columns": [
+                {
+                  "label": "Контекст"
+                },
+                {
+                  "label": "Конструкция",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "место",
+                  "visiter une maison"
+                ],
+                [
+                  "человек",
+                  "rendre visite à nos amis"
+                ],
+                [
+                  "человек",
+                  "aller voir nos amis"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "visits-practice",
+          "title": "Visiter, rendre visite à, aller voir",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Le week-end dernier, nous avons ___ (навестили друзей). Используйте rendre visite à или visiter.",
+              "answers": [
+                "rendu visite à nos amis"
+              ],
+              "options": [
+                "visité nos amis",
+                "rendu visite à nos amis"
+              ]
+            },
+            {
+              "q": "Nous sommes allés ___ (навестить их).",
+              "answers": [
+                "les voir"
+              ],
+              "options": [
+                "les visiter",
+                "les voir"
+              ]
+            },
+            {
+              "q": "Nous voulons ___ (осмотреть дом) avant d’envisager des travaux. Используйте visiter.",
+              "answers": [
+                "visiter la maison",
+                "visiter une maison",
+                "visiter cette maison"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы навестили друзей».",
+              "answers": [
+                "Nous avons rendu visite à nos amis."
+              ],
+              "pieces": [
+                "Nous avons",
+                "rendu visite à",
+                "nos amis."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Они сходили к Клер».",
+              "answers": [
+                "Ils sont allés voir Claire."
+              ],
+              "pieces": [
+                "Ils sont allés",
+                "voir",
+                "Claire."
+              ]
+            },
+            {
+              "q": "Выберите вариант. Vous voulez découvrir un musée. Vous allez ___ (посетить музей).",
+              "answers": [
+                "visiter le musée"
+              ],
+              "options": [
+                "rendre visite au musée",
+                "visiter le musée"
+              ]
+            },
+            {
+              "q": "Замените à Claire на местоимение. Nous avons rendu visite à Claire. → Nous ___ avons rendu visite.",
+              "answers": [
+                "lui"
+              ]
+            },
+            {
+              "q": "Замените nos amis на местоимение. Nous allons voir nos amis. → Nous allons ___ voir.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Вчера мы навестили Антуана. Используйте rendre visite à и nous.",
+              "answers": [
+                "Hier, nous avons rendu visite à Antoine.",
+                "Nous avons rendu visite à Antoine hier."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы их навестили». Используйте rendre visite.",
+              "answers": [
+                "Nous leur avons rendu visite."
+              ],
+              "pieces": [
+                "Nous leur",
+                "avons rendu",
+                "visite."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Сравнение с plus",
+      "rules": [
+        "С прилагательным употребляйте plus + прилагательное. С существительным используйте plus de или davantage de."
+      ],
+      "examples": [
+        [
+          "une cuisine plus spacieuse",
+          "более просторная кухня"
+        ],
+        [
+          "plus de rangement",
+          "больше места для хранения"
+        ],
+        [
+          "davantage de rangement",
+          "больше места для хранения"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Признак или количество",
+          "text": "Прилагательное согласуется с существительным. В plus de и davantage de перед гласной пишите d’.",
+          "examples": [
+            [
+              "une cuisine [[plus spacieuse]]",
+              "более просторная кухня"
+            ],
+            [
+              "une cuisine [[plus ergonomique]]",
+              "более удобная кухня"
+            ],
+            [
+              "[[plus de]] rangement",
+              "больше места для хранения"
+            ],
+            [
+              "[[davantage d’]]espace",
+              "больше пространства"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Две конструкции",
+              "columns": [
+                {
+                  "label": "Что сравниваем"
+                },
+                {
+                  "label": "Конструкция",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "признак",
+                  "plus + adjectif",
+                  "plus spacieuse"
+                ],
+                [
+                  "количество",
+                  "plus de / davantage de + nom",
+                  "plus de rangement"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "comparison-practice",
+          "title": "Сравнение с plus",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "Укажите качество кухни. On voudrait une cuisine ___ (просторнее).",
+              "answers": [
+                "plus spacieuse"
+              ],
+              "options": [
+                "plus de spacieuse",
+                "plus spacieux",
+                "plus spacieuse"
+              ]
+            },
+            {
+              "q": "Укажите количество. Nous voudrions ___ (больше места для хранения).",
+              "answers": [
+                "plus de rangement",
+                "davantage de rangement"
+              ]
+            },
+            {
+              "q": "Il nous faut ___ (больше пространства) pour circuler librement.",
+              "answers": [
+                "plus d’espace",
+                "davantage d’espace"
+              ]
+            },
+            {
+              "q": "La nouvelle cuisine est ___ (более удобная) que l’ancienne. Используйте ergonomique.",
+              "answers": [
+                "plus ergonomique"
+              ]
+            },
+            {
+              "q": "После ремонта гостиная просторнее. Используйте le séjour.",
+              "answers": [
+                "Après les travaux, le séjour est plus spacieux.",
+                "Le séjour est plus spacieux après les travaux."
+              ]
+            },
+            {
+              "q": "Мы хотели бы иметь более просторную комнату. Используйте aimer и nous.",
+              "answers": [
+                "Nous aimerions avoir une pièce plus spacieuse."
+              ]
+            },
+            {
+              "q": "Вставьте plus de или davantage de. Nous voudrions ___ lumière dans les combles.",
+              "answers": [
+                "plus de",
+                "davantage de"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Нужно больше места для хранения на кухне».",
+              "answers": [
+                "Il faut davantage de rangement dans la cuisine."
+              ],
+              "pieces": [
+                "Il faut",
+                "davantage de rangement",
+                "dans la cuisine."
+              ]
+            },
+            {
+              "q": "Nous voulons que la pièce de vie soit ___ (более просторной).",
+              "answers": [
+                "plus spacieuse"
+              ],
+              "options": [
+                "plus spacieuse",
+                "plus spacieux",
+                "plus de spacieuse"
+              ]
+            },
+            {
+              "q": "Дополните через davantage. On aimerait avoir ___ (больше комнат).",
+              "answers": [
+                "davantage de pièces"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gerund",
+      "title": "Gérondif для описания способа",
+      "rules": [
+        "Чтобы сказать, каким действием можно добиться результата, используйте en + форму на -ant.",
+        "От формы nous в présent уберите -ons и добавьте -ant. Оба действия относятся к одному подлежащему."
+      ],
+      "examples": [
+        [
+          "en abattant une cloison",
+          "снеся перегородку"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как добиться результата",
+          "text": "В On gagne de la place en abattant une cloison тот, кто освобождает место, сам сносит перегородку.",
+          "examples": [
+            [
+              "On gagne de la place [[en abattant]] une cloison.",
+              "Можно освободить место, снеся перегородку."
+            ],
+            [
+              "Nous faisons des économies d’énergie [[en isolant]] la toiture.",
+              "Мы экономим энергию, утепляя крышу."
+            ],
+            [
+              "Vous pouvez moderniser le séjour [[en repeignant]] les murs.",
+              "Вы можете обновить гостиную, перекрасив стены."
+            ],
+            [
+              "On peut créer une chambre d’amis [[en aménageant]] le grenier.",
+              "Можно сделать гостевую комнату, обустроив чердак."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "От формы nous к gérondif",
+              "columns": [
+                {
+                  "label": "Инфинитив"
+                },
+                {
+                  "label": "Présent",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Gérondif",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "abattre",
+                  "nous abattons",
+                  "en abattant"
+                ],
+                [
+                  "repeindre",
+                  "nous repeignons",
+                  "en repeignant"
+                ],
+                [
+                  "aménager",
+                  "nous aménageons",
+                  "en aménageant"
+                ],
+                [
+                  "isoler",
+                  "nous isolons",
+                  "en isolant"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "gerund-practice",
+          "title": "Gérondif для описания способа",
+          "instruction": "Дополните фразы, выберите вариант или переведите по указанию.",
+          "items": [
+            {
+              "q": "On peut avoir une cuisine ouverte ___ (снеся перегородку).",
+              "answers": [
+                "en abattant la cloison",
+                "en abattant une cloison"
+              ]
+            },
+            {
+              "q": "Nous limitons la perte de chaleur ___ (утепляя крышу).",
+              "answers": [
+                "en isolant la toiture",
+                "en isolant le toit"
+              ]
+            },
+            {
+              "q": "Nous modernisons la pièce de vie ___ (перекрашивая стены).",
+              "answers": [
+                "en repeignant les murs"
+              ],
+              "options": [
+                "en repeint les murs",
+                "en repeignant les murs",
+                "en repeindre les murs"
+              ]
+            },
+            {
+              "q": "On peut avoir une pièce en plus ___ (обустроив чердак).",
+              "answers": [
+                "en aménageant le grenier"
+              ]
+            },
+            {
+              "q": "Как сказать «установив двойные стеклопакеты»? On peut limiter la perte de chaleur ___.",
+              "answers": [
+                "en installant du double vitrage",
+                "en installant le double vitrage"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы экономим энергию, установив тепловой насос».",
+              "answers": [
+                "Nous économisons l’énergie en installant une pompe à chaleur."
+              ],
+              "pieces": [
+                "Nous économisons l’énergie",
+                "en installant",
+                "une pompe à chaleur."
+              ]
+            },
+            {
+              "q": "Можно освежить гостиную, покрасив потолок. Используйте moderniser, séjour и gérondif.",
+              "answers": [
+                "On peut moderniser le séjour en peignant le plafond.",
+                "En peignant le plafond, on peut moderniser le séjour."
+              ]
+            },
+            {
+              "q": "Дополните gérondif. Vous pouvez moderniser le séjour ___ (переделав пол).",
+              "answers": [
+                "en refaisant le sol"
+              ]
+            },
+            {
+              "q": "Nous pouvons créer une pièce plus spacieuse ___ (перепланировав пространство).",
+              "answers": [
+                "en réorganisant les espaces"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Приклеив обои, можно обновить комнату».",
+              "answers": [
+                "On peut moderniser la pièce en posant du papier peint."
+              ],
+              "pieces": [
+                "On peut moderniser la pièce",
+                "en posant",
+                "du papier peint."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "renovation-definitions",
+      "title": "Что это на стройке?",
+      "instruction": "Подберите к каждому определению французское слово или выражение с артиклем.",
+      "items": [
+        {
+          "q": "Un mur léger qui sépare deux pièces.",
+          "answers": [
+            "une cloison"
+          ],
+          "options": [
+            "le plafond",
+            "une cloison",
+            "le sol"
+          ]
+        },
+        {
+          "q": "La pièce sous le toit, souvent utilisée pour ranger des choses.",
+          "answers": [
+            "le grenier"
+          ],
+          "options": [
+            "le séjour",
+            "le grenier",
+            "le chantier"
+          ]
+        },
+        {
+          "q": "Une personne qui dirige tout le chantier.",
+          "answers": [
+            "un maître d’œuvre"
+          ],
+          "options": [
+            "un maître d’œuvre",
+            "une pompe à chaleur",
+            "une chaudière"
+          ]
+        },
+        {
+          "q": "Une fenêtre avec deux vitres, pour mieux isoler. Как называется такое остекление?",
+          "answers": [
+            "le double vitrage"
+          ],
+          "options": [
+            "le double vitrage",
+            "l’agrandissement",
+            "une fenêtre de toit"
+          ]
+        },
+        {
+          "q": "Ils protègent les fenêtres de la chaleur et du froid.",
+          "answers": [
+            "les volets roulants"
+          ],
+          "options": [
+            "les plafonds",
+            "les volets roulants",
+            "les combles"
+          ]
+        },
+        {
+          "q": "Elle chauffe la maison et permet d’économiser l’énergie. Как называется насос?",
+          "answers": [
+            "une pompe à chaleur"
+          ],
+          "options": [
+            "une pompe à chaleur",
+            "une fenêtre de toit",
+            "une chaudière à gaz"
+          ]
+        },
+        {
+          "q": "Elle donne de la lumière dans les combles.",
+          "answers": [
+            "une fenêtre de toit"
+          ],
+          "options": [
+            "une cloison",
+            "une fenêtre de toit",
+            "une cuisine ouverte"
+          ]
+        },
+        {
+          "q": "La surface sur laquelle on marche dans une pièce.",
+          "answers": [
+            "le sol"
+          ],
+          "options": [
+            "le plafond",
+            "le sol",
+            "la toiture"
+          ]
+        },
+        {
+          "q": "Une pièce pour les personnes qu’on invite à dormir.",
+          "answers": [
+            "une chambre d’amis"
+          ],
+          "options": [
+            "une cuisine ouverte",
+            "une chambre d’amis",
+            "le séjour"
+          ]
+        },
+        {
+          "q": "Les travaux qui permettent d’avoir une maison plus grande.",
+          "answers": [
+            "l’agrandissement"
+          ],
+          "options": [
+            "la perte de chaleur",
+            "la peinture",
+            "l’agrandissement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renovation-context",
+      "title": "От кухни до крыши",
+      "instruction": "Заполните пропуски. Если пропуска два, введите ответы через запятую в порядке пропусков.",
+      "items": [
+        {
+          "q": "Pour avoir une cuisine plus ___, on peut ___ (снести перегородку).",
+          "answers": [
+            "spacieuse, abattre la cloison",
+            "spacieuse, abattre une cloison"
+          ]
+        },
+        {
+          "q": "Dans le séjour, il faut pouvoir ___ librement. Речь о передвижении.",
+          "answers": [
+            "circuler"
+          ]
+        },
+        {
+          "q": "Ma cuisine est trop petite, il me manque du ___. Речь о местах для хранения.",
+          "answers": [
+            "rangement"
+          ]
+        },
+        {
+          "q": "Il faudra ___ (утеплить крышу) pour limiter la perte de chaleur dans les ___.",
+          "answers": [
+            "isoler la toiture, combles",
+            "isoler le toit, combles"
+          ]
+        },
+        {
+          "q": "Vous pouvez remplacer votre ancienne ___ par une pompe à chaleur. Речь о котле.",
+          "answers": [
+            "chaudière"
+          ]
+        },
+        {
+          "q": "Nous avons repeint les murs et les ___. Речь о потолках.",
+          "answers": [
+            "plafonds"
+          ]
+        },
+        {
+          "q": "On voudrait ___ (перепланировать пространство) de la maison.",
+          "answers": [
+            "réorganiser les espaces"
+          ]
+        },
+        {
+          "q": "On veut ___ (клеить обои) dans la chambre d’amis.",
+          "answers": [
+            "poser du papier peint"
+          ]
+        },
+        {
+          "q": "Nous aimerions ___ (экономить энергию) grâce à l’isolation.",
+          "answers": [
+            "faire des économies d’énergie",
+            "économiser l’énergie"
+          ]
+        },
+        {
+          "q": "Dans le séjour, le sol est en mauvais état. Il faudra ___ (переделать пол).",
+          "answers": [
+            "refaire le sol"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renovation-translation",
+      "title": "Перевод о ремонте",
+      "instruction": "Переведите целые фразы. Там, где даны фрагменты, соберите из них ответ.",
+      "items": [
+        {
+          "q": "Мы хотели бы снести перегородку между кухней и гостиной.",
+          "answers": [
+            "Nous voudrions abattre la cloison entre la cuisine et le séjour.",
+            "Nous aimerions abattre la cloison entre la cuisine et le séjour.",
+            "Nous voudrions abattre la cloison entre la cuisine et la pièce de vie.",
+            "Nous aimerions abattre la cloison entre la cuisine et la pièce de vie.",
+            "On voudrait abattre la cloison entre la cuisine et le séjour.",
+            "On aimerait abattre la cloison entre la cuisine et le séjour."
+          ]
+        },
+        {
+          "q": "Мы планируем полностью отремонтировать дом. Используйте envisager.",
+          "answers": [
+            "Nous envisageons de rénover entièrement la maison.",
+            "Nous envisageons de rénover la maison entièrement.",
+            "On envisage de rénover entièrement la maison.",
+            "On envisage de rénover la maison entièrement."
+          ]
+        },
+        {
+          "q": "Нужно будет утеплить крышу и поставить двойные стеклопакеты.",
+          "answers": [
+            "Il faudra isoler la toiture et installer le double vitrage.",
+            "Il faudra isoler le toit et installer le double vitrage.",
+            "Il faudra isoler la toiture et installer du double vitrage.",
+            "Il faudra isoler le toit et installer du double vitrage."
+          ]
+        },
+        {
+          "q": "Мы бы хотели, чтобы чердак стал гостевой комнатой. Используйте aimer.",
+          "answers": [
+            "Nous aimerions que le grenier devienne une chambre d’amis.",
+            "On aimerait que le grenier devienne une chambre d’amis.",
+            "Nous aimerions bien que le grenier devienne une chambre d’amis.",
+            "On aimerait bien que le grenier devienne une chambre d’amis."
+          ]
+        },
+        {
+          "q": "Когда мы въехали, мы только перекрасили стены.",
+          "answers": [
+            "Quand nous avons emménagé, nous avons seulement repeint les murs.",
+            "Quand nous avons emménagé, nous n’avons fait que repeindre les murs.",
+            "Quand on a emménagé, on a seulement repeint les murs.",
+            "Quand on a emménagé, on n’a fait que repeindre les murs."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Они хотят обустроить чердак».",
+          "answers": [
+            "Ils veulent aménager le grenier."
+          ],
+          "pieces": [
+            "Ils veulent",
+            "aménager",
+            "le grenier."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Прораб руководит стройкой».",
+          "answers": [
+            "Le maître d’œuvre dirige le chantier."
+          ],
+          "pieces": [
+            "Le maître d’œuvre",
+            "dirige",
+            "le chantier."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Мы планируем работы в гостиной».",
+          "answers": [
+            "Nous envisageons des travaux dans le séjour."
+          ],
+          "pieces": [
+            "Nous envisageons",
+            "des travaux",
+            "dans le séjour."
+          ]
+        },
+        {
+          "q": "Соберите фразу «В мансарде есть мансардное окно».",
+          "answers": [
+            "Il y a une fenêtre de toit dans les combles."
+          ],
+          "pieces": [
+            "Il y a",
+            "une fenêtre de toit",
+            "dans les combles."
+          ]
+        },
+        {
+          "q": "Соберите фразу «Тепловой насос позволяет экономить энергию».",
+          "answers": [
+            "Une pompe à chaleur permet de faire des économies d’énergie."
+          ],
+          "pieces": [
+            "Une pompe à chaleur",
+            "permet de",
+            "faire des économies d’énergie."
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Какой ремонт вы хотели бы сделать?",
+    "instruction": "Опишите ремонт, который вы хотели бы сделать в своём жилье: что, почему и как. Напишите 8–10 предложений по-французски и отправьте текст преподавателю.",
+    "prompts": [
+      "Какое помещение вы хотели бы изменить?",
+      "Что вас сейчас в нём не устраивает?",
+      "Как вы хотели бы перепланировать пространство?",
+      "Что должно измениться после ремонта?",
+      "Что вы сделали бы со стенами или полом?",
+      "Нужно ли обустроить дополнительную комнату?",
+      "Как можно сократить теплопотери?",
+      "Что нужно будет сделать в первую очередь?",
+      "О чём вы попросили бы прораба?",
+      "Как вы будете пользоваться помещением после работ?"
+    ]
+  },
+  "final": {
+    "title": "Un projet de rénovation",
+    "paragraphs": [
+      "Quand nous avons {{0}} dans cette maison, nous avons seulement {{1}} les murs. Maintenant, nous {{2}} de réorganiser les espaces. Nous {{3}} avoir une cuisine ouverte sur le {{4}}. On peut réunir les deux pièces {{5}} la cloison. Nous souhaitons que la cuisine {{6}} plus {{7}} et qu’on puisse y circuler librement.",
+      "À l’étage, nous aimerions que le {{8}} {{9}} une chambre d’amis. Il {{10}} refaire le {{11}} et créer une ouverture pour une {{12}} afin d’éclairer cette pièce sous le toit. J’{{13}} peindre les murs avant les travaux, mais ils n’étaient pas assez {{14}}.",
+      "Pour limiter la {{15}}, nous voulons {{16}} la toiture et installer du {{17}}. Pour remplacer la chaudière, nous envisageons une {{18}}. Nous demandons au maître d’œuvre : « {{19}} nous donner un devis, s’il vous plaît ? »"
+    ],
+    "gaps": [
+      {
+        "answer": "emménagé",
+        "options": [
+          "aménagé",
+          "emménagé",
+          "réaménagé"
+        ]
+      },
+      {
+        "answer": "repeint",
+        "options": [
+          "repeindre",
+          "repeignent",
+          "repeint"
+        ]
+      },
+      {
+        "answer": "envisageons",
+        "options": [
+          "envisageons",
+          "envisager",
+          "envisage"
+        ]
+      },
+      {
+        "answer": "voudrions",
+        "options": [
+          "voudrait",
+          "voudrions",
+          "voudriez"
+        ]
+      },
+      {
+        "answer": "séjour",
+        "options": [
+          "double vitrage",
+          "plafonds",
+          "séjour"
+        ]
+      },
+      {
+        "answer": "en abattant",
+        "options": [
+          "en abattant",
+          "en abattre",
+          "à abattant"
+        ]
+      },
+      {
+        "answer": "soit",
+        "options": [
+          "est",
+          "soit",
+          "être"
+        ]
+      },
+      {
+        "answer": "spacieuse",
+        "options": [
+          "spacieux",
+          "spacieuses",
+          "spacieuse"
+        ]
+      },
+      {
+        "answer": "grenier",
+        "options": [
+          "grenier",
+          "double vitrage",
+          "sol"
+        ]
+      },
+      {
+        "answer": "devienne",
+        "options": [
+          "devenir",
+          "devienne",
+          "devient"
+        ]
+      },
+      {
+        "answer": "faudra",
+        "options": [
+          "falloir",
+          "faudrait que",
+          "faudra"
+        ]
+      },
+      {
+        "answer": "sol",
+        "options": [
+          "sol",
+          "toiture",
+          "plafonds"
+        ]
+      },
+      {
+        "answer": "fenêtre de toit",
+        "options": [
+          "pièce de vie",
+          "fenêtre de toit",
+          "pompe à chaleur"
+        ]
+      },
+      {
+        "answer": "aurais bien voulu",
+        "options": [
+          "ai bien vouloir",
+          "avais bien vouloir",
+          "aurais bien voulu"
+        ]
+      },
+      {
+        "answer": "lisses",
+        "options": [
+          "lisses",
+          "lisse",
+          "lisses murs"
+        ]
+      },
+      {
+        "answer": "perte de chaleur",
+        "options": [
+          "pièce de vie",
+          "perte de chaleur",
+          "fenêtre de toit"
+        ]
+      },
+      {
+        "answer": "isoler",
+        "options": [
+          "isolation",
+          "isolant",
+          "isoler"
+        ]
+      },
+      {
+        "answer": "double vitrage",
+        "options": [
+          "double vitrage",
+          "volets roulants",
+          "fenêtre de toit"
+        ]
+      },
+      {
+        "answer": "pompe à chaleur",
+        "options": [
+          "cloison",
+          "pompe à chaleur",
+          "fenêtre de toit"
+        ]
+      },
+      {
+        "answer": "Pourriez-vous",
+        "options": [
+          "Pourrait-vous",
+          "Pourrions-vous",
+          "Pourriez-vous"
+        ]
+      }
+    ]
+  }
+}

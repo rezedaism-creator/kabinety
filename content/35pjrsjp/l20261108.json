@@ -1,0 +1,1634 @@
+{
+  "id": "l20261108",
+  "date": "8 ноября",
+  "title": "Распорядок дня и планы на вечер",
+  "subtitle": "Расскажите о своём дне и договоритесь о встрече.",
+  "book": "Édito A1 · Unité 6 «Qu’est-ce qu’on fait aujourd’hui ?»",
+  "art": "house",
+  "vocab": [
+    [
+      "se réveiller",
+      "просыпаться (ударение в je me réveille на предпоследний слог)"
+    ],
+    [
+      "se lever",
+      "вставать"
+    ],
+    [
+      "se doucher",
+      "принимать душ"
+    ],
+    [
+      "s’habiller",
+      "одеваться"
+    ],
+    [
+      "se maquiller",
+      "краситься, делать макияж"
+    ],
+    [
+      "se brosser les dents",
+      "чистить зубы"
+    ],
+    [
+      "se coucher",
+      "ложиться спать"
+    ],
+    [
+      "se promener",
+      "гулять (глагол только возвратный)"
+    ],
+    [
+      "se retrouver",
+      "встречаться (по договорённости)"
+    ],
+    [
+      "prendre le petit-déjeuner",
+      "завтракать"
+    ],
+    [
+      "déjeuner / dîner",
+      "обедать / ужинать"
+    ],
+    [
+      "rentrer à la maison",
+      "возвращаться домой"
+    ],
+    [
+      "faire la cuisine",
+      "готовить"
+    ],
+    [
+      "faire la vaisselle",
+      "мыть посуду"
+    ],
+    [
+      "faire du sport, du vélo, du tennis",
+      "заниматься спортом, ездить на велосипеде, играть в теннис"
+    ],
+    [
+      "un collègue",
+      "коллега"
+    ],
+    [
+      "une chaîne de télévision",
+      "телеканал"
+    ],
+    [
+      "une émission",
+      "передача"
+    ],
+    [
+      "un spectacle",
+      "спектакль, представление"
+    ],
+    [
+      "une exposition",
+      "выставка"
+    ],
+    [
+      "un billet / une place",
+      "билет / место"
+    ],
+    [
+      "Tout est complet.",
+      "Всё распродано."
+    ],
+    [
+      "Tu es libre ce soir ?",
+      "Ты свободен вечером?"
+    ],
+    [
+      "Ça te dit ?",
+      "Хочешь? Как тебе идея?"
+    ],
+    [
+      "Pourquoi pas ?  Avec plaisir !",
+      "Почему бы и нет? С удовольствием!"
+    ],
+    [
+      "Je ne peux pas, je suis désolé(e).",
+      "Не могу, мне жаль."
+    ],
+    [
+      "Je n’ai pas envie.",
+      "Не хочется."
+    ],
+    [
+      "On se retrouve où ?",
+      "Где встретимся?"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "daily-routine",
+      "title": "Дела с утра до вечера",
+      "instruction": "Выберите выражение по ситуации.",
+      "items": [
+        {
+          "q": "Будильник прозвенел, и вы открыли глаза.",
+          "answers": [
+            "se réveiller"
+          ],
+          "options": [
+            "se réveiller",
+            "se coucher",
+            "s’habiller"
+          ]
+        },
+        {
+          "q": "Вы уже проснулись и встаёте с кровати.",
+          "answers": [
+            "se lever"
+          ],
+          "options": [
+            "se lever",
+            "se coucher",
+            "se promener"
+          ]
+        },
+        {
+          "q": "Перед выходом вы надеваете одежду.",
+          "answers": [
+            "s’habiller"
+          ],
+          "options": [
+            "s’habiller",
+            "se maquiller",
+            "se retrouver"
+          ]
+        },
+        {
+          "q": "После завтрака вы берёте зубную щётку.",
+          "answers": [
+            "se brosser les dents"
+          ],
+          "options": [
+            "se brosser les dents",
+            "prendre le petit-déjeuner",
+            "faire la vaisselle"
+          ]
+        },
+        {
+          "q": "После работы вы возвращаетесь домой.",
+          "answers": [
+            "rentrer à la maison"
+          ],
+          "options": [
+            "rentrer à la maison",
+            "se retrouver",
+            "se promener"
+          ]
+        },
+        {
+          "q": "После ужина вы моете тарелки.",
+          "answers": [
+            "faire la vaisselle"
+          ],
+          "options": [
+            "faire la vaisselle",
+            "faire la cuisine",
+            "faire du vélo"
+          ]
+        },
+        {
+          "q": "Утром вы пьёте кофе и едите перед выходом.",
+          "answers": [
+            "prendre le petit-déjeuner"
+          ],
+          "options": [
+            "prendre le petit-déjeuner",
+            "dîner",
+            "se coucher"
+          ]
+        },
+        {
+          "q": "Перед сном вы ложитесь в кровать.",
+          "answers": [
+            "se coucher"
+          ],
+          "options": [
+            "se coucher",
+            "se lever",
+            "se réveiller"
+          ]
+        },
+        {
+          "q": "Вы договорились встретиться у театра.",
+          "answers": [
+            "se retrouver"
+          ],
+          "options": [
+            "se retrouver",
+            "se doucher",
+            "se maquiller"
+          ]
+        },
+        {
+          "q": "В парке вы гуляете без спешки.",
+          "answers": [
+            "se promener"
+          ],
+          "options": [
+            "se promener",
+            "rentrer à la maison",
+            "prendre le petit-déjeuner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evening-translation",
+      "title": "День и планы на вечер",
+      "instruction": "Переведите короткие реплики на французский.",
+      "items": [
+        {
+          "q": "Я мою посуду, а муж готовит.",
+          "answers": [
+            "Je fais la vaisselle et mon mari fait la cuisine.",
+            "Je fais la vaisselle, tandis que mon mari fait la cuisine."
+          ]
+        },
+        {
+          "q": "Мы любим гулять по утрам.",
+          "answers": [
+            "Nous aimons nous promener le matin.",
+            "On aime se promener le matin."
+          ]
+        },
+        {
+          "q": "Вечером я не могу, мне жаль. (Говорит женщина.)",
+          "answers": [
+            "Ce soir, je ne peux pas, je suis désolée.",
+            "Je ne peux pas ce soir, je suis désolée."
+          ]
+        },
+        {
+          "q": "Мы заканчиваем работать в шесть вечера. (Используйте arrêter.)",
+          "answers": [
+            "Nous arrêtons de travailler à dix-huit heures.",
+            "On arrête de travailler à dix-huit heures.",
+            "Nous arrêtons de travailler à six heures du soir.",
+            "On arrête de travailler à six heures du soir."
+          ]
+        },
+        {
+          "q": "Нет мест. Всё распродано.",
+          "answers": [
+            "Il n’y a pas de place. Tout est complet.",
+            "Il n’y a pas de places. Tout est complet."
+          ]
+        },
+        {
+          "q": "Хочешь пойти на выставку? Почему бы и нет.",
+          "answers": [
+            "Tu veux aller à l’exposition ? Pourquoi pas ?",
+            "Veux-tu aller à l’exposition ? Pourquoi pas ?",
+            "Tu veux aller voir une exposition ? Pourquoi pas ?"
+          ]
+        },
+        {
+          "q": "Ты свободен сегодня вечером?",
+          "answers": [
+            "Tu es libre ce soir ?",
+            "Es-tu libre ce soir ?",
+            "Est-ce que tu es libre ce soir ?"
+          ]
+        },
+        {
+          "q": "Где встретимся?",
+          "answers": [
+            "On se retrouve où ?",
+            "Où est-ce qu’on se retrouve ?",
+            "Où est-ce que nous nous retrouvons ?",
+            "Où nous retrouvons-nous ?"
+          ]
+        },
+        {
+          "q": "Я занимаюсь гимнастикой.",
+          "answers": [
+            "Je fais de la gym.",
+            "Je fais de la gymnastique."
+          ]
+        },
+        {
+          "q": "Я возвращаюсь домой в семь часов.",
+          "answers": [
+            "Je rentre à la maison à sept heures.",
+            "Je rentre chez moi à sept heures."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plans-in-order",
+      "title": "Приглашение и встреча",
+      "instruction": "Соберите реплику по переводу.",
+      "items": [
+        {
+          "q": "Пойдём куда-нибудь сегодня вечером?",
+          "answers": [
+            "On sort ce soir ?"
+          ],
+          "pieces": [
+            "On",
+            "sort",
+            "ce soir ?"
+          ]
+        },
+        {
+          "q": "Хочешь пойти в театр?",
+          "answers": [
+            "Tu veux aller au théâtre ?"
+          ],
+          "pieces": [
+            "Tu veux",
+            "aller",
+            "au théâtre ?"
+          ]
+        },
+        {
+          "q": "Встретимся в семь вечера?",
+          "answers": [
+            "On se retrouve à 19 h ?"
+          ],
+          "pieces": [
+            "On se retrouve",
+            "à",
+            "19 h ?"
+          ]
+        },
+        {
+          "q": "Мне не хочется идти на выставку.",
+          "answers": [
+            "Je n’ai pas envie d’aller à l’exposition."
+          ],
+          "pieces": [
+            "Je n’ai pas envie",
+            "d’aller",
+            "à l’exposition."
+          ]
+        },
+        {
+          "q": "Мы можем посмотреть на сайте.",
+          "answers": [
+            "Nous pouvons regarder sur le site."
+          ],
+          "pieces": [
+            "Nous pouvons",
+            "regarder",
+            "sur le site."
+          ]
+        },
+        {
+          "q": "Мы хотим купить два билета.",
+          "answers": [
+            "Nous voulons acheter deux billets."
+          ],
+          "pieces": [
+            "Nous voulons",
+            "acheter",
+            "deux billets."
+          ]
+        },
+        {
+          "q": "Я могу пойти на спектакль.",
+          "answers": [
+            "Je peux aller au spectacle."
+          ],
+          "pieces": [
+            "Je peux",
+            "aller",
+            "au spectacle."
+          ]
+        },
+        {
+          "q": "Мне жаль, сегодня вечером я не могу.",
+          "answers": [
+            "Je suis désolée, je ne peux pas ce soir."
+          ],
+          "pieces": [
+            "Je suis désolée,",
+            "je ne peux pas",
+            "ce soir."
+          ]
+        },
+        {
+          "q": "Я смотрю передачу.",
+          "answers": [
+            "Je regarde une émission."
+          ],
+          "pieces": [
+            "Je regarde",
+            "une",
+            "émission."
+          ]
+        },
+        {
+          "q": "Мы встречаемся с коллегой.",
+          "answers": [
+            "On se retrouve avec un collègue."
+          ],
+          "pieces": [
+            "On se retrouve",
+            "avec",
+            "un collègue."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "possessives",
+      "title": "Притяжательные прилагательные",
+      "rules": [
+        "Mon, ma, mes; ton, ta, tes; son, sa, ses указывают на одного владельца. Notre, nos; votre, vos; leur, leurs выбирайте по владельцу, а форму внутри ряда — по роду и числу существительного."
+      ],
+      "examples": [
+        [
+          "C’est [[mon amie]].",
+          "Это моя подруга."
+        ],
+        [
+          "Il aime [[sa mère]].",
+          "Он любит свою маму."
+        ],
+        [
+          "Nous aimons [[nos enfants]].",
+          "Мы любим своих детей."
+        ],
+        [
+          "Vous avez [[votre ordinateur]] ?",
+          "У вас есть ваш компьютер?"
+        ],
+        [
+          "Ils invitent [[leurs amis]].",
+          "Они приглашают своих друзей."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Притяжательные прилагательные",
+          "text": "Mon, ma, mes; ton, ta, tes; son, sa, ses указывают на одного владельца. Notre, nos; votre, vos; leur, leurs выбирайте по владельцу, а форму внутри ряда — по роду и числу существительного. Перед существительным женского рода на гласную употребляйте mon, ton, son. В mes amis и nos amis слышна связка [z]. Чтобы сказать «Это моё» без названия предмета, употребляйте C’est à moi.",
+          "examples": [
+            [
+              "C’est [[mon amie]].",
+              "Это моя подруга."
+            ],
+            [
+              "Il aime [[sa mère]].",
+              "Он любит свою маму."
+            ],
+            [
+              "Nous aimons [[nos enfants]].",
+              "Мы любим своих детей."
+            ],
+            [
+              "Vous avez [[votre ordinateur]] ?",
+              "У вас есть ваш компьютер?"
+            ],
+            [
+              "Ils invitent [[leurs amis]].",
+              "Они приглашают своих друзей."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "possessive-forms",
+          "title": "Чей это предмет?",
+          "instruction": "Впишите притяжательное прилагательное.",
+          "items": [
+            {
+              "q": "C’est ___ amie. (Моя подруга.)",
+              "answers": [
+                "mon"
+              ]
+            },
+            {
+              "q": "Il aime ___ mère. (Его мама.)",
+              "answers": [
+                "sa"
+              ]
+            },
+            {
+              "q": "Elle parle de ___ père. (Её отец.)",
+              "answers": [
+                "son"
+              ]
+            },
+            {
+              "q": "Nous aimons ___ enfants. (Наши дети.)",
+              "answers": [
+                "nos"
+              ]
+            },
+            {
+              "q": "Vous avez ___ ordinateur ? (Ваш компьютер.)",
+              "answers": [
+                "votre"
+              ]
+            },
+            {
+              "q": "Ils invitent ___ amis. (Их друзья.)",
+              "answers": [
+                "leurs"
+              ]
+            },
+            {
+              "q": "Tu regardes ___ émission préférée. (Твоя любимая передача.)",
+              "answers": [
+                "ton"
+              ]
+            },
+            {
+              "q": "Elles prennent ___ petit-déjeuner. (Их завтрак.)",
+              "answers": [
+                "leur"
+              ]
+            },
+            {
+              "q": "Je cherche ___ place. (Моё место.)",
+              "answers": [
+                "ma"
+              ]
+            },
+            {
+              "q": "Vous prenez ___ billets. (Ваши билеты.)",
+              "answers": [
+                "vos"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexives",
+      "title": "Возвратные глаголы",
+      "rules": [
+        "Выберите возвратное местоимение по подлежащему. Перед гласной или немым h используйте [[m’]], [[t’]], [[s’]]. В отрицании ставьте [[ne]] перед местоимением, а [[pas]] — после глагола. После aimer, préférer и других глаголов перед возвратным инфинитивом сохраняйте местоимение действующего лица."
+      ],
+      "examples": [
+        [
+          "Je me réveille à sept heures.",
+          "Я просыпаюсь в семь."
+        ],
+        [
+          "Vous vous levez tôt ?",
+          "Вы рано встаёте?"
+        ],
+        [
+          "Nous ne nous couchons pas tard.",
+          "Мы не ложимся поздно."
+        ],
+        [
+          "J’aime me promener le soir.",
+          "Я люблю гулять вечером."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Возвратные глаголы",
+          "text": "Выберите возвратное местоимение по подлежащему. Перед гласной или немым h используйте [[m’]], [[t’]], [[s’]]. В отрицании ставьте [[ne]] перед местоимением, а [[pas]] — после глагола. После aimer, préférer и других глаголов перед возвратным инфинитивом сохраняйте местоимение действующего лица.",
+          "examples": [
+            [
+              "Je [[me réveille]] à sept heures.",
+              "Я просыпаюсь в семь."
+            ],
+            [
+              "Vous [[vous levez]] tôt ?",
+              "Вы рано встаёте?"
+            ],
+            [
+              "Nous [[ne nous couchons pas]] tard.",
+              "Мы не ложимся поздно."
+            ],
+            [
+              "J’aime [[me promener]] le soir.",
+              "Я люблю гулять вечером."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Местоимения и формы настоящего времени",
+              "columns": [
+                {
+                  "label": "Подлежащее",
+                  "lang": "fr"
+                },
+                {
+                  "label": "se lever",
+                  "lang": "fr"
+                },
+                {
+                  "label": "s’habiller",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "[[me]] lève",
+                  "[[m’]]habille"
+                ],
+                [
+                  "tu",
+                  "[[te]] lèves",
+                  "[[t’]]habilles"
+                ],
+                [
+                  "il / elle / on",
+                  "[[se]] lève",
+                  "[[s’]]habille"
+                ],
+                [
+                  "nous",
+                  "[[nous]] levons",
+                  "[[nous]] habillons"
+                ],
+                [
+                  "vous",
+                  "[[vous]] levez",
+                  "[[vous]] habillez"
+                ],
+                [
+                  "ils / elles",
+                  "[[se]] lèvent",
+                  "[[s’]]habillent"
+                ]
+              ]
+            },
+            {
+              "title": "Основные возвратные глаголы",
+              "columns": [
+                {
+                  "label": "Инфинитив",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "se réveiller",
+                  "просыпаться"
+                ],
+                [
+                  "se lever",
+                  "вставать"
+                ],
+                [
+                  "se laver",
+                  "мыться, умываться"
+                ],
+                [
+                  "se doucher",
+                  "принимать душ"
+                ],
+                [
+                  "se brosser les dents",
+                  "чистить зубы"
+                ],
+                [
+                  "se raser",
+                  "бриться"
+                ],
+                [
+                  "se coiffer",
+                  "причёсываться"
+                ],
+                [
+                  "se maquiller",
+                  "краситься"
+                ],
+                [
+                  "s’habiller",
+                  "одеваться"
+                ],
+                [
+                  "se déshabiller",
+                  "раздеваться"
+                ],
+                [
+                  "se préparer",
+                  "собираться, готовиться"
+                ],
+                [
+                  "se dépêcher",
+                  "торопиться"
+                ],
+                [
+                  "se reposer",
+                  "отдыхать"
+                ],
+                [
+                  "se détendre",
+                  "расслабляться"
+                ],
+                [
+                  "se promener",
+                  "гулять"
+                ],
+                [
+                  "se retrouver",
+                  "встречаться в условленном месте"
+                ],
+                [
+                  "se rencontrer",
+                  "встречаться, знакомиться"
+                ],
+                [
+                  "s’amuser",
+                  "развлекаться"
+                ],
+                [
+                  "s’intéresser à",
+                  "интересоваться"
+                ],
+                [
+                  "s’occuper de",
+                  "заниматься кем-либо или чем-либо"
+                ],
+                [
+                  "s’excuser",
+                  "извиняться"
+                ],
+                [
+                  "se sentir",
+                  "чувствовать себя"
+                ],
+                [
+                  "se coucher",
+                  "ложиться спать"
+                ],
+                [
+                  "s’endormir",
+                  "засыпать"
+                ]
+              ]
+            },
+            {
+              "title": "Десять глаголов 3-й группы. Настоящее время",
+              "columns": [
+                {
+                  "label": "Инфинитив и перевод"
+                },
+                {
+                  "label": "je",
+                  "lang": "fr"
+                },
+                {
+                  "label": "tu",
+                  "lang": "fr"
+                },
+                {
+                  "label": "il / elle / on",
+                  "lang": "fr"
+                },
+                {
+                  "label": "nous",
+                  "lang": "fr"
+                },
+                {
+                  "label": "vous",
+                  "lang": "fr"
+                },
+                {
+                  "label": "ils / elles",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "se souvenir de\nпомнить",
+                  "me souviens",
+                  "te souviens",
+                  "se souvient",
+                  "nous souvenons",
+                  "vous souvenez",
+                  "se souviennent"
+                ],
+                [
+                  "s’asseoir\nсадиться",
+                  "m’assieds\nm’assois",
+                  "t’assieds\nt’assois",
+                  "s’assied\ns’assoit",
+                  "nous asseyons\nnous assoyons",
+                  "vous asseyez\nvous assoyez",
+                  "s’asseyent\ns’assoient"
+                ],
+                [
+                  "se battre\nдраться",
+                  "me bats",
+                  "te bats",
+                  "se bat",
+                  "nous battons",
+                  "vous battez",
+                  "se battent"
+                ],
+                [
+                  "se taire\nмолчать, замолкать",
+                  "me tais",
+                  "te tais",
+                  "se tait",
+                  "nous taisons",
+                  "vous taisez",
+                  "se taisent"
+                ],
+                [
+                  "s’en aller\nуходить",
+                  "m’en vais",
+                  "t’en vas",
+                  "s’en va",
+                  "nous en allons",
+                  "vous en allez",
+                  "s’en vont"
+                ],
+                [
+                  "se conduire\nвести себя",
+                  "me conduis",
+                  "te conduis",
+                  "se conduit",
+                  "nous conduisons",
+                  "vous conduisez",
+                  "se conduisent"
+                ],
+                [
+                  "se faire\nделать себе",
+                  "me fais",
+                  "te fais",
+                  "se fait",
+                  "nous faisons",
+                  "vous faites",
+                  "se font"
+                ],
+                [
+                  "se plaire\nхорошо себя чувствовать где-либо",
+                  "me plais",
+                  "te plais",
+                  "se plaît",
+                  "nous plaisons",
+                  "vous plaisez",
+                  "se plaisent"
+                ],
+                [
+                  "se résoudre à\nрешиться на что-либо",
+                  "me résous",
+                  "te résous",
+                  "se résout",
+                  "nous résolvons",
+                  "vous résolvez",
+                  "se résolvent"
+                ],
+                [
+                  "s’abstenir de\nвоздерживаться от чего-либо",
+                  "m’abstiens",
+                  "t’abstiens",
+                  "s’abstient",
+                  "nous abstenons",
+                  "vous abstenez",
+                  "s’abstiennent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reflexive-forms",
+          "title": "Распорядок дня",
+          "instruction": "Впишите местоимение с нужной формой глагола.",
+          "items": [
+            {
+              "q": "Je ___ à sept heures. (se réveiller)",
+              "answers": [
+                "me réveille"
+              ]
+            },
+            {
+              "q": "Mon mari ___ à minuit. (se coucher)",
+              "answers": [
+                "se couche"
+              ]
+            },
+            {
+              "q": "Nous ___ le matin. (se promener)",
+              "answers": [
+                "nous promenons"
+              ]
+            },
+            {
+              "q": "Tu ___ vite ? (s’habiller)",
+              "answers": [
+                "t’habilles"
+              ]
+            },
+            {
+              "q": "Vous ___ à 19 h ? (se retrouver)",
+              "answers": [
+                "vous retrouvez"
+              ]
+            },
+            {
+              "q": "Elle ___ avant le petit-déjeuner. (se doucher)",
+              "answers": [
+                "se douche"
+              ]
+            },
+            {
+              "q": "Je ___ les dents. (se brosser)",
+              "answers": [
+                "me brosse"
+              ]
+            },
+            {
+              "q": "Elles ___ tôt. (se lever)",
+              "answers": [
+                "se lèvent"
+              ]
+            },
+            {
+              "q": "Tu aimes ___ le soir. (se promener)",
+              "answers": [
+                "te promener"
+              ]
+            },
+            {
+              "q": "On aime ___ au café. (se retrouver)",
+              "answers": [
+                "se retrouver"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "Занятия и артикли",
+      "rules": [
+        "С faire называйте занятия с du, de la или de l’. После aimer, если говорите о занятии или предмете в целом, употребляйте le, la, l’ или les."
+      ],
+      "examples": [
+        [
+          "Je fais [[du sport]].",
+          "Я занимаюсь спортом."
+        ],
+        [
+          "Je fais [[de la gym]].",
+          "Я занимаюсь гимнастикой."
+        ],
+        [
+          "J’écoute [[la radio]].",
+          "Я слушаю радио."
+        ],
+        [
+          "Je prends [[un café]].",
+          "Я беру чашку кофе."
+        ],
+        [
+          "Il n’y a pas [[d’activités]].",
+          "Нет занятий."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Занятия и артикли",
+          "text": "С faire называйте занятия с du, de la или de l’. После aimer, если говорите о занятии или предмете в целом, употребляйте le, la, l’ или les. Для одной порции подходит un café. При il n’y a pas после отрицания употребляйте de или d’.",
+          "examples": [
+            [
+              "Je fais [[du sport]].",
+              "Я занимаюсь спортом."
+            ],
+            [
+              "Je fais [[de la gym]].",
+              "Я занимаюсь гимнастикой."
+            ],
+            [
+              "J’écoute [[la radio]].",
+              "Я слушаю радио."
+            ],
+            [
+              "Je prends [[un café]].",
+              "Я беру чашку кофе."
+            ],
+            [
+              "Il n’y a pas [[d’activités]].",
+              "Нет занятий."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "activity-articles",
+          "title": "Выберите артикль",
+          "instruction": "Выберите форму по смыслу фразы.",
+          "items": [
+            {
+              "q": "Je fais ___ tennis.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "le",
+                "un"
+              ]
+            },
+            {
+              "q": "Elle fait ___ gym.",
+              "answers": [
+                "de la"
+              ],
+              "options": [
+                "de la",
+                "du",
+                "une"
+              ]
+            },
+            {
+              "q": "Nous faisons ___ vélo.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "le",
+                "un"
+              ]
+            },
+            {
+              "q": "J’aime ___ musique. (Музыку вообще.)",
+              "answers": [
+                "la"
+              ],
+              "options": [
+                "la",
+                "du",
+                "de"
+              ]
+            },
+            {
+              "q": "J’écoute ___ radio. (Обычное занятие.)",
+              "answers": [
+                "la"
+              ],
+              "options": [
+                "la",
+                "du",
+                "des"
+              ]
+            },
+            {
+              "q": "Je prends ___ café. (Одну чашку.)",
+              "answers": [
+                "un"
+              ],
+              "options": [
+                "un",
+                "le",
+                "de"
+              ]
+            },
+            {
+              "q": "Il n’y a pas ___ activités.",
+              "answers": [
+                "d’"
+              ],
+              "options": [
+                "d’",
+                "de la",
+                "les"
+              ]
+            },
+            {
+              "q": "On aime se promener ___ matin. (Регулярно.)",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "le",
+                "au",
+                "du"
+              ]
+            },
+            {
+              "q": "J’ai ___ carte. (Упоминаю впервые.)",
+              "answers": [
+                "une"
+              ],
+              "options": [
+                "une",
+                "du",
+                "un"
+              ]
+            },
+            {
+              "q": "Il n’y a pas ___ place. (Мест нет.)",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "des",
+                "du"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs",
+      "title": "Предлоги и ближайшее будущее",
+      "rules": [
+        "После commencer перед инфинитивом ставьте à, после arrêter — de. Тему разговора после discuter вводит de. Ближайшее будущее образуется из aller в настоящем времени и инфинитива."
+      ],
+      "examples": [
+        [
+          "Je [[commence à travailler]].",
+          "Я начинаю работать."
+        ],
+        [
+          "Nous [[arrêtons de travailler]].",
+          "Мы заканчиваем работать."
+        ],
+        [
+          "Nous [[discutons de]] notre travail.",
+          "Мы обсуждаем нашу работу."
+        ],
+        [
+          "Ça [[va être]] calme.",
+          "Будет спокойно."
+        ],
+        [
+          "Nous [[allons voir]] une compétition.",
+          "Мы собираемся посмотреть соревнование."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предлоги и ближайшее будущее",
+          "text": "После commencer перед инфинитивом ставьте à, после arrêter — de. Тему разговора после discuter вводит de. Ближайшее будущее образуется из aller в настоящем времени и инфинитива. В ça va être calme глагол va показывает будущее, être передаёт основное действие. В je vais au théâtre глагол vais означает движение, потому что дальше указано место.",
+          "examples": [
+            [
+              "Je [[commence à travailler]].",
+              "Я начинаю работать."
+            ],
+            [
+              "Nous [[arrêtons de travailler]].",
+              "Мы заканчиваем работать."
+            ],
+            [
+              "Nous [[discutons de]] notre travail.",
+              "Мы обсуждаем нашу работу."
+            ],
+            [
+              "Ça [[va être]] calme.",
+              "Будет спокойно."
+            ],
+            [
+              "Nous [[allons voir]] une compétition.",
+              "Мы собираемся посмотреть соревнование."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "prepositions-future",
+          "title": "Предлоги и планы",
+          "instruction": "Выберите подходящее слово или форму.",
+          "items": [
+            {
+              "q": "Je commence ___ travailler.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "du"
+              ]
+            },
+            {
+              "q": "Nous arrêtons ___ travailler à six heures.",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "à",
+                "la"
+              ]
+            },
+            {
+              "q": "Vous discutez ___ votre travail.",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "à",
+                "par"
+              ]
+            },
+            {
+              "q": "Elle commence ___ regarder une émission.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "en"
+              ]
+            },
+            {
+              "q": "Ils discutent ___ spectacle.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "au",
+                "le"
+              ]
+            },
+            {
+              "q": "Ça ___ être calme.",
+              "answers": [
+                "va"
+              ],
+              "options": [
+                "va",
+                "vas",
+                "vont"
+              ]
+            },
+            {
+              "q": "Nous ___ voir une compétition.",
+              "answers": [
+                "allons"
+              ],
+              "options": [
+                "allons",
+                "allez",
+                "vont"
+              ]
+            },
+            {
+              "q": "Je ___ travailler demain.",
+              "answers": [
+                "vais"
+              ],
+              "options": [
+                "vais",
+                "va",
+                "aller"
+              ]
+            },
+            {
+              "q": "Tu vas ___ chez toi.",
+              "answers": [
+                "rentrer"
+              ],
+              "options": [
+                "rentrer",
+                "rentres",
+                "rentré"
+              ]
+            },
+            {
+              "q": "Vous ___ choisir un billet.",
+              "answers": [
+                "allez"
+              ],
+              "options": [
+                "allez",
+                "allons",
+                "vont"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modal-verbs",
+      "title": "Vouloir и pouvoir",
+      "rules": [
+        "Для vouloir формы veux, veux, veut, voulons, voulez, veulent; для pouvoir — peux, peux, peut, pouvons, pouvez, peuvent. После обоих глаголов употребляйте инфинитив."
+      ],
+      "examples": [
+        [
+          "Je [[veux choisir]] un billet.",
+          "Я хочу выбрать билет."
+        ],
+        [
+          "Je [[ne peux pas]] venir.",
+          "Я не могу прийти."
+        ],
+        [
+          "Nous [[pouvons regarder]] sur le site.",
+          "Мы можем посмотреть на сайте."
+        ],
+        [
+          "[[Tu veux aller]] au théâtre ?",
+          "Хочешь пойти в театр?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Vouloir и pouvoir",
+          "text": "Для vouloir формы veux, veux, veut, voulons, voulez, veulent; для pouvoir — peux, peux, peut, pouvons, pouvez, peuvent. После обоих глаголов употребляйте инфинитив. В отрицании ne … pas окружает спрягаемый глагол. Для предложения в разговоре подходят Tu veux… ? и Ça te dit ? Для согласия — Avec plaisir !, для отказа — Je ne peux pas.",
+          "examples": [
+            [
+              "Je [[veux choisir]] un billet.",
+              "Я хочу выбрать билет."
+            ],
+            [
+              "Je [[ne peux pas]] venir.",
+              "Я не могу прийти."
+            ],
+            [
+              "Nous [[pouvons regarder]] sur le site.",
+              "Мы можем посмотреть на сайте."
+            ],
+            [
+              "[[Tu veux aller]] au théâtre ?",
+              "Хочешь пойти в театр?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "modal-forms",
+          "title": "Хотеть и мочь",
+          "instruction": "Впишите форму vouloir или pouvoir.",
+          "items": [
+            {
+              "q": "Je ___ choisir un billet. (vouloir)",
+              "answers": [
+                "veux"
+              ]
+            },
+            {
+              "q": "On ___ regarder sur le site. (pouvoir)",
+              "answers": [
+                "peut"
+              ]
+            },
+            {
+              "q": "Tu ___ aller au théâtre ? (vouloir)",
+              "answers": [
+                "veux"
+              ]
+            },
+            {
+              "q": "Nous ___ voir le spectacle. (vouloir)",
+              "answers": [
+                "voulons"
+              ]
+            },
+            {
+              "q": "Vous ___ venir à 19 h ? (pouvoir)",
+              "answers": [
+                "pouvez"
+              ]
+            },
+            {
+              "q": "Ils ___ se retrouver devant le théâtre. (vouloir)",
+              "answers": [
+                "veulent"
+              ]
+            },
+            {
+              "q": "Elle ne ___ pas venir ce soir. (pouvoir)",
+              "answers": [
+                "peut"
+              ]
+            },
+            {
+              "q": "Nous ___ rentrer à pied. (pouvoir)",
+              "answers": [
+                "pouvons"
+              ]
+            },
+            {
+              "q": "Vous ___ aller à l’exposition ? (vouloir)",
+              "answers": [
+                "voulez"
+              ]
+            },
+            {
+              "q": "Elles ___ prendre deux places. (pouvoir)",
+              "answers": [
+                "peuvent"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "final": {
+    "title": "Вечер после работы",
+    "paragraphs": [
+      "Le matin, je {{0}} à sept heures, je prends mon petit-déjeuner et je commence {{1}} travailler. Le soir, je {{2}} à la maison et je fais {{3}} vaisselle.",
+      "Au téléphone, {{4}} amie me demande : « Tu es libre {{5}} soir ? Tu {{6}} aller à l’exposition ? » Je réponds : « Avec {{7}} ! On {{8}} retrouve où ? » Elle propose : « Devant le musée. On va {{9}} les billets sur le site. »",
+      "Avant de sortir, je {{10}} les dents et je {{11}}. Puis je finis {{12}} ranger la cuisine et je prends {{13}} manteau.",
+      "— Vous pouvez me montrer {{14}} billet ? demande la personne à l’entrée.\n— Bien sûr ! Est-ce que nous {{15}} entrer maintenant ?\n— Oui, l’exposition est encore ouverte. Vous allez {{16}} les photos dans la première salle.",
+      "Après la visite, mon amie et moi, nous discutons {{17}} photos devant le musée. Nous aimons {{18}} art. Puis il est tard : on rentre et on {{19}} couche."
+    ],
+    "gaps": [
+      {
+        "answer": "me réveille",
+        "options": [
+          "me réveille",
+          "se réveille",
+          "te réveilles"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "de",
+          "du"
+        ]
+      },
+      {
+        "answer": "rentre",
+        "options": [
+          "rentre",
+          "discute",
+          "commence"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "la",
+          "du",
+          "des"
+        ]
+      },
+      {
+        "answer": "mon",
+        "options": [
+          "mon",
+          "ma",
+          "mes"
+        ]
+      },
+      {
+        "answer": "ce",
+        "options": [
+          "ce",
+          "cet",
+          "cette"
+        ]
+      },
+      {
+        "answer": "veux",
+        "options": [
+          "veux",
+          "veut",
+          "voulez"
+        ]
+      },
+      {
+        "answer": "plaisir",
+        "options": [
+          "plaisir",
+          "envie",
+          "complet"
+        ]
+      },
+      {
+        "answer": "se",
+        "options": [
+          "se",
+          "me",
+          "nous"
+        ]
+      },
+      {
+        "answer": "acheter",
+        "options": [
+          "acheter",
+          "achète",
+          "acheté"
+        ]
+      },
+      {
+        "answer": "me brosse",
+        "options": [
+          "me brosse",
+          "se brosse",
+          "me brosser"
+        ]
+      },
+      {
+        "answer": "m’habille",
+        "options": [
+          "s’habille",
+          "m’habille",
+          "m’habiller"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "à",
+          "de",
+          "du"
+        ]
+      },
+      {
+        "answer": "mon",
+        "options": [
+          "mon",
+          "ma",
+          "mes"
+        ]
+      },
+      {
+        "answer": "votre",
+        "options": [
+          "vos",
+          "votre",
+          "leurs"
+        ]
+      },
+      {
+        "answer": "pouvons",
+        "options": [
+          "peux",
+          "peut",
+          "pouvons"
+        ]
+      },
+      {
+        "answer": "voir",
+        "options": [
+          "voyez",
+          "voir",
+          "vu"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "des",
+          "du",
+          "de la"
+        ]
+      },
+      {
+        "answer": "l’",
+        "options": [
+          "du",
+          "le",
+          "l’"
+        ]
+      },
+      {
+        "answer": "se",
+        "options": [
+          "nous",
+          "se",
+          "te"
+        ]
+      }
+    ]
+  },
+  "vocabGroups": [
+    {
+      "title": "Возвратные глаголы",
+      "size": 9
+    },
+    {
+      "title": "Повседневные действия",
+      "size": 6
+    },
+    {
+      "title": "Люди и досуг",
+      "size": 6
+    },
+    {
+      "title": "Время встречи, приглашение и ответ",
+      "size": 7
+    }
+  ],
+  "sortDate": "2026-11-08"
+}

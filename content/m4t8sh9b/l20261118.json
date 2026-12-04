@@ -1,0 +1,1992 @@
+{
+  "id": "l20261118",
+  "date": "18 ноября",
+  "title": "Письмо в мэрию",
+  "subtitle": "Вы потренируетесь описывать проблемы квартала, задавать косвенные вопросы и вежливо предлагать решения.",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 2 · с. 64–65",
+  "art": "street",
+  "vocab": [
+    [
+      "les excès de vitesse",
+      "превышение скорости"
+    ],
+    [
+      "le stationnement sauvage / anarchique",
+      "парковка где попало"
+    ],
+    [
+      "une poussette",
+      "детская коляска"
+    ],
+    [
+      "une piste cyclable",
+      "велодорожка"
+    ],
+    [
+      "le trottoir",
+      "тротуар"
+    ],
+    [
+      "les piétons",
+      "пешеходы"
+    ],
+    [
+      "un quartier résidentiel",
+      "жилой квартал"
+    ],
+    [
+      "bloquer le passage",
+      "загораживать проход"
+    ],
+    [
+      "faillir renverser qqn",
+      "чуть не сбить кого-то"
+    ],
+    [
+      "circuler correctement",
+      "нормально передвигаться"
+    ],
+    [
+      "attirer l’attention de la mairie",
+      "привлечь внимание мэрии"
+    ],
+    [
+      "Ça ne peut plus durer.",
+      "Так больше не может продолжаться."
+    ],
+    [
+      "agaçant",
+      "раздражающий"
+    ],
+    [
+      "le motif du mécontentement",
+      "причина недовольства"
+    ],
+    [
+      "faire beaucoup de bruit",
+      "сильно шуметь"
+    ],
+    [
+      "De plus, …",
+      "Кроме того, …"
+    ],
+    [
+      "C’est pourquoi je vous demande de…",
+      "Поэтому я прошу вас…"
+    ],
+    [
+      "prendre des mesures",
+      "принять меры"
+    ],
+    [
+      "améliorer la situation",
+      "улучшить ситуацию"
+    ],
+    [
+      "interdire la circulation des camions pendant la nuit",
+      "запретить движение грузовиков ночью"
+    ],
+    [
+      "Je vous remercie par avance de votre réponse.",
+      "Заранее благодарю вас за ответ."
+    ],
+    [
+      "Cordialement / Bien à vous",
+      "С уважением (короткие формулы прощания; Bien à vous — менее официально)"
+    ],
+    [
+      "vivre sereinement",
+      "жить спокойно"
+    ],
+    [
+      "prendre des décisions",
+      "принимать решения"
+    ],
+    [
+      "obtenir des réponses",
+      "получить ответы"
+    ],
+    [
+      "la demande des riverains",
+      "требование (просьба) жителей"
+    ],
+    [
+      "une réunion",
+      "собрание"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "rue",
+      "title": "На улицах квартала",
+      "instruction": "Выберите французское выражение. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Велодорожка",
+          "answers": [
+            "une piste cyclable"
+          ],
+          "options": [
+            "le trottoir",
+            "une piste cyclable",
+            "une poussette"
+          ]
+        },
+        {
+          "q": "Пешеходы",
+          "answers": [
+            "les piétons"
+          ],
+          "options": [
+            "les piétons",
+            "les excès de vitesse",
+            "une réunion"
+          ]
+        },
+        {
+          "q": "Жилой квартал",
+          "answers": [
+            "un quartier résidentiel"
+          ],
+          "options": [
+            "le stationnement sauvage",
+            "une piste cyclable",
+            "un quartier résidentiel"
+          ]
+        },
+        {
+          "q": "Детская коляска",
+          "answers": [
+            "une poussette"
+          ],
+          "options": [
+            "une piste cyclable",
+            "une poussette",
+            "le trottoir"
+          ]
+        },
+        {
+          "q": "Парковка где попало",
+          "answers": [
+            "le stationnement sauvage"
+          ],
+          "options": [
+            "les excès de vitesse",
+            "le stationnement sauvage",
+            "la demande des riverains"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Превышение скорости опасно для пешеходов.",
+          "answers": [
+            "Les excès de vitesse sont dangereux pour les piétons."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Превышение скорости опасно для пешеходов.",
+          "answers": [
+            "Les excès de vitesse sont dangereux pour les piétons."
+          ],
+          "pieces": [
+            "Les excès",
+            "de vitesse",
+            "sont dangereux",
+            "pour les",
+            "piétons."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Парковка где попало загораживает проход.",
+          "answers": [
+            "Le stationnement anarchique bloque le passage."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Парковка где попало загораживает проход.",
+          "answers": [
+            "Le stationnement anarchique bloque le passage."
+          ],
+          "pieces": [
+            "Le",
+            "stationnement",
+            "anarchique",
+            "bloque",
+            "le",
+            "passage."
+          ]
+        },
+        {
+          "q": "Переведите фразу: По этому тротуару трудно пройти с коляской.",
+          "answers": [
+            "Il est difficile de passer sur ce trottoir avec une poussette."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Проблемы и решения",
+      "instruction": "Переведите выражения, используя лексику урока. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Загораживать проход",
+          "answers": [
+            "bloquer le passage"
+          ]
+        },
+        {
+          "q": "Привлечь внимание мэрии",
+          "answers": [
+            "attirer l’attention de la mairie"
+          ]
+        },
+        {
+          "q": "Принять меры",
+          "answers": [
+            "prendre des mesures"
+          ]
+        },
+        {
+          "q": "Улучшить ситуацию",
+          "answers": [
+            "améliorer la situation"
+          ]
+        },
+        {
+          "q": "Получить ответы",
+          "answers": [
+            "obtenir des réponses"
+          ]
+        },
+        {
+          "q": "Соберите фразу: По этому тротуару трудно пройти с коляской.",
+          "answers": [
+            "Il est difficile de passer sur ce trottoir avec une poussette."
+          ],
+          "pieces": [
+            "Il est",
+            "difficile de",
+            "passer sur",
+            "ce trottoir",
+            "avec une",
+            "poussette."
+          ]
+        },
+        {
+          "q": "Переведите фразу: В районе нужна велодорожка.",
+          "answers": [
+            "Il faut une piste cyclable dans le quartier."
+          ]
+        },
+        {
+          "q": "Соберите фразу: В районе нужна велодорожка.",
+          "answers": [
+            "Il faut une piste cyclable dans le quartier."
+          ],
+          "pieces": [
+            "Il faut",
+            "une piste",
+            "cyclable dans",
+            "le quartier."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Это жилой квартал.",
+          "answers": [
+            "C’est un quartier résidentiel."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Это жилой квартал.",
+          "answers": [
+            "C’est un quartier résidentiel."
+          ],
+          "pieces": [
+            "C’est",
+            "un",
+            "quartier",
+            "résidentiel."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "formules",
+      "title": "Фразы для жалобы",
+      "instruction": "Соберите французские фразы из фрагментов. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Так больше не может продолжаться.",
+          "answers": [
+            "Ça ne peut plus durer."
+          ],
+          "pieces": [
+            "Ça",
+            "ne peut plus",
+            "durer."
+          ]
+        },
+        {
+          "q": "Поэтому я прошу вас принять меры.",
+          "answers": [
+            "C’est pourquoi je vous demande de prendre des mesures."
+          ],
+          "pieces": [
+            "C’est pourquoi",
+            "je vous demande de",
+            "prendre des mesures."
+          ]
+        },
+        {
+          "q": "Заранее благодарю вас за ответ.",
+          "answers": [
+            "Je vous remercie par avance de votre réponse."
+          ],
+          "pieces": [
+            "Je vous remercie",
+            "par avance",
+            "de votre réponse."
+          ]
+        },
+        {
+          "q": "Запретить движение грузовиков ночью",
+          "answers": [
+            "interdire la circulation des camions pendant la nuit"
+          ],
+          "pieces": [
+            "interdire",
+            "la circulation des camions",
+            "pendant la nuit"
+          ]
+        },
+        {
+          "q": "Причина недовольства",
+          "answers": [
+            "le motif du mécontentement"
+          ],
+          "pieces": [
+            "le motif",
+            "du mécontentement"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Водитель чуть не сбил пешехода.",
+          "answers": [
+            "Le conducteur a failli renverser un piéton."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Водитель чуть не сбил пешехода.",
+          "answers": [
+            "Le conducteur a failli renverser un piéton."
+          ],
+          "pieces": [
+            "Le",
+            "conducteur",
+            "a",
+            "failli",
+            "renverser",
+            "un",
+            "piéton."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Мы не можем нормально передвигаться.",
+          "answers": [
+            "Nous ne pouvons pas circuler correctement."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Мы не можем нормально передвигаться.",
+          "answers": [
+            "Nous ne pouvons pas circuler correctement."
+          ],
+          "pieces": [
+            "Nous",
+            "ne",
+            "pouvons",
+            "pas",
+            "circuler",
+            "correctement."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я хочу привлечь внимание мэрии.",
+          "answers": [
+            "Je veux attirer l’attention de la mairie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов.",
+      "items": [
+        {
+          "q": "Превышение скорости опасно для пешеходов.",
+          "answers": [
+            "Les excès de vitesse sont dangereux pour les piétons."
+          ]
+        },
+        {
+          "q": "Парковка где попало загораживает проход.",
+          "answers": [
+            "Le stationnement anarchique bloque le passage."
+          ]
+        },
+        {
+          "q": "По этому тротуару трудно пройти с коляской.",
+          "answers": [
+            "Il est difficile de passer sur ce trottoir avec une poussette."
+          ]
+        },
+        {
+          "q": "В районе нужна велодорожка.",
+          "answers": [
+            "Il faut une piste cyclable dans le quartier."
+          ]
+        },
+        {
+          "q": "Это жилой квартал.",
+          "answers": [
+            "C’est un quartier résidentiel."
+          ]
+        },
+        {
+          "q": "Водитель чуть не сбил пешехода.",
+          "answers": [
+            "Le conducteur a failli renverser un piéton."
+          ]
+        },
+        {
+          "q": "Мы не можем нормально передвигаться.",
+          "answers": [
+            "Nous ne pouvons pas circuler correctement."
+          ]
+        },
+        {
+          "q": "Я хочу привлечь внимание мэрии.",
+          "answers": [
+            "Je veux attirer l’attention de la mairie."
+          ]
+        },
+        {
+          "q": "Так больше не может продолжаться.",
+          "answers": [
+            "Ça ne peut plus durer."
+          ]
+        },
+        {
+          "q": "Этот шум раздражает.",
+          "answers": [
+            "Ce bruit est agaçant."
+          ]
+        },
+        {
+          "q": "Главная причина недовольства — движение транспорта.",
+          "answers": [
+            "Le principal motif du mécontentement est la circulation."
+          ]
+        },
+        {
+          "q": "Грузовики сильно шумят ночью.",
+          "answers": [
+            "Les camions font beaucoup de bruit la nuit."
+          ]
+        },
+        {
+          "q": "Кроме того, тротуары слишком узкие.",
+          "answers": [
+            "De plus, les trottoirs sont trop étroits."
+          ]
+        },
+        {
+          "q": "Поэтому я прошу вас принять меры.",
+          "answers": [
+            "C’est pourquoi je vous demande de prendre des mesures."
+          ]
+        },
+        {
+          "q": "Нужно улучшить ситуацию.",
+          "answers": [
+            "Il faut améliorer la situation."
+          ]
+        },
+        {
+          "q": "Мы хотим запретить движение грузовиков ночью.",
+          "answers": [
+            "Nous voulons interdire la circulation des camions pendant la nuit."
+          ]
+        },
+        {
+          "q": "Заранее благодарю вас за ответ.",
+          "answers": [
+            "Je vous remercie par avance de votre réponse."
+          ]
+        },
+        {
+          "q": "Жители хотят жить спокойно.",
+          "answers": [
+            "Les riverains veulent vivre sereinement."
+          ]
+        },
+        {
+          "q": "Когда вы примете решение?",
+          "answers": [
+            "Quand prendrez-vous une décision ?"
+          ]
+        },
+        {
+          "q": "Мы хотим получить ответы.",
+          "answers": [
+            "Nous voulons obtenir des réponses."
+          ]
+        },
+        {
+          "q": "Просьба жителей ясна.",
+          "answers": [
+            "La demande des riverains est claire."
+          ]
+        },
+        {
+          "q": "Мы организуем собрание в мэрии.",
+          "answers": [
+            "Nous organisons une réunion à la mairie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Превышение скорости опасно для пешеходов.",
+          "answers": [
+            "Les excès de vitesse sont dangereux pour les piétons."
+          ],
+          "pieces": [
+            "Les excès",
+            "de vitesse",
+            "sont dangereux",
+            "pour les",
+            "piétons."
+          ]
+        },
+        {
+          "q": "Парковка где попало загораживает проход.",
+          "answers": [
+            "Le stationnement anarchique bloque le passage."
+          ],
+          "pieces": [
+            "Le",
+            "stationnement",
+            "anarchique",
+            "bloque",
+            "le",
+            "passage."
+          ]
+        },
+        {
+          "q": "По этому тротуару трудно пройти с коляской.",
+          "answers": [
+            "Il est difficile de passer sur ce trottoir avec une poussette."
+          ],
+          "pieces": [
+            "Il est",
+            "difficile de",
+            "passer sur",
+            "ce trottoir",
+            "avec une",
+            "poussette."
+          ]
+        },
+        {
+          "q": "В районе нужна велодорожка.",
+          "answers": [
+            "Il faut une piste cyclable dans le quartier."
+          ],
+          "pieces": [
+            "Il faut",
+            "une piste",
+            "cyclable dans",
+            "le quartier."
+          ]
+        },
+        {
+          "q": "Это жилой квартал.",
+          "answers": [
+            "C’est un quartier résidentiel."
+          ],
+          "pieces": [
+            "C’est",
+            "un",
+            "quartier",
+            "résidentiel."
+          ]
+        },
+        {
+          "q": "Водитель чуть не сбил пешехода.",
+          "answers": [
+            "Le conducteur a failli renverser un piéton."
+          ],
+          "pieces": [
+            "Le",
+            "conducteur",
+            "a",
+            "failli",
+            "renverser",
+            "un",
+            "piéton."
+          ]
+        },
+        {
+          "q": "Мы не можем нормально передвигаться.",
+          "answers": [
+            "Nous ne pouvons pas circuler correctement."
+          ],
+          "pieces": [
+            "Nous",
+            "ne",
+            "pouvons",
+            "pas",
+            "circuler",
+            "correctement."
+          ]
+        },
+        {
+          "q": "Я хочу привлечь внимание мэрии.",
+          "answers": [
+            "Je veux attirer l’attention de la mairie."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "attirer",
+            "l’attention",
+            "de",
+            "la",
+            "mairie."
+          ]
+        },
+        {
+          "q": "Так больше не может продолжаться.",
+          "answers": [
+            "Ça ne peut plus durer."
+          ],
+          "pieces": [
+            "Ça",
+            "ne",
+            "peut",
+            "plus",
+            "durer."
+          ]
+        },
+        {
+          "q": "Этот шум раздражает.",
+          "answers": [
+            "Ce bruit est agaçant."
+          ],
+          "pieces": [
+            "Ce",
+            "bruit",
+            "est",
+            "agaçant."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "interrogation",
+      "title": "Косвенный вопрос",
+      "rules": [
+        "После se demander, vouloir savoir и других вводных оборотов уберите est-ce que и поставьте подлежащее перед глаголом. Вопросительный знак нужен, если всё предложение является вопросом.",
+        "В вопросе с ответом «да» или «нет» используйте si. Перед il и ils пишите s’il и s’ils. Перед elle и on сохраняйте si.",
+        "Замените que и qu’est-ce que на ce que, а qu’est-ce qui на ce qui. Quand, où, pourquoi, comment, combien, qui и формы quel сохраняются.",
+        "Если вводный глагол стоит в настоящем времени или conditionnel, сохраняйте время исходного вопроса. После ce que, où, quand и comment с подлежащим-существительным иногда возможна стилистическая инверсия."
+      ],
+      "examples": [
+        [
+          "On voudrait savoir si on peut obtenir des réponses.",
+          "Мы хотели бы знать, можно ли получить ответы."
+        ],
+        [
+          "Je me demande ce qui se passe.",
+          "Мне интересно, что происходит."
+        ],
+        [
+          "Je voudrais savoir qui nous devons prévenir.",
+          "Я хотела бы знать, кого нам нужно предупредить."
+        ],
+        [
+          "J’aimerais savoir quand la mairie prendra des décisions.",
+          "Мне хотелось бы знать, когда мэрия примет решения."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "questions-indirectes",
+          "title": "Сделайте косвенный вопрос",
+          "instruction": "Перепишите вопрос целиком с указанным началом. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Est-ce que la mairie va installer des ralentisseurs ? → Je voudrais savoir ___",
+              "answers": [
+                "Je voudrais savoir si la mairie va installer des ralentisseurs."
+              ]
+            },
+            {
+              "q": "Qu’est-ce que les riverains demandent ? → Je ne sais pas ___",
+              "answers": [
+                "Je ne sais pas ce que les riverains demandent.",
+                "Je ne sais pas ce que demandent les riverains."
+              ]
+            },
+            {
+              "q": "Quand les travaux vont-ils commencer ? → Nous aimerions savoir ___",
+              "answers": [
+                "Nous aimerions savoir quand les travaux vont commencer."
+              ]
+            },
+            {
+              "q": "Qu’est-ce qui dérange les habitants ? → Je me demande ___",
+              "answers": [
+                "Je me demande ce qui dérange les habitants."
+              ]
+            },
+            {
+              "q": "Qui organise la réunion de quartier ? → Pourriez-vous me dire ___",
+              "answers": [
+                "Pourriez-vous me dire qui organise la réunion de quartier ?"
+              ]
+            },
+            {
+              "q": "Combien de places de parking y a-t-il dans la rue ? → Je ne sais pas ___",
+              "answers": [
+                "Je ne sais pas combien de places de parking il y a dans la rue."
+              ]
+            },
+            {
+              "q": "Les trottoirs seront-ils élargis ? → Les habitants se demandent ___",
+              "answers": [
+                "Les habitants se demandent si les trottoirs seront élargis."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я хочу знать, где находится мэрия.",
+              "answers": [
+                "Je voudrais savoir où se trouve la mairie."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je voudrais savoir ___.",
+              "answers": [
+                "où se trouve la mairie"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я хочу знать, где находится мэрия.",
+              "answers": [
+                "Je voudrais savoir où se trouve la mairie."
+              ],
+              "pieces": [
+                "Je voudrais",
+                "savoir où",
+                "se trouve",
+                "la mairie."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "В косвенном вопросе: подлежащее перед глаголом, без est-ce que. Вопрос «да/нет» вводится [[si]], вопрос что — [[ce que / ce qui]].\n\nПосле se demander, vouloir savoir и других вводных оборотов уберите est-ce que и поставьте подлежащее перед глаголом. Вопросительный знак нужен, если всё предложение является вопросом. В вопросе с ответом «да» или «нет» используйте si. Перед il и ils пишите s’il и s’ils. Перед elle и on сохраняйте si. Замените que и qu’est-ce que на ce que, а qu’est-ce qui на ce qui. Quand, où, pourquoi, comment, combien, qui и формы quel сохраняются. Если вводный глагол стоит в настоящем времени или conditionnel, сохраняйте время исходного вопроса. После ce que, où, quand и comment с подлежащим-существительным иногда возможна стилистическая инверсия.",
+          "examples": [
+            [
+              "Je voudrais savoir [[où se trouve la mairie]].",
+              "Я хочу знать, где находится мэрия."
+            ],
+            [
+              "Je me demande [[s’il y a]] un problème.",
+              "Я спрашиваю себя, есть ли проблема."
+            ],
+            [
+              "Je voudrais savoir [[ce que]] vous proposez.",
+              "Я хочу знать, что вы предлагаете."
+            ],
+            [
+              "Expliquez-moi [[ce qui]] se passe.",
+              "Объясните мне, что происходит."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Перед il/ils: s’il/s’ils. Перед elle/on: si elle/si on. Quand, où, pourquoi, comment сохраняются. Вопросительный знак относится ко всему предложению, а не к косвенному вопросу отдельно.",
+          "examples": [
+            [
+              "Je me demande [[si elle]] est prête.",
+              "Я спрашиваю себя, готова ли она."
+            ],
+            [
+              "Je voudrais savoir [[si on]] peut entrer.",
+              "Я хочу знать, можем ли мы войти."
+            ],
+            [
+              "Dites-moi [[quand]] la réunion commence.",
+              "Скажите мне, когда начинается встреча."
+            ],
+            [
+              "Je voudrais savoir [[pourquoi]] la rue est fermée.",
+              "Я хочу знать, почему улица закрыта."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "title": "Инверсия в вежливой просьбе",
+      "rules": [
+        "В официальном вопросе поставьте местоимение после глагола и соедините их дефисом. Для вежливой просьбы используйте Serait-il possible de… ?",
+        "После глагола на -a или -e перед il, elle и on вставьте -t-. Если подлежащее выражено существительным, оставьте его перед глаголом и повторите местоимением после глагола."
+      ],
+      "examples": [
+        [
+          "Serait-il possible de limiter la vitesse à 30 km/h ?",
+          "Нельзя ли ограничить скорость до 30 км/ч?"
+        ],
+        [
+          "La mairie a-t-elle l’intention de faire des travaux ?",
+          "Намерена ли мэрия провести работы?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "formes-inversees",
+          "title": "Официальный вопрос",
+          "instruction": "Выберите форму с правильной инверсией. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "___ possible de limiter la vitesse ?",
+              "answers": [
+                "Serait-il"
+              ],
+              "options": [
+                "Serait-t-il",
+                "Serait-il",
+                "Serait il"
+              ]
+            },
+            {
+              "q": "La mairie ___ l’intention de faire des travaux ?",
+              "answers": [
+                "a-t-elle"
+              ],
+              "options": [
+                "a-elle",
+                "a-t-elle",
+                "a-t-il"
+              ]
+            },
+            {
+              "q": "Quand la mairie ___ des décisions ?",
+              "answers": [
+                "prendra-t-elle"
+              ],
+              "options": [
+                "prendra-elle",
+                "prendra-t-il",
+                "prendra-t-elle"
+              ]
+            },
+            {
+              "q": "Quand la mairie ___ se décider à agir ?",
+              "answers": [
+                "va-t-elle"
+              ],
+              "options": [
+                "va-t-elle",
+                "va-elle",
+                "va-t-il"
+              ]
+            },
+            {
+              "q": "___ me dire qui organise la réunion de quartier ?",
+              "answers": [
+                "Pourriez-vous"
+              ],
+              "options": [
+                "Pourriez-t-vous",
+                "Pourriez vous",
+                "Pourriez-vous"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Вы можете прийти?",
+              "answers": [
+                "Pouvez-vous venir ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ venir ?",
+              "answers": [
+                "Pouvez-vous"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вы можете прийти?",
+              "answers": [
+                "Pouvez-vous venir ?"
+              ],
+              "pieces": [
+                "Pouvez-vous",
+                "venir",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Она хочет встретиться с архитектором?",
+              "answers": [
+                "Veut-elle rencontrer l’architecte ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ rencontrer l’architecte ?",
+              "answers": [
+                "Veut-elle"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "При инверсии личное местоимение стоит после глагола и соединяется с ним дефисом: [[pouvez-vous]]. С существительным сохраняется и имя/существительное, и повторяющее его местоимение.\n\nВ официальном вопросе поставьте местоимение после глагола и соедините их дефисом. Для вежливой просьбы используйте Serait-il possible de… ? После глагола на -a или -e перед il, elle и on вставьте -t-. Если подлежащее выражено существительным, оставьте его перед глаголом и повторите местоимением после глагола.",
+          "examples": [
+            [
+              "[[Pouvez-vous]] venir ?",
+              "Вы можете прийти?"
+            ],
+            [
+              "[[Veut-elle]] rencontrer l’architecte ?",
+              "Она хочет встретиться с архитектором?"
+            ],
+            [
+              "[[Travaille-t-il]] ici ?",
+              "Он работает здесь?"
+            ],
+            [
+              "[[A-t-elle]] la notice ?",
+              "Есть ли у неё инструкция?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Вставка [[-t-]] нужна после -e/-a перед il, elle, on. У est, peut, serait, aurait t уже есть — дополнительное -t- не ставится.",
+          "examples": [
+            [
+              "[[Est-il]] prêt ?",
+              "Он готов?"
+            ],
+            [
+              "[[Serait-il]] possible de venir ?",
+              "Это было бы возможно?"
+            ],
+            [
+              "L’architecte [[peut-il]] venir ?",
+              "Архитектор может прийти?"
+            ],
+            [
+              "La mairie [[a-t-elle]] répondu ?",
+              "Мэрия ответила?"
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Глаголы и предлоги",
+      "rules": [
+        "После décider поставьте de, а после se décider поставьте à, когда речь о решении после колебаний.",
+        "Запомните se permettre de и faire part de quelque chose à quelqu’un. В первом лице пишите je me permets.",
+        "Перед инфинитивом после avoir du mal и ne plus arriver ставьте à.",
+        "После interdire называйте запрет напрямую, как в interdire la circulation. Если указываете, кому запрещено что-то делать, используйте interdire à quelqu’un de faire quelque chose."
+      ],
+      "examples": [
+        [
+          "Ils ont décidé de contacter le journal.",
+          "Они решили связаться с газетой."
+        ],
+        [
+          "Mes enfants ont du mal à se concentrer.",
+          "Моим детям трудно сосредоточиться."
+        ],
+        [
+          "Je n’arrive plus à dormir.",
+          "Я больше не могу спать."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "choix-prepositions",
+          "title": "De, à или пропуск без предлога",
+          "instruction": "Впишите de или à. Если предлог не нужен, запишите «—». В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Je me permets ___ vous écrire.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je souhaite vous faire part ___ mon mécontentement.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Les habitants ont décidé ___ contacter un journaliste.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Quand la mairie va-t-elle se décider ___ agir ?",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Mes enfants ont du mal ___ dormir.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Je n’arrive plus ___ me concentrer.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Serait-il possible ___ limiter la vitesse ?",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous demandons à la mairie d’interdire ___ la circulation des camions la nuit.",
+              "answers": [
+                "—"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы решили написать мэру.",
+              "answers": [
+                "Nous avons décidé d’écrire au maire."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous avons décidé ___écrire au maire.",
+              "answers": [
+                "d’"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Décider [[de]], se décider [[à]], se permettre [[de]], avoir du mal [[à]], ne plus arriver [[à]]. Faire part de quelque chose à quelqu’un.\n\nПосле décider поставьте de, а после se décider поставьте à, когда речь о решении после колебаний. Запомните se permettre de и faire part de quelque chose à quelqu’un. В первом лице пишите je me permets. Перед инфинитивом после avoir du mal и ne plus arriver ставьте à. После interdire называйте запрет напрямую, как в interdire la circulation. Если указываете, кому запрещено что-то делать, используйте interdire à quelqu’un de faire quelque chose.",
+          "examples": [
+            [
+              "Nous avons décidé [[d’]]écrire au maire.",
+              "Мы решили написать мэру."
+            ],
+            [
+              "Elle s’est décidée [[à]] agir.",
+              "Она наконец решилась действовать."
+            ],
+            [
+              "Je me permets [[de]] vous contacter.",
+              "Позволю себе обратиться к вам."
+            ],
+            [
+              "J’ai du mal [[à]] passer.",
+              "Мне трудно пройти."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Interdire quelque chose: прямое дополнение. Interdire à quelqu’un de faire: адресат с à, действие с de. Форма первого лица: je me permets.",
+          "examples": [
+            [
+              "Nous n’arrivons plus [[à]] vivre sereinement.",
+              "Мы больше не можем спокойно жить."
+            ],
+            [
+              "Je vous fais part [[d’]]un problème.",
+              "Я сообщаю вам о проблеме."
+            ],
+            [
+              "Il faut interdire [[la circulation]] des camions.",
+              "Нужно запретить движение грузовиков."
+            ],
+            [
+              "On leur interdit [[de]] se garer ici.",
+              "Им запрещают парковаться здесь."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "accord-et-emploi",
+      "title": "Согласование и привычные действия",
+      "rules": [
+        "Перед прилагательным во множественном числе неопределённый артикль des обычно становится de. Согласуйте nombreux с существительным. После certains и certaines артикль не нужен.",
+        "Для повторяющегося действия используйте le matin, le soir или le lundi с определённым артиклем и единственным числом.",
+        "В сочетании les nuisances sonores оба слова стоят во множественном числе.",
+        "В passé composé глагол s’adapter спрягается с être. Согласуйте причастие с подлежащим."
+      ],
+      "examples": [
+        [
+          "de nombreuses voitures",
+          "многочисленные машины"
+        ],
+        [
+          "Certains conducteurs roulent trop vite.",
+          "Некоторые водители ездят слишком быстро."
+        ],
+        [
+          "Les camions circulent très tôt le matin.",
+          "Грузовики ездят очень рано по утрам."
+        ],
+        [
+          "Je me suis déjà adaptée.",
+          "Я уже приспособилась."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "formes-accord",
+          "title": "Формы в контексте",
+          "instruction": "Выберите форму, которая подходит к контексту и переводу. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "___ voitures passent devant notre maison.",
+              "answers": [
+                "De nombreuses"
+              ],
+              "options": [
+                "Des nombreuses",
+                "De nombreux",
+                "De nombreuses"
+              ]
+            },
+            {
+              "q": "___ roulent trop vite. · Некоторые водители ездят слишком быстро.",
+              "answers": [
+                "Certains conducteurs"
+              ],
+              "options": [
+                "Certaines conducteurs",
+                "Certains conducteurs",
+                "Certains les conducteurs"
+              ]
+            },
+            {
+              "q": "Les camions circulent très tôt ___. · Грузовики ездят очень рано по утрам.",
+              "answers": [
+                "le matin"
+              ],
+              "options": [
+                "le lundi",
+                "le matin",
+                "la matin"
+              ]
+            },
+            {
+              "q": "Les nuisances ___",
+              "answers": [
+                "sonores"
+              ],
+              "options": [
+                "sonore",
+                "sonores",
+                "sonor"
+              ]
+            },
+            {
+              "q": "Je me suis déjà ___. · Я уже приспособилась.",
+              "answers": [
+                "adaptée"
+              ],
+              "options": [
+                "adapter",
+                "adapté",
+                "adaptée"
+              ]
+            },
+            {
+              "q": "Переведите фразу: В районе живёт много молодых людей.",
+              "answers": [
+                "De nombreux jeunes habitent le quartier."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ jeunes habitent le quartier.",
+              "answers": [
+                "De nombreux"
+              ]
+            },
+            {
+              "q": "Соберите фразу: В районе живёт много молодых людей.",
+              "answers": [
+                "De nombreux jeunes habitent le quartier."
+              ],
+              "pieces": [
+                "De",
+                "nombreux",
+                "jeunes",
+                "habitent",
+                "le",
+                "quartier."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Некоторые машины мешают проходу.",
+              "answers": [
+                "Certaines voitures bloquent le passage."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ voitures bloquent le passage.",
+              "answers": [
+                "Certaines"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lettre",
+          "title": "Письмо в мэрию",
+          "instruction": "Выберите проблему вашего квартала или города, которая вас действительно беспокоит (не скорость машин). Напишите письмо мэру (160–180 слов): объясните причину недовольства, приведите конкретные примеры, опишите, как это влияет на вашу жизнь, и предложите решения. Используйте хотя бы два косвенных вопроса и одну вежливую просьбу с инверсией.",
+          "free": true,
+          "items": [
+            {
+              "q": "Напишите письмо мэру по-французски.",
+              "answers": []
+            },
+            {
+              "q": "Quel problème voulez-vous signaler ?",
+              "answers": []
+            },
+            {
+              "q": "Où ce problème se produit-il ?",
+              "answers": []
+            },
+            {
+              "q": "Depuis quand cette situation dure-t-elle ?",
+              "answers": []
+            },
+            {
+              "q": "Qui est concerné ?",
+              "answers": []
+            },
+            {
+              "q": "Quels exemples précis pouvez-vous donner ?",
+              "answers": []
+            },
+            {
+              "q": "Quel est l’impact sur votre vie quotidienne ?",
+              "answers": []
+            },
+            {
+              "q": "Quelles mesures proposez-vous ?",
+              "answers": []
+            },
+            {
+              "q": "Quels renseignements demandez-vous à la mairie ?",
+              "answers": []
+            },
+            {
+              "q": "Comment formulerez-vous une demande polie ?",
+              "answers": []
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Перед прилагательным во множественном числе des часто переходит в [[de]]. Certains/certaines употребляются без дополнительного артикля. Для привычек: [[le matin / le lundi]].\n\nПеред прилагательным во множественном числе неопределённый артикль des обычно становится de. Согласуйте nombreux с существительным. После certains и certaines артикль не нужен. Для повторяющегося действия используйте le matin, le soir или le lundi с определённым артиклем и единственным числом. В сочетании les nuisances sonores оба слова стоят во множественном числе. В passé composé глагол s’adapter спрягается с être. Согласуйте причастие с подлежащим.",
+          "examples": [
+            [
+              "[[De nombreux]] jeunes habitent le quartier.",
+              "В районе живёт много молодых людей."
+            ],
+            [
+              "[[Certaines]] voitures bloquent le passage.",
+              "Некоторые машины мешают проходу."
+            ],
+            [
+              "[[Le matin]], la rue est bruyante.",
+              "По утрам улица шумная."
+            ],
+            [
+              "[[Le lundi]], il y a un marché.",
+              "По понедельникам проходит рынок."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Составные устойчивые сочетания могут сохранять des: des petits pois. Не переносите правило de на определённый артикль les. S’adapter в passé composé в этих примерах требует être и согласования.",
+          "examples": [
+            [
+              "Il y a [[de petites]] voitures dans la rue.",
+              "На улице стоят маленькие машины."
+            ],
+            [
+              "J’achète [[des petits pois]].",
+              "Я покупаю зелёный горошек."
+            ],
+            [
+              "Les voisins [[se sont adaptés]].",
+              "Соседи адаптировались. (смешанная группа)"
+            ],
+            [
+              "Elle [[s’est adaptée]] au quartier.",
+              "Она адаптировалась к району."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "je me suis déjà m’adapter",
+      "answers": [
+        "Je me suis déjà adaptée."
+      ],
+      "rule": "В passé composé употребите être и причастие adaptée в женском роде."
+    },
+    {
+      "from": "la deuxième issue, la troisième issue",
+      "answers": [
+        "le deuxième problème, le troisième motif"
+      ],
+      "rule": "Une issue означает «выход». Для проблемы употребите problème, для причины — motif."
+    },
+    {
+      "from": "le bruit de scooter",
+      "answers": [
+        "le bruit des scooters"
+      ],
+      "rule": "Когда речь о шуме скутеров во множественном числе, сочетание de les принимает форму des."
+    },
+    {
+      "from": "qui toujours discutent au sujet de le problème",
+      "answers": [
+        "qui discutent toujours du problème de circulation",
+        "qui discutent toujours au sujet du problème de circulation"
+      ],
+      "rule": "Поставьте toujours после глагола. Сочетание de le принимает форму du."
+    },
+    {
+      "from": "le conducteur qui roule la voiture",
+      "answers": [
+        "le conducteur qui conduit la voiture"
+      ],
+      "rule": "Водить машину — conduire la voiture. Когда rouler означает «ехать», прямое дополнение не требуется."
+    },
+    {
+      "from": "ne respecte pas la vitesse. Limitation",
+      "answers": [
+        "ne respecte pas la limitation de vitesse"
+      ],
+      "rule": "«Ограничение скорости» — la limitation de vitesse."
+    },
+    {
+      "from": "les personnes est vraiment trop agacé",
+      "answers": [
+        "les gens sont vraiment agacés",
+        "les personnes sont vraiment trop agacées"
+      ],
+      "rule": "Во множественном числе употребите sont и согласуйте прилагательное с подлежащим."
+    },
+    {
+      "from": "au debout de de conversation",
+      "answers": [
+        "au début de la conversation"
+      ],
+      "rule": "«В начале» — au début de. Перед conversation нужен артикль la."
+    },
+    {
+      "from": "les tailles de trottoir",
+      "answers": [
+        "la largeur des trottoirs"
+      ],
+      "rule": "Ширина — la largeur. Сочетание de les принимает форму des."
+    },
+    {
+      "from": "la discussion de à propos du…",
+      "answers": [
+        "la discussion à propos des déplacements à vélo"
+      ],
+      "rule": "Оборот à propos de сам вводит тему обсуждения."
+    },
+    {
+      "from": "il n’y a pas de trottoirs bien suffisant",
+      "answers": [
+        "les trottoirs ne sont pas assez larges",
+        "les trottoirs ne sont pas suffisamment larges"
+      ],
+      "rule": "Степень признака выражают assez или suffisamment перед прилагательным larges."
+    },
+    {
+      "from": "ils ont décidé à contacter",
+      "answers": [
+        "ils ont décidé de contacter"
+      ],
+      "rule": "После décider перед инфинитивом ставьте de."
+    },
+    {
+      "from": "on était déjà signalé à la mairie",
+      "answers": [
+        "on avait déjà signalé le problème à la mairie"
+      ],
+      "rule": "В plus-que-parfait у signaler вспомогательный глагол avoir. Укажите, о чём сообщили."
+    },
+    {
+      "from": "il n’y était pas de réponse",
+      "answers": [
+        "il n’y avait pas de réponse",
+        "ils n’ont pas obtenu de réponse"
+      ],
+      "rule": "В imparfait оборот il y a принимает форму il y avait. Отсутствие ответа можно выразить и через obtenir."
+    },
+    {
+      "from": "Quand la mère prendra-t-elle…",
+      "answers": [
+        "Quand la mairie prendra-t-elle…"
+      ],
+      "rule": "La mairie означает «мэрия», la mère означает «мать»."
+    },
+    {
+      "from": "Que devons-nous prévenir ?",
+      "answers": [
+        "Qui devons-nous prévenir ?"
+      ],
+      "rule": "В вопросе о человеке используйте qui."
+    },
+    {
+      "from": "savoir qui devant nous devons prévenir",
+      "answers": [
+        "savoir qui nous devons prévenir"
+      ],
+      "rule": "В косвенном вопросе после qui поставьте подлежащее nous перед глаголом devons."
+    },
+    {
+      "from": "la demande de révérend",
+      "answers": [
+        "la demande des riverains"
+      ],
+      "rule": "Жители ближайших домов — les riverains. Un révérend означает «священник»."
+    },
+    {
+      "from": "Je me permet",
+      "answers": [
+        "Je me permets"
+      ],
+      "rule": "В первом лице единственного числа пишите permets с конечной s."
+    }
+  ],
+  "notes": [
+    [
+      "le débit (internet)",
+      "скорость интернета"
+    ],
+    [
+      "un bon débit / le haut débit",
+      "хорошая скорость / высокоскоростной интернет"
+    ],
+    [
+      "un débit faible, une connexion lente",
+      "низкая скорость, медленное соединение"
+    ],
+    [
+      "Ça capte bien / mal chez vous.",
+      "У вас хорошо / плохо ловит (связь)."
+    ],
+    [
+      "l’esprit (dans quel état d’esprit…)",
+      "дух, настроение (в каком настроении…)"
+    ],
+    [
+      "les échanges",
+      "обмен мнениями"
+    ],
+    [
+      "faire part de qqch",
+      "сообщить о чём-то (официально)"
+    ],
+    [
+      "l’impact [ɛ̃pakt]",
+      "влияние, воздействие (конечные ct произносятся)"
+    ],
+    [
+      "l’impact négatif que ça a sur votre vie",
+      "негативное влияние, которое это оказывает на вашу жизнь"
+    ],
+    [
+      "les nuisances",
+      "вредные воздействия, неудобства (шум, загрязнение и т. п.)"
+    ],
+    [
+      "se décider à / décider de",
+      "решиться / решить"
+    ],
+    [
+      "Je vous prie d’agréer, Madame, Monsieur, l’expression de mes salutations distinguées.",
+      "Примите, госпожа, господин, уверения в моём глубоком уважении (самая официальная формула прощания)."
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "formes-a-revoir",
+      "title": "Отработайте исправленные формы",
+      "instruction": "Впишите французскую форму, подходящую по смыслу. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Le conducteur ___ la voiture. · Водитель ведёт машину.",
+          "answers": [
+            "conduit"
+          ]
+        },
+        {
+          "q": "On ___ déjà signalé le problème à la mairie. · Мы уже сообщили о проблеме в мэрию к тому моменту.",
+          "answers": [
+            "avait"
+          ]
+        },
+        {
+          "q": "Il n’y ___ pas de réponse. · Ответа не было.",
+          "answers": [
+            "avait"
+          ]
+        },
+        {
+          "q": "La ___ des trottoirs. · Ширина тротуаров.",
+          "answers": [
+            "largeur"
+          ]
+        },
+        {
+          "q": "Je me ___ de vous écrire. · Позвольте обратиться к вам.",
+          "answers": [
+            "permets"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я хочу привлечь внимание мэрии.",
+          "answers": [
+            "Je veux attirer l’attention de la mairie."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "attirer",
+            "l’attention",
+            "de",
+            "la",
+            "mairie."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Так больше не может продолжаться.",
+          "answers": [
+            "Ça ne peut plus durer."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Так больше не может продолжаться.",
+          "answers": [
+            "Ça ne peut plus durer."
+          ],
+          "pieces": [
+            "Ça",
+            "ne",
+            "peut",
+            "plus",
+            "durer."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Этот шум раздражает.",
+          "answers": [
+            "Ce bruit est agaçant."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Этот шум раздражает.",
+          "answers": [
+            "Ce bruit est agaçant."
+          ],
+          "pieces": [
+            "Ce",
+            "bruit",
+            "est",
+            "agaçant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В исходных репликах найдите ошибку и перепишите фразу правильно. В заданиях с пропуском закрепите нужную конструкцию. Дополнительные фразы не являются новыми ошибками ученика.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: je me suis déjà m’adapter",
+          "answers": [
+            "Je me suis déjà adaptée."
+          ],
+          "explanation": "В passé composé употребите être и причастие adaptée в женском роде."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: la deuxième issue, la troisième issue",
+          "answers": [
+            "le deuxième problème, le troisième motif"
+          ],
+          "explanation": "Une issue означает «выход». Для проблемы употребите problème, для причины — motif."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: le bruit de scooter",
+          "answers": [
+            "le bruit des scooters"
+          ],
+          "explanation": "Когда речь о шуме скутеров во множественном числе, сочетание de les принимает форму des."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: qui toujours discutent au sujet de le problème",
+          "answers": [
+            "qui discutent toujours du problème de circulation",
+            "qui discutent toujours au sujet du problème de circulation"
+          ],
+          "explanation": "Поставьте toujours после глагола. Сочетание de le принимает форму du."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: le conducteur qui roule la voiture",
+          "answers": [
+            "le conducteur qui conduit la voiture"
+          ],
+          "explanation": "Водить машину — conduire la voiture. Когда rouler означает «ехать», прямое дополнение не требуется."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: ne respecte pas la vitesse. Limitation",
+          "answers": [
+            "ne respecte pas la limitation de vitesse"
+          ],
+          "explanation": "«Ограничение скорости» — la limitation de vitesse."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: les personnes est vraiment trop agacé",
+          "answers": [
+            "les gens sont vraiment agacés",
+            "les personnes sont vraiment trop agacées"
+          ],
+          "explanation": "Во множественном числе употребите sont и согласуйте прилагательное с подлежащим."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: au debout de de conversation",
+          "answers": [
+            "au début de la conversation"
+          ],
+          "explanation": "«В начале» — au début de. Перед conversation нужен артикль la."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: les tailles de trottoir",
+          "answers": [
+            "la largeur des trottoirs"
+          ],
+          "explanation": "Ширина — la largeur. Сочетание de les принимает форму des."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: la discussion de à propos du…",
+          "answers": [
+            "la discussion à propos des déplacements à vélo"
+          ],
+          "explanation": "Оборот à propos de сам вводит тему обсуждения."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: il n’y a pas de trottoirs bien suffisant",
+          "answers": [
+            "les trottoirs ne sont pas assez larges",
+            "les trottoirs ne sont pas suffisamment larges"
+          ],
+          "explanation": "Степень признака выражают assez или suffisamment перед прилагательным larges."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: ils ont décidé à contacter",
+          "answers": [
+            "ils ont décidé de contacter"
+          ],
+          "explanation": "После décider перед инфинитивом ставьте de."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: on était déjà signalé à la mairie",
+          "answers": [
+            "on avait déjà signalé le problème à la mairie"
+          ],
+          "explanation": "В plus-que-parfait у signaler вспомогательный глагол avoir. Укажите, о чём сообщили."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: il n’y était pas de réponse",
+          "answers": [
+            "il n’y avait pas de réponse",
+            "ils n’ont pas obtenu de réponse"
+          ],
+          "explanation": "В imparfait оборот il y a принимает форму il y avait. Отсутствие ответа можно выразить и через obtenir."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Quand la mère prendra-t-elle…",
+          "answers": [
+            "Quand la mairie prendra-t-elle…"
+          ],
+          "explanation": "La mairie означает «мэрия», la mère означает «мать»."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Que devons-nous prévenir ?",
+          "answers": [
+            "Qui devons-nous prévenir ?"
+          ],
+          "explanation": "В вопросе о человеке используйте qui."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: savoir qui devant nous devons prévenir",
+          "answers": [
+            "savoir qui nous devons prévenir"
+          ],
+          "explanation": "В косвенном вопросе после qui поставьте подлежащее nous перед глаголом devons."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: la demande de révérend",
+          "answers": [
+            "la demande des riverains"
+          ],
+          "explanation": "Жители ближайших домов — les riverains. Un révérend означает «священник»."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: Je me permet",
+          "answers": [
+            "Je me permets"
+          ],
+          "explanation": "В первом лице единственного числа пишите permets с конечной s."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Une demande à la mairie",
+    "paragraphs": [
+      "Madame la Maire, je me {{0}} de vous écrire pour vous faire part de mon {{1}}. De nombreuses voitures passent devant notre maison. Certains conducteurs roulent trop vite. De plus, le stationnement sauvage bloque le {{2}} sur le trottoir. Les camions circulent très tôt le matin. Personnellement, je n’arrive plus {{3}} dormir correctement.",
+      "Je voudrais savoir {{4}} la mairie va installer des ralentisseurs. Je me demande {{5}} les travaux vont commencer. Serait-il possible de {{6}} la vitesse à 30 km/h ? Je vous remercie par {{7}} de votre réponse.",
+      "De plus, les trottoirs sont trop {{8}}.",
+      "C’est pourquoi je vous demande de prendre des {{9}}.",
+      "Il faut améliorer la {{10}}.",
+      "Nous voulons interdire la circulation des camions {{11}} la nuit.",
+      "Je vous remercie par avance de votre {{12}}.",
+      "Les riverains veulent vivre {{13}}.",
+      "Quand prendrez-vous une {{14}} ?",
+      "Nous voulons obtenir des {{15}}.",
+      "La demande des riverains est {{16}}.",
+      "Nous organisons une réunion à la {{17}}."
+    ],
+    "gaps": [
+      {
+        "answer": "permets",
+        "options": [
+          "permet",
+          "permets",
+          "permettez"
+        ]
+      },
+      {
+        "answer": "mécontentement",
+        "options": [
+          "circulation",
+          "réunion",
+          "mécontentement"
+        ]
+      },
+      {
+        "answer": "passage",
+        "options": [
+          "passage",
+          "poussette",
+          "mesures"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "de",
+          "à",
+          "pour"
+        ]
+      },
+      {
+        "answer": "si",
+        "options": [
+          "ce qui",
+          "si",
+          "ce que"
+        ]
+      },
+      {
+        "answer": "quand",
+        "options": [
+          "qui",
+          "ce que",
+          "quand"
+        ]
+      },
+      {
+        "answer": "limiter",
+        "options": [
+          "obtenir",
+          "limiter",
+          "prévenir"
+        ]
+      },
+      {
+        "answer": "avance",
+        "options": [
+          "avance",
+          "passage",
+          "motif"
+        ]
+      },
+      {
+        "answer": "étroits",
+        "options": [
+          "vitesse",
+          "étroits",
+          "excès"
+        ]
+      },
+      {
+        "answer": "mesures",
+        "options": [
+          "mesures",
+          "excès",
+          "vitesse"
+        ]
+      },
+      {
+        "answer": "situation",
+        "options": [
+          "excès",
+          "vitesse",
+          "situation"
+        ]
+      },
+      {
+        "answer": "pendant",
+        "options": [
+          "vitesse",
+          "pendant",
+          "excès"
+        ]
+      },
+      {
+        "answer": "réponse",
+        "options": [
+          "réponse",
+          "excès",
+          "vitesse"
+        ]
+      },
+      {
+        "answer": "sereinement",
+        "options": [
+          "excès",
+          "vitesse",
+          "sereinement"
+        ]
+      },
+      {
+        "answer": "décision",
+        "options": [
+          "vitesse",
+          "décision",
+          "excès"
+        ]
+      },
+      {
+        "answer": "réponses",
+        "options": [
+          "réponses",
+          "excès",
+          "vitesse"
+        ]
+      },
+      {
+        "answer": "claire",
+        "options": [
+          "excès",
+          "vitesse",
+          "claire"
+        ]
+      },
+      {
+        "answer": "mairie",
+        "options": [
+          "vitesse",
+          "mairie",
+          "excès"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "Письмо в мэрию",
+    "instruction": "Выберите проблему вашего квартала или города, которая вас действительно беспокоит (не скорость машин). Напишите письмо мэру (160–180 слов): объясните причину недовольства, приведите конкретные примеры, опишите, как это влияет на вашу жизнь, и предложите решения. Используйте хотя бы два косвенных вопроса и одну вежливую просьбу с инверсией.",
+    "prompts": [
+      "Напишите письмо мэру по-французски.",
+      "Quel problème voulez-vous signaler ?",
+      "Où ce problème se produit-il ?",
+      "Depuis quand cette situation dure-t-elle ?",
+      "Qui est concerné ?",
+      "Quels exemples précis pouvez-vous donner ?",
+      "Quel est l’impact sur votre vie quotidienne ?",
+      "Quelles mesures proposez-vous ?",
+      "Quels renseignements demandez-vous à la mairie ?",
+      "Comment formulerez-vous une demande polie ?"
+    ]
+  },
+  "sortDate": "2026-11-18"
+}

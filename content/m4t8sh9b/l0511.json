@@ -1,0 +1,1457 @@
+{
+  "id": "l0511",
+  "date": "5 ноября",
+  "title": "Дом мечты",
+  "subtitle": "Опишите дом мечты, его комнаты и материалы отделки.",
+  "book": "Dossier 3 · Perspectives · с. 56",
+  "art": "house",
+  "vocab": [
+    [
+      "une maison de plain-pied",
+      "одноэтажный дом без внутренних лестниц"
+    ],
+    [
+      "un étage",
+      "этаж"
+    ],
+    [
+      "le grenier",
+      "чердак"
+    ],
+    [
+      "le salon",
+      "гостиная"
+    ],
+    [
+      "une chambre d’amis",
+      "гостевая спальня"
+    ],
+    [
+      "une salle de bain",
+      "ванная комната"
+    ],
+    [
+      "les murs",
+      "стены"
+    ],
+    [
+      "le plafond",
+      "потолок"
+    ],
+    [
+      "du parquet",
+      "паркет"
+    ],
+    [
+      "du carrelage",
+      "плитка"
+    ],
+    [
+      "au sol",
+      "на полу, о покрытии"
+    ],
+    [
+      "une façade en pierre",
+      "каменный фасад"
+    ],
+    [
+      "une maison lumineuse",
+      "светлый дом"
+    ],
+    [
+      "en bord de mer",
+      "на берегу моря"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "a2",
+      "title": "Описание дома",
+      "instruction": "Выберите слово для пропуска. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Toutes les pièces sont au même niveau : la maison est de ___.",
+          "answers": [
+            "plain-pied"
+          ],
+          "options": [
+            "parquet",
+            "plain-pied",
+            "carrelage"
+          ],
+          "hint": "Все комнаты на одном уровне: дом одноэтажный."
+        },
+        {
+          "q": "Pour recevoir des amis, je voudrais une ___.",
+          "answers": [
+            "chambre d’amis"
+          ],
+          "options": [
+            "façade en pierre",
+            "salle de bain",
+            "chambre d’amis"
+          ]
+        },
+        {
+          "q": "Sous le toit de la maison, il y a le ___.",
+          "answers": [
+            "grenier"
+          ],
+          "options": [
+            "salon",
+            "grenier",
+            "plafond"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я мечтаю об одноэтажном доме.",
+          "answers": [
+            "Je rêve d’une maison de plain-pied."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я мечтаю об одноэтажном доме.",
+          "answers": [
+            "Je rêve d’une maison de plain-pied."
+          ],
+          "pieces": [
+            "Je",
+            "rêve",
+            "d’une",
+            "maison",
+            "de",
+            "plain-pied."
+          ]
+        },
+        {
+          "q": "Переведите фразу: В доме два этажа.",
+          "answers": [
+            "La maison a deux étages."
+          ]
+        },
+        {
+          "q": "Соберите фразу: В доме два этажа.",
+          "answers": [
+            "La maison a deux étages."
+          ],
+          "pieces": [
+            "La",
+            "maison",
+            "a",
+            "deux",
+            "étages."
+          ]
+        },
+        {
+          "q": "Переведите фразу: На чердаке есть окно.",
+          "answers": [
+            "Il y a une fenêtre dans le grenier."
+          ]
+        },
+        {
+          "q": "Соберите фразу: На чердаке есть окно.",
+          "answers": [
+            "Il y a une fenêtre dans le grenier."
+          ],
+          "pieces": [
+            "Il y",
+            "a une",
+            "fenêtre dans",
+            "le grenier."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Гостиная выходит в сад.",
+          "answers": [
+            "Le salon donne sur le jardin."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов; возможны другие корректные формулировки.",
+      "items": [
+        {
+          "q": "Я мечтаю об одноэтажном доме.",
+          "answers": [
+            "Je rêve d’une maison de plain-pied."
+          ]
+        },
+        {
+          "q": "В доме два этажа.",
+          "answers": [
+            "La maison a deux étages."
+          ]
+        },
+        {
+          "q": "На чердаке есть окно.",
+          "answers": [
+            "Il y a une fenêtre dans le grenier."
+          ]
+        },
+        {
+          "q": "Гостиная выходит в сад.",
+          "answers": [
+            "Le salon donne sur le jardin."
+          ]
+        },
+        {
+          "q": "Я хочу гостевую спальню.",
+          "answers": [
+            "Je voudrais une chambre d’amis."
+          ]
+        },
+        {
+          "q": "Ванная комната светлая.",
+          "answers": [
+            "La salle de bain est lumineuse."
+          ]
+        },
+        {
+          "q": "Стены белые.",
+          "answers": [
+            "Les murs sont blancs."
+          ]
+        },
+        {
+          "q": "Потолок высокий.",
+          "answers": [
+            "Le plafond est haut."
+          ]
+        },
+        {
+          "q": "В гостиной паркет.",
+          "answers": [
+            "Il y a du parquet dans le salon."
+          ]
+        },
+        {
+          "q": "В ванной плитка.",
+          "answers": [
+            "Il y a du carrelage dans la salle de bain."
+          ]
+        },
+        {
+          "q": "На полу деревянное покрытие.",
+          "answers": [
+            "Au sol, il y a du bois."
+          ]
+        },
+        {
+          "q": "Я предпочитаю каменный фасад.",
+          "answers": [
+            "Je préfère une façade en pierre."
+          ]
+        },
+        {
+          "q": "Это очень светлый дом.",
+          "answers": [
+            "C’est une maison très lumineuse."
+          ]
+        },
+        {
+          "q": "Дом находится на берегу моря.",
+          "answers": [
+            "La maison se trouve en bord de mer."
+          ]
+        },
+        {
+          "q": "В спальне два окна.",
+          "answers": [
+            "Il y a deux fenêtres dans la chambre."
+          ]
+        },
+        {
+          "q": "Мы хотим большую гостиную.",
+          "answers": [
+            "Nous voulons un grand salon."
+          ]
+        },
+        {
+          "q": "Мне нужна ещё одна ванная.",
+          "answers": [
+            "J’ai besoin d’une autre salle de bain."
+          ]
+        },
+        {
+          "q": "На полу лежит сумка.",
+          "answers": [
+            "Un sac est posé sur le sol."
+          ]
+        },
+        {
+          "q": "Дверь гостевой спальни открыта.",
+          "answers": [
+            "La porte de la chambre d’amis est ouverte."
+          ]
+        },
+        {
+          "q": "Я хотела бы жить на берегу моря.",
+          "answers": [
+            "Je voudrais vivre en bord de mer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "title": "О своём доме",
+      "instruction": "Ответьте полными предложениями. После сохранения можно открыть образец.",
+      "items": [
+        {
+          "q": "Comment votre maison est-elle organisée ?",
+          "answers": [
+            "Nous avons un rez-de-chaussée et un étage."
+          ],
+          "hint": "Как устроен ваш дом?"
+        },
+        {
+          "q": "Quelles pièces se trouvent au rez-de-chaussée ?",
+          "answers": [
+            "Au rez-de-chaussée, il y a la cuisine américaine, le salon et une salle de bains."
+          ],
+          "hint": "Какие комнаты на первом этаже?"
+        },
+        {
+          "q": "Qu'est-ce que vous avez sur les murs ?",
+          "answers": [
+            "Il y a de la peinture et, à quelques endroits, du papier peint."
+          ],
+          "hint": "Что у вас на стенах?"
+        },
+        {
+          "q": "Qu'est-ce que vous avez au sol ?",
+          "answers": [
+            "Au rez-de-chaussée, j'ai du carrelage et à l'étage, du parquet."
+          ],
+          "hint": "Что у вас на полу?"
+        },
+        {
+          "q": "Où aimeriez-vous habiter ?",
+          "answers": []
+        },
+        {
+          "q": "Comment serait votre maison idéale ?",
+          "answers": []
+        },
+        {
+          "q": "Combien de chambres voudriez-vous ?",
+          "answers": []
+        },
+        {
+          "q": "Quels matériaux choisiriez-vous ?",
+          "answers": []
+        },
+        {
+          "q": "Comment serait le salon ?",
+          "answers": []
+        },
+        {
+          "q": "Aimeriez-vous une maison de plain-pied ?",
+          "answers": []
+        }
+      ],
+      "free": true
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Я мечтаю об одноэтажном доме.",
+          "answers": [
+            "Je rêve d’une maison de plain-pied."
+          ],
+          "pieces": [
+            "Je",
+            "rêve",
+            "d’une",
+            "maison",
+            "de",
+            "plain-pied."
+          ]
+        },
+        {
+          "q": "В доме два этажа.",
+          "answers": [
+            "La maison a deux étages."
+          ],
+          "pieces": [
+            "La",
+            "maison",
+            "a",
+            "deux",
+            "étages."
+          ]
+        },
+        {
+          "q": "На чердаке есть окно.",
+          "answers": [
+            "Il y a une fenêtre dans le grenier."
+          ],
+          "pieces": [
+            "Il y",
+            "a une",
+            "fenêtre dans",
+            "le grenier."
+          ]
+        },
+        {
+          "q": "Гостиная выходит в сад.",
+          "answers": [
+            "Le salon donne sur le jardin."
+          ],
+          "pieces": [
+            "Le",
+            "salon",
+            "donne",
+            "sur",
+            "le",
+            "jardin."
+          ]
+        },
+        {
+          "q": "Я хочу гостевую спальню.",
+          "answers": [
+            "Je voudrais une chambre d’amis."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "une",
+            "chambre",
+            "d’amis."
+          ]
+        },
+        {
+          "q": "Ванная комната светлая.",
+          "answers": [
+            "La salle de bain est lumineuse."
+          ],
+          "pieces": [
+            "La",
+            "salle",
+            "de",
+            "bain",
+            "est",
+            "lumineuse."
+          ]
+        },
+        {
+          "q": "Стены белые.",
+          "answers": [
+            "Les murs sont blancs."
+          ],
+          "pieces": [
+            "Les",
+            "murs",
+            "sont",
+            "blancs."
+          ]
+        },
+        {
+          "q": "Потолок высокий.",
+          "answers": [
+            "Le plafond est haut."
+          ],
+          "pieces": [
+            "Le",
+            "plafond",
+            "est",
+            "haut."
+          ]
+        },
+        {
+          "q": "В гостиной паркет.",
+          "answers": [
+            "Il y a du parquet dans le salon."
+          ],
+          "pieces": [
+            "Il y",
+            "a du",
+            "parquet dans",
+            "le salon."
+          ]
+        },
+        {
+          "q": "В ванной плитка.",
+          "answers": [
+            "Il y a du carrelage dans la salle de bain."
+          ],
+          "pieces": [
+            "Il y",
+            "a du",
+            "carrelage dans",
+            "la salle",
+            "de bain."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "articles",
+      "title": "Частичный артикль с материалами",
+      "rules": [
+        "Перед названием материала выберите du для мужского рода, de la для женского.",
+        "Перед гласной или h muet обе формы переходят в de l’."
+      ],
+      "examples": [
+        [
+          "À l’étage, j’ai du parquet.",
+          "На верхнем этаже у меня паркет."
+        ],
+        [
+          "Il y a de la peinture sur les murs.",
+          "На стенах краска."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "a1",
+          "title": "Материал и артикль",
+          "instruction": "Заполните пропуски формой du, de la или de l’. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Dans les chambres, il y a ___ papier peint.",
+              "answers": [
+                "du"
+              ],
+              "hint": "В спальнях обои."
+            },
+            {
+              "q": "Dans la salle de bains, il y a ___ carrelage.",
+              "answers": [
+                "du"
+              ],
+              "hint": "В ванной плитка."
+            },
+            {
+              "q": "À l'étage, j'ai ___ parquet.",
+              "answers": [
+                "du"
+              ],
+              "hint": "На втором этаже у меня паркет."
+            },
+            {
+              "q": "Je préférerais avoir ___ peinture sur les murs.",
+              "answers": [
+                "de la"
+              ],
+              "hint": "Я бы предпочла краску на стенах."
+            },
+            {
+              "q": "Il me manque ___ espace.",
+              "answers": [
+                "de l'"
+              ],
+              "hint": "Мне не хватает места."
+            },
+            {
+              "q": "Переведите фразу: На полу паркет.",
+              "answers": [
+                "Au sol, il y a du parquet."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Au sol, il y a ___ parquet.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Соберите фразу: На полу паркет.",
+              "answers": [
+                "Au sol, il y a du parquet."
+              ],
+              "pieces": [
+                "Au",
+                "sol,",
+                "il",
+                "y",
+                "a",
+                "du",
+                "parquet."
+              ]
+            },
+            {
+              "q": "Переведите фразу: В ванной плитка.",
+              "answers": [
+                "Dans la salle de bain, il y a du carrelage."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Dans la salle de bain, il y a ___ carrelage.",
+              "answers": [
+                "du"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Материал как неопределённое количество: [[du]] перед мужским родом, [[de la]] перед женским, [[de l’]] перед гласной или h muet.\n\nПеред названием материала выберите du для мужского рода, de la для женского. Перед гласной или h muet обе формы переходят в de l’.",
+          "examples": [
+            [
+              "Au sol, il y a [[du]] parquet.",
+              "На полу паркет."
+            ],
+            [
+              "Dans la salle de bain, il y a [[du]] carrelage.",
+              "В ванной плитка."
+            ],
+            [
+              "Il faut [[de la]] peinture pour le mur.",
+              "Для стены нужна краска."
+            ],
+            [
+              "Il y a [[de l’]]eau sur la fenêtre.",
+              "На окне вода."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "После предлога [[en]] при обозначении материала артикля нет: en bois. В отрицании отсутствия употребляется [[de / d’]].",
+          "examples": [
+            [
+              "C’est une façade [[en]] pierre.",
+              "Это каменный фасад."
+            ],
+            [
+              "Je voudrais une porte [[en]] bois.",
+              "Я хочу деревянную дверь."
+            ],
+            [
+              "Il n’y a pas [[de]] parquet dans cette pièce.",
+              "В этой комнате нет паркета."
+            ],
+            [
+              "Il n’y a pas [[d’]]eau sur le sol.",
+              "На полу нет воды."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "sol",
+      "title": "Au sol и sur le sol",
+      "rules": [
+        "Au sol вводит описание покрытия.",
+        "Sur le sol указывает, где находится предмет."
+      ],
+      "examples": [
+        [
+          "Au sol, j’ai du parquet.",
+          "На полу у меня паркет."
+        ],
+        [
+          "Il y a un tapis sur le sol.",
+          "На полу лежит ковёр."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "sol-choix",
+          "title": "Покрытие или положение предмета",
+          "instruction": "Выберите выражение, соответствующее переводу. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "___, il y a du carrelage. · Покрытие пола — плитка.",
+              "answers": [
+                "Au sol"
+              ],
+              "options": [
+                "Au sol",
+                "Au plafond"
+              ]
+            },
+            {
+              "q": "Le tapis est posé ___. · Ковёр лежит на полу.",
+              "answers": [
+                "sur le sol"
+              ],
+              "options": [
+                "sur le mur",
+                "sur le sol"
+              ]
+            },
+            {
+              "q": "Переведите фразу: На полу паркет: я описываю покрытие.",
+              "answers": [
+                "Au sol, il y a du parquet."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___, il y a du parquet.",
+              "answers": [
+                "Au sol"
+              ]
+            },
+            {
+              "q": "Соберите фразу: На полу паркет: я описываю покрытие.",
+              "answers": [
+                "Au sol, il y a du parquet."
+              ],
+              "pieces": [
+                "Au",
+                "sol,",
+                "il",
+                "y",
+                "a",
+                "du",
+                "parquet."
+              ]
+            },
+            {
+              "q": "Переведите фразу: На полу плитка: речь о покрытии ванной.",
+              "answers": [
+                "Dans la salle de bain, au sol, il y a du carrelage."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Dans la salle de bain, ___, il y a du carrelage.",
+              "answers": [
+                "au sol"
+              ]
+            },
+            {
+              "q": "Соберите фразу: На полу плитка: речь о покрытии ванной.",
+              "answers": [
+                "Dans la salle de bain, au sol, il y a du carrelage."
+              ],
+              "pieces": [
+                "Dans la salle",
+                "de bain, au",
+                "sol, il y",
+                "a du carrelage."
+              ]
+            },
+            {
+              "q": "Переведите фразу: На полу ковровое покрытие: описание комнаты.",
+              "answers": [
+                "Dans cette pièce, au sol, il y a de la moquette."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Dans cette pièce, ___, il y a de la moquette.",
+              "answers": [
+                "au sol"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[Au sol]] часто вводит описание покрытия пола. [[Sur le sol]] указывает на местонахождение предмета на поверхности пола.\n\nAu sol вводит описание покрытия. Sur le sol указывает, где находится предмет.",
+          "examples": [
+            [
+              "[[Au sol]], il y a du parquet.",
+              "На полу паркет: я описываю покрытие."
+            ],
+            [
+              "Dans la salle de bain, [[au sol]], il y a du carrelage.",
+              "На полу плитка: речь о покрытии ванной."
+            ],
+            [
+              "Dans cette pièce, [[au sol]], il y a de la moquette.",
+              "На полу ковровое покрытие: описание комнаты."
+            ],
+            [
+              "[[Au sol]], nous avons de la pierre.",
+              "На полу камень: описание материала."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Это не абсолютный запрет употреблять sur le sol с материалом: выбор зависит от того, описываем ли покрытие или расположение. В заданиях контекст уточняет нужное значение.",
+          "examples": [
+            [
+              "Le sac est posé [[sur le sol]].",
+              "Сумка лежит на полу."
+            ],
+            [
+              "Les clés sont tombées [[sur le sol]].",
+              "Ключи упали на пол."
+            ],
+            [
+              "L’enfant joue [[sur le sol]].",
+              "Ребёнок играет на полу."
+            ],
+            [
+              "Il y a un livre [[sur le sol]].",
+              "На полу книга."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "adjectif",
+      "title": "Согласование прилагательного",
+      "rules": [
+        "Прилагательное принимает род и число существительного.",
+        "В женском роде к ouvert добавляется -e."
+      ],
+      "examples": [
+        [
+          "La cuisine est ouverte sur le séjour.",
+          "Кухня выходит в гостиную."
+        ],
+        [
+          "La maison est lumineuse.",
+          "Дом светлый."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "accord-maison",
+          "title": "Опишите комнаты",
+          "instruction": "Выберите форму прилагательного. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "La cuisine est ___ sur le séjour.",
+              "answers": [
+                "ouverte"
+              ],
+              "options": [
+                "ouvert",
+                "ouverte"
+              ]
+            },
+            {
+              "q": "La maison est ___.",
+              "answers": [
+                "lumineuse"
+              ],
+              "options": [
+                "lumineux",
+                "lumineuse"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Это светлый дом.",
+              "answers": [
+                "C’est une maison lumineuse."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: C’est une maison ___.",
+              "answers": [
+                "lumineuse"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Это светлый дом.",
+              "answers": [
+                "C’est une maison lumineuse."
+              ],
+              "pieces": [
+                "C’est",
+                "une",
+                "maison",
+                "lumineuse."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Гостиная светлая.",
+              "answers": [
+                "Le salon est lumineux."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Le salon est ___.",
+              "answers": [
+                "lumineux"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Гостиная светлая.",
+              "answers": [
+                "Le salon est lumineux."
+              ],
+              "pieces": [
+                "Le",
+                "salon",
+                "est",
+                "lumineux."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Окна открыты.",
+              "answers": [
+                "Les fenêtres sont ouvertes."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les fenêtres sont ___.",
+              "answers": [
+                "ouvertes"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Прилагательное согласуется с существительным: женский род часто получает [[-e]], множественное число — [[-s]].\n\nПрилагательное принимает род и число существительного. В женском роде к ouvert добавляется -e.",
+          "examples": [
+            [
+              "C’est une maison [[lumineuse]].",
+              "Это светлый дом."
+            ],
+            [
+              "Le salon est [[lumineux]].",
+              "Гостиная светлая."
+            ],
+            [
+              "Les fenêtres sont [[ouvertes]].",
+              "Окна открыты."
+            ],
+            [
+              "Les portes sont [[fermées]].",
+              "Двери закрыты."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Прилагательные на -e часто имеют одинаковую форму для двух родов. Есть особые формы: beau/belle, nouveau/nouvelle. Не определяйте род существительного только по окончанию.",
+          "examples": [
+            [
+              "C’est une rue [[calme]].",
+              "Это тихая улица."
+            ],
+            [
+              "C’est un quartier [[calme]].",
+              "Это тихий район."
+            ],
+            [
+              "La façade est [[belle]].",
+              "Фасад красивый."
+            ],
+            [
+              "C’est une [[nouvelle]] pièce.",
+              "Это новая комната."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "inscrire",
+      "title": "S’inscrire в passé composé",
+      "rules": [
+        "Глагол s’inscrire спрягается с être.",
+        "В этих фразах inscrit согласуется с подлежащим."
+      ],
+      "examples": [
+        [
+          "Je me suis inscrite.",
+          "Я записалась."
+        ],
+        [
+          "Il s’est inscrit.",
+          "Он записался."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "inscription",
+          "title": "Запись в прошлом",
+          "instruction": "Соберите предложение или впишите окончательную форму. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Я записалась.",
+              "answers": [
+                "Je me suis inscrite."
+              ],
+              "pieces": [
+                "Je",
+                "me",
+                "suis",
+                "inscrite."
+              ]
+            },
+            {
+              "q": "Il s’est (inscrire) ___.",
+              "answers": [
+                "inscrit"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я записалась на курс.",
+              "answers": [
+                "Je me suis inscrite au cours."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ au cours.",
+              "answers": [
+                "me suis inscrite"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я записалась на курс.",
+              "answers": [
+                "Je me suis inscrite au cours."
+              ],
+              "pieces": [
+                "Je",
+                "me",
+                "suis",
+                "inscrite",
+                "au",
+                "cours."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он записался на экскурсию.",
+              "answers": [
+                "Il s’est inscrit à la visite."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il ___ à la visite.",
+              "answers": [
+                "s’est inscrit"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он записался на экскурсию.",
+              "answers": [
+                "Il s’est inscrit à la visite."
+              ],
+              "pieces": [
+                "Il",
+                "s’est",
+                "inscrit",
+                "à",
+                "la",
+                "visite."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Она записалась на мастер-класс.",
+              "answers": [
+                "Elle s’est inscrite à l’atelier."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Elle ___ à l’atelier.",
+              "answers": [
+                "s’est inscrite"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[S’inscrire]] в passé composé: местоимение + être в настоящем + [[inscrit]]. В этих примерах причастие согласуется с подлежащим.\n\nГлагол s’inscrire спрягается с être. В этих фразах inscrit согласуется с подлежащим.",
+          "examples": [
+            [
+              "Je [[me suis inscrite]] au cours.",
+              "Я записалась на курс."
+            ],
+            [
+              "Il [[s’est inscrit]] à la visite.",
+              "Он записался на экскурсию."
+            ],
+            [
+              "Elle [[s’est inscrite]] à l’atelier.",
+              "Она записалась на мастер-класс."
+            ],
+            [
+              "Nous [[nous sommes inscrits]] à la séance.",
+              "Мы записались на занятие. (смешанная группа)"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Возвратное местоимение согласуется с лицом, а не с полом: je me, tu te, il/elle se, nous nous, vous vous, ils/elles se. У s’inscrire: inscrite, inscrits, inscrites.",
+          "examples": [
+            [
+              "Elles [[se sont inscrites]].",
+              "Они записались. (женщины)"
+            ],
+            [
+              "Vous [[vous êtes inscrite]].",
+              "Вы записались. (одна женщина)"
+            ],
+            [
+              "Tu [[t’es inscrit]].",
+              "Ты записался. (мужчина)"
+            ],
+            [
+              "Ils ne [[se sont pas inscrits]].",
+              "Они не записались. (смешанная группа)"
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "title": "Количество с местоимением en",
+      "rules": [
+        "En заменяет уже названное существительное при указании количества.",
+        "Числительное остаётся после глагола."
+      ],
+      "examples": [
+        [
+          "Des chambres ? Il y en a deux.",
+          "Спальни? Их две."
+        ],
+        [
+          "Un grenier ? Oui, il y en a un.",
+          "Чердак? Да, один."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "nombre",
+          "title": "Сколько комнат",
+          "instruction": "Соберите ответ или вставьте местоимение. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Спален две. Начните с Il.",
+              "answers": [
+                "Il y en a deux."
+              ],
+              "pieces": [
+                "Il",
+                "y",
+                "en",
+                "a",
+                "deux."
+              ]
+            },
+            {
+              "q": "Une salle de bain ? Oui, il y ___ a une.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Переведите фразу: У меня две спальни: их две.",
+              "answers": [
+                "J’en ai deux."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’___.",
+              "answers": [
+                "en ai deux"
+              ]
+            },
+            {
+              "q": "Соберите фразу: У меня две спальни: их две.",
+              "answers": [
+                "J’en ai deux."
+              ],
+              "pieces": [
+                "J’en",
+                "ai",
+                "deux."
+              ]
+            },
+            {
+              "q": "Переведите фразу: У неё три окна: их три.",
+              "answers": [
+                "Elle en a trois."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Elle ___.",
+              "answers": [
+                "en a trois"
+              ]
+            },
+            {
+              "q": "Соберите фразу: У неё три окна: их три.",
+              "answers": [
+                "Elle en a trois."
+              ],
+              "pieces": [
+                "Elle",
+                "en",
+                "a",
+                "trois."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Нам нужны две комнаты: нам нужно две.",
+              "answers": [
+                "Il nous en faut deux."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il nous ___.",
+              "answers": [
+                "en faut deux"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[En]] заменяет существительное при указании количества. Число сохраняется после глагола: j’en ai deux.\n\nEn заменяет уже названное существительное при указании количества. Числительное остаётся после глагола.",
+          "examples": [
+            [
+              "J’[[en ai deux]].",
+              "У меня две спальни: их две."
+            ],
+            [
+              "Elle [[en a trois]].",
+              "У неё три окна: их три."
+            ],
+            [
+              "Il nous [[en faut deux]].",
+              "Нам нужны две комнаты: нам нужно две."
+            ],
+            [
+              "Je voudrais [[en acheter deux]].",
+              "Я хочу купить два кресла: хочу купить два."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Перед спрягаемым глаголом en стоит до него. Перед инфинитивом, к которому оно относится, — непосредственно перед этим инфинитивом. Не повторяйте заменённое существительное в той же конструкции.",
+          "examples": [
+            [
+              "Je n’[[en ai aucune]].",
+              "У меня нет ни одной гостевой спальни."
+            ],
+            [
+              "Nous n’[[en avons qu’une]].",
+              "У нас только одна ванная: есть только одна."
+            ],
+            [
+              "Je vais [[en ajouter deux]].",
+              "Я собираюсь добавить два окна."
+            ],
+            [
+              "On peut [[en mettre trois]].",
+              "Можно поставить три кресла."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    [
+      "Je suis une blogueuse.",
+      "В контексте подписки suis — форма глагола suivre, «я слежу за блогером»."
+    ],
+    [
+      "Il est décédé. / Il est mort.",
+      "Первая формулировка о смерти более официальная."
+    ],
+    [
+      "L’ancien propriétaire nous a laissé les rideaux.",
+      "Laisser означает «оставить». Lâcher означает «выпустить из рук»."
+    ]
+  ],
+  "final": {
+    "title": "Une maison à imaginer",
+    "paragraphs": [
+      "Je rêve d’une maison {{0}} : toutes les pièces sont au même niveau. Je voudrais de grandes fenêtres pour avoir une maison {{1}}.",
+      "La cuisine est {{2}} sur le séjour. Au sol, dans le salon, il y a {{3}} parquet. Dans la salle de bain, je préfère {{4}} au sol.",
+      "Sur les murs, j’aimerais {{5}} peinture. Et les chambres d’amis ? Il y {{6}} a deux.",
+      "Au sol, il y a du {{7}}.",
+      "Je préfère une façade en {{8}}.",
+      "C’est une maison très {{9}}.",
+      "La maison se {{10}} en bord de mer.",
+      "Il y a deux fenêtres dans la {{11}}.",
+      "Nous voulons un grand {{12}}.",
+      "J’ai besoin d’une autre {{13}} de bain.",
+      "Un sac est posé sur le {{14}}.",
+      "La porte de la chambre d’amis est {{15}}.",
+      "Je voudrais {{16}} en bord de mer."
+    ],
+    "gaps": [
+      {
+        "answer": "de plain-pied",
+        "options": [
+          "à l’étage",
+          "au plafond",
+          "de plain-pied"
+        ]
+      },
+      {
+        "answer": "lumineuse",
+        "options": [
+          "lumineuse",
+          "lumineux",
+          "lumineuses"
+        ]
+      },
+      {
+        "answer": "ouverte",
+        "options": [
+          "ouverts",
+          "ouverte",
+          "ouvert"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "de la",
+          "de l’",
+          "du"
+        ]
+      },
+      {
+        "answer": "du carrelage",
+        "options": [
+          "du carrelage",
+          "un plafond",
+          "un grenier"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de l’",
+          "de la",
+          "du"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "les",
+          "la",
+          "en"
+        ]
+      },
+      {
+        "answer": "bois",
+        "options": [
+          "maison",
+          "plain",
+          "bois"
+        ]
+      },
+      {
+        "answer": "pierre",
+        "options": [
+          "plain",
+          "pierre",
+          "maison"
+        ]
+      },
+      {
+        "answer": "lumineuse",
+        "options": [
+          "lumineuse",
+          "maison",
+          "plain"
+        ]
+      },
+      {
+        "answer": "trouve",
+        "options": [
+          "maison",
+          "plain",
+          "trouve"
+        ]
+      },
+      {
+        "answer": "chambre",
+        "options": [
+          "plain",
+          "chambre",
+          "maison"
+        ]
+      },
+      {
+        "answer": "salon",
+        "options": [
+          "salon",
+          "maison",
+          "plain"
+        ]
+      },
+      {
+        "answer": "salle",
+        "options": [
+          "maison",
+          "plain",
+          "salle"
+        ]
+      },
+      {
+        "answer": "sol",
+        "options": [
+          "plain",
+          "sol",
+          "maison"
+        ]
+      },
+      {
+        "answer": "ouverte",
+        "options": [
+          "ouverte",
+          "maison",
+          "plain"
+        ]
+      },
+      {
+        "answer": "vivre",
+        "options": [
+          "maison",
+          "plain",
+          "vivre"
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "О своём доме",
+    "instruction": "Ответьте полными предложениями. После сохранения можно открыть образец.",
+    "prompts": [
+      "Comment votre maison est-elle organisée ?",
+      "Quelles pièces se trouvent au rez-de-chaussée ?",
+      "Qu'est-ce que vous avez sur les murs ?",
+      "Qu'est-ce que vous avez au sol ?",
+      "Où aimeriez-vous habiter ?",
+      "Comment serait votre maison idéale ?",
+      "Combien de chambres voudriez-vous ?",
+      "Quels matériaux choisiriez-vous ?",
+      "Comment serait le salon ?",
+      "Aimeriez-vous une maison de plain-pied ?"
+    ]
+  },
+  "sortDate": "2026-11-05"
+}

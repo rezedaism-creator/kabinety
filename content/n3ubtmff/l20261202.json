@@ -1,0 +1,2234 @@
+{
+  "id": "l20261202",
+  "date": "2 декабря",
+  "sortDate": "2026-12-02",
+  "art": "street",
+  "title": "Заказ в ресторане",
+  "subtitle": "Вы потренируетесь выбирать блюда, делать заказ и говорить о еде и напитках.",
+  "book": "Édito A1 · Unité 3 «Qu’est-ce qu’on mange ?» · E «Le plat du jour», с. 52 · G «Au restaurant», с. 53–54",
+  "vocab": [
+    [
+      "une assiette",
+      "тарелка"
+    ],
+    [
+      "un bol",
+      "миска, пиала"
+    ],
+    [
+      "un couteau",
+      "нож"
+    ],
+    [
+      "une cuillère (cuiller)",
+      "ложка"
+    ],
+    [
+      "une fourchette",
+      "вилка"
+    ],
+    [
+      "un verre / un verre d’eau",
+      "стакан / стакан воды"
+    ],
+    [
+      "une carafe d’eau",
+      "графин воды (во Франции подают бесплатно)"
+    ],
+    [
+      "l’eau plate / l’eau gazeuse",
+      "вода без газа / газированная вода"
+    ],
+    [
+      "utiliser",
+      "использовать, пользоваться"
+    ],
+    [
+      "le serveur / la serveuse",
+      "официант / официантка"
+    ],
+    [
+      "Messieurs-dames",
+      "дамы и господа (обращение официанта)"
+    ],
+    [
+      "Qu’est-ce que vous choisissez ?",
+      "Что вы выбираете?"
+    ],
+    [
+      "Qu’est-ce que vous voudriez comme entrée / comme plat ?",
+      "Что вы хотели бы на закуску / из основных блюд?"
+    ],
+    [
+      "Je voudrais… / Pour moi…",
+      "Я хотел бы… / Мне…"
+    ],
+    [
+      "Et pour toi ?",
+      "А тебе?"
+    ],
+    [
+      "J’imagine.",
+      "Я так думаю (полагаю)."
+    ],
+    [
+      "Voici / Voilà vos plats.",
+      "Вот ваши блюда."
+    ],
+    [
+      "Une carafe d’eau, s’il vous plaît.",
+      "Графин воды, пожалуйста."
+    ],
+    [
+      "Oui, bien sûr. / Tout de suite.",
+      "Да, конечно. / Сейчас же."
+    ],
+    [
+      "L’addition, s’il vous plaît.",
+      "Счёт, пожалуйста."
+    ],
+    [
+      "Je n’ai plus faim.",
+      "Я больше не хочу есть."
+    ],
+    [
+      "finir son assiette",
+      "доесть всё, что на тарелке"
+    ],
+    [
+      "sur place / à emporter",
+      "на месте / с собой"
+    ],
+    [
+      "le plat du jour / le dessert du jour",
+      "блюдо дня / десерт дня"
+    ],
+    [
+      "Combien ça coûte ? — Ce n’est pas cher.",
+      "Сколько это стоит? — Это недорого."
+    ],
+    [
+      "C’est délicieux. / C’est un bon choix.",
+      "Очень вкусно. / Хороший выбор."
+    ],
+    [
+      "une salade niçoise",
+      "салат «нисуаз»"
+    ],
+    [
+      "une soupe de légumes",
+      "овощной суп"
+    ],
+    [
+      "des œufs cocotte",
+      "яйца кокот (запечённые в формочке)"
+    ],
+    [
+      "la blanquette de veau",
+      "бланкет из телятины"
+    ],
+    [
+      "un croque-monsieur végétarien",
+      "вегетарианский крок-месье"
+    ],
+    [
+      "un steak-frites",
+      "стейк с картофелем фри"
+    ],
+    [
+      "une omelette",
+      "омлет"
+    ],
+    [
+      "un kebab (m)",
+      "кебаб"
+    ],
+    [
+      "une tarte aux pommes",
+      "яблочный пирог"
+    ],
+    [
+      "une mousse au chocolat",
+      "шоколадный мусс"
+    ],
+    [
+      "un riz au lait",
+      "рисовый пудинг на молоке"
+    ],
+    [
+      "une glace",
+      "мороженое"
+    ],
+    [
+      "sucré(e)",
+      "сладкий"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "На столе",
+      "size": 9
+    },
+    {
+      "title": "В ресторане",
+      "size": 17
+    },
+    {
+      "title": "Блюда",
+      "size": 13
+    }
+  ],
+  "notes": [
+    [
+      "bizarre",
+      "странный, странно"
+    ],
+    [
+      "un quartier",
+      "район (города)"
+    ],
+    [
+      "une région",
+      "регион"
+    ],
+    [
+      "attendre",
+      "ждать"
+    ],
+    [
+      "patienter",
+      "подождать, потерпеть"
+    ],
+    [
+      "après",
+      "после, потом"
+    ],
+    [
+      "Suivez-moi, s’il vous plaît.",
+      "Пройдёмте за мной, пожалуйста."
+    ],
+    [
+      "jaune",
+      "жёлтый"
+    ],
+    [
+      "vert / rouge / noir / blanc",
+      "зелёный / красный / чёрный / белый"
+    ],
+    [
+      "un cafard",
+      "таракан"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "table",
+      "title": "Что нужно за столом?",
+      "instruction": "Для каждой ситуации выберите подходящее слово.",
+      "items": [
+        {
+          "q": "pour manger la soupe",
+          "answers": [
+            "une cuillère"
+          ],
+          "options": [
+            "une assiette",
+            "une cuillère",
+            "un verre"
+          ]
+        },
+        {
+          "q": "pour couper le steak",
+          "answers": [
+            "un couteau"
+          ],
+          "options": [
+            "un couteau",
+            "un bol",
+            "un verre"
+          ]
+        },
+        {
+          "q": "pour manger les frites (en France !)",
+          "answers": [
+            "une fourchette"
+          ],
+          "options": [
+            "une cuillère",
+            "une carafe",
+            "une fourchette"
+          ]
+        },
+        {
+          "q": "pour boire de l’eau",
+          "answers": [
+            "un verre"
+          ],
+          "options": [
+            "un couteau",
+            "un verre",
+            "une assiette"
+          ]
+        },
+        {
+          "q": "pour mettre le plat",
+          "answers": [
+            "une assiette"
+          ],
+          "options": [
+            "une assiette",
+            "un verre",
+            "une fourchette"
+          ]
+        },
+        {
+          "q": "Нужно подать воду на весь стол в графине.",
+          "answers": [
+            "une carafe d’eau"
+          ],
+          "options": [
+            "un verre d’eau",
+            "une carafe d’eau",
+            "une tasse de café"
+          ]
+        },
+        {
+          "q": "Вы хотите воду без газа.",
+          "answers": [
+            "l’eau plate"
+          ],
+          "options": [
+            "l’eau gazeuse",
+            "l’eau plate",
+            "du jus"
+          ]
+        },
+        {
+          "q": "Вы хотите воду с пузырьками.",
+          "answers": [
+            "l’eau gazeuse"
+          ],
+          "options": [
+            "l’eau plate",
+            "du café",
+            "l’eau gazeuse"
+          ]
+        },
+        {
+          "q": "Попросите миску, чтобы подать суп.",
+          "answers": [
+            "un bol"
+          ],
+          "options": [
+            "un couteau",
+            "un bol",
+            "une fourchette"
+          ]
+        },
+        {
+          "q": "Вы хотите одну порцию воды в стакане.",
+          "answers": [
+            "un verre d’eau"
+          ],
+          "options": [
+            "une carafe d’eau",
+            "un verre d’eau",
+            "une tasse de café"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Реплики в ресторане",
+      "instruction": "Дополните реплики или выберите фразу, которая подходит к ситуации.",
+      "items": [
+        {
+          "q": "— Bonjour, qu’est-ce que vous ___ ?",
+          "answers": [
+            "choisissez"
+          ]
+        },
+        {
+          "q": "— Je ___ un steak-frites, s’il vous plaît.",
+          "answers": [
+            "voudrais"
+          ]
+        },
+        {
+          "q": "— Et une ___ d’eau, s’il vous plaît.",
+          "answers": [
+            "carafe"
+          ]
+        },
+        {
+          "q": "— Oui, ___.",
+          "answers": [
+            "tout de suite"
+          ]
+        },
+        {
+          "q": "— Un dessert ? — Non, merci, ___ (я больше не хочу есть).",
+          "answers": [
+            "je n’ai plus faim"
+          ]
+        },
+        {
+          "q": "— ___, s’il vous plaît.",
+          "answers": [
+            "L’addition"
+          ],
+          "options": [
+            "Le serveur",
+            "L’addition",
+            "Le plat du jour"
+          ]
+        },
+        {
+          "q": "Официант ставит перед вами заказанные блюда.",
+          "answers": [
+            "Voici vos plats."
+          ],
+          "options": [
+            "Et pour toi ?",
+            "Voici vos plats.",
+            "Combien ça coûte ?"
+          ]
+        },
+        {
+          "q": "Официант говорит, что принесёт воду без промедления.",
+          "answers": [
+            "Tout de suite."
+          ],
+          "options": [
+            "J’imagine.",
+            "Tout de suite.",
+            "C’est délicieux."
+          ]
+        },
+        {
+          "q": "Вы хотите узнать цену блюда.",
+          "answers": [
+            "Combien ça coûte ?"
+          ],
+          "options": [
+            "Combien ça coûte ?",
+            "C’est un bon choix.",
+            "Ce n’est pas cher."
+          ]
+        },
+        {
+          "q": "Вы хвалите вкус блюда.",
+          "answers": [
+            "C’est délicieux."
+          ],
+          "options": [
+            "Oui, bien sûr.",
+            "C’est délicieux.",
+            "À emporter."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translate",
+      "title": "Заказ по-французски",
+      "instruction": "Переведите реплики. Там, где даны фрагменты, соберите из них фразу.",
+      "items": [
+        {
+          "q": "Официант спрашивает «Что вы выбираете?»",
+          "answers": [
+            "Qu’est-ce que vous choisissez ?",
+            "Vous choisissez quoi ?",
+            "Que choisissez-vous ?"
+          ]
+        },
+        {
+          "q": "Сделайте заказ «Мне, пожалуйста, овощной суп и омлет».",
+          "answers": [
+            "Pour moi, une soupe de légumes et une omelette, s’il vous plaît.",
+            "Je voudrais une soupe de légumes et une omelette, s’il vous plaît.",
+            "Une soupe de légumes et une omelette, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Попросите «Стакан газированной воды, пожалуйста».",
+          "answers": [
+            "Un verre d’eau gazeuse, s’il vous plaît.",
+            "Je voudrais un verre d’eau gazeuse, s’il vous plaît.",
+            "Pour moi, un verre d’eau gazeuse, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Объясните «Здесь нет ложки».",
+          "answers": [
+            "Il n’y a pas de cuillère.",
+            "Il n’y a pas de cuillère ici.",
+            "Ici, il n’y a pas de cuillère."
+          ]
+        },
+        {
+          "q": "Откажитесь от десерта со словами «Я больше не хочу есть».",
+          "answers": [
+            "Je n’ai plus faim."
+          ]
+        },
+        {
+          "q": "Попросите «Счёт, пожалуйста».",
+          "answers": [
+            "L’addition, s’il vous plaît.",
+            "Je voudrais l’addition, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Уточните у клиента «Вы едите на месте или с собой?»",
+          "answers": [
+            "Vous mangez sur place ou à emporter ?",
+            "Sur place ou à emporter ?",
+            "Mangez-vous sur place ou à emporter ?",
+            "Est-ce que vous mangez sur place ou à emporter ?"
+          ]
+        },
+        {
+          "q": "Соберите заказ «Мне вегетарианский крок-месье, пожалуйста».",
+          "answers": [
+            "Pour moi, un croque-monsieur végétarien, s’il vous plaît."
+          ],
+          "pieces": [
+            "Pour moi,",
+            "un croque-monsieur végétarien,",
+            "s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Соберите реплику «Я хотел бы шоколадный мусс».",
+          "answers": [
+            "Je voudrais une mousse au chocolat."
+          ],
+          "pieces": [
+            "Je voudrais",
+            "une mousse",
+            "au chocolat."
+          ]
+        },
+        {
+          "q": "Соберите вопрос официанта «Что вы хотели бы на закуску?»",
+          "answers": [
+            "Qu’est-ce que vous voudriez comme entrée ?"
+          ],
+          "pieces": [
+            "Qu’est-ce que",
+            "vous voudriez",
+            "comme entrée ?"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "boire",
+      "title": "Boire в настоящем времени",
+      "rules": [
+        "У [[boire]] формы единственного числа — [[bois]], [[bois]], [[boit]]. С [[nous]] и [[vous]] основа [[buv-]], а с [[ils]] и [[elles]] — [[boiv-]]."
+      ],
+      "examples": [
+        [
+          "je bois",
+          "я пью"
+        ],
+        [
+          "on boit",
+          "мы пьём"
+        ],
+        [
+          "nous buvons",
+          "мы пьём"
+        ],
+        [
+          "vous buvez",
+          "вы пьёте"
+        ],
+        [
+          "ils boivent",
+          "они пьют"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Boire в настоящем времени",
+          "text": "У [[boire]] формы единственного числа — [[bois]], [[bois]], [[boit]]. С [[nous]] и [[vous]] основа [[buv-]], а с [[ils]] и [[elles]] — [[boiv-]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "je [[bois]]",
+              "я пью"
+            ],
+            [
+              "on [[boit]]",
+              "мы пьём"
+            ],
+            [
+              "nous [[buvons]]",
+              "мы пьём"
+            ],
+            [
+              "vous [[buvez]]",
+              "вы пьёте"
+            ],
+            [
+              "ils [[boivent]]",
+              "они пьют"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы настоящего времени",
+              "columns": [
+                {
+                  "label": "Французский",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "je bois",
+                  "я пью"
+                ],
+                [
+                  "tu bois",
+                  "ты пьёшь"
+                ],
+                [
+                  "il / elle / on boit",
+                  "он / она пьёт, мы пьём"
+                ],
+                [
+                  "nous buvons",
+                  "мы пьём"
+                ],
+                [
+                  "vous buvez",
+                  "вы пьёте"
+                ],
+                [
+                  "ils / elles boivent",
+                  "они пьют"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "boire-practice",
+          "title": "Boire в настоящем времени",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Le matin, je ___ du café.",
+              "answers": [
+                "bois"
+              ]
+            },
+            {
+              "q": "Qu’est-ce que vous ___ ?",
+              "answers": [
+                "buvez"
+              ]
+            },
+            {
+              "q": "Mes enfants ___ du jus d’orange.",
+              "answers": [
+                "boivent"
+              ]
+            },
+            {
+              "q": "Nous ___ de l’eau gazeuse.",
+              "answers": [
+                "buvons"
+              ]
+            },
+            {
+              "q": "Tu ___ du thé ou du café ?",
+              "answers": [
+                "bois"
+              ]
+            },
+            {
+              "q": "Elle ne ___ pas de vin.",
+              "answers": [
+                "boit"
+              ]
+            },
+            {
+              "q": "Au restaurant, on ___ de l’eau plate.",
+              "answers": [
+                "boit"
+              ]
+            },
+            {
+              "q": "Pour le dessert, elles ___ du café.",
+              "answers": [
+                "boivent"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы пьём сок».",
+              "answers": [
+                "Nous buvons du jus."
+              ],
+              "pieces": [
+                "Nous",
+                "buvons",
+                "du jus."
+              ]
+            },
+            {
+              "q": "Переведите «Вы пьёте газированную воду?»",
+              "answers": [
+                "Vous buvez de l’eau gazeuse ?",
+                "Buvez-vous de l’eau gazeuse ?",
+                "Est-ce que vous buvez de l’eau gazeuse ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ir-verbs",
+      "title": "Choisir и finir в настоящем времени",
+      "rules": [
+        "У [[choisir]] и [[finir]] в единственном числе окончания [[-is]], [[-is]], [[-it]]. Во множественном числе добавьте [[-iss-]] перед [[-ons]], [[-ez]], [[-ent]]."
+      ],
+      "examples": [
+        [
+          "je choisis",
+          "я выбираю"
+        ],
+        [
+          "je finis",
+          "я заканчиваю"
+        ],
+        [
+          "Qu’est-ce que vous choisissez ?",
+          "Что вы выбираете?"
+        ],
+        [
+          "Tu finis ton assiette !",
+          "Доешь (то, что у тебя в тарелке)!"
+        ],
+        [
+          "Je finis, et après je mange un dessert.",
+          "Я заканчиваю, а потом ем десерт."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Choisir и finir в настоящем времени",
+          "text": "У [[choisir]] и [[finir]] в единственном числе окончания [[-is]], [[-is]], [[-it]]. Во множественном числе добавьте [[-iss-]] перед [[-ons]], [[-ez]], [[-ent]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "je [[choisis]]",
+              "я выбираю"
+            ],
+            [
+              "je [[finis]]",
+              "я заканчиваю"
+            ],
+            [
+              "Qu’est-ce que vous [[choisissez]] ?",
+              "Что вы выбираете?"
+            ],
+            [
+              "Tu [[finis]] ton assiette !",
+              "Доешь (то, что у тебя в тарелке)!"
+            ],
+            [
+              "Je [[finis]], et après je mange un dessert.",
+              "Я заканчиваю, а потом ем десерт."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы настоящего времени",
+              "columns": [
+                {
+                  "label": "Французский",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "je choisis / je finis",
+                  "я выбираю / я заканчиваю"
+                ],
+                [
+                  "tu choisis / tu finis",
+                  "ты выбираешь / ты заканчиваешь"
+                ],
+                [
+                  "il / elle / on choisit / finit",
+                  "он / она выбирает / заканчивает, мы выбираем / заканчиваем"
+                ],
+                [
+                  "nous choisissons / nous finissons",
+                  "мы выбираем / мы заканчиваем"
+                ],
+                [
+                  "vous choisissez / vous finissez",
+                  "вы выбираете / вы заканчиваете"
+                ],
+                [
+                  "ils / elles choisissent / finissent",
+                  "они выбирают / они заканчивают"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ir-verbs-practice",
+          "title": "Choisir и finir в настоящем времени",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Qu’est-ce que tu (choisir) ___ comme dessert ?",
+              "answers": [
+                "choisis"
+              ]
+            },
+            {
+              "q": "Nous (choisir) ___ le plat du jour.",
+              "answers": [
+                "choisissons"
+              ]
+            },
+            {
+              "q": "Le cours (finir) ___ à cinq heures.",
+              "answers": [
+                "finit"
+              ]
+            },
+            {
+              "q": "Vous (finir) ___ votre assiette ?",
+              "answers": [
+                "finissez"
+              ]
+            },
+            {
+              "q": "Je (choisir) ___ une omelette.",
+              "answers": [
+                "choisis"
+              ]
+            },
+            {
+              "q": "Les enfants ne (finir) ___ pas leur soupe.",
+              "answers": [
+                "finissent"
+              ]
+            },
+            {
+              "q": "Pour moi, c’est le plat du jour. Et vous, vous (choisir) ___ quoi ?",
+              "answers": [
+                "choisissez"
+              ]
+            },
+            {
+              "q": "On (choisir) ___ une soupe de légumes comme entrée.",
+              "answers": [
+                "choisit"
+              ]
+            },
+            {
+              "q": "Les enfants (choisir) ___ une glace.",
+              "answers": [
+                "choisissent"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы доедаем то, что у нас в тарелках».",
+              "answers": [
+                "Nous finissons nos assiettes."
+              ],
+              "pieces": [
+                "Nous",
+                "finissons",
+                "nos assiettes."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partitive",
+      "title": "Частичный артикль",
+      "rules": [
+        "Если речь о неопределённом количестве еды или напитка, ставьте [[du]] перед существительным мужского рода, [[de la]] перед существительным женского рода и [[de l’]] перед гласной."
+      ],
+      "examples": [
+        [
+          "du café",
+          "кофе"
+        ],
+        [
+          "du jus",
+          "сок"
+        ],
+        [
+          "de la blanquette",
+          "бланкет"
+        ],
+        [
+          "de l’eau",
+          "вода"
+        ],
+        [
+          "Je voudrais de la blanquette de veau avec du riz.",
+          "Я хотел бы бланкет из телятины с рисом."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Частичный артикль",
+          "text": "Если речь о неопределённом количестве еды или напитка, ставьте [[du]] перед существительным мужского рода, [[de la]] перед существительным женского рода и [[de l’]] перед гласной.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[du]] café",
+              "кофе"
+            ],
+            [
+              "[[du]] jus",
+              "сок"
+            ],
+            [
+              "[[de la]] blanquette",
+              "бланкет"
+            ],
+            [
+              "[[de l’]]eau",
+              "вода"
+            ],
+            [
+              "Je voudrais [[de la]] blanquette de veau avec [[du]] riz.",
+              "Я хотел бы бланкет из телятины с рисом."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "partitive-practice",
+          "title": "Частичный артикль",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Je voudrais ___ blanquette de veau avec ___ riz. Запишите два артикля через пробел.",
+              "answers": [
+                "de la du"
+              ]
+            },
+            {
+              "q": "Il boit ___ café le matin.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Vous voulez ___ eau ou ___ jus ? Запишите два артикля через пробел.",
+              "answers": [
+                "de l’ du"
+              ]
+            },
+            {
+              "q": "À midi, je mange ___ riz avec la blanquette.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Au restaurant, elle boit ___ eau plate.",
+              "answers": [
+                "de l’"
+              ]
+            },
+            {
+              "q": "Je voudrais ___ soupe de légumes, s’il vous plaît.",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "Tu prends ___ thé ou du café ?",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Avec le steak-frites, nous buvons ___ eau gazeuse.",
+              "answers": [
+                "de l’"
+              ]
+            },
+            {
+              "q": "On mange ___ mousse au chocolat.",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я хотел бы воды».",
+              "answers": [
+                "Je voudrais de l’eau."
+              ],
+              "pieces": [
+                "Je voudrais",
+                "de l’eau."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity-de",
+      "title": "De после указания количества",
+      "rules": [
+        "После слов количества и названий ёмкостей ставьте [[de]]. Перед гласной используйте [[d’]]."
+      ],
+      "examples": [
+        [
+          "une carafe d’eau",
+          "графин воды"
+        ],
+        [
+          "un verre d’eau",
+          "стакан воды"
+        ],
+        [
+          "une tasse de café",
+          "чашка кофе"
+        ],
+        [
+          "Un verre d’eau gazeuse, s’il vous plaît.",
+          "Стакан газированной воды, пожалуйста."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De после указания количества",
+          "text": "После слов количества и названий ёмкостей ставьте [[de]]. Перед гласной используйте [[d’]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "une carafe [[d’]]eau",
+              "графин воды"
+            ],
+            [
+              "un verre [[d’]]eau",
+              "стакан воды"
+            ],
+            [
+              "une tasse [[de]] café",
+              "чашка кофе"
+            ],
+            [
+              "Un verre [[d’]]eau gazeuse, s’il vous plaît.",
+              "Стакан газированной воды, пожалуйста."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantity-de-practice",
+          "title": "De после указания количества",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Une carafe ___ eau, s’il vous plaît.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Un verre ___ eau gazeuse, s’il vous plaît.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Pour moi, une tasse ___ café.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je voudrais un bol ___ soupe de légumes.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Il boit un verre ___ jus d’orange.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Vous prenez une tasse ___ thé ?",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я пью стакан воды».",
+              "answers": [
+                "Je bois un verre d’eau."
+              ],
+              "pieces": [
+                "Je bois",
+                "un verre",
+                "d’eau."
+              ]
+            },
+            {
+              "q": "Переведите для заказа «Графин воды без газа, пожалуйста».",
+              "answers": [
+                "Une carafe d’eau plate, s’il vous plaît.",
+                "Je voudrais une carafe d’eau plate, s’il vous plaît.",
+                "Pour moi, une carafe d’eau plate, s’il vous plaît."
+              ]
+            },
+            {
+              "q": "Je finis mon bol ___ riz au lait.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Pour le steak-frites, on demande deux verres ___ eau plate.",
+              "answers": [
+                "d’"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-de",
+      "title": "De после отрицания",
+      "rules": [
+        "В конструкции [[il n’y a pas de]] и после [[ne … pas]] неопределённый или частичный артикль обычно заменяется на [[de]]. Перед гласной пишите [[d’]]."
+      ],
+      "examples": [
+        [
+          "Il n’y a pas de cuillère.",
+          "Нет ложки."
+        ],
+        [
+          "Il n’y a pas de soupe.",
+          "Нет супа."
+        ],
+        [
+          "Elle ne boit pas de vin.",
+          "Она не пьёт вино."
+        ],
+        [
+          "Il n’y a pas d’eau.",
+          "Нет воды."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De после отрицания",
+          "text": "В конструкции [[il n’y a pas de]] и после [[ne … pas]] неопределённый или частичный артикль обычно заменяется на [[de]]. Перед гласной пишите [[d’]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il n’y a pas [[de]] cuillère.",
+              "Нет ложки."
+            ],
+            [
+              "Il n’y a pas [[de]] soupe.",
+              "Нет супа."
+            ],
+            [
+              "Elle ne boit pas [[de]] vin.",
+              "Она не пьёт вино."
+            ],
+            [
+              "Il n’y a pas [[d’]]eau.",
+              "Нет воды."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negative-de-practice",
+          "title": "De после отрицания",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Il n’y a pas ___ cuillère sur la table.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je ne bois pas ___ café le matin.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Dans la carafe, il n’y a pas ___ eau.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Il n’y a pas ___ soupe de légumes comme entrée.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous ne buvons pas ___ jus d’orange.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Pour le dessert, il n’y a pas ___ glace.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Il n’y a pas ___ omelette.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "На столе нет вилки. Выберите подходящую фразу.",
+              "answers": [
+                "Il n’y a pas de fourchette sur la table."
+              ],
+              "options": [
+                "Il n’y a pas de fourchette sur la table.",
+                "Il n’y a pas du couteau sur la table.",
+                "Il n’y a pas une carafe sur la table."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она не пьёт чай».",
+              "answers": [
+                "Elle ne boit pas de thé."
+              ],
+              "pieces": [
+                "Elle",
+                "ne boit pas",
+                "de thé."
+              ]
+            },
+            {
+              "q": "Переведите «На столе нет ножа».",
+              "answers": [
+                "Il n’y a pas de couteau sur la table.",
+                "Sur la table, il n’y a pas de couteau."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hunger",
+      "title": "Avoir faim",
+      "rules": [
+        "Чтобы сказать, что вы голодны, употребляйте [[avoir faim]]. Меняется форма [[avoir]], а слово [[faim]] остаётся таким же."
+      ],
+      "examples": [
+        [
+          "J’ai faim.",
+          "Я голоден."
+        ],
+        [
+          "Vous avez faim ?",
+          "Вы голодны?"
+        ],
+        [
+          "Je n’ai plus faim.",
+          "Я больше не хочу есть (я уже не голоден)."
+        ],
+        [
+          "Nous avons faim.",
+          "Мы голодны."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Avoir faim",
+          "text": "Чтобы сказать, что вы голодны, употребляйте [[avoir faim]]. Меняется форма [[avoir]], а слово [[faim]] остаётся таким же.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[J’ai faim]].",
+              "Я голоден."
+            ],
+            [
+              "[[Vous avez faim]] ?",
+              "Вы голодны?"
+            ],
+            [
+              "Je n’[[ai]] plus [[faim]].",
+              "Я больше не хочу есть (я уже не голоден)."
+            ],
+            [
+              "[[Nous avons faim]].",
+              "Мы голодны."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "hunger-practice",
+          "title": "Avoir faim",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "___ (я голоден).",
+              "answers": [
+                "J’ai faim."
+              ]
+            },
+            {
+              "q": "Tu ___ (голоден) ?",
+              "answers": [
+                "as faim"
+              ]
+            },
+            {
+              "q": "À midi, on ___ (голоден).",
+              "answers": [
+                "a faim"
+              ]
+            },
+            {
+              "q": "Nous ___ (голодны) et nous choisissons le plat du jour.",
+              "answers": [
+                "avons faim"
+              ]
+            },
+            {
+              "q": "Vous ___ (голодны) ou vous voulez seulement un café ?",
+              "answers": [
+                "avez faim"
+              ]
+            },
+            {
+              "q": "Les enfants ___ (голодны).",
+              "answers": [
+                "ont faim"
+              ]
+            },
+            {
+              "q": "Переведите для официанта «Я голоден. Мне, пожалуйста, омлет».",
+              "answers": [
+                "J’ai faim. Pour moi, une omelette, s’il vous plaît.",
+                "J’ai faim. Je voudrais une omelette, s’il vous plaît.",
+                "J’ai faim. Une omelette, s’il vous plaît."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Она голодна и выбирает стейк с картофелем фри».",
+              "answers": [
+                "Elle a faim et elle choisit un steak-frites."
+              ],
+              "pieces": [
+                "Elle a faim",
+                "et",
+                "elle choisit",
+                "un steak-frites."
+              ]
+            },
+            {
+              "q": "Уточните у двух гостей «Вы голодны?»",
+              "answers": [
+                "Vous avez faim ?",
+                "Avez-vous faim ?",
+                "Est-ce que vous avez faim ?"
+              ]
+            },
+            {
+              "q": "Выберите ответ, который означает «Да, мы голодны».",
+              "answers": [
+                "Oui, nous avons faim."
+              ],
+              "options": [
+                "Oui, vous avez faim.",
+                "Oui, nous avons faim.",
+                "Oui, ils ont faim."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "no-longer",
+      "title": "Отрицание ne … plus",
+      "rules": [
+        "Чтобы сказать «больше не», поставьте [[ne]] перед глаголом и [[plus]] после него. Перед гласной [[ne]] сокращается до [[n’]]."
+      ],
+      "examples": [
+        [
+          "Je n’ai plus faim.",
+          "Я больше не хочу есть (я уже не голоден)."
+        ],
+        [
+          "Tu n’as plus faim ?",
+          "Ты уже не голоден?"
+        ],
+        [
+          "Elle ne boit plus de café.",
+          "Она больше не пьёт кофе."
+        ],
+        [
+          "Nous n’avons plus faim.",
+          "Мы больше не хотим есть."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицание ne … plus",
+          "text": "Чтобы сказать «больше не», поставьте [[ne]] перед глаголом и [[plus]] после него. Перед гласной [[ne]] сокращается до [[n’]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[n’]]ai [[plus]] faim.",
+              "Я больше не хочу есть (я уже не голоден)."
+            ],
+            [
+              "Tu [[n’]]as [[plus]] faim ?",
+              "Ты уже не голоден?"
+            ],
+            [
+              "Elle [[ne]] boit [[plus]] de café.",
+              "Она больше не пьёт кофе."
+            ],
+            [
+              "Nous [[n’]]avons [[plus]] faim.",
+              "Мы больше не хотим есть."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "no-longer-practice",
+          "title": "Отрицание ne … plus",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "После обеда вы отказываетесь от десерта. Выберите реплику.",
+              "answers": [
+                "Je n’ai plus faim."
+              ],
+              "options": [
+                "J’ai faim.",
+                "Je n’ai plus faim.",
+                "Vous avez faim ?"
+              ]
+            },
+            {
+              "q": "Tu ___ (уже не голоден) ?",
+              "answers": [
+                "n’as plus faim"
+              ]
+            },
+            {
+              "q": "Vous ___ (уже не голодны) ?",
+              "answers": [
+                "n’avez plus faim"
+              ]
+            },
+            {
+              "q": "Elles ___ (больше не хотят есть).",
+              "answers": [
+                "n’ont plus faim"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы больше не пьём сок».",
+              "answers": [
+                "Nous ne buvons plus de jus."
+              ],
+              "pieces": [
+                "Nous",
+                "ne buvons plus",
+                "de jus."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Он уже не голоден».",
+              "answers": [
+                "Il n’a plus faim."
+              ],
+              "pieces": [
+                "Il",
+                "n’a plus",
+                "faim."
+              ]
+            },
+            {
+              "q": "Elle ne boit ___ de thé. Укажите слово для смысла «больше не».",
+              "answers": [
+                "plus"
+              ]
+            },
+            {
+              "q": "Je ___ bois plus de café. Вставьте первую часть отрицания.",
+              "answers": [
+                "ne"
+              ]
+            },
+            {
+              "q": "On ___a plus faim. Вставьте первую часть отрицания.",
+              "answers": [
+                "n’"
+              ]
+            },
+            {
+              "q": "Переведите «Вы больше не пьёте вино?»",
+              "answers": [
+                "Vous ne buvez plus de vin ?",
+                "Ne buvez-vous plus de vin ?",
+                "Est-ce que vous ne buvez plus de vin ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessives",
+      "title": "Притяжательные ton, ta, tes",
+      "rules": [
+        "Для одного собеседника используйте [[ton]] с существительным мужского рода, [[ta]] с существительным женского рода и [[tes]] во множественном числе.",
+        "Перед гласной у существительного женского рода ставьте [[ton]]."
+      ],
+      "examples": [
+        [
+          "Tu as un couteau pour ton steak.",
+          "У тебя есть нож для стейка."
+        ],
+        [
+          "Tu n’utilises pas ta fourchette ?",
+          "Ты не пользуешься своей вилкой?"
+        ],
+        [
+          "ton verre",
+          "твой стакан"
+        ],
+        [
+          "tes frites",
+          "твоя порция картофеля фри"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Притяжательные ton, ta, tes",
+          "text": "Для одного собеседника используйте [[ton]] с существительным мужского рода, [[ta]] с существительным женского рода и [[tes]] во множественном числе.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Tu as un couteau pour [[ton]] steak.",
+              "У тебя есть нож для стейка."
+            ],
+            [
+              "Tu n’utilises pas [[ta]] fourchette ?",
+              "Ты не пользуешься своей вилкой?"
+            ],
+            [
+              "[[ton]] verre",
+              "твой стакан"
+            ],
+            [
+              "[[tes]] frites",
+              "твоя порция картофеля фри"
+            ]
+          ]
+        },
+        {
+          "title": "Перед гласной",
+          "text": "Перед гласной у существительного женского рода ставьте [[ton]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Tu finis [[ton]] assiette.",
+              "Ты доедаешь всё, что у тебя в тарелке."
+            ],
+            [
+              "[[ton]] omelette",
+              "твой омлет"
+            ],
+            [
+              "[[ton]] eau gazeuse",
+              "твоя газированная вода"
+            ],
+            [
+              "[[ton]] entrée",
+              "твоя закуска"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "possessives-practice",
+          "title": "Притяжательные ton, ta, tes",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Tu n’utilises pas ___ fourchette ?",
+              "answers": [
+                "ta"
+              ]
+            },
+            {
+              "q": "Tu finis ___ assiette !",
+              "answers": [
+                "ton"
+              ]
+            },
+            {
+              "q": "Tu as un couteau pour ___ steak.",
+              "answers": [
+                "ton"
+              ]
+            },
+            {
+              "q": "Tu finis ___ soupe de légumes ?",
+              "answers": [
+                "ta"
+              ]
+            },
+            {
+              "q": "Tu utilises ___ couteau pour couper le steak ?",
+              "answers": [
+                "ton"
+              ]
+            },
+            {
+              "q": "Tu choisis ___ dessert ?",
+              "answers": [
+                "ton"
+              ]
+            },
+            {
+              "q": "Tu finis ___ frites ?",
+              "answers": [
+                "tes"
+              ]
+            },
+            {
+              "q": "Tu utilises ___ cuillère pour la soupe ?",
+              "answers": [
+                "ta"
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Ты доедаешь свой омлет?»",
+              "answers": [
+                "Tu finis ton omelette ?"
+              ],
+              "pieces": [
+                "Tu finis",
+                "ton omelette ?"
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Ты пользуешься своей тарелкой?»",
+              "answers": [
+                "Tu utilises ton assiette ?"
+              ],
+              "pieces": [
+                "Tu utilises",
+                "ton assiette ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plural-al",
+      "title": "Множественное число на -aux",
+      "rules": [
+        "У большинства существительных на [[-al]] во множественном числе окончание меняется на [[-aux]]. Сочетание [[au]] в этом окончании читается [o]."
+      ],
+      "examples": [
+        [
+          "un animal",
+          "животное"
+        ],
+        [
+          "des animaux",
+          "животные"
+        ],
+        [
+          "un journal",
+          "газета"
+        ],
+        [
+          "des journaux",
+          "газеты"
+        ],
+        [
+          "un bocal",
+          "банка"
+        ],
+        [
+          "des bocaux",
+          "банки"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Множественное число на -aux",
+          "text": "У большинства существительных на [[-al]] во множественном числе окончание меняется на [[-aux]]. Сочетание [[au]] в этом окончании читается [o].",
+          "kind": "rule",
+          "examples": [
+            [
+              "un anim[[al]]",
+              "животное"
+            ],
+            [
+              "des anim[[aux]]",
+              "животные"
+            ],
+            [
+              "un journ[[al]]",
+              "газета"
+            ],
+            [
+              "des journ[[aux]]",
+              "газеты"
+            ],
+            [
+              "un boc[[al]]",
+              "банка"
+            ],
+            [
+              "des boc[[aux]]",
+              "банки"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plural-al-practice",
+          "title": "Множественное число на -aux",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Запишите выделенное сочетание букв в конце формы множественного числа от un animal.",
+              "answers": [
+                "aux"
+              ]
+            },
+            {
+              "q": "Восстановите форму единственного числа «un journ___». Запишите окончание.",
+              "answers": [
+                "al"
+              ]
+            },
+            {
+              "q": "Qu’est-ce qu’il y a dans ces ___ ? Поставьте bocal во множественное число.",
+              "answers": [
+                "bocaux"
+              ]
+            },
+            {
+              "q": "Выберите подпись «Животные».",
+              "answers": [
+                "Des animaux"
+              ],
+              "options": [
+                "Un animal",
+                "Des animals",
+                "Des animaux"
+              ]
+            },
+            {
+              "q": "Выберите подпись «Газеты».",
+              "answers": [
+                "Des journaux"
+              ],
+              "options": [
+                "Des journaux",
+                "Un journal",
+                "Des journals"
+              ]
+            },
+            {
+              "q": "Дополните «две банки» — deux ___.",
+              "answers": [
+                "bocaux"
+              ]
+            },
+            {
+              "q": "Вернитесь к единственному числу «trois bocaux → un ___».",
+              "answers": [
+                "bocal"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Вот газеты».",
+              "answers": [
+                "Voici les journaux."
+              ],
+              "pieces": [
+                "Voici",
+                "les journaux."
+              ]
+            },
+            {
+              "q": "Переведите «Вот животные».",
+              "answers": [
+                "Voici les animaux.",
+                "Voilà les animaux."
+              ]
+            },
+            {
+              "q": "Как звучит окончание [[-aux]] в des bocaux?",
+              "answers": [
+                "[o]"
+              ],
+              "options": [
+                "[o]",
+                "[a]",
+                "[u]"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Чтение слов урока",
+      "rules": [
+        "В словах урока [[eau]] и [[au]] читаются [o], а [[oi]] — [wa]. Формы [[bois]] и [[boit]] звучат одинаково.",
+        "В [[cuillère]] сочетание [[ui]] передаёт [ɥi], а [[ill]] — [j]. В [[fourchette]] и [[couteau]] сочетание [[ou]] читается [u]. В [[fourchette]] сочетание [[ch]] читается [ʃ]."
+      ],
+      "examples": [
+        [
+          "l’eau",
+          "вода"
+        ],
+        [
+          "un couteau",
+          "нож"
+        ],
+        [
+          "des animaux",
+          "животные"
+        ],
+        [
+          "je bois",
+          "я пью"
+        ],
+        [
+          "ils boivent",
+          "они пьют"
+        ],
+        [
+          "une boisson",
+          "напиток"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Чтение слов урока",
+          "text": "В словах урока [[eau]] и [[au]] читаются [o], а [[oi]] — [wa]. Формы [[bois]] и [[boit]] звучат одинаково.",
+          "kind": "rule",
+          "examples": [
+            [
+              "l’[[eau]]",
+              "вода"
+            ],
+            [
+              "un cout[[eau]]",
+              "нож"
+            ],
+            [
+              "des anim[[au]]x",
+              "животные"
+            ],
+            [
+              "je b[[oi]]s",
+              "я пью"
+            ],
+            [
+              "ils b[[oi]]vent",
+              "они пьют"
+            ],
+            [
+              "une b[[oi]]sson",
+              "напиток"
+            ]
+          ]
+        },
+        {
+          "title": "Сочетания в названиях приборов",
+          "text": "В [[cuillère]] сочетание [[ui]] передаёт [ɥi], а [[ill]] — [j]. В [[fourchette]] и [[couteau]] сочетание [[ou]] читается [u]. В [[fourchette]] сочетание [[ch]] читается [ʃ].",
+          "kind": "note",
+          "examples": [
+            [
+              "la c[[ui]]llère",
+              "ложка"
+            ],
+            [
+              "une cu[[ill]]ère",
+              "ложка"
+            ],
+            [
+              "une f[[ou]]r[[ch]]ette",
+              "вилка"
+            ],
+            [
+              "un c[[ou]]teau",
+              "нож"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reading-practice",
+          "title": "Чтение слов урока",
+          "instruction": "Дополните фразы или выполните указание в задании.",
+          "items": [
+            {
+              "q": "Какой звук передаёт [[eau]] в l’eau?",
+              "answers": [
+                "[o]"
+              ],
+              "options": [
+                "[u]",
+                "[o]",
+                "[wa]"
+              ]
+            },
+            {
+              "q": "Какой звук передаёт [[oi]] в une boisson?",
+              "answers": [
+                "[wa]"
+              ],
+              "options": [
+                "[wa]",
+                "[o]",
+                "[ɥi]"
+              ]
+            },
+            {
+              "q": "Как звучит форма boit?",
+              "answers": [
+                "[bwa]"
+              ],
+              "options": [
+                "[bwa]",
+                "[bwat]",
+                "[bo]"
+              ]
+            },
+            {
+              "q": "Как читается [[ou]] в fourchette?",
+              "answers": [
+                "[u]"
+              ],
+              "options": [
+                "[o]",
+                "[u]",
+                "[wa]"
+              ]
+            },
+            {
+              "q": "Как читается [[ch]] в fourchette?",
+              "answers": [
+                "[ʃ]"
+              ],
+              "options": [
+                "[s]",
+                "[k]",
+                "[ʃ]"
+              ]
+            },
+            {
+              "q": "Как читается [[ui]] в cuillère?",
+              "answers": [
+                "[ɥi]"
+              ],
+              "options": [
+                "[i]",
+                "[ɥi]",
+                "[u]"
+              ]
+            },
+            {
+              "q": "Какой звук даёт [[ill]] в cuillère?",
+              "answers": [
+                "[j]"
+              ],
+              "options": [
+                "[j]",
+                "[l]",
+                "[ʃ]"
+              ]
+            },
+            {
+              "q": "Какое слово звучит так же, как vert?",
+              "answers": [
+                "verre"
+              ],
+              "options": [
+                "verre",
+                "café",
+                "carafe"
+              ]
+            },
+            {
+              "q": "Выберите слово, которое означает «графин».",
+              "answers": [
+                "une carafe"
+              ],
+              "options": [
+                "un cafard",
+                "une carafe"
+              ]
+            },
+            {
+              "q": "Какой звук даёт [[ss]] в finissons?",
+              "answers": [
+                "[s]"
+              ],
+              "options": [
+                "[z]",
+                "[ʃ]",
+                "[s]"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Диалог в ресторане",
+    "instruction": "Составьте диалог из 8–10 реплик между вами и официантом. Используйте меню учебника на с. 52–54 и отправьте диалог преподавателю на проверку.",
+    "prompts": [
+      "Как официант приветствует вас?",
+      "Как официант спрашивает, что вы хотели бы на закуску?",
+      "Какую закуску вы выбираете?",
+      "Как официант спрашивает о главном блюде?",
+      "Что вы заказываете на основное блюдо?",
+      "Как вы попросите графин или стакан воды?",
+      "Что ответит официант на просьбу принести воду?",
+      "Как официант предложит десерт?",
+      "Как вы ответите на предложение десерта?",
+      "Как вы попросите счёт?"
+    ]
+  },
+  "final": {
+    "title": "Обед в ресторане",
+    "paragraphs": [
+      "À midi, nous mangeons sur place. Le serveur demande : « Qu’est-ce que vous {{0}} comme entrée ? » Mon ami prend une soupe de {{1}} et je {{2}} une salade niçoise. Comme plat, je voudrais {{3}} blanquette de veau avec {{4}} riz. Mon ami prend un steak-{{5}}. Nous demandons une carafe {{6}}eau, et le serveur répond : « Oui, tout de {{7}}. »",
+      "Le serveur revient : « Voici {{8}} plats. » Mon ami a une fourchette, mais il n’y a pas {{9}} couteau pour son steak. Je lui dis : « Tu as {{10}} fourchette, mais où est {{11}} couteau ? » Il demande un couteau au serveur. Nous {{12}} de l’eau et nous {{13}} nos assiettes.",
+      "Le serveur propose une mousse au {{14}}. Mon ami la choisit et dit : « C’est {{15}} ! » Moi, je {{16}} plus {{17}}, alors je bois une tasse {{18}} café. Avant de partir, je demande : « L’{{19}}, s’il vous plaît. »"
+    ],
+    "gaps": [
+      {
+        "answer": "choisissez",
+        "options": [
+          "choisissez",
+          "choisissons",
+          "choisit"
+        ]
+      },
+      {
+        "answer": "légumes",
+        "options": [
+          "couteau",
+          "addition",
+          "légumes"
+        ]
+      },
+      {
+        "answer": "choisis",
+        "options": [
+          "choisissez",
+          "choisis",
+          "choisit"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de la",
+          "du",
+          "de l’"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "de l’",
+          "de la",
+          "du"
+        ]
+      },
+      {
+        "answer": "frites",
+        "options": [
+          "assiette",
+          "frites",
+          "cuillère"
+        ]
+      },
+      {
+        "answer": "d’",
+        "options": [
+          "d’",
+          "du",
+          "de la"
+        ]
+      },
+      {
+        "answer": "suite",
+        "options": [
+          "place",
+          "jour",
+          "suite"
+        ]
+      },
+      {
+        "answer": "vos",
+        "options": [
+          "votre",
+          "vos",
+          "vous"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "du",
+          "des"
+        ]
+      },
+      {
+        "answer": "ta",
+        "options": [
+          "ton",
+          "tes",
+          "ta"
+        ]
+      },
+      {
+        "answer": "ton",
+        "options": [
+          "tes",
+          "ton",
+          "ta"
+        ]
+      },
+      {
+        "answer": "buvons",
+        "options": [
+          "buvons",
+          "buvez",
+          "boivent"
+        ]
+      },
+      {
+        "answer": "finissons",
+        "options": [
+          "finissez",
+          "finissent",
+          "finissons"
+        ]
+      },
+      {
+        "answer": "chocolat",
+        "options": [
+          "addition",
+          "chocolat",
+          "frites"
+        ]
+      },
+      {
+        "answer": "délicieux",
+        "options": [
+          "délicieux",
+          "sucrée",
+          "délicieuse"
+        ]
+      },
+      {
+        "answer": "n’ai",
+        "options": [
+          "n’as",
+          "n’a",
+          "n’ai"
+        ]
+      },
+      {
+        "answer": "faim",
+        "options": [
+          "plat",
+          "faim",
+          "verre"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "du",
+          "des"
+        ]
+      },
+      {
+        "answer": "addition",
+        "options": [
+          "assiette",
+          "omelette",
+          "addition"
+        ]
+      }
+    ]
+  }
+}

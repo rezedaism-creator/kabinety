@@ -1,0 +1,1971 @@
+{
+  "id": "l20261125",
+  "date": "25 ноября",
+  "sortDate": "2026-11-25",
+  "art": "house",
+  "title": "Вопросы о себе и о еде",
+  "subtitle": "Вы потренируетесь задавать вопросы при знакомстве и говорить о том, что и когда едите.",
+  "book": "Édito A1 · Unité 3 «Qu’est-ce qu’on mange ?»",
+  "vocab": [
+    [
+      "un enfant, des enfants",
+      "ребёнок, дети"
+    ],
+    [
+      "habiter",
+      "жить (где-либо)"
+    ],
+    [
+      "aller",
+      "идти, ехать"
+    ],
+    [
+      "aller au restaurant",
+      "ходить в ресторан"
+    ],
+    [
+      "aller en France",
+      "ехать во Францию"
+    ],
+    [
+      "manger des fruits",
+      "есть фрукты"
+    ],
+    [
+      "le petit-déjeuner",
+      "завтрак"
+    ],
+    [
+      "le déjeuner",
+      "обед"
+    ],
+    [
+      "déjeuner",
+      "обедать"
+    ],
+    [
+      "le dîner",
+      "ужин"
+    ],
+    [
+      "dîner",
+      "ужинать"
+    ],
+    [
+      "prendre",
+      "брать"
+    ],
+    [
+      "le fromage",
+      "сыр"
+    ],
+    [
+      "un œuf, des œufs",
+      "яйцо, яйца"
+    ],
+    [
+      "le soir, du soir",
+      "вечер, вечера"
+    ],
+    [
+      "à huit heures",
+      "в восемь часов"
+    ],
+    [
+      "Rien de spécial.",
+      "Ничего особенного."
+    ],
+    [
+      "Je voudrais…",
+      "Я хотел бы…"
+    ],
+    [
+      "Je ne veux pas.",
+      "Я не хочу."
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Знакомство и дорога",
+      "size": 5
+    },
+    {
+      "title": "Еда и приёмы пищи",
+      "size": 9
+    },
+    {
+      "title": "Время и реплики",
+      "size": 5
+    }
+  ],
+  "notes": [
+    [
+      "aujourd’hui",
+      "сегодня"
+    ],
+    [
+      "le cochon",
+      "свинья, поросёнок"
+    ],
+    [
+      "prendre le petit-déjeuner",
+      "завтракать"
+    ],
+    [
+      "Comment vous vous appelez ?",
+      "Как вас зовут?"
+    ],
+    [
+      "le prénom / le nom",
+      "имя / фамилия"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "translate-context",
+      "title": "От знакомства до завтрака",
+      "instruction": "Переведите реплики на французский. В вопросах можно использовать любую из изученных форм.",
+      "items": [
+        {
+          "q": "Где вы живёте?",
+          "answers": [
+            "Vous habitez où ?",
+            "Où est-ce que vous habitez ?",
+            "Où habitez-vous ?",
+            "Où vous habitez ?"
+          ]
+        },
+        {
+          "q": "Куда ты идёшь?",
+          "answers": [
+            "Tu vas où ?",
+            "Où est-ce que tu vas ?",
+            "Où vas-tu ?",
+            "Où tu vas ?"
+          ]
+        },
+        {
+          "q": "Когда вы едете во Францию?",
+          "answers": [
+            "Vous allez en France quand ?",
+            "Quand est-ce que vous allez en France ?",
+            "Quand allez-vous en France ?",
+            "Quand vous allez en France ?"
+          ]
+        },
+        {
+          "q": "Во сколько ты ужинаешь?",
+          "answers": [
+            "Tu dînes à quelle heure ?",
+            "À quelle heure est-ce que tu dînes ?",
+            "À quelle heure dînes-tu ?",
+            "À quelle heure tu dînes ?"
+          ]
+        },
+        {
+          "q": "Что вы едите на завтрак?",
+          "answers": [
+            "Qu’est-ce que vous prenez pour le petit-déjeuner ?",
+            "Qu’est-ce que vous mangez pour le petit-déjeuner ?",
+            "Vous prenez quoi pour le petit-déjeuner ?",
+            "Vous mangez quoi pour le petit-déjeuner ?",
+            "Que prenez-vous pour le petit-déjeuner ?",
+            "Que mangez-vous pour le petit-déjeuner ?"
+          ]
+        },
+        {
+          "q": "У вас есть дети?",
+          "answers": [
+            "Vous avez des enfants ?",
+            "Est-ce que vous avez des enfants ?",
+            "Avez-vous des enfants ?"
+          ]
+        },
+        {
+          "q": "Ничего особенного.",
+          "answers": [
+            "Rien de spécial."
+          ]
+        },
+        {
+          "q": "Я не хочу.",
+          "answers": [
+            "Je ne veux pas."
+          ]
+        },
+        {
+          "q": "Мы обедаем в полдень.",
+          "answers": [
+            "Nous déjeunons à midi.",
+            "On déjeune à midi."
+          ]
+        },
+        {
+          "q": "На завтрак я ем фрукты.",
+          "answers": [
+            "Pour le petit-déjeuner, je mange des fruits.",
+            "Je mange des fruits pour le petit-déjeuner.",
+            "Pour le petit-déjeuner, je prends des fruits.",
+            "Je prends des fruits pour le petit-déjeuner."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words-from-summary",
+      "title": "Значения слов и выражений",
+      "instruction": "Подберите перевод. Слова, о которых вы спрашивали, можно посмотреть в заметках.",
+      "items": [
+        {
+          "q": "le prénom",
+          "answers": [
+            "имя"
+          ],
+          "options": [
+            "фамилия",
+            "имя",
+            "ужин"
+          ]
+        },
+        {
+          "q": "le dîner",
+          "answers": [
+            "ужин"
+          ],
+          "options": [
+            "обед",
+            "ужин",
+            "завтрак"
+          ]
+        },
+        {
+          "q": "aujourd’hui",
+          "answers": [
+            "сегодня"
+          ],
+          "options": [
+            "вечером",
+            "сегодня",
+            "в полдень"
+          ]
+        },
+        {
+          "q": "déjeuner",
+          "answers": [
+            "обедать"
+          ],
+          "options": [
+            "ужинать",
+            "обедать",
+            "завтракать"
+          ]
+        },
+        {
+          "q": "le nom",
+          "answers": [
+            "фамилия"
+          ],
+          "options": [
+            "имя",
+            "фамилия",
+            "ребёнок"
+          ]
+        },
+        {
+          "q": "prendre le petit-déjeuner",
+          "answers": [
+            "завтракать"
+          ],
+          "options": [
+            "обедать",
+            "завтракать",
+            "ужинать"
+          ]
+        },
+        {
+          "q": "des œufs",
+          "answers": [
+            "яйца"
+          ],
+          "options": [
+            "сыр",
+            "яйца",
+            "фрукты"
+          ]
+        },
+        {
+          "q": "le cochon",
+          "answers": [
+            "свинья"
+          ],
+          "options": [
+            "ребёнок",
+            "свинья",
+            "яйцо"
+          ]
+        },
+        {
+          "q": "aller en France",
+          "answers": [
+            "ехать во Францию"
+          ],
+          "options": [
+            "ходить в ресторан",
+            "ехать во Францию",
+            "жить во Франции"
+          ]
+        },
+        {
+          "q": "à huit heures",
+          "answers": [
+            "в восемь часов"
+          ],
+          "options": [
+            "в полдень",
+            "в восемь часов",
+            "вечером"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-and-plans",
+      "title": "Еда и планы на день",
+      "instruction": "Выберите реплику по ситуации или соберите фразу по подсказке.",
+      "items": [
+        {
+          "q": "Ответьте, что за завтраком вы едите яйца.",
+          "answers": [
+            "Pour le petit-déjeuner, je prends des œufs."
+          ],
+          "options": [
+            "Pour le déjeuner, je prends des œufs.",
+            "Pour le petit-déjeuner, je prends des œufs.",
+            "Pour le petit-déjeuner, je prends du fromage."
+          ]
+        },
+        {
+          "q": "В ресторане вежливо скажите, что хотели бы сыра.",
+          "answers": [
+            "Je voudrais du fromage."
+          ],
+          "options": [
+            "Je ne veux pas de fromage.",
+            "Je voudrais du fromage.",
+            "Je voudrais un œuf."
+          ]
+        },
+        {
+          "q": "Вас спрашивают, что вы делаете. Ответьте, что ничего особенного.",
+          "answers": [
+            "Rien de spécial."
+          ],
+          "options": [
+            "À huit heures.",
+            "Rien de spécial.",
+            "Je voudrais du fromage."
+          ]
+        },
+        {
+          "q": "Скажите, что едете во Францию.",
+          "answers": [
+            "Je vais en France."
+          ],
+          "options": [
+            "J’habite en France.",
+            "Je vais en France.",
+            "Je vais au restaurant."
+          ]
+        },
+        {
+          "q": "Уточните, что ужинаете в восемь вечера.",
+          "answers": [
+            "Je dîne à huit heures du soir."
+          ],
+          "options": [
+            "Je déjeune à midi.",
+            "Je dîne à huit heures du soir.",
+            "Je dîne au restaurant."
+          ]
+        },
+        {
+          "q": "Скажите, что вы обедаете в ресторане.",
+          "pieces": [
+            "Je déjeune",
+            "au restaurant."
+          ],
+          "answers": [
+            "Je déjeune au restaurant."
+          ]
+        },
+        {
+          "q": "Скажите, что на завтрак берёте яйцо. Начните с Pour.",
+          "pieces": [
+            "Pour le petit-déjeuner,",
+            "je prends",
+            "un œuf."
+          ],
+          "answers": [
+            "Pour le petit-déjeuner, je prends un œuf."
+          ]
+        },
+        {
+          "q": "Скажите, что сегодня вы едите фрукты. Начните со слова «сегодня».",
+          "pieces": [
+            "Aujourd’hui,",
+            "je mange",
+            "des fruits."
+          ],
+          "answers": [
+            "Aujourd’hui, je mange des fruits."
+          ]
+        },
+        {
+          "q": "Спросите, ест ли собеседник фрукты. Начните с Est-ce que.",
+          "pieces": [
+            "Est-ce que",
+            "vous mangez",
+            "des fruits ?"
+          ],
+          "answers": [
+            "Est-ce que vous mangez des fruits ?"
+          ]
+        },
+        {
+          "q": "Сообщите, что у вас один ребёнок.",
+          "pieces": [
+            "J’ai",
+            "un enfant."
+          ],
+          "answers": [
+            "J’ai un enfant."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "yes-no",
+      "title": "Общий вопрос",
+      "rules": [
+        "Общий вопрос допускает три формы: интонация, [[est-ce que]] или инверсия."
+      ],
+      "examples": [
+        [
+          "Vous avez des enfants ?",
+          "У вас есть дети?"
+        ],
+        [
+          "Est-ce que vous mangez des fruits ?",
+          "Вы едите фрукты?"
+        ],
+        [
+          "Allez-vous au restaurant ?",
+          "Вы ходите в ресторан?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Три формы общего вопроса",
+          "text": "В вопросе с интонацией поднимите голос в конце. После [[est-ce que]] порядок слов обычный. При инверсии местоимение ставится после глагола через дефис.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Vous avez]] des enfants ?",
+              "У вас есть дети?"
+            ],
+            [
+              "[[Est-ce que]] vous avez des enfants ?",
+              "У вас есть дети?"
+            ],
+            [
+              "[[Avez-vous]] des enfants ?",
+              "У вас есть дети?"
+            ],
+            [
+              "[[Allez-vous]] au restaurant ?",
+              "Вы ходите в ресторан?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Порядок слов",
+              "columns": [
+                {
+                  "label": "Способ"
+                },
+                {
+                  "label": "Пример",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Интонация",
+                  "Vous mangez des fruits ?"
+                ],
+                [
+                  "Нейтральный вопрос",
+                  "Est-ce que vous mangez des fruits ?"
+                ],
+                [
+                  "Инверсия",
+                  "Mangez-vous des fruits ?"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Est-ce qu’ перед гласной",
+          "text": "Перед гласной [[est-ce que]] сокращается до [[est-ce qu’]].",
+          "kind": "note",
+          "examples": [
+            [
+              "[[Est-ce qu’]]il mange ?",
+              "Он ест?"
+            ],
+            [
+              "[[Est-ce qu’]]elle dîne ?",
+              "Она ужинает?"
+            ],
+            [
+              "[[Est-ce qu’]]ils déjeunent à midi ?",
+              "Они обедают в полдень?"
+            ],
+            [
+              "[[Est-ce que]] vous allez au restaurant ?",
+              "Вы ходите в ресторан?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "two-question-forms",
+          "title": "Две формы каждого вопроса",
+          "instruction": "Перепишите каждый вопрос в указанной форме.",
+          "items": [
+            {
+              "q": "Vous mangez des fruits ? (С est-ce que.)",
+              "answers": [
+                "Est-ce que vous mangez des fruits ?"
+              ]
+            },
+            {
+              "q": "Vous mangez des fruits ? (С инверсией.)",
+              "answers": [
+                "Mangez-vous des fruits ?"
+              ]
+            },
+            {
+              "q": "Tu vas au restaurant ? (С est-ce que.)",
+              "answers": [
+                "Est-ce que tu vas au restaurant ?"
+              ]
+            },
+            {
+              "q": "Tu vas au restaurant ? (С инверсией.)",
+              "answers": [
+                "Vas-tu au restaurant ?"
+              ]
+            },
+            {
+              "q": "Vous habitez à Paris ? (С est-ce que.)",
+              "answers": [
+                "Est-ce que vous habitez à Paris ?"
+              ]
+            },
+            {
+              "q": "Vous habitez à Paris ? (С инверсией.)",
+              "answers": [
+                "Habitez-vous à Paris ?"
+              ]
+            },
+            {
+              "q": "Tu aimes le fromage ? (С est-ce que.)",
+              "answers": [
+                "Est-ce que tu aimes le fromage ?"
+              ]
+            },
+            {
+              "q": "Tu aimes le fromage ? (С инверсией.)",
+              "answers": [
+                "Aimes-tu le fromage ?"
+              ]
+            },
+            {
+              "q": "Vous parlez anglais ? (С est-ce que.)",
+              "answers": [
+                "Est-ce que vous parlez anglais ?"
+              ]
+            },
+            {
+              "q": "Vous parlez anglais ? (С инверсией.)",
+              "answers": [
+                "Parlez-vous anglais ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question-words",
+      "title": "Вопросительные слова",
+      "rules": [
+        "Вопросительное слово может стоять в начале или в конце вопроса.",
+        "[[Où]] означает «где» или «куда»."
+      ],
+      "examples": [
+        [
+          "Tu vas où ?",
+          "Куда ты идёшь?"
+        ],
+        [
+          "Vous habitez où ?",
+          "Где вы живёте?"
+        ],
+        [
+          "Quand allez-vous en France ?",
+          "Когда вы едете во Францию?"
+        ],
+        [
+          "Qu’est-ce que tu fais ?",
+          "Что ты делаешь?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Место вопросительного слова",
+          "text": "В разговоре вопросительное слово часто ставят в конец. В начале вопроса после него можно поставить [[est-ce que]] или сделать инверсию.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Tu vas [[où]] ?",
+              "Куда ты идёшь?"
+            ],
+            [
+              "[[Où est-ce que]] tu vas ?",
+              "Куда ты идёшь?"
+            ],
+            [
+              "[[Où vas-tu]] ?",
+              "Куда ты идёшь?"
+            ],
+            [
+              "[[Quand allez-vous]] en France ?",
+              "Когда вы едете во Францию?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Что уточняет вопрос",
+              "columns": [
+                {
+                  "label": "Слово",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Значение"
+                }
+              ],
+              "rows": [
+                [
+                  "où",
+                  "где, куда"
+                ],
+                [
+                  "quand",
+                  "когда"
+                ],
+                [
+                  "comment",
+                  "как"
+                ],
+                [
+                  "combien",
+                  "сколько"
+                ],
+                [
+                  "à quelle heure",
+                  "во сколько"
+                ],
+                [
+                  "quoi / que",
+                  "что"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "«Что?» с quoi и que",
+          "text": "В конце вопроса ставьте [[quoi]]. В начале используйте [[qu’est-ce que]] или [[que]] с инверсией.",
+          "kind": "note",
+          "examples": [
+            [
+              "Tu fais [[quoi]] ?",
+              "Что ты делаешь?"
+            ],
+            [
+              "[[Qu’est-ce que]] tu fais ?",
+              "Что ты делаешь?"
+            ],
+            [
+              "[[Que fais-tu]] ?",
+              "Что ты делаешь?"
+            ],
+            [
+              "[[Qu’est-ce que]] vous prenez pour le petit-déjeuner ?",
+              "Что вы едите на завтрак?"
+            ]
+          ]
+        },
+        {
+          "title": "Quel и quelle",
+          "text": "В вопросе [[quel est]] или [[quelle est]] форму [[quel]] определяет род существительного.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Quel est]] votre prénom ?",
+              "Как вас зовут?"
+            ],
+            [
+              "[[Quelle est]] votre adresse ?",
+              "Какой у вас адрес?"
+            ],
+            [
+              "[[Quel est]] votre numéro de téléphone ?",
+              "Какой у вас номер телефона?"
+            ],
+            [
+              "[[Quel est]] votre nom ?",
+              "Какая у вас фамилия?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "question-word-first",
+          "title": "Поставьте вопросительное слово в начало",
+          "instruction": "Преобразуйте вопрос с помощью est-ce que или соберите его из фрагментов.",
+          "items": [
+            {
+              "q": "Vous habitez où ?",
+              "answers": [
+                "Où est-ce que vous habitez ?"
+              ]
+            },
+            {
+              "q": "Tu dînes quand ?",
+              "answers": [
+                "Quand est-ce que tu dînes ?"
+              ]
+            },
+            {
+              "q": "Vous allez en France quand ?",
+              "answers": [
+                "Quand est-ce que vous allez en France ?"
+              ]
+            },
+            {
+              "q": "Tu déjeunes à quelle heure ?",
+              "answers": [
+                "À quelle heure est-ce que tu déjeunes ?"
+              ]
+            },
+            {
+              "q": "Tu fais quoi ?",
+              "answers": [
+                "Qu’est-ce que tu fais ?"
+              ]
+            },
+            {
+              "q": "Vous vous appelez comment ?",
+              "answers": [
+                "Comment est-ce que vous vous appelez ?"
+              ]
+            },
+            {
+              "q": "Tu vas au restaurant quand ?",
+              "answers": [
+                "Quand est-ce que tu vas au restaurant ?"
+              ]
+            },
+            {
+              "q": "Vous prenez quoi pour le déjeuner ?",
+              "answers": [
+                "Qu’est-ce que vous prenez pour le déjeuner ?"
+              ]
+            },
+            {
+              "q": "Уточните, во сколько собеседник завтракает.",
+              "pieces": [
+                "À quelle heure",
+                "est-ce que",
+                "vous prenez",
+                "le petit-déjeuner ?"
+              ],
+              "answers": [
+                "À quelle heure est-ce que vous prenez le petit-déjeuner ?"
+              ]
+            },
+            {
+              "q": "Спросите, сколько у собеседника детей.",
+              "pieces": [
+                "Combien d’enfants",
+                "est-ce que",
+                "vous avez ?"
+              ],
+              "answers": [
+                "Combien d’enfants est-ce que vous avez ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s-appeler",
+      "title": "Как представиться",
+      "rules": [
+        "В [[s’appeler]] меняются возвратное местоимение и форма глагола."
+      ],
+      "examples": [
+        [
+          "Comment vous vous appelez ?",
+          "Как вас зовут?"
+        ],
+        [
+          "Comment vous appelez-vous ?",
+          "Как вас зовут?"
+        ],
+        [
+          "Quel est votre prénom ?",
+          "Как вас зовут?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы s’appeler",
+          "text": "Возвратное местоимение стоит перед глаголом. Перед гласной [[me, te, se]] сокращаются до [[m’, t’, s’]]. В [[nous nous appelons]] и [[vous vous appelez]] пишется одна l.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[m’appelle]].",
+              "Меня зовут…"
+            ],
+            [
+              "Tu [[t’appelles]].",
+              "Тебя зовут…"
+            ],
+            [
+              "Il [[s’appelle]] Pierre.",
+              "Его зовут Пьер."
+            ],
+            [
+              "Vous [[vous appelez]].",
+              "Вас зовут…"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы s’appeler",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "1-е, ед. ч.",
+                  "je m’appelle"
+                ],
+                [
+                  "2-е, ед. ч.",
+                  "tu t’appelles"
+                ],
+                [
+                  "3-е, ед. ч.",
+                  "il / elle s’appelle"
+                ],
+                [
+                  "1-е, мн. ч.",
+                  "nous nous appelons"
+                ],
+                [
+                  "2-е, мн. ч.",
+                  "vous vous appelez"
+                ],
+                [
+                  "3-е, мн. ч.",
+                  "ils / elles s’appellent"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Два vous в вопросе об имени",
+          "text": "В [[vous vous appelez]] первое vous — подлежащее, второе — возвратное местоимение. При инверсии подлежащее идёт после глагола: [[vous appelez-vous]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Comment [[vous vous appelez]] ?",
+              "Как вас зовут?"
+            ],
+            [
+              "Comment [[vous appelez-vous]] ?",
+              "Как вас зовут?"
+            ],
+            [
+              "Comment est-ce que [[vous vous appelez]] ?",
+              "Как вас зовут?"
+            ],
+            [
+              "Tu [[t’appelles]] comment ?",
+              "Как тебя зовут?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "introductions",
+          "title": "Спросите имя",
+          "instruction": "Вставьте форму appeler или переведите реплику в указанной форме.",
+          "items": [
+            {
+              "q": "Comment tu t’… ? (appeler)",
+              "answers": [
+                "appelles"
+              ]
+            },
+            {
+              "q": "Comment vous vous … ? (appeler)",
+              "answers": [
+                "appelez"
+              ]
+            },
+            {
+              "q": "Il s’… Pierre. (appeler)",
+              "answers": [
+                "appelle"
+              ]
+            },
+            {
+              "q": "Je m’… Pierre. (appeler)",
+              "answers": [
+                "appelle"
+              ]
+            },
+            {
+              "q": "Comment est-ce qu’elles s’… ? (appeler)",
+              "answers": [
+                "appellent"
+              ]
+            },
+            {
+              "q": "Nous nous … comment ? (appeler)",
+              "answers": [
+                "appelons"
+              ]
+            },
+            {
+              "q": "Tu … comment ? (Вставьте местоимение и глагол.)",
+              "answers": [
+                "t’appelles"
+              ]
+            },
+            {
+              "q": "Comment … ? (Вставьте s’appeler с vous в форме инверсии.)",
+              "answers": [
+                "vous appelez-vous"
+              ]
+            },
+            {
+              "q": "Как тебя зовут? (Начните с Comment est-ce que.)",
+              "answers": [
+                "Comment est-ce que tu t’appelles ?"
+              ]
+            },
+            {
+              "q": "Как его зовут? (Поставьте comment в конец.)",
+              "answers": [
+                "Il s’appelle comment ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meals",
+      "title": "Что и когда вы едите",
+      "rules": [
+        "Для «завтракать» используйте [[prendre le petit-déjeuner]]. «Обедать» и «ужинать» передают глаголы [[déjeuner]] и [[dîner]]."
+      ],
+      "examples": [
+        [
+          "Qu’est-ce que vous prenez pour le petit-déjeuner ?",
+          "Что вы едите на завтрак?"
+        ],
+        [
+          "Je dîne à huit heures du soir.",
+          "Я ужинаю в восемь вечера."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Обедать и ужинать",
+          "text": "[[Le déjeuner]] и [[le dîner]] — названия приёмов пищи. Действия передают глаголы [[déjeuner]] и [[dîner]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Le déjeuner]]",
+              "Обед"
+            ],
+            [
+              "[[Le dîner]]",
+              "Ужин"
+            ],
+            [
+              "Nous [[déjeunons]] à midi.",
+              "Мы обедаем в полдень."
+            ],
+            [
+              "Je [[dîne]] à huit heures du soir.",
+              "Я ужинаю в восемь вечера."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Déjeuner и dîner в настоящем времени",
+              "columns": [
+                {
+                  "label": "Лицо",
+                  "lang": "fr"
+                },
+                {
+                  "label": "déjeuner",
+                  "lang": "fr"
+                },
+                {
+                  "label": "dîner",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "déjeune",
+                  "dîne"
+                ],
+                [
+                  "tu",
+                  "déjeunes",
+                  "dînes"
+                ],
+                [
+                  "il / elle",
+                  "déjeune",
+                  "dîne"
+                ],
+                [
+                  "nous",
+                  "déjeunons",
+                  "dînons"
+                ],
+                [
+                  "vous",
+                  "déjeunez",
+                  "dînez"
+                ],
+                [
+                  "ils / elles",
+                  "déjeunent",
+                  "dînent"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Завтрак с prendre",
+          "text": "[[Prendre le petit-déjeuner]] означает «завтракать». Чтобы спросить, что едят на завтрак, используйте [[prendre … pour le petit-déjeuner]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Je [[prends le petit-déjeuner]].",
+              "Я завтракаю."
+            ],
+            [
+              "Qu’est-ce que vous [[prenez]] pour le petit-déjeuner ?",
+              "Что вы едите на завтрак?"
+            ],
+            [
+              "Pour le petit-déjeuner, il [[prend]] un œuf.",
+              "На завтрак он ест яйцо."
+            ],
+            [
+              "Elles [[prennent le petit-déjeuner]] à huit heures.",
+              "Они завтракают в восемь часов."
+            ],
+            [
+              "[[Le petit-déjeuner]]",
+              "Завтрак"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Prendre в настоящем времени",
+              "columns": [
+                {
+                  "label": "Лицо",
+                  "lang": "fr"
+                },
+                {
+                  "label": "prendre",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "prends"
+                ],
+                [
+                  "tu",
+                  "prends"
+                ],
+                [
+                  "il / elle",
+                  "prend"
+                ],
+                [
+                  "nous",
+                  "prenons"
+                ],
+                [
+                  "vous",
+                  "prenez"
+                ],
+                [
+                  "ils / elles",
+                  "prennent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "meal-verbs",
+          "title": "Глаголы за столом",
+          "instruction": "Вставьте нужную форму глагола, переведите фразы или соберите предложение.",
+          "items": [
+            {
+              "q": "Vous … à quelle heure ? (dîner)",
+              "answers": [
+                "dînez"
+              ]
+            },
+            {
+              "q": "Qu’est-ce que tu … pour le petit-déjeuner ? (prendre)",
+              "answers": [
+                "prends"
+              ]
+            },
+            {
+              "q": "Nous … à midi. (déjeuner)",
+              "answers": [
+                "déjeunons"
+              ]
+            },
+            {
+              "q": "Elles … au restaurant à huit heures du soir. (dîner)",
+              "answers": [
+                "dînent"
+              ]
+            },
+            {
+              "q": "Il … un œuf pour le petit-déjeuner. (prendre)",
+              "answers": [
+                "prend"
+              ]
+            },
+            {
+              "q": "Nous … le petit-déjeuner à huit heures. (prendre)",
+              "answers": [
+                "prenons"
+              ]
+            },
+            {
+              "q": "Ты обедаешь в ресторане. (Используйте déjeuner.)",
+              "answers": [
+                "Tu déjeunes au restaurant."
+              ]
+            },
+            {
+              "q": "Я завтракаю в восемь часов.",
+              "answers": [
+                "Je prends le petit-déjeuner à huit heures.",
+                "À huit heures, je prends le petit-déjeuner."
+              ]
+            },
+            {
+              "q": "Вы ужинаете в восемь вечера. (Используйте dîner.)",
+              "answers": [
+                "Vous dînez à huit heures du soir.",
+                "À huit heures du soir, vous dînez."
+              ]
+            },
+            {
+              "q": "Скажите, что они завтракают в ресторане.",
+              "pieces": [
+                "Ils prennent le petit-déjeuner",
+                "au restaurant."
+              ],
+              "answers": [
+                "Ils prennent le petit-déjeuner au restaurant."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles-place-time",
+      "title": "Артикли, место и время",
+      "rules": [
+        "Один ребёнок — [[un enfant]], несколько — [[des enfants]].",
+        "[[Dans]] указывает на положение внутри, [[à]] в примерах урока — на направление.",
+        "Перед временем на часах ставьте [[à]]."
+      ],
+      "examples": [
+        [
+          "Vous avez des enfants ?",
+          "У вас есть дети?"
+        ],
+        [
+          "Vous avez un enfant ?",
+          "У вас есть ребёнок?"
+        ],
+        [
+          "Je suis dans le magasin.",
+          "Я в магазине."
+        ],
+        [
+          "Je vais au magasin.",
+          "Я иду в магазин."
+        ],
+        [
+          "Je vais à Paris.",
+          "Я еду в Париж."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Un и des после avoir",
+          "text": "В вопросе о наличии детей: [[un enfant]] для одного ребёнка, [[des enfants]] для нескольких. [[Les enfants]] обозначает уже известных детей.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Vous avez [[des enfants]] ?",
+              "У вас есть дети?"
+            ],
+            [
+              "Vous avez [[un enfant]] ?",
+              "У вас есть ребёнок?"
+            ],
+            [
+              "Est-ce qu’il a [[des enfants]] ?",
+              "У него есть дети?"
+            ],
+            [
+              "J’ai [[un enfant]].",
+              "У меня есть ребёнок."
+            ]
+          ]
+        },
+        {
+          "title": "Место и направление",
+          "text": "[[Dans]] указывает на положение внутри. Для направления: [[à + le → au]], перед [[l’]] предлог à сохраняется.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je suis [[dans le magasin]].",
+              "Я в магазине."
+            ],
+            [
+              "Je vais [[au magasin]].",
+              "Я иду в магазин."
+            ],
+            [
+              "Je vais [[à l’école]].",
+              "Я иду в школу."
+            ],
+            [
+              "Je vais [[à Moscou]].",
+              "Я еду в Москву."
+            ],
+            [
+              "Je vais [[à Paris]].",
+              "Я еду в Париж."
+            ]
+          ]
+        },
+        {
+          "title": "Время на часах",
+          "text": "Чтобы сказать, во сколько происходит действие, поставьте [[à]] перед временем.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je dîne [[à huit heures du soir]].",
+              "Я ужинаю в восемь вечера."
+            ],
+            [
+              "Elles prennent le petit-déjeuner [[à huit heures]].",
+              "Они завтракают в восемь часов."
+            ],
+            [
+              "Nous déjeunons [[à midi]].",
+              "Мы обедаем в полдень."
+            ],
+            [
+              "Ils déjeunent [[à midi]].",
+              "Они обедают в полдень."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "where-and-when",
+          "title": "Наличие, направление и время",
+          "instruction": "Выберите вариант по ситуации, вставьте пропущенную часть или соберите фразу.",
+          "items": [
+            {
+              "q": "Уточните, есть ли у собеседника дети. Vous avez … enfants ?",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "les",
+                "des",
+                "un"
+              ]
+            },
+            {
+              "q": "Уточните, есть ли у собеседника один ребёнок. Vous avez … enfant ?",
+              "answers": [
+                "un"
+              ],
+              "options": [
+                "des",
+                "un",
+                "les"
+              ]
+            },
+            {
+              "q": "Вы уже внутри магазина. Je suis … magasin.",
+              "answers": [
+                "dans le"
+              ],
+              "options": [
+                "au",
+                "dans le",
+                "à l’"
+              ]
+            },
+            {
+              "q": "Вы направляетесь в магазин. Je vais … magasin.",
+              "answers": [
+                "au"
+              ],
+              "options": [
+                "à le",
+                "au",
+                "en"
+              ]
+            },
+            {
+              "q": "Je vais … école. (Я иду в школу.)",
+              "answers": [
+                "à l’"
+              ]
+            },
+            {
+              "q": "Elle va … Paris. (Она едет в Париж.)",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Il dîne … huit heures. (Он ужинает в восемь часов.)",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Nous allons … jardin. (Мы идём в сад.)",
+              "answers": [
+                "au"
+              ]
+            },
+            {
+              "q": "Спросите с инверсией, есть ли у собеседника дети.",
+              "pieces": [
+                "Avez-vous",
+                "des enfants ?"
+              ],
+              "answers": [
+                "Avez-vous des enfants ?"
+              ]
+            },
+            {
+              "q": "Скажите, что вы едете в Москву.",
+              "pieces": [
+                "Je vais",
+                "à Moscou."
+              ],
+              "answers": [
+                "Je vais à Moscou."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vouloir",
+      "title": "Желание и отказ",
+      "rules": [
+        "[[Je voudrais]] — вежливая просьба.",
+        "[[Je ne veux pas]] — прямой отказ. [[Je ne voudrais pas]] — более мягкий."
+      ],
+      "examples": [
+        [
+          "Je voudrais…",
+          "Я хотел бы…"
+        ],
+        [
+          "Je ne veux pas.",
+          "Я не хочу."
+        ],
+        [
+          "Je ne voudrais pas.",
+          "Я не хотел бы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вежливая просьба с je voudrais",
+          "text": "Для вежливой просьбы используйте [[je voudrais]] и назовите, чего хотите.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Je voudrais]] du fromage.",
+              "Я хотел бы сыра."
+            ],
+            [
+              "[[Je voudrais]] un œuf.",
+              "Я хотел бы яйцо."
+            ],
+            [
+              "[[Je voudrais]] déjeuner.",
+              "Я хотел бы пообедать."
+            ],
+            [
+              "[[Je voudrais]] dîner au restaurant.",
+              "Я хотел бы поужинать в ресторане."
+            ]
+          ]
+        },
+        {
+          "title": "Vouloir в настоящем времени",
+          "text": "С [[je]] и [[tu]] пишите [[veux]], с [[il]] и [[elle]] — [[veut]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[veux]] un œuf.",
+              "Я хочу яйцо."
+            ],
+            [
+              "Tu [[veux]] déjeuner ?",
+              "Ты хочешь пообедать?"
+            ],
+            [
+              "Il [[veut]] dîner au restaurant.",
+              "Он хочет поужинать в ресторане."
+            ],
+            [
+              "Elle [[veut]] du fromage.",
+              "Она хочет сыра."
+            ]
+          ]
+        },
+        {
+          "title": "Отказ с ne … pas",
+          "text": "[[Je ne veux pas]] — «я не хочу». [[Je ne voudrais pas]] — «я не хотел бы». Если называете действие, поставьте инфинитив после [[pas]].",
+          "kind": "note",
+          "examples": [
+            [
+              "Je [[ne veux pas]].",
+              "Я не хочу."
+            ],
+            [
+              "Je [[ne voudrais pas]].",
+              "Я не хотел бы."
+            ],
+            [
+              "Je [[ne veux pas]] déjeuner.",
+              "Я не хочу обедать."
+            ],
+            [
+              "Je [[ne voudrais pas]] dîner au restaurant.",
+              "Я не хотел бы ужинать в ресторане."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "polite-requests",
+          "title": "Попросите или откажитесь",
+          "instruction": "Выберите реплику по ситуации, вставьте форму vouloir или соберите фразу.",
+          "items": [
+            {
+              "q": "Вежливо попросите яйцо.",
+              "answers": [
+                "Je voudrais un œuf."
+              ],
+              "options": [
+                "Je ne veux pas d’œuf.",
+                "Je voudrais un œuf.",
+                "Je voudrais du fromage."
+              ]
+            },
+            {
+              "q": "Откажитесь обедать, начав со слов «Я не хочу».",
+              "answers": [
+                "Je ne veux pas déjeuner."
+              ],
+              "options": [
+                "Je voudrais déjeuner.",
+                "Je ne veux pas déjeuner.",
+                "Je ne voudrais pas déjeuner."
+              ]
+            },
+            {
+              "q": "Скажите «Я не хотел бы ужинать в ресторане».",
+              "answers": [
+                "Je ne voudrais pas dîner au restaurant."
+              ],
+              "options": [
+                "Je voudrais dîner au restaurant.",
+                "Je ne voudrais pas dîner au restaurant.",
+                "Je ne veux pas dîner au restaurant."
+              ]
+            },
+            {
+              "q": "Je … manger des fruits. (Я хочу есть фрукты.)",
+              "answers": [
+                "veux"
+              ]
+            },
+            {
+              "q": "Tu … aller au restaurant ? (Ты хочешь пойти в ресторан?)",
+              "answers": [
+                "veux"
+              ]
+            },
+            {
+              "q": "Il … déjeuner à midi. (Он хочет обедать в полдень.)",
+              "answers": [
+                "veut"
+              ]
+            },
+            {
+              "q": "Elle ne … pas dîner à huit heures. (Она не хочет ужинать в восемь.)",
+              "answers": [
+                "veut"
+              ]
+            },
+            {
+              "q": "Скажите «Я не хочу завтракать».",
+              "pieces": [
+                "Je ne veux pas",
+                "prendre le petit-déjeuner."
+              ],
+              "answers": [
+                "Je ne veux pas prendre le petit-déjeuner."
+              ]
+            },
+            {
+              "q": "Вежливо скажите «Я хотел бы пообедать в ресторане».",
+              "pieces": [
+                "Je voudrais",
+                "déjeuner",
+                "au restaurant."
+              ],
+              "answers": [
+                "Je voudrais déjeuner au restaurant."
+              ]
+            },
+            {
+              "q": "Скажите «Я хотел бы поужинать в восемь вечера».",
+              "pieces": [
+                "Je voudrais",
+                "dîner",
+                "à huit heures du soir."
+              ],
+              "answers": [
+                "Je voudrais dîner à huit heures du soir."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Rien d’une spéciale.",
+      "answers": [
+        "Rien de spécial."
+      ],
+      "rule": "После [[rien de]] прилагательное ставится в мужском роде: [[rien de spécial]]."
+    },
+    {
+      "from": "Comment vous vous appelle ?",
+      "answers": [
+        "Comment vous vous appelez ?",
+        "Comment vous appelez-vous ?",
+        "Comment est-ce que vous vous appelez ?"
+      ],
+      "rule": "С подлежащим [[vous]] пишите [[appelez]] с окончанием [[-ez]]."
+    },
+    {
+      "from": "Comment il l’appelle ?",
+      "answers": [
+        "Comment il s’appelle ?",
+        "Comment s’appelle-t-il ?",
+        "Il s’appelle comment ?"
+      ],
+      "rule": "В вопросе об имени с [[il]] употребляйте [[s’appelle]]."
+    },
+    {
+      "from": "Vous avez les enfants ?",
+      "answers": [
+        "Vous avez des enfants ?",
+        "Est-ce que vous avez des enfants ?",
+        "Avez-vous des enfants ?"
+      ],
+      "rule": "В вопросе о наличии детей употребляйте [[des enfants]]."
+    },
+    {
+      "from": "Je ne vous…",
+      "answers": [
+        "Je ne veux pas."
+      ],
+      "rule": "«Я не хочу» — [[je ne veux pas]]. С [[je]] форма глагола — [[veux]]."
+    },
+    {
+      "from": "j’ai le petit-déjeuner",
+      "answers": [
+        "je prends le petit-déjeuner"
+      ],
+      "rule": "«Завтракать» — [[prendre le petit-déjeuner]]. С [[je]] — [[je prends]]."
+    },
+    {
+      "from": "quand (без носового звука)",
+      "answers": [
+        "quand [kɑ̃]"
+      ],
+      "rule": "В [[quand]] произносится носовой [ɑ̃]. Отдельно слово звучит [kɑ̃]."
+    }
+  ],
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправьте фразы и закрепите правило",
+      "instruction": "Найдите ошибку и перепишите правильно. В задании о произношении выберите верную запись. Пометка «Тренировка» обозначает дополнительные фразы.",
+      "items": [
+        {
+          "q": "Rien d’une spéciale. (Ничего особенного.)",
+          "answers": [
+            "Rien de spécial."
+          ]
+        },
+        {
+          "q": "Comment vous vous appelle ? (Как вас зовут? Сохраните порядок слов.)",
+          "answers": [
+            "Comment vous vous appelez ?"
+          ]
+        },
+        {
+          "q": "Comment il l’appelle ? (Как его зовут? Сохраните порядок слов.)",
+          "answers": [
+            "Comment il s’appelle ?"
+          ]
+        },
+        {
+          "q": "Vous avez les enfants ? (У вас есть дети? Сохраните порядок слов.)",
+          "answers": [
+            "Vous avez des enfants ?"
+          ]
+        },
+        {
+          "q": "Je ne vous… (Я не хочу.)",
+          "answers": [
+            "Je ne veux pas."
+          ]
+        },
+        {
+          "q": "j’ai le petit-déjeuner (Я завтракаю.)",
+          "answers": [
+            "je prends le petit-déjeuner"
+          ]
+        },
+        {
+          "q": "quand (без носового звука). Выберите верную запись произношения отдельно произнесённого слова.",
+          "answers": [
+            "quand [kɑ̃]"
+          ],
+          "options": [
+            "quand [kan]",
+            "quand [kɑ̃]",
+            "quand [kand]"
+          ]
+        },
+        {
+          "q": "Тренировка. Tu prends le petit-déjeuner ? — Non, je ne veut pas. (Перепишите весь ответ.)",
+          "answers": [
+            "Non, je ne veux pas."
+          ]
+        },
+        {
+          "q": "Тренировка. À huit heures, nous avons le petit-déjeuner. (В восемь часов мы завтракаем.)",
+          "answers": [
+            "À huit heures, nous prenons le petit-déjeuner."
+          ]
+        },
+        {
+          "q": "Тренировка. Vous vous appellent comment ? (Сохраните порядок слов.)",
+          "answers": [
+            "Vous vous appelez comment ?"
+          ]
+        },
+        {
+          "q": "Тренировка. Elle l’appelle comment ? (Как её зовут? Сохраните порядок слов.)",
+          "answers": [
+            "Elle s’appelle comment ?"
+          ]
+        },
+        {
+          "q": "Тренировка. Est-ce qu’il a les enfants ? (У него есть дети? Сохраните форму вопроса.)",
+          "answers": [
+            "Est-ce qu’il a des enfants ?"
+          ]
+        },
+        {
+          "q": "Тренировка. Tu fais quoi ? — Rien de spéciale. (Перепишите ответ.)",
+          "answers": [
+            "Rien de spécial."
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Вопросы для знакомства",
+    "instruction": "Напишите шесть вопросов для знакомства с новым человеком. Используйте разные способы задавать вопросы и отправьте работу преподавателю.",
+    "prompts": [
+      "Узнайте, как зовут собеседника.",
+      "Спросите, где он живёт.",
+      "Спросите, есть ли у него дети.",
+      "Одним вопросом уточните, когда он обедает и когда ужинает.",
+      "Спросите, что он ест на завтрак.",
+      "Узнайте, ходит ли он в ресторан."
+    ]
+  },
+  "final": {
+    "title": "Знакомство в ресторане",
+    "paragraphs": [
+      "Nous déjeunons {{0}} restaurant. Je parle avec mon voisin. « Comment vous {{1}} ? Vous {{2}} où ? » Il répond : « Je m’appelle Pierre et j’habite {{3}} Paris. » Il me demande : « Et vous, {{4}} vous avez {{5}} enfants ? » Je réponds : « Oui, j’ai un {{6}}. »",
+      "Nous parlons de nos repas. « Qu’est-ce que vous {{7}} au petit-déjeuner ? » Je réponds : « Pour le {{8}}, je prends des {{9}}. » Je lui demande : « À {{10}} heure {{11}}-vous ? » Il répond : « À midi. Et je {{12}} {{13}} huit heures {{14}}. »",
+      "Il me demande : « Vous {{15}} des {{16}} pour le déjeuner ? » Je réponds : « Oui, et je {{17}} aussi un peu de {{18}}. Aujourd’hui, je ne {{19}} pas d’œufs pour le déjeuner. »"
+    ],
+    "gaps": [
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "à le",
+          "aux"
+        ]
+      },
+      {
+        "answer": "vous appelez",
+        "options": [
+          "vous appelle",
+          "vous appelez",
+          "s’appelez"
+        ]
+      },
+      {
+        "answer": "habitez",
+        "options": [
+          "habite",
+          "habitent",
+          "habitez"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "au",
+          "aux"
+        ]
+      },
+      {
+        "answer": "est-ce que",
+        "options": [
+          "est-ce qu’",
+          "est-ce que",
+          "est-ce"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "d’",
+          "un",
+          "des"
+        ]
+      },
+      {
+        "answer": "enfant",
+        "options": [
+          "enfants",
+          "enfant",
+          "œufs"
+        ]
+      },
+      {
+        "answer": "prenez",
+        "options": [
+          "prends",
+          "prenez",
+          "prend"
+        ]
+      },
+      {
+        "answer": "petit-déjeuner",
+        "options": [
+          "petit-déjeunez",
+          "déjeunez",
+          "petit-déjeuner"
+        ]
+      },
+      {
+        "answer": "œufs",
+        "options": [
+          "œuf",
+          "œufs",
+          "fromage"
+        ]
+      },
+      {
+        "answer": "quelle",
+        "options": [
+          "quel",
+          "quelle",
+          "quelles"
+        ]
+      },
+      {
+        "answer": "déjeunez",
+        "options": [
+          "déjeunes",
+          "déjeunons",
+          "déjeunez"
+        ]
+      },
+      {
+        "answer": "dîne",
+        "options": [
+          "dîne",
+          "dînez",
+          "dînons"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "dans",
+          "à",
+          "au"
+        ]
+      },
+      {
+        "answer": "du soir",
+        "options": [
+          "soir",
+          "le soir",
+          "du soir"
+        ]
+      },
+      {
+        "answer": "mangez",
+        "options": [
+          "mangez",
+          "mange",
+          "mangeons"
+        ]
+      },
+      {
+        "answer": "fruits",
+        "options": [
+          "fruit",
+          "œuf",
+          "fruits"
+        ]
+      },
+      {
+        "answer": "voudrais",
+        "options": [
+          "voudrait",
+          "voudriez",
+          "voudrais"
+        ]
+      },
+      {
+        "answer": "fromage",
+        "options": [
+          "fromage",
+          "œuf",
+          "petit-déjeunez"
+        ]
+      },
+      {
+        "answer": "veux",
+        "options": [
+          "veut",
+          "veux",
+          "voudrait"
+        ]
+      }
+    ]
+  }
+}

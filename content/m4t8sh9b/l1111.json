@@ -1,0 +1,2148 @@
+{
+  "id": "l1111",
+  "date": "11 ноября",
+  "title": "На связи с Home+",
+  "subtitle": "Передайте сообщение по телефону и разберитесь в управлении умным домом.",
+  "book": "Dossier 3 · Leçon 1 · с. 60–61",
+  "art": "phone",
+  "vocab": [
+    [
+      "un appel",
+      "телефонный звонок"
+    ],
+    [
+      "décrocher",
+      "снять трубку"
+    ],
+    [
+      "la personne qui appelle",
+      "тот, кто звонит"
+    ],
+    [
+      "la personne qui reçoit l’appel",
+      "тот, кто принимает звонок"
+    ],
+    [
+      "joindre quelqu’un",
+      "связаться с кем-либо"
+    ],
+    [
+      "être indisponible",
+      "быть недоступным"
+    ],
+    [
+      "la messagerie",
+      "голосовая почта"
+    ],
+    [
+      "un message d’accueil",
+      "приветствие на автоответчике"
+    ],
+    [
+      "laisser un message",
+      "оставить сообщение"
+    ],
+    [
+      "rappeler",
+      "перезвонить"
+    ],
+    [
+      "une maison connectée",
+      "умный дом"
+    ],
+    [
+      "une notice d’utilisation",
+      "инструкция по использованию"
+    ],
+    [
+      "piloter à distance",
+      "управлять на расстоянии"
+    ],
+    [
+      "une commande générale sans fil",
+      "беспроводной пульт общего управления"
+    ],
+    [
+      "une prise de courant connectée",
+      "умная розетка"
+    ],
+    [
+      "un interrupteur",
+      "выключатель"
+    ],
+    [
+      "une application",
+      "приложение"
+    ],
+    [
+      "une touche",
+      "кнопка, клавиша"
+    ],
+    [
+      "un éclairage",
+      "освещение"
+    ],
+    [
+      "un volet roulant",
+      "рольставня"
+    ],
+    [
+      "le chauffage",
+      "отопление"
+    ],
+    [
+      "allumer la lumière",
+      "включить свет"
+    ],
+    [
+      "éteindre la lumière",
+      "выключить свет"
+    ],
+    [
+      "lancer un scénario",
+      "запустить сценарий"
+    ],
+    [
+      "brancher un appareil",
+      "подключить прибор к сети"
+    ],
+    [
+      "configurer un appareil",
+      "настроить прибор"
+    ],
+    [
+      "régler le chauffage",
+      "настроить отопление"
+    ],
+    [
+      "appuyer sur une touche",
+      "нажать на клавишу"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "c4",
+      "title": "Глаголы и предметы Home+",
+      "instruction": "Подберите синоним или противоположное действие. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "contrôler (à distance) = ___",
+          "answers": [
+            "piloter"
+          ],
+          "options": [
+            "piloter",
+            "configurer",
+            "fermer"
+          ],
+          "hint": "управлять (на расстоянии)"
+        },
+        {
+          "q": "allumer ≠ ___",
+          "answers": [
+            "éteindre"
+          ],
+          "options": [
+            "fermer",
+            "éteindre",
+            "piloter"
+          ],
+          "hint": "включить ≠ …"
+        },
+        {
+          "q": "ouvrir ≠ ___",
+          "answers": [
+            "fermer"
+          ],
+          "options": [
+            "éteindre",
+            "configurer",
+            "fermer"
+          ],
+          "hint": "открыть ≠ …"
+        },
+        {
+          "q": "paramétrer = ___",
+          "answers": [
+            "configurer"
+          ],
+          "options": [
+            "configurer",
+            "piloter",
+            "éteindre"
+          ],
+          "hint": "настроить"
+        },
+        {
+          "q": "___ = une lumière / une lampe",
+          "answers": [
+            "un éclairage"
+          ],
+          "options": [
+            "une touche",
+            "un éclairage",
+            "une appli"
+          ],
+          "hint": "освещение = свет / лампа"
+        },
+        {
+          "q": "une application = ___",
+          "answers": [
+            "une appli"
+          ],
+          "options": [
+            "une appli",
+            "une touche",
+            "un éclairage"
+          ],
+          "hint": "приложение"
+        },
+        {
+          "q": "un bouton = ___",
+          "answers": [
+            "une touche"
+          ],
+          "options": [
+            "un éclairage",
+            "une appli",
+            "une touche"
+          ],
+          "hint": "кнопка"
+        },
+        {
+          "q": "Переведите фразу: Я звоню по поводу умного дома.",
+          "answers": [
+            "J’appelle au sujet de la maison connectée."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я звоню по поводу умного дома.",
+          "answers": [
+            "J’appelle au sujet de la maison connectée."
+          ],
+          "pieces": [
+            "J’appelle",
+            "au",
+            "sujet",
+            "de",
+            "la",
+            "maison",
+            "connectée."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Вы можете снять трубку?",
+          "answers": [
+            "Pouvez-vous décrocher ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "title": "Действия с приборами",
+      "instruction": "Вставьте глагол, подходящий к действию и лицу. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+      "items": [
+        {
+          "q": "Pour allumer la lampe, ___ sur l'interrupteur. (impératif, vous)",
+          "answers": [
+            "appuyez"
+          ],
+          "hint": "Чтобы включить лампу, нажмите на выключатель."
+        },
+        {
+          "q": "Avant d'utiliser l'appareil, il faut ___ la prise.",
+          "answers": [
+            "brancher"
+          ],
+          "hint": "Перед использованием прибора нужно включить вилку в розетку."
+        },
+        {
+          "q": "Vous pouvez ___ le chauffage à 19 degrés.",
+          "answers": [
+            "régler"
+          ],
+          "hint": "Вы можете настроить отопление на 19 градусов."
+        },
+        {
+          "q": "Avec l'appli, on ___ le scénario « Départ » depuis son smartphone.",
+          "answers": [
+            "lance"
+          ],
+          "hint": "С приложением сценарий «Уход» запускают со смартфона."
+        },
+        {
+          "q": "Dans l'appli, ils ___ le scénario « Arrivée » comme ils veulent.",
+          "answers": [
+            "configurent"
+          ],
+          "hint": "В приложении они настраивают сценарий «Приход» как хотят."
+        },
+        {
+          "q": "Quand j'entre dans la pièce, j'___ la lumière.",
+          "answers": [
+            "allume"
+          ],
+          "hint": "Когда я вхожу в комнату, я включаю свет."
+        },
+        {
+          "q": "Соберите фразу: Вы можете снять трубку?",
+          "answers": [
+            "Pouvez-vous décrocher ?"
+          ],
+          "pieces": [
+            "Pouvez-vous",
+            "décrocher",
+            "?"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Кто звонит?",
+          "answers": [
+            "Qui est la personne qui appelle ?"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Кто звонит?",
+          "answers": [
+            "Qui est la personne qui appelle ?"
+          ],
+          "pieces": [
+            "Qui",
+            "est",
+            "la",
+            "personne",
+            "qui",
+            "appelle",
+            "?"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Кто принимает звонок?",
+          "answers": [
+            "Qui est la personne qui reçoit l’appel ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов; возможны другие корректные формулировки.",
+      "items": [
+        {
+          "q": "Я звоню по поводу умного дома.",
+          "answers": [
+            "J’appelle au sujet de la maison connectée."
+          ]
+        },
+        {
+          "q": "Вы можете снять трубку?",
+          "answers": [
+            "Pouvez-vous décrocher ?"
+          ]
+        },
+        {
+          "q": "Кто звонит?",
+          "answers": [
+            "Qui est la personne qui appelle ?"
+          ]
+        },
+        {
+          "q": "Кто принимает звонок?",
+          "answers": [
+            "Qui est la personne qui reçoit l’appel ?"
+          ]
+        },
+        {
+          "q": "Я хотел(а) бы связаться с техником.",
+          "answers": [
+            "Je voudrais joindre le technicien."
+          ]
+        },
+        {
+          "q": "Сейчас он недоступен.",
+          "answers": [
+            "Il est indisponible pour le moment."
+          ]
+        },
+        {
+          "q": "Я попал(а) на голосовую почту.",
+          "answers": [
+            "Je suis tombé sur la messagerie."
+          ]
+        },
+        {
+          "q": "Я прослушал(а) приветствие автоответчика.",
+          "answers": [
+            "J’ai écouté le message d’accueil."
+          ]
+        },
+        {
+          "q": "Можно оставить сообщение?",
+          "answers": [
+            "Est-ce que je peux laisser un message ?"
+          ]
+        },
+        {
+          "q": "Я перезвоню завтра.",
+          "answers": [
+            "Je rappellerai demain."
+          ]
+        },
+        {
+          "q": "Где инструкция по использованию?",
+          "answers": [
+            "Où est la notice d’utilisation ?"
+          ]
+        },
+        {
+          "q": "Я хочу управлять светом на расстоянии.",
+          "answers": [
+            "Je veux piloter la lumière à distance."
+          ]
+        },
+        {
+          "q": "Беспроводной пульт не работает.",
+          "answers": [
+            "La commande générale sans fil ne fonctionne pas."
+          ]
+        },
+        {
+          "q": "Подключите лампу к умной розетке.",
+          "answers": [
+            "Branchez la lampe sur la prise de courant connectée."
+          ]
+        },
+        {
+          "q": "Выключатель находится возле двери.",
+          "answers": [
+            "L’interrupteur se trouve près de la porte."
+          ]
+        },
+        {
+          "q": "Откройте приложение на телефоне.",
+          "answers": [
+            "Ouvrez l’application sur votre téléphone."
+          ]
+        },
+        {
+          "q": "Нажмите на нижнюю кнопку.",
+          "answers": [
+            "Appuyez sur la touche du bas."
+          ]
+        },
+        {
+          "q": "Вы можете выключить свет?",
+          "answers": [
+            "Pouvez-vous éteindre la lumière ?"
+          ]
+        },
+        {
+          "q": "Рольставни закрываются, когда я запускаю сценарий.",
+          "answers": [
+            "Les volets roulants se ferment quand je lance un scénario."
+          ]
+        },
+        {
+          "q": "Нужно подключить прибор к сети.",
+          "answers": [
+            "Il faut brancher l’appareil."
+          ]
+        },
+        {
+          "q": "Помогите мне настроить отопление.",
+          "answers": [
+            "Aidez-moi à régler le chauffage."
+          ]
+        },
+        {
+          "q": "Сначала нужно настроить прибор.",
+          "answers": [
+            "Il faut d’abord configurer l’appareil."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Я звоню по поводу умного дома.",
+          "answers": [
+            "J’appelle au sujet de la maison connectée."
+          ],
+          "pieces": [
+            "J’appelle",
+            "au",
+            "sujet",
+            "de",
+            "la",
+            "maison",
+            "connectée."
+          ]
+        },
+        {
+          "q": "Вы можете снять трубку?",
+          "answers": [
+            "Pouvez-vous décrocher ?"
+          ],
+          "pieces": [
+            "Pouvez-vous",
+            "décrocher",
+            "?"
+          ]
+        },
+        {
+          "q": "Кто звонит?",
+          "answers": [
+            "Qui est la personne qui appelle ?"
+          ],
+          "pieces": [
+            "Qui",
+            "est",
+            "la",
+            "personne",
+            "qui",
+            "appelle",
+            "?"
+          ]
+        },
+        {
+          "q": "Кто принимает звонок?",
+          "answers": [
+            "Qui est la personne qui reçoit l’appel ?"
+          ],
+          "pieces": [
+            "Qui est",
+            "la personne",
+            "qui reçoit",
+            "l’appel ?"
+          ]
+        },
+        {
+          "q": "Я хотел(а) бы связаться с техником.",
+          "answers": [
+            "Je voudrais joindre le technicien."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "joindre",
+            "le",
+            "technicien."
+          ]
+        },
+        {
+          "q": "Сейчас он недоступен.",
+          "answers": [
+            "Il est indisponible pour le moment."
+          ],
+          "pieces": [
+            "Il",
+            "est",
+            "indisponible",
+            "pour",
+            "le",
+            "moment."
+          ]
+        },
+        {
+          "q": "Я попал(а) на голосовую почту.",
+          "answers": [
+            "Je suis tombé sur la messagerie."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "tombé",
+            "sur",
+            "la",
+            "messagerie."
+          ]
+        },
+        {
+          "q": "Я прослушал(а) приветствие автоответчика.",
+          "answers": [
+            "J’ai écouté le message d’accueil."
+          ],
+          "pieces": [
+            "J’ai",
+            "écouté",
+            "le",
+            "message",
+            "d’accueil."
+          ]
+        },
+        {
+          "q": "Можно оставить сообщение?",
+          "answers": [
+            "Est-ce que je peux laisser un message ?"
+          ],
+          "pieces": [
+            "Est-ce que",
+            "je peux",
+            "laisser un",
+            "message ?"
+          ]
+        },
+        {
+          "q": "Я перезвоню завтра.",
+          "answers": [
+            "Je rappellerai demain."
+          ],
+          "pieces": [
+            "Je",
+            "rappellerai",
+            "demain."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "appel",
+      "title": "Телефонные формулы",
+      "rules": [
+        "Назовите себя после Bonjour, c’est… Формула C’est de la part de qui ? помогает узнать имя собеседника.",
+        "Чтобы попросить подождать, скажите Ne quittez pas. Для подтверждения получения сообщения подходит J’ai bien eu votre message."
+      ],
+      "examples": [
+        [
+          "Bonjour, c’est Claire Raynault.",
+          "Здравствуйте, это Клер Рейно."
+        ],
+        [
+          "C’est de la part de qui ?",
+          "Как вас представить?"
+        ],
+        [
+          "Ne quittez pas. Je vous mets en attente.",
+          "Оставайтесь на линии. Я переведу звонок в режим ожидания."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "c1",
+          "title": "Кто произносит реплику",
+          "instruction": "Определите роль говорящего в телефонном разговоре. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "C'est de la part de qui ?",
+              "answers": [
+                "Принимающий звонок"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Как вас представить?"
+            },
+            {
+              "q": "Pourriez-vous lui transmettre un message ?",
+              "answers": [
+                "Звонящий"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Не могли бы вы передать ему сообщение?"
+            },
+            {
+              "q": "Ne quittez pas, je vous le passe.",
+              "answers": [
+                "Принимающий звонок"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Не кладите трубку, соединяю."
+            },
+            {
+              "q": "Vous êtes bien sur la messagerie de Pierre Laroche.",
+              "answers": [
+                "Принимающий звонок"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Вы попали на автоответчик Пьера Лароша. (сообщение на автоответчике того, кому звонят)"
+            },
+            {
+              "q": "Je vous laisse mon numéro de portable.",
+              "answers": [
+                "Звонящий"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Оставляю вам свой мобильный номер."
+            },
+            {
+              "q": "Il ne peut pas vous parler pour le moment.",
+              "answers": [
+                "Принимающий звонок"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Он сейчас не может с вами говорить."
+            },
+            {
+              "q": "Vous avez de quoi noter ?",
+              "answers": [
+                "Принимающий звонок"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Вам есть чем записать?"
+            },
+            {
+              "q": "Je cherche à joindre monsieur Laroche.",
+              "answers": [
+                "Звонящий"
+              ],
+              "options": [
+                "Звонящий",
+                "Принимающий звонок"
+              ],
+              "hint": "Я пытаюсь связаться с месье Ларошем."
+            },
+            {
+              "q": "Переведите фразу: Алло, это служба Home+.",
+              "answers": [
+                "Bonjour, c’est le service Home+."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Bonjour, ___ le service Home+.",
+              "answers": [
+                "c’est"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rappel",
+          "title": "Обратный звонок",
+          "instruction": "Переведите телефонную реплику. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Он вам перезвонит, как только сможет.",
+              "answers": [
+                "Il vous rappellera dès que possible."
+              ]
+            },
+            {
+              "q": "Соберите фразу: Алло, это служба Home+.",
+              "answers": [
+                "Bonjour, c’est le service Home+."
+              ],
+              "pieces": [
+                "Bonjour,",
+                "c’est",
+                "le",
+                "service",
+                "Home+."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Кто звонит?",
+              "answers": [
+                "C’est de la part de qui ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: C’est ___ ?",
+              "answers": [
+                "de la part de qui"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Кто звонит?",
+              "answers": [
+                "C’est de la part de qui ?"
+              ],
+              "pieces": [
+                "C’est",
+                "de",
+                "la",
+                "part",
+                "de",
+                "qui",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Не кладите трубку.",
+              "answers": [
+                "Ne quittez pas."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___.",
+              "answers": [
+                "Ne quittez pas"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Не кладите трубку.",
+              "answers": [
+                "Ne quittez pas."
+              ],
+              "pieces": [
+                "Ne",
+                "quittez",
+                "pas."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я получил(а) ваше сообщение.",
+              "answers": [
+                "J’ai bien eu votre message."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’ai ___ votre message.",
+              "answers": [
+                "bien eu"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Начните с [[Bonjour, c’est…]]. Чтобы узнать, кто звонит: C’est de la part de qui ? Чтобы попросить подождать: Ne quittez pas.\n\nНазовите себя после Bonjour, c’est… Формула C’est de la part de qui ? помогает узнать имя собеседника. Чтобы попросить подождать, скажите Ne quittez pas. Для подтверждения получения сообщения подходит J’ai bien eu votre message.",
+          "examples": [
+            [
+              "Bonjour, [[c’est]] le service Home+.",
+              "Алло, это служба Home+."
+            ],
+            [
+              "C’est [[de la part de qui]] ?",
+              "Кто звонит?"
+            ],
+            [
+              "[[Ne quittez pas]].",
+              "Не кладите трубку."
+            ],
+            [
+              "J’ai [[bien eu]] votre message.",
+              "Я получил(а) ваше сообщение."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Rappeler и joindre присоединяют человека без à: rappeler quelqu’un, joindre quelqu’un. В формуле c’est de la part de qui слово de повторяется как часть выражения.",
+          "examples": [
+            [
+              "Je vais [[vous rappeler]].",
+              "Я вам перезвоню."
+            ],
+            [
+              "Je voudrais [[joindre le technicien]].",
+              "Я хотел(а) бы связаться с техником."
+            ],
+            [
+              "Est-ce que je peux [[laisser un message]] ?",
+              "Можно оставить сообщение?"
+            ],
+            [
+              "Elle est [[indisponible]] pour le moment.",
+              "Сейчас она недоступна."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "pronoms",
+      "title": "Два местоимения рядом",
+      "rules": [
+        "Перед глаголом me, te, nous, vous предшествуют le, la, les.",
+        "Le, la, les стоят перед lui и leur. Перед инфинитивом оба местоимения относятся к нему."
+      ],
+      "examples": [
+        [
+          "Je vous le passe.",
+          "Соединяю вас с ним."
+        ],
+        [
+          "Je le lui transmets.",
+          "Я передаю ему это."
+        ],
+        [
+          "Il peut me rappeler pour me le confirmer ?",
+          "Он может перезвонить и подтвердить мне это?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "deux-pronoms",
+          "title": "Передача сообщения",
+          "instruction": "Переведите фразу, сохраняя порядок местоимений. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Не кладите трубку, я вас с ним соединяю.",
+              "answers": [
+                "Ne quittez pas, je vous le passe."
+              ]
+            },
+            {
+              "q": "Может ли он мне перезвонить, чтобы это подтвердить?",
+              "answers": [
+                "Peut-il me rappeler pour me le confirmer ?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Вы мне это объясняете.",
+              "answers": [
+                "Vous me l’expliquez."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Vous ___.",
+              "answers": [
+                "me l’expliquez"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вы мне это объясняете.",
+              "answers": [
+                "Vous me l’expliquez."
+              ],
+              "pieces": [
+                "Vous",
+                "me",
+                "l’expliquez."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я отправляю ему инструкцию.",
+              "answers": [
+                "Je la lui envoie."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___.",
+              "answers": [
+                "la lui envoie"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я отправляю ему инструкцию.",
+              "answers": [
+                "Je la lui envoie."
+              ],
+              "pieces": [
+                "Je",
+                "la",
+                "lui",
+                "envoie."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы им её передаём.",
+              "answers": [
+                "Nous la leur transmettons."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous ___.",
+              "answers": [
+                "la leur transmettons"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Перед спрягаемым глаголом: me/te/se/nous/vous, затем le/la/les, затем lui/leur, затем y, затем en. Местоимения перед инфинитивом относятся к этому инфинитиву.\n\nПеред глаголом me, te, nous, vous предшествуют le, la, les. Le, la, les стоят перед lui и leur. Перед инфинитивом оба местоимения относятся к нему.",
+          "examples": [
+            [
+              "Vous [[me l’expliquez]].",
+              "Вы мне это объясняете."
+            ],
+            [
+              "Je [[la lui envoie]].",
+              "Я отправляю ему инструкцию."
+            ],
+            [
+              "Nous [[la leur transmettons]].",
+              "Мы им её передаём."
+            ],
+            [
+              "Pouvez-vous [[me l’envoyer]] ?",
+              "Вы можете мне её отправить?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "В утвердительном повелительном наклонении порядок другой: donnez-le-moi. Не переносите его в обычное предложение: vous me le donnez. Перед гласной le/la превращаются в l’.",
+          "examples": [
+            [
+              "Donnez-[[le-moi]].",
+              "Дайте мне это."
+            ],
+            [
+              "Je vais [[le leur montrer]].",
+              "Я собираюсь им это показать."
+            ],
+            [
+              "Il [[nous les explique]].",
+              "Он нам их объясняет."
+            ],
+            [
+              "Je ne [[le lui donne]] pas.",
+              "Я ему это не даю."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "demande",
+      "title": "Conditionnel в телефонной просьбе",
+      "rules": [
+        "Je souhaiterais и j’aurais besoin de обозначают вежливую просьбу.",
+        "Pourriez-vous вводит просьбу к собеседнику. Следующий глагол стоит в инфинитиве."
+      ],
+      "examples": [
+        [
+          "Je souhaiterais parler à monsieur Laroche.",
+          "Я хотела бы поговорить с господином Ларошем."
+        ],
+        [
+          "Pourriez-vous lui transmettre un message ?",
+          "Не могли бы вы передать ему сообщение?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "demande-tel",
+          "title": "Просьба по телефону",
+          "instruction": "Переведите просьбу в conditionnel. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Не могли бы вы передать ему сообщение от меня?",
+              "answers": [
+                "Pourriez-vous lui transmettre un message de ma part ?"
+              ]
+            },
+            {
+              "q": "Я хотела бы перенести нашу встречу на пятницу.",
+              "answers": [
+                "Je voudrais décaler notre rendez-vous à vendredi.",
+                "Je voudrais reporter notre rendez-vous à vendredi."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я хотел(а) бы получить смету.",
+              "answers": [
+                "Je voudrais obtenir un devis."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ obtenir un devis.",
+              "answers": [
+                "voudrais"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я хотел(а) бы получить смету.",
+              "answers": [
+                "Je voudrais obtenir un devis."
+              ],
+              "pieces": [
+                "Je",
+                "voudrais",
+                "obtenir",
+                "un",
+                "devis."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я хотел(а) бы поговорить с мастером.",
+              "answers": [
+                "Je souhaiterais parler au technicien."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ parler au technicien.",
+              "answers": [
+                "souhaiterais"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я хотел(а) бы поговорить с мастером.",
+              "answers": [
+                "Je souhaiterais parler au technicien."
+              ],
+              "pieces": [
+                "Je",
+                "souhaiterais",
+                "parler",
+                "au",
+                "technicien."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мне нужна была бы помощь.",
+              "answers": [
+                "J’aurais besoin d’aide."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’___aide.",
+              "answers": [
+                "aurais besoin d’"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Вежливый conditionnel: [[je voudrais / je souhaiterais / j’aurais besoin de / pourriez-vous]]. После pouvoir и souhaiter — инфинитив, после avoir besoin — de + инфинитив.\n\nJe souhaiterais и j’aurais besoin de обозначают вежливую просьбу. Pourriez-vous вводит просьбу к собеседнику. Следующий глагол стоит в инфинитиве.",
+          "examples": [
+            [
+              "Je [[voudrais]] obtenir un devis.",
+              "Я хотел(а) бы получить смету."
+            ],
+            [
+              "Je [[souhaiterais]] parler au technicien.",
+              "Я хотел(а) бы поговорить с мастером."
+            ],
+            [
+              "J’[[aurais besoin d’]]aide.",
+              "Мне нужна была бы помощь."
+            ],
+            [
+              "[[Pourriez-vous]] rappeler ?",
+              "Вы могли бы перезвонить?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Conditionnel смягчает просьбу, но не меняет управление глагола. Возможные неправильные основы: pourr-, voudr-, aur-, ser-.",
+          "examples": [
+            [
+              "[[Serait-il]] possible de convenir d’un rendez-vous ?",
+              "Можно было бы назначить встречу?"
+            ],
+            [
+              "Pourriez-vous [[envoyer]] la notice ?",
+              "Вы могли бы отправить инструкцию?"
+            ],
+            [
+              "J’aurais besoin [[de vérifier]] la prise.",
+              "Мне нужно было бы проверить розетку."
+            ],
+            [
+              "Nous [[voudrions]] isoler la toiture.",
+              "Мы хотели бы утеплить крышу."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "gerondif",
+      "title": "Gérondif в инструкции",
+      "rules": [
+        "En + participe présent показывает, как выполняется действие. У обоих действий одно подлежащее.",
+        "Для регулярных форм замените -ons формы nous на -ant. Особые формы — étant, ayant, sachant."
+      ],
+      "examples": [
+        [
+          "En appuyant sur la touche du bas, vous lancez le scénario.",
+          "Вы запускаете сценарий нажатием нижней кнопки."
+        ],
+        [
+          "On peut réduire le chauffage en quittant la maison.",
+          "Уходя из дома, можно убавить отопление."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "en-appuyant",
+          "title": "Как запустить сценарий",
+          "instruction": "Переведите фразу с gérondif. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Нажав на кнопку, вы запускаете сценарий.",
+              "answers": [
+                "En appuyant sur la touche, vous lancez le scénario.",
+                "En appuyant sur le bouton, vous lancez le scénario."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я выключаю свет, нажимая на кнопку.",
+              "answers": [
+                "J’éteins la lumière en appuyant sur la touche."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’éteins la lumière ___ sur la touche.",
+              "answers": [
+                "en appuyant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я выключаю свет, нажимая на кнопку.",
+              "answers": [
+                "J’éteins la lumière en appuyant sur la touche."
+              ],
+              "pieces": [
+                "J’éteins la",
+                "lumière en",
+                "appuyant sur",
+                "la touche."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Она открывает дверь, используя приложение.",
+              "answers": [
+                "Elle ouvre la porte en utilisant l’application."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Elle ouvre la porte ___ l’application.",
+              "answers": [
+                "en utilisant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Она открывает дверь, используя приложение.",
+              "answers": [
+                "Elle ouvre la porte en utilisant l’application."
+              ],
+              "pieces": [
+                "Elle",
+                "ouvre",
+                "la",
+                "porte",
+                "en",
+                "utilisant",
+                "l’application."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы настраиваем прибор, читая инструкцию.",
+              "answers": [
+                "Nous configurons l’appareil en lisant la notice."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous configurons l’appareil ___ la notice.",
+              "answers": [
+                "en lisant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы настраиваем прибор, читая инструкцию.",
+              "answers": [
+                "Nous configurons l’appareil en lisant la notice."
+              ],
+              "pieces": [
+                "Nous",
+                "configurons",
+                "l’appareil",
+                "en",
+                "lisant",
+                "la",
+                "notice."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "connectant",
+          "title": "Gérondif по форме nous",
+          "instruction": "Впишите participe présent. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "En ___ l’appli à la commande, vous pouvez créer un scénario. (connecter)",
+              "answers": [
+                "connectant"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он отвечает, улыбаясь.",
+              "answers": [
+                "Il répond en souriant."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il répond ___.",
+              "answers": [
+                "en souriant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он отвечает, улыбаясь.",
+              "answers": [
+                "Il répond en souriant."
+              ],
+              "pieces": [
+                "Il",
+                "répond",
+                "en",
+                "souriant."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Зная код, вы можете войти.",
+              "answers": [
+                "En sachant le code, vous pouvez entrer."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ le code, vous pouvez entrer.",
+              "answers": [
+                "En sachant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Зная код, вы можете войти.",
+              "answers": [
+                "En sachant le code, vous pouvez entrer."
+              ],
+              "pieces": [
+                "En",
+                "sachant",
+                "le",
+                "code,",
+                "vous",
+                "pouvez",
+                "entrer."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Будучи внимательным, он избегает ошибок.",
+              "answers": [
+                "En étant attentif, il évite les erreurs."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ attentif, il évite les erreurs.",
+              "answers": [
+                "En étant"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Будучи внимательным, он избегает ошибок.",
+              "answers": [
+                "En étant attentif, il évite les erreurs."
+              ],
+              "pieces": [
+                "En",
+                "étant",
+                "attentif,",
+                "il",
+                "évite",
+                "les",
+                "erreurs."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Gérondif: [[en + participe présent]]. Часто показывает способ или одновременное действие. Подлежащее у двух действий одно. Для обычных форм: nous -ons → -ant.\n\nEn + participe présent показывает, как выполняется действие. У обоих действий одно подлежащее. Для регулярных форм замените -ons формы nous на -ant. Особые формы — étant, ayant, sachant.",
+          "examples": [
+            [
+              "J’éteins la lumière [[en appuyant]] sur la touche.",
+              "Я выключаю свет, нажимая на кнопку."
+            ],
+            [
+              "Elle ouvre la porte [[en utilisant]] l’application.",
+              "Она открывает дверь, используя приложение."
+            ],
+            [
+              "Nous configurons l’appareil [[en lisant]] la notice.",
+              "Мы настраиваем прибор, читая инструкцию."
+            ],
+            [
+              "Il répond [[en souriant]].",
+              "Он отвечает, улыбаясь."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Исключения в основе: être → étant, avoir → ayant, savoir → sachant. Не путайте en с предлогом перед материалом: en bois не gérondif.",
+          "examples": [
+            [
+              "[[En sachant]] le code, vous pouvez entrer.",
+              "Зная код, вы можете войти."
+            ],
+            [
+              "[[En étant]] attentif, il évite les erreurs.",
+              "Будучи внимательным, он избегает ошибок."
+            ],
+            [
+              "[[En ayant]] un plan, nous gagnons du temps.",
+              "Имея план, мы экономим время."
+            ],
+            [
+              "Vous vérifiez le scénario [[en branchant]] la lampe.",
+              "Вы проверяете сценарий, подключая лампу."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "eteindre",
+      "title": "Спряжение éteindre",
+      "rules": [
+        "В единственном числе формы éteins, éteins, éteint.",
+        "Во множественном числе появляется -gn-: éteignons, éteignez, éteignent. Причастие — éteint."
+      ],
+      "examples": [
+        [
+          "Nous éteignons le chauffage.",
+          "Мы выключаем отопление."
+        ],
+        [
+          "J’ai éteint la lumière.",
+          "Я выключила свет."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "m1",
+          "title": "Выключить свет и отопление",
+          "instruction": "Поставьте éteindre в нужную форму. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Avant de partir, nous ___ toujours le chauffage. (présent)",
+              "answers": [
+                "éteignons"
+              ],
+              "hint": "Перед уходом мы всегда выключаем отопление."
+            },
+            {
+              "q": "Tu as ___ la lumière dans la cuisine ?",
+              "answers": [
+                "éteint"
+              ],
+              "hint": "Ты выключила свет на кухне?"
+            },
+            {
+              "q": "Vous ___ l'appareil en appuyant sur ce bouton. (présent)",
+              "answers": [
+                "éteignez"
+              ],
+              "hint": "Вы выключаете прибор, нажав на эту кнопку."
+            },
+            {
+              "q": "Переведите фразу: Я выключаю свет.",
+              "answers": [
+                "J’éteins la lumière."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’___ la lumière.",
+              "answers": [
+                "éteins"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я выключаю свет.",
+              "answers": [
+                "J’éteins la lumière."
+              ],
+              "pieces": [
+                "J’éteins",
+                "la",
+                "lumière."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Ты выключаешь лампу.",
+              "answers": [
+                "Tu éteins la lampe."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Tu ___ la lampe.",
+              "answers": [
+                "éteins"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Ты выключаешь лампу.",
+              "answers": [
+                "Tu éteins la lampe."
+              ],
+              "pieces": [
+                "Tu",
+                "éteins",
+                "la",
+                "lampe."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он выключает отопление.",
+              "answers": [
+                "Il éteint le chauffage."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eteindre-temps",
+          "title": "Présent или passé composé",
+          "instruction": "Вставьте форму éteindre. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Le soir, nous ___ toutes les lumières avant de dormir.",
+              "answers": [
+                "éteignons"
+              ],
+              "hint": "Вечером мы выключаем весь свет перед сном."
+            },
+            {
+              "q": "Hier, j'___ le chauffage en quittant la maison. (passé composé)",
+              "answers": [
+                "ai éteint"
+              ],
+              "hint": "Вчера я выключила отопление, уходя из дома."
+            },
+            {
+              "q": "Впишите пропуск: Il ___ le chauffage.",
+              "answers": [
+                "éteint"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он выключает отопление.",
+              "answers": [
+                "Il éteint le chauffage."
+              ],
+              "pieces": [
+                "Il",
+                "éteint",
+                "le",
+                "chauffage."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы выключаем прибор.",
+              "answers": [
+                "Nous éteignons l’appareil."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous ___ l’appareil.",
+              "answers": [
+                "éteignons"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы выключаем прибор.",
+              "answers": [
+                "Nous éteignons l’appareil."
+              ],
+              "pieces": [
+                "Nous",
+                "éteignons",
+                "l’appareil."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Вы выключаете экран.",
+              "answers": [
+                "Vous éteignez l’écran."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Vous ___ l’écran.",
+              "answers": [
+                "éteignez"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вы выключаете экран.",
+              "answers": [
+                "Vous éteignez l’écran."
+              ],
+              "pieces": [
+                "Vous",
+                "éteignez",
+                "l’écran."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Éteindre: [[j’éteins, tu éteins, il éteint; nous éteignons, vous éteignez, ils éteignent]]. Причастие — éteint.\n\nВ единственном числе формы éteins, éteins, éteint. Во множественном числе появляется -gn-: éteignons, éteignez, éteignent. Причастие — éteint.",
+          "examples": [
+            [
+              "J’[[éteins]] la lumière.",
+              "Я выключаю свет."
+            ],
+            [
+              "Tu [[éteins]] la lampe.",
+              "Ты выключаешь лампу."
+            ],
+            [
+              "Il [[éteint]] le chauffage.",
+              "Он выключает отопление."
+            ],
+            [
+              "Nous [[éteignons]] l’appareil.",
+              "Мы выключаем прибор."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "В passé composé вспомогательный avoir. В возвратной форме s’éteindre — être и согласование. В настоящем во множественном числе появляется -gn-.",
+          "examples": [
+            [
+              "Vous [[éteignez]] l’écran.",
+              "Вы выключаете экран."
+            ],
+            [
+              "Ils [[éteignent]] la lumière.",
+              "Они выключают свет."
+            ],
+            [
+              "J’ai [[éteint]] la lampe.",
+              "Я выключил(а) лампу."
+            ],
+            [
+              "La lumière [[s’est éteinte]].",
+              "Свет погас."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "la personne qui reçoit l'appel"
+      ],
+      "rule": "qui — подлежащее придаточного: человек сам принимает звонок.",
+      "from": "la personne que reçoit l'appel"
+    },
+    {
+      "answers": [
+        "éteindre la lumière"
+      ],
+      "rule": "éteindre — выключить; étendre — растянуть, развесить (le linge).",
+      "from": "étendre (вместо «выключить»)"
+    },
+    {
+      "answers": [
+        "transmettre un message"
+      ],
+      "rule": "transmettre — передать; transformer — преобразовать, переделать.",
+      "from": "transformer un message"
+    },
+    {
+      "answers": [
+        "à distance"
+      ],
+      "rule": "В выражении «на расстоянии» артикля нет: contrôler à distance.",
+      "from": "à la distance"
+    },
+    {
+      "answers": [
+        "la meilleure option"
+      ],
+      "rule": "une option — женского рода.",
+      "from": "le meilleur option"
+    },
+    {
+      "answers": [
+        "je n'ai pas besoin"
+      ],
+      "rule": "pas стоит сразу после спрягаемого глагола ai.",
+      "from": "je n'ai besoin pas"
+    },
+    {
+      "answers": [
+        "il s'agit de son numéro"
+      ],
+      "rule": "il s'agit de + существительное.",
+      "from": "il s'agit son numéro"
+    },
+    {
+      "answers": [
+        "volet"
+      ],
+      "rule": "Рольставня.",
+      "from": "valet"
+    }
+  ],
+  "notes": [
+    [
+      "depuis votre smartphone",
+      "Depuis указывает, с какого устройства выполняют действие."
+    ],
+    [
+      "dès que possible",
+      "Как только появится возможность."
+    ],
+    [
+      "Vous avez de quoi noter ?",
+      "De quoi + инфинитив означает «то, чем можно…»."
+    ],
+    [
+      "Claire a du mal à comprendre les instructions.",
+      "Испытывать затруднение — avoir du mal à + инфинитив."
+    ],
+    [
+      "le coût de la main-d’œuvre",
+      "Стоимость работы мастеров. Существительное main-d’œuvre женского рода."
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "cout",
+      "title": "Выражения о стоимости",
+      "instruction": "Дополните фразы из урока. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Le matériel n'est pas cher, mais la ___ coûte très cher.",
+          "answers": [
+            "main-d'œuvre",
+            "main-d'oeuvre"
+          ],
+          "hint": "Материалы недорогие, но работа мастеров очень дорогая."
+        },
+        {
+          "q": "Installer des prises connectées partout ? À mon avis, ça ne vaut pas la ___.",
+          "answers": [
+            "peine"
+          ],
+          "hint": "Ставить умные розетки везде? По-моему, оно того не стоит."
+        },
+        {
+          "q": "Переведите фразу: Сколько это стоит?",
+          "answers": [
+            "Combien ça coûte ?"
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Combien ___ ?",
+          "answers": [
+            "ça coûte"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Сколько это стоит?",
+          "answers": [
+            "Combien ça coûte ?"
+          ],
+          "pieces": [
+            "Combien",
+            "ça",
+            "coûte",
+            "?"
+          ]
+        },
+        {
+          "q": "Переведите фразу: Это стоит сто евро.",
+          "answers": [
+            "Ça coûte cent euros."
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Ça ___ cent euros.",
+          "answers": [
+            "coûte"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Это стоит сто евро.",
+          "answers": [
+            "Ça coûte cent euros."
+          ],
+          "pieces": [
+            "Ça",
+            "coûte",
+            "cent",
+            "euros."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Цена составляет сто евро.",
+          "answers": [
+            "Le prix est de cent euros."
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Le prix est ___ cent euros.",
+          "answers": [
+            "de"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cout-traduction",
+      "title": "Стоимость работы",
+      "instruction": "Переведите фразу о работе мастеров. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Работа мастеров здесь обходится очень дорого.",
+          "answers": [
+            "Ici, la main-d'œuvre coûte très cher.",
+            "Ici, la main-d'œuvre revient très cher."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Цена составляет сто евро.",
+          "answers": [
+            "Le prix est de cent euros."
+          ],
+          "pieces": [
+            "Le",
+            "prix",
+            "est",
+            "de",
+            "cent",
+            "euros."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Я хочу знать, сколько это стоит.",
+          "answers": [
+            "Je voudrais savoir combien cela coûte."
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Je voudrais savoir ___.",
+          "answers": [
+            "combien cela coûte"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Я хочу знать, сколько это стоит.",
+          "answers": [
+            "Je voudrais savoir combien cela coûte."
+          ],
+          "pieces": [
+            "Je",
+            "voudrais",
+            "savoir",
+            "combien",
+            "cela",
+            "coûte."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Стоимость ремонта высокая.",
+          "answers": [
+            "Le coût des travaux est élevé."
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Le ___ des travaux est élevé.",
+          "answers": [
+            "coût"
+          ]
+        },
+        {
+          "q": "Соберите фразу: Стоимость ремонта высокая.",
+          "answers": [
+            "Le coût des travaux est élevé."
+          ],
+          "pieces": [
+            "Le",
+            "coût",
+            "des",
+            "travaux",
+            "est",
+            "élevé."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Эта лампа стоит дорого.",
+          "answers": [
+            "Cette lampe coûte cher."
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Cette lampe ___.",
+          "answers": [
+            "coûte cher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В исходных репликах найдите ошибку и перепишите фразу правильно. В заданиях с пропуском закрепите нужную конструкцию. Дополнительные фразы не являются новыми ошибками ученика.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: la personne que reçoit l'appel",
+          "answers": [
+            "la personne qui reçoit l'appel"
+          ],
+          "explanation": "qui — подлежащее придаточного: человек сам принимает звонок."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: étendre (вместо «выключить»)",
+          "answers": [
+            "éteindre la lumière"
+          ],
+          "explanation": "éteindre — выключить; étendre — растянуть, развесить (le linge)."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: transformer un message",
+          "answers": [
+            "transmettre un message"
+          ],
+          "explanation": "transmettre — передать; transformer — преобразовать, переделать."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: à la distance",
+          "answers": [
+            "à distance"
+          ],
+          "explanation": "В выражении «на расстоянии» артикля нет: contrôler à distance."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: le meilleur option",
+          "answers": [
+            "la meilleure option"
+          ],
+          "explanation": "une option — женского рода."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: je n'ai besoin pas",
+          "answers": [
+            "je n'ai pas besoin"
+          ],
+          "explanation": "pas стоит сразу после спрягаемого глагола ai."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: il s'agit son numéro",
+          "answers": [
+            "il s'agit de son numéro"
+          ],
+          "explanation": "il s'agit de + существительное."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: valet",
+          "answers": [
+            "volet"
+          ],
+          "explanation": "Рольставня."
+        },
+        {
+          "q": "Переведите фразу: Сколько это стоит?",
+          "answers": [
+            "Combien ça coûte ?"
+          ]
+        },
+        {
+          "q": "Впишите пропуск: Combien ___ ?",
+          "answers": [
+            "ça coûte"
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Un appel pour la maison connectée",
+    "paragraphs": [
+      "— Bonjour, je {{0}} parler à monsieur Laroche au sujet de Home+. Pourriez-vous lui {{1}} un message ?",
+      "— Ne quittez pas, je vous {{2}} passe.",
+      "— Bonjour, monsieur. Je voudrais piloter ma maison {{3}}. Comment lancer le scénario depuis mon téléphone ?",
+      "— En {{4}} l’application à la commande sans fil, vous pouvez préparer le scénario. Ensuite, vous le lancez en {{5}} sur la touche du bas. Les lumières s’{{6}}.",
+      "La commande générale sans fil ne {{7}} pas.",
+      "Branchez la lampe sur la prise de courant {{8}}.",
+      "L’interrupteur se trouve près de la {{9}}.",
+      "Ouvrez l’application sur votre {{10}}.",
+      "Appuyez sur la {{11}} du bas.",
+      "Pouvez-vous éteindre la {{12}} ?",
+      "Les volets roulants se ferment quand je lance un {{13}}.",
+      "Il faut brancher {{14}}.",
+      "Aidez-moi à régler le {{15}}.",
+      "Il faut d’abord configurer {{16}}."
+    ],
+    "gaps": [
+      {
+        "answer": "souhaiterais",
+        "options": [
+          "souhaiter",
+          "souhaite que",
+          "souhaiterais"
+        ]
+      },
+      {
+        "answer": "transmettre",
+        "options": [
+          "transmettre",
+          "transformer",
+          "transmis"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "leur",
+          "le",
+          "lui"
+        ]
+      },
+      {
+        "answer": "à distance",
+        "options": [
+          "à la distance",
+          "en distance",
+          "à distance"
+        ]
+      },
+      {
+        "answer": "connectant",
+        "options": [
+          "connectant",
+          "connecter",
+          "connecté"
+        ]
+      },
+      {
+        "answer": "appuyant",
+        "options": [
+          "appuie",
+          "appuyant",
+          "appuyez"
+        ]
+      },
+      {
+        "answer": "éteignent",
+        "options": [
+          "étendent",
+          "éteint",
+          "éteignent"
+        ]
+      },
+      {
+        "answer": "fonctionne",
+        "options": [
+          "appelle",
+          "sujet",
+          "fonctionne"
+        ]
+      },
+      {
+        "answer": "connectée",
+        "options": [
+          "sujet",
+          "connectée",
+          "appelle"
+        ]
+      },
+      {
+        "answer": "porte",
+        "options": [
+          "porte",
+          "appelle",
+          "sujet"
+        ]
+      },
+      {
+        "answer": "téléphone",
+        "options": [
+          "appelle",
+          "sujet",
+          "téléphone"
+        ]
+      },
+      {
+        "answer": "touche",
+        "options": [
+          "sujet",
+          "touche",
+          "appelle"
+        ]
+      },
+      {
+        "answer": "lumière",
+        "options": [
+          "lumière",
+          "appelle",
+          "sujet"
+        ]
+      },
+      {
+        "answer": "scénario",
+        "options": [
+          "appelle",
+          "sujet",
+          "scénario"
+        ]
+      },
+      {
+        "answer": "l’appareil",
+        "options": [
+          "sujet",
+          "l’appareil",
+          "appelle"
+        ]
+      },
+      {
+        "answer": "chauffage",
+        "options": [
+          "chauffage",
+          "appelle",
+          "sujet"
+        ]
+      },
+      {
+        "answer": "l’appareil",
+        "options": [
+          "appelle",
+          "sujet",
+          "l’appareil"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-11"
+}

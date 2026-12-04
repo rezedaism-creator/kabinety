@@ -1,0 +1,2160 @@
+{
+  "id": "l1311",
+  "date": "13 ноября",
+  "title": "Сценарии Home+",
+  "subtitle": "Настройте уход из дома и возвращение, уточните детали и предложите решение.",
+  "book": "Dossier 3 · Leçon 1 · с. 60–61",
+  "art": "switch",
+  "vocab": [
+    [
+      "le départ de la maison",
+      "уход из дома"
+    ],
+    [
+      "l’arrivée à la maison",
+      "возвращение домой"
+    ],
+    [
+      "appuyer sur la touche du bas",
+      "нажать на нижнюю кнопку"
+    ],
+    [
+      "cliquer sur le scénario correspondant",
+      "выбрать соответствующий сценарий нажатием"
+    ],
+    [
+      "une succession d’actions",
+      "последовательность действий"
+    ],
+    [
+      "paramétrer en amont",
+      "настроить заранее"
+    ],
+    [
+      "l’extinction des lumières",
+      "выключение света"
+    ],
+    [
+      "l’allumage de l’éclairage",
+      "включение освещения"
+    ],
+    [
+      "la fermeture des volets roulants",
+      "закрытие рольставен"
+    ],
+    [
+      "l’ouverture des volets",
+      "открытие ставней"
+    ],
+    [
+      "le réglage du chauffage",
+      "настройка отопления"
+    ],
+    [
+      "le mode éco",
+      "экономичный режим"
+    ],
+    [
+      "le mode confort",
+      "комфортный режим"
+    ],
+    [
+      "un voyant",
+      "световой индикатор"
+    ],
+    [
+      "reparamétrer le scénario",
+      "настроить сценарий заново"
+    ],
+    [
+      "brancher la lampe",
+      "подключить лампу к сети"
+    ],
+    [
+      "une prise connectée",
+      "умная розетка"
+    ],
+    [
+      "le problème est résolu",
+      "проблема решена"
+    ],
+    [
+      "c’est bien ça ?",
+      "я правильно понимаю?"
+    ],
+    [
+      "n’est-ce pas ?",
+      "не так ли?"
+    ],
+    [
+      "c’est bien le cas ?",
+      "это действительно так?"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-context-v3",
+      "title": "Короткие фразы в контексте",
+      "instruction": "Переведите фразу целиком. Образец показывает один из правильных вариантов; возможны другие корректные формулировки.",
+      "items": [
+        {
+          "q": "Уход из дома запускает сценарий.",
+          "answers": [
+            "Le départ de la maison lance le scénario."
+          ]
+        },
+        {
+          "q": "При возвращении домой включается свет.",
+          "answers": [
+            "À l’arrivée à la maison, la lumière s’allume."
+          ]
+        },
+        {
+          "q": "Нажмите на нижнюю кнопку.",
+          "answers": [
+            "Appuyez sur la touche du bas."
+          ]
+        },
+        {
+          "q": "Выберите нажатием соответствующий сценарий.",
+          "answers": [
+            "Cliquez sur le scénario correspondant."
+          ]
+        },
+        {
+          "q": "Сценарий — это последовательность действий.",
+          "answers": [
+            "Un scénario est une succession d’actions."
+          ]
+        },
+        {
+          "q": "Все действия нужно настроить заранее.",
+          "answers": [
+            "Il faut paramétrer toutes les actions en amont."
+          ]
+        },
+        {
+          "q": "Выключение света происходит автоматически.",
+          "answers": [
+            "L’extinction des lumières est automatique."
+          ]
+        },
+        {
+          "q": "Включение освещения запланировано.",
+          "answers": [
+            "L’allumage de l’éclairage est programmé."
+          ]
+        },
+        {
+          "q": "Закрытие рольставен начинается вечером.",
+          "answers": [
+            "La fermeture des volets roulants commence le soir."
+          ]
+        },
+        {
+          "q": "Открытие ставней происходит утром.",
+          "answers": [
+            "L’ouverture des volets a lieu le matin."
+          ]
+        },
+        {
+          "q": "Настройка отопления проста.",
+          "answers": [
+            "Le réglage du chauffage est simple."
+          ]
+        },
+        {
+          "q": "Когда я ухожу, включается экономичный режим.",
+          "answers": [
+            "Quand je pars, le mode éco s’active."
+          ]
+        },
+        {
+          "q": "Когда я возвращаюсь, включается комфортный режим.",
+          "answers": [
+            "Quand je reviens, le mode confort s’active."
+          ]
+        },
+        {
+          "q": "Световой индикатор горит.",
+          "answers": [
+            "Le voyant est allumé."
+          ]
+        },
+        {
+          "q": "Нужно настроить сценарий заново.",
+          "answers": [
+            "Il faut reparamétrer le scénario."
+          ]
+        },
+        {
+          "q": "Вы подключили лампу к сети?",
+          "answers": [
+            "Avez-vous branché la lampe ?"
+          ]
+        },
+        {
+          "q": "Умная розетка работает.",
+          "answers": [
+            "La prise connectée fonctionne."
+          ]
+        },
+        {
+          "q": "Проблема уже решена.",
+          "answers": [
+            "Le problème est déjà résolu."
+          ]
+        },
+        {
+          "q": "Значит, я нажимаю здесь, правильно?",
+          "answers": [
+            "Donc, j’appuie ici, c’est bien ça ?"
+          ]
+        },
+        {
+          "q": "Сценарий готов, не так ли?",
+          "answers": [
+            "Le scénario est prêt, n’est-ce pas ?"
+          ]
+        },
+        {
+          "q": "Индикатор погас. Это действительно так?",
+          "answers": [
+            "Le voyant s’est éteint. C’est bien le cas ?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "construction-v3",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в правильном порядке. Нажмите на выбранный фрагмент, чтобы убрать его.",
+      "items": [
+        {
+          "q": "Уход из дома запускает сценарий.",
+          "answers": [
+            "Le départ de la maison lance le scénario."
+          ],
+          "pieces": [
+            "Le départ",
+            "de la",
+            "maison lance",
+            "le scénario."
+          ]
+        },
+        {
+          "q": "При возвращении домой включается свет.",
+          "answers": [
+            "À l’arrivée à la maison, la lumière s’allume."
+          ],
+          "pieces": [
+            "À l’arrivée",
+            "à la",
+            "maison, la",
+            "lumière s’allume."
+          ]
+        },
+        {
+          "q": "Нажмите на нижнюю кнопку.",
+          "answers": [
+            "Appuyez sur la touche du bas."
+          ],
+          "pieces": [
+            "Appuyez",
+            "sur",
+            "la",
+            "touche",
+            "du",
+            "bas."
+          ]
+        },
+        {
+          "q": "Выберите нажатием соответствующий сценарий.",
+          "answers": [
+            "Cliquez sur le scénario correspondant."
+          ],
+          "pieces": [
+            "Cliquez",
+            "sur",
+            "le",
+            "scénario",
+            "correspondant."
+          ]
+        },
+        {
+          "q": "Сценарий — это последовательность действий.",
+          "answers": [
+            "Un scénario est une succession d’actions."
+          ],
+          "pieces": [
+            "Un",
+            "scénario",
+            "est",
+            "une",
+            "succession",
+            "d’actions."
+          ]
+        },
+        {
+          "q": "Все действия нужно настроить заранее.",
+          "answers": [
+            "Il faut paramétrer toutes les actions en amont."
+          ],
+          "pieces": [
+            "Il faut",
+            "paramétrer toutes",
+            "les actions",
+            "en amont."
+          ]
+        },
+        {
+          "q": "Выключение света происходит автоматически.",
+          "answers": [
+            "L’extinction des lumières est automatique."
+          ],
+          "pieces": [
+            "L’extinction",
+            "des",
+            "lumières",
+            "est",
+            "automatique."
+          ]
+        },
+        {
+          "q": "Включение освещения запланировано.",
+          "answers": [
+            "L’allumage de l’éclairage est programmé."
+          ],
+          "pieces": [
+            "L’allumage",
+            "de",
+            "l’éclairage",
+            "est",
+            "programmé."
+          ]
+        },
+        {
+          "q": "Закрытие рольставен начинается вечером.",
+          "answers": [
+            "La fermeture des volets roulants commence le soir."
+          ],
+          "pieces": [
+            "La fermeture",
+            "des volets",
+            "roulants commence",
+            "le soir."
+          ]
+        },
+        {
+          "q": "Открытие ставней происходит утром.",
+          "answers": [
+            "L’ouverture des volets a lieu le matin."
+          ],
+          "pieces": [
+            "L’ouverture",
+            "des",
+            "volets",
+            "a",
+            "lieu",
+            "le",
+            "matin."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "pronominaux",
+      "title": "Местоименные глаголы приборов",
+      "rules": [
+        "Когда действие описывают со стороны прибора, перед глаголом появляется se или s’.",
+        "Согласуйте глагол с названием прибора."
+      ],
+      "examples": [
+        [
+          "J’éteins la lampe. La lampe s’éteint.",
+          "Я выключаю лампу. Лампа гаснет."
+        ],
+        [
+          "Les volets se ferment.",
+          "Ставни закрываются."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "lampe",
+          "title": "Что происходит с приборами",
+          "instruction": "Переведите фразу о лампе и ставнях. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Лампа в прихожей не выключается, а рольставни закрываются нормально.",
+              "answers": [
+                "La lampe de l’entrée ne s’éteint pas, mais les volets roulants se ferment normalement."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Свет включается.",
+              "answers": [
+                "La lumière s’allume."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: La lumière ___.",
+              "answers": [
+                "s’allume"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Свет включается.",
+              "answers": [
+                "La lumière s’allume."
+              ],
+              "pieces": [
+                "La",
+                "lumière",
+                "s’allume."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Ставни закрываются.",
+              "answers": [
+                "Les volets se ferment."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les volets ___.",
+              "answers": [
+                "se ferment"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Ставни закрываются.",
+              "answers": [
+                "Les volets se ferment."
+              ],
+              "pieces": [
+                "Les",
+                "volets",
+                "se",
+                "ferment."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Лампа гаснет.",
+              "answers": [
+                "La lampe s’éteint."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: La lampe ___.",
+              "answers": [
+                "s’éteint"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Лампа гаснет.",
+              "answers": [
+                "La lampe s’éteint."
+              ],
+              "pieces": [
+                "La",
+                "lampe",
+                "s’éteint."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "voyant",
+          "title": "Управление светом",
+          "instruction": "Соберите предложение. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Зелёный индикатор загорается.",
+              "answers": [
+                "Le voyant vert s’allume."
+              ],
+              "pieces": [
+                "Le voyant",
+                "vert",
+                "s’allume."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Окно открывается.",
+              "answers": [
+                "La fenêtre s’ouvre."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: La fenêtre ___.",
+              "answers": [
+                "s’ouvre"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Окно открывается.",
+              "answers": [
+                "La fenêtre s’ouvre."
+              ],
+              "pieces": [
+                "La",
+                "fenêtre",
+                "s’ouvre."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Лампы включились.",
+              "answers": [
+                "Les lampes se sont allumées."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les lampes ___.",
+              "answers": [
+                "se sont allumées"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Лампы включились.",
+              "answers": [
+                "Les lampes se sont allumées."
+              ],
+              "pieces": [
+                "Les",
+                "lampes",
+                "se",
+                "sont",
+                "allumées."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Ставни закрылись.",
+              "answers": [
+                "Les volets se sont fermés."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Les volets ___.",
+              "answers": [
+                "se sont fermés"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Ставни закрылись.",
+              "answers": [
+                "Les volets se sont fermés."
+              ],
+              "pieces": [
+                "Les",
+                "volets",
+                "se",
+                "sont",
+                "fermés."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Для автоматического изменения состояния: [[s’allumer, s’éteindre, s’ouvrir, se fermer]]. Глагол согласуется с прибором.\n\nКогда действие описывают со стороны прибора, перед глаголом появляется se или s’. Согласуйте глагол с названием прибора.",
+          "examples": [
+            [
+              "La lumière [[s’allume]].",
+              "Свет включается."
+            ],
+            [
+              "Les volets [[se ferment]].",
+              "Ставни закрываются."
+            ],
+            [
+              "La lampe [[s’éteint]].",
+              "Лампа гаснет."
+            ],
+            [
+              "La fenêtre [[s’ouvre]].",
+              "Окно открывается."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "В passé composé возвратные формы в этих примерах употребляются с être и согласуются с подлежащим. Не путайте s’allumer — включаться и allumer quelque chose — включать что-либо.",
+          "examples": [
+            [
+              "Les lampes [[se sont allumées]].",
+              "Лампы включились."
+            ],
+            [
+              "Les volets [[se sont fermés]].",
+              "Ставни закрылись."
+            ],
+            [
+              "Elle [[allume]] la lumière.",
+              "Она включает свет."
+            ],
+            [
+              "Nous [[fermons]] la fenêtre.",
+              "Мы закрываем окно."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "noms",
+      "title": "От действия к существительному",
+      "rules": [
+        "Назовите действие существительным: éteindre → l’extinction, allumer → l’allumage.",
+        "Укажите объект с de. Учитывайте слияния de + le = du и de + les = des."
+      ],
+      "examples": [
+        [
+          "régler le chauffage → le réglage du chauffage",
+          "настроить отопление → настройка отопления"
+        ],
+        [
+          "fermer les volets → la fermeture des volets",
+          "закрыть ставни → закрытие ставней"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "s13-1",
+          "title": "Названия действий",
+          "instruction": "Замените глагол существительным и запишите всё сочетание. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "ouvrir les volets → ___",
+              "answers": [
+                "l’ouverture des volets"
+              ]
+            },
+            {
+              "q": "fermer les volets roulants → ___",
+              "answers": [
+                "la fermeture des volets roulants"
+              ]
+            },
+            {
+              "q": "régler le chauffage → ___",
+              "answers": [
+                "le réglage du chauffage"
+              ]
+            },
+            {
+              "q": "allumer l’éclairage de l’entrée → ___",
+              "answers": [
+                "l’allumage de l’éclairage de l’entrée"
+              ]
+            },
+            {
+              "q": "installer une prise connectée → ___",
+              "answers": [
+                "l’installation d’une prise connectée"
+              ]
+            },
+            {
+              "q": "brancher les appareils → ___",
+              "answers": [
+                "le branchement des appareils"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Выключение света происходит автоматически.",
+              "answers": [
+                "L’extinction des lumières est automatique."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ des lumières est automatique.",
+              "answers": [
+                "L’extinction"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Выключение света происходит автоматически.",
+              "answers": [
+                "L’extinction des lumières est automatique."
+              ],
+              "pieces": [
+                "L’extinction",
+                "des",
+                "lumières",
+                "est",
+                "automatique."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Включение освещения запланировано.",
+              "answers": [
+                "L’allumage de l’éclairage est programmé."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Названия действий запоминайте с артиклем: éteindre → [[l’extinction]], allumer → l’allumage, régler → le réglage. Объект действия вводится de.\n\nНазовите действие существительным: éteindre → l’extinction, allumer → l’allumage. Укажите объект с de. Учитывайте слияния de + le = du и de + les = des.",
+          "examples": [
+            [
+              "[[L’extinction]] des lumières est automatique.",
+              "Выключение света происходит автоматически."
+            ],
+            [
+              "[[L’allumage]] de l’éclairage est programmé.",
+              "Включение освещения запланировано."
+            ],
+            [
+              "[[La fermeture]] des volets commence le soir.",
+              "Закрытие ставней начинается вечером."
+            ],
+            [
+              "[[Le réglage]] du chauffage est simple.",
+              "Настройка отопления проста."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Слияния: de + le = du, de + les = des. Перед гласной: de l’. Суффикс существительного нельзя надёжно угадать по одному общему правилу — проверяйте слово.",
+          "examples": [
+            [
+              "L’ouverture [[de la]] fenêtre prend une minute.",
+              "Открытие окна занимает минуту."
+            ],
+            [
+              "La fermeture [[des]] volets est terminée.",
+              "Закрытие ставней закончено."
+            ],
+            [
+              "Le réglage [[du]] chauffage est terminé.",
+              "Настройка отопления закончена."
+            ],
+            [
+              "L’extinction [[de l’]]appareil est possible à distance.",
+              "Выключение прибора возможно на расстоянии."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "confirmation",
+      "title": "Как попросить подтверждение",
+      "rules": [
+        "C’est bien ça ? проверяет, верно ли вы поняли собеседника.",
+        "N’est-ce pas ? можно добавить к утверждению. C’est bien le cas ? позволяет отдельно уточнить факт."
+      ],
+      "examples": [
+        [
+          "Vous voulez parler de la prise où je branche la lampe, c’est bien ça ?",
+          "Вы имеете в виду розетку, в которую я включаю лампу?"
+        ],
+        [
+          "On avait bien installé une prise connectée, n’est-ce pas ?",
+          "Ведь умную розетку уже установили, верно?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "confirmer",
+          "title": "Уточните деталь",
+          "instruction": "Переведите вопрос с подтверждением. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Вы говорите о розетке, в которую я включаю лампу, так ведь?",
+              "answers": [
+                "Vous voulez parler de la prise où je branche la lampe, c’est bien ça ?",
+                "Vous voulez parler de la prise où je branche la lampe, n’est-ce pas ?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я нажимаю на нижнюю кнопку, правильно?",
+              "answers": [
+                "J’appuie sur la touche du bas, c’est bien ça ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: J’appuie sur la touche du bas, ___ ?",
+              "answers": [
+                "c’est bien ça"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я нажимаю на нижнюю кнопку, правильно?",
+              "answers": [
+                "J’appuie sur la touche du bas, c’est bien ça ?"
+              ],
+              "pieces": [
+                "J’appuie sur",
+                "la touche",
+                "du bas,",
+                "c’est bien",
+                "ça ?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Свет выключается, не так ли?",
+              "answers": [
+                "La lumière s’éteint, n’est-ce pas ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: La lumière s’éteint, ___ ?",
+              "answers": [
+                "n’est-ce pas"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Свет выключается, не так ли?",
+              "answers": [
+                "La lumière s’éteint, n’est-ce pas ?"
+              ],
+              "pieces": [
+                "La",
+                "lumière",
+                "s’éteint,",
+                "n’est-ce",
+                "pas",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Прибор уже подключён. Это действительно так?",
+              "answers": [
+                "L’appareil est déjà branché. C’est bien le cas ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: L’appareil est déjà branché. ___ ?",
+              "answers": [
+                "C’est bien le cas"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Прибор уже подключён. Это действительно так?",
+              "answers": [
+                "L’appareil est déjà branché. C’est bien le cas ?"
+              ],
+              "pieces": [
+                "L’appareil est",
+                "déjà branché.",
+                "C’est bien",
+                "le cas",
+                "?"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bien-cas",
+          "title": "Соберите вопрос",
+          "instruction": "Проверьте, верно ли утверждение. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Это действительно так?",
+              "answers": [
+                "C’est bien le cas ?"
+              ],
+              "pieces": [
+                "C’est",
+                "bien",
+                "le cas ?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Значит, нужно открыть приложение, правильно?",
+              "answers": [
+                "Il faut donc ouvrir l’application, c’est bien ça ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il faut donc ouvrir l’application, ___ ?",
+              "answers": [
+                "c’est bien ça"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Значит, нужно открыть приложение, правильно?",
+              "answers": [
+                "Il faut donc ouvrir l’application, c’est bien ça ?"
+              ],
+              "pieces": [
+                "Il faut",
+                "donc ouvrir",
+                "l’application, c’est",
+                "bien ça",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Сценарий готов, не так ли?",
+              "answers": [
+                "Le scénario est prêt, n’est-ce pas ?"
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Le scénario est prêt, ___ ?",
+              "answers": [
+                "n’est-ce pas"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Сценарий готов, не так ли?",
+              "answers": [
+                "Le scénario est prêt, n’est-ce pas ?"
+              ],
+              "pieces": [
+                "Le",
+                "scénario",
+                "est",
+                "prêt,",
+                "n’est-ce",
+                "pas",
+                "?"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Если я правильно понимаю, всё работает.",
+              "answers": [
+                "Si je comprends bien, tout fonctionne."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___, tout fonctionne.",
+              "answers": [
+                "Si je comprends bien"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Если я правильно понимаю, всё работает.",
+              "answers": [
+                "Si je comprends bien, tout fonctionne."
+              ],
+              "pieces": [
+                "Si",
+                "je",
+                "comprends",
+                "bien,",
+                "tout",
+                "fonctionne."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "[[C’est bien ça ?]] проверяет, правильно ли вы поняли. [[N’est-ce pas ?]] добавляется к утверждению. [[C’est bien le cas ?]] уточняет наличие факта.\n\nC’est bien ça ? проверяет, верно ли вы поняли собеседника. N’est-ce pas ? можно добавить к утверждению. C’est bien le cas ? позволяет отдельно уточнить факт.",
+          "examples": [
+            [
+              "J’appuie sur la touche du bas, [[c’est bien ça]] ?",
+              "Я нажимаю на нижнюю кнопку, правильно?"
+            ],
+            [
+              "La lumière s’éteint, [[n’est-ce pas]] ?",
+              "Свет выключается, не так ли?"
+            ],
+            [
+              "L’appareil est déjà branché. [[C’est bien le cas]] ?",
+              "Прибор уже подключён. Это действительно так?"
+            ],
+            [
+              "Il faut donc ouvrir l’application, [[c’est bien ça]] ?",
+              "Значит, нужно открыть приложение, правильно?"
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Эти формулы не заменяют друг друга во всех контекстах. В n’est-ce pas есть два дефиса и вопросительный знак. После отдельного c’est bien ça не повторяйте уже названный глагол.",
+          "examples": [
+            [
+              "Le scénario est prêt, [[n’est-ce pas]] ?",
+              "Сценарий готов, не так ли?"
+            ],
+            [
+              "[[Si je comprends bien]], tout fonctionne.",
+              "Если я правильно понимаю, всё работает."
+            ],
+            [
+              "Vous confirmez que le problème [[est résolu]] ?",
+              "Вы подтверждаете, что проблема решена?"
+            ],
+            [
+              "[[J’ai bien compris]] ?",
+              "Я правильно поняла?"
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "resoudre",
+      "title": "Résoudre в настоящем и прошедшем",
+      "rules": [
+        "В единственном числе — je résous, tu résous, il résout. Во множественном — nous résolvons, vous résolvez, ils résolvent.",
+        "Résolu употребляется в passé composé и в описании результата."
+      ],
+      "examples": [
+        [
+          "J’ai résolu le problème.",
+          "Я решила проблему."
+        ],
+        [
+          "Le problème est résolu.",
+          "Проблема решена."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "resultat",
+          "title": "Решение проблемы",
+          "instruction": "Переведите сообщение о результате. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Проблема решена: лампа не была включена в нужную розетку.",
+              "answers": [
+                "Le problème est résolu : la lampe n’était pas branchée sur la bonne prise."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я решаю проблему.",
+              "answers": [
+                "Je résous le problème."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je ___ le problème.",
+              "answers": [
+                "résous"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Я решаю проблему.",
+              "answers": [
+                "Je résous le problème."
+              ],
+              "pieces": [
+                "Je",
+                "résous",
+                "le",
+                "problème."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Ты решаешь эту трудность.",
+              "answers": [
+                "Tu résous cette difficulté."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Tu ___ cette difficulté.",
+              "answers": [
+                "résous"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Ты решаешь эту трудность.",
+              "answers": [
+                "Tu résous cette difficulté."
+              ],
+              "pieces": [
+                "Tu",
+                "résous",
+                "cette",
+                "difficulté."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он решает проблему.",
+              "answers": [
+                "Il résout le problème."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il ___ le problème.",
+              "answers": [
+                "résout"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он решает проблему.",
+              "answers": [
+                "Il résout le problème."
+              ],
+              "pieces": [
+                "Il",
+                "résout",
+                "le",
+                "problème."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "resolvons",
+          "title": "Форма résoudre",
+          "instruction": "Впишите глагол в présent. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Nous ___ le problème. (résoudre)",
+              "answers": [
+                "résolvons"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Мы решаем эту задачу.",
+              "answers": [
+                "Nous résolvons cette question."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Nous ___ cette question.",
+              "answers": [
+                "résolvons"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Мы решаем эту задачу.",
+              "answers": [
+                "Nous résolvons cette question."
+              ],
+              "pieces": [
+                "Nous",
+                "résolvons",
+                "cette",
+                "question."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Вы решаете проблемы.",
+              "answers": [
+                "Vous résolvez les problèmes."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Vous ___ les problèmes.",
+              "answers": [
+                "résolvez"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Вы решаете проблемы.",
+              "answers": [
+                "Vous résolvez les problèmes."
+              ],
+              "pieces": [
+                "Vous",
+                "résolvez",
+                "les",
+                "problèmes."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Они решают эту трудность.",
+              "answers": [
+                "Ils résolvent cette difficulté."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Ils ___ cette difficulté.",
+              "answers": [
+                "résolvent"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Они решают эту трудность.",
+              "answers": [
+                "Ils résolvent cette difficulté."
+              ],
+              "pieces": [
+                "Ils",
+                "résolvent",
+                "cette",
+                "difficulté."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Résoudre: [[je résous, tu résous, il résout; nous résolvons, vous résolvez, ils résolvent]]. Причастие — résolu.\n\nВ единственном числе — je résous, tu résous, il résout. Во множественном — nous résolvons, vous résolvez, ils résolvent. Résolu употребляется в passé composé и в описании результата.",
+          "examples": [
+            [
+              "Je [[résous]] le problème.",
+              "Я решаю проблему."
+            ],
+            [
+              "Tu [[résous]] cette difficulté.",
+              "Ты решаешь эту трудность."
+            ],
+            [
+              "Il [[résout]] le problème.",
+              "Он решает проблему."
+            ],
+            [
+              "Nous [[résolvons]] cette question.",
+              "Мы решаем эту задачу."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "В passé composé: avoir résolu. В описании результата с être причастие согласуется: le problème est résolu; les difficultés sont résolues.",
+          "examples": [
+            [
+              "Vous [[résolvez]] les problèmes.",
+              "Вы решаете проблемы."
+            ],
+            [
+              "Ils [[résolvent]] cette difficulté.",
+              "Они решают эту трудность."
+            ],
+            [
+              "J’ai [[résolu]] le problème.",
+              "Я решил(а) проблему."
+            ],
+            [
+              "Le problème est [[résolu]].",
+              "Проблема решена."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "hypothese",
+      "title": "Si + imparfait и conditionnel",
+      "rules": [
+        "В условии после si ставьте imparfait.",
+        "В главной части употребите conditionnel présent. У être, avoir, pouvoir и faire особые основы: ser-, aur-, pourr-, fer-."
+      ],
+      "examples": [
+        [
+          "Si le propriétaire changeait les fenêtres, on améliorerait l’isolation thermique.",
+          "Если бы хозяин заменил окна, теплоизоляция улучшилась бы."
+        ],
+        [
+          "Si vous branchiez la lampe sur la bonne prise, elle s’éteindrait.",
+          "Если бы вы подключили лампу к нужной розетке, она бы гасла."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "s13-2",
+          "title": "Условие и следствие",
+          "instruction": "Запишите целое предложение с обеими формами глагола. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Si le propriétaire (changer) ___ les fenêtres, nous (avoir) ___ moins froid.",
+              "answers": [
+                "Si le propriétaire changeait les fenêtres, nous aurions moins froid."
+              ]
+            },
+            {
+              "q": "Si on (isoler) ___ les combles, ça (permettre) ___ de faire des économies.",
+              "answers": [
+                "Si on isolait les combles, ça permettrait de faire des économies."
+              ]
+            },
+            {
+              "q": "Si la mairie (installer) ___ des panneaux solaires, ça (aider) ___ à réduire les factures.",
+              "answers": [
+                "Si la mairie installait des panneaux solaires, ça aiderait à réduire les factures."
+              ]
+            },
+            {
+              "q": "Si vous (brancher) ___ la lampe sur la bonne prise, elle (s’éteindre) ___ avec le scénario.",
+              "answers": [
+                "Si vous branchiez la lampe sur la bonne prise, elle s’éteindrait avec le scénario."
+              ]
+            },
+            {
+              "q": "Si la copropriété (rénover) ___ les toits, on (pouvoir) ___ éviter les fuites d’eau.",
+              "answers": [
+                "Si la copropriété rénovait les toits, on pourrait éviter les fuites d’eau."
+              ]
+            },
+            {
+              "q": "Si nous (moderniser) ___ le chauffage, la maison (être) ___ plus performante.",
+              "answers": [
+                "Si nous modernisions le chauffage, la maison serait plus performante."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Если бы у меня было время, я бы проверил(а) сценарий.",
+              "answers": [
+                "Si j’avais le temps, je vérifierais le scénario."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Si j’___ le temps, je vérifierais le scénario.",
+              "answers": [
+                "avais"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Если бы у меня было время, я бы проверил(а) сценарий.",
+              "answers": [
+                "Si j’avais le temps, je vérifierais le scénario."
+              ],
+              "pieces": [
+                "Si j’avais",
+                "le temps,",
+                "je vérifierais",
+                "le scénario."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Если бы я был(а) дома, я бы открыл(а) дверь.",
+              "answers": [
+                "Si j’étais chez moi, j’ouvrirais la porte."
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Для гипотезы о настоящем: [[si + imparfait]], затем [[conditionnel présent]]. После si в этой конструкции conditionnel не ставится.\n\nВ условии после si ставьте imparfait. В главной части употребите conditionnel présent. У être, avoir, pouvoir и faire особые основы: ser-, aur-, pourr-, fer-.",
+          "examples": [
+            [
+              "Si j’[[avais]] le temps, je vérifierais le scénario.",
+              "Если бы у меня было время, я бы проверил(а) сценарий."
+            ],
+            [
+              "Si j’[[étais]] chez moi, j’ouvrirais la porte.",
+              "Если бы я был(а) дома, я бы открыл(а) дверь."
+            ],
+            [
+              "Si vous appuyiez ici, la lumière [[s’allumerait]].",
+              "Если бы вы нажали здесь, свет бы включился."
+            ],
+            [
+              "S’il [[venait]], nous commencerions.",
+              "Если бы он пришёл, мы бы начали."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "У être, avoir, pouvoir и faire основы conditionnel: ser-, aur-, pourr-, fer-. Это правило относится к условному si; в косвенном вопросе si может вводить другие времена.",
+          "examples": [
+            [
+              "Si je pouvais, j’[[aiderais]].",
+              "Если бы я мог(ла), я бы помог(ла)."
+            ],
+            [
+              "Si nous avions un plan, nous [[ferions]] les travaux.",
+              "Если бы у нас был план, мы бы сделали ремонт."
+            ],
+            [
+              "Si elle était ici, elle [[pourrait]] répondre.",
+              "Если бы она была здесь, она могла бы ответить."
+            ],
+            [
+              "Si vous le vouliez, nous [[serions]] prêts.",
+              "Если бы вы хотели, мы были бы готовы."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "regime",
+      "title": "Управление глаголов",
+      "rules": [
+        "У aider перед инфинитивом стоит à, у permettre и proposer — de.",
+        "Appuyer требует sur, sortir в значении «выйти откуда-то» — de. Дополнение после avoir besoin de можно заменить на dont."
+      ],
+      "examples": [
+        [
+          "Cela aide à réduire les factures.",
+          "Это помогает сократить счета."
+        ],
+        [
+          "Choisissez le programme dont vous avez besoin.",
+          "Выберите программу, которая вам нужна."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "instructions",
+          "title": "Инструкции для прибора",
+          "instruction": "Переведите инструкцию, сохранив предлоги. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Нажмите на кнопку и подождите, пока загорится зелёный индикатор.",
+              "answers": [
+                "Appuyez sur le bouton et attendez que le voyant vert s’allume.",
+                "Appuyez sur la touche et attendez que le voyant vert s’allume."
+              ]
+            },
+            {
+              "q": "Выберите программу, которая вам нужна, и нажмите «Démarrer».",
+              "answers": [
+                "Choisissez le programme dont vous avez besoin et appuyez sur « Démarrer »."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Он помогает мне настроить прибор.",
+              "answers": [
+                "Il m’aide à configurer l’appareil."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Il m’aide ___ configurer l’appareil.",
+              "answers": [
+                "à"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Он помогает мне настроить прибор.",
+              "answers": [
+                "Il m’aide à configurer l’appareil."
+              ],
+              "pieces": [
+                "Il",
+                "m’aide",
+                "à",
+                "configurer",
+                "l’appareil."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Приложение позволяет управлять светом.",
+              "answers": [
+                "L’application permet de piloter la lumière."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: L’application permet ___ piloter la lumière.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Приложение позволяет управлять светом.",
+              "answers": [
+                "L’application permet de piloter la lumière."
+              ],
+              "pieces": [
+                "L’application",
+                "permet",
+                "de",
+                "piloter",
+                "la",
+                "lumière."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Я предлагаю проверить розетку.",
+              "answers": [
+                "Je propose de vérifier la prise."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Je propose ___ vérifier la prise.",
+              "answers": [
+                "de"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "Запоминайте глагол с предлогом: [[aider à]], [[permettre de]], [[proposer de]], [[appuyer sur]], [[avoir besoin de]], [[sortir de]].\n\nУ aider перед инфинитивом стоит à, у permettre и proposer — de. Appuyer требует sur, sortir в значении «выйти откуда-то» — de. Дополнение после avoir besoin de можно заменить на dont.",
+          "examples": [
+            [
+              "Il m’aide [[à]] configurer l’appareil.",
+              "Он помогает мне настроить прибор."
+            ],
+            [
+              "L’application permet [[de]] piloter la lumière.",
+              "Приложение позволяет управлять светом."
+            ],
+            [
+              "Je propose [[de]] vérifier la prise.",
+              "Я предлагаю проверить розетку."
+            ],
+            [
+              "Appuyez [[sur]] la touche du bas.",
+              "Нажмите на нижнюю кнопку."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "После permettre обычно есть адресат: permettre à quelqu’un de faire. Dont заменяет дополнение с de, а не с à или sur. Предлог зависит от глагола, а не от русского перевода.",
+          "examples": [
+            [
+              "Quand je sors [[de]] la maison, la lumière s’éteint.",
+              "Когда я выхожу из дома, свет гаснет."
+            ],
+            [
+              "J’ai besoin [[d’]]aide.",
+              "Мне нужна помощь."
+            ],
+            [
+              "Voici l’appareil [[dont]] j’ai besoin.",
+              "Вот прибор, который мне нужен."
+            ],
+            [
+              "Cela permet aux enfants [[d’]]entrer facilement.",
+              "Это позволяет детям легко войти."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    },
+    {
+      "id": "accord",
+      "title": "Согласование в числе и роде",
+      "rules": [
+        "После beaucoup de с существительным во множественном числе сказуемое ставится во множественном.",
+        "Форма tout согласуется с существительным. Aide женского рода."
+      ],
+      "examples": [
+        [
+          "Beaucoup de maisons sont vieilles.",
+          "Многие дома старые."
+        ],
+        [
+          "Toutes les aides sont utiles.",
+          "Все меры поддержки полезны."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "maisons",
+          "title": "Выберите форму",
+          "instruction": "Согласуйте выделяемую часть фразы. В дополнительных заданиях следуйте инструкции внутри вопроса.",
+          "items": [
+            {
+              "q": "Beaucoup de maisons ___ vieilles.",
+              "answers": [
+                "sont"
+              ],
+              "options": [
+                "est",
+                "sont"
+              ]
+            },
+            {
+              "q": "___ les aides",
+              "answers": [
+                "Toutes"
+              ],
+              "options": [
+                "Tous",
+                "Tout",
+                "Toutes"
+              ]
+            },
+            {
+              "q": "Переведите фразу: Многие дома оснащены системой.",
+              "answers": [
+                "Beaucoup de maisons sont équipées."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: Beaucoup de maisons ___ équipées.",
+              "answers": [
+                "sont"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Многие дома оснащены системой.",
+              "answers": [
+                "Beaucoup de maisons sont équipées."
+              ],
+              "pieces": [
+                "Beaucoup",
+                "de",
+                "maisons",
+                "sont",
+                "équipées."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Все лампы включены.",
+              "answers": [
+                "Toutes les lampes sont allumées."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ les lampes sont allumées.",
+              "answers": [
+                "Toutes"
+              ]
+            },
+            {
+              "q": "Соберите фразу: Все лампы включены.",
+              "answers": [
+                "Toutes les lampes sont allumées."
+              ],
+              "pieces": [
+                "Toutes",
+                "les",
+                "lampes",
+                "sont",
+                "allumées."
+              ]
+            },
+            {
+              "q": "Переведите фразу: Все приборы работают.",
+              "answers": [
+                "Tous les appareils fonctionnent."
+              ]
+            },
+            {
+              "q": "Впишите пропуск: ___ les appareils fonctionnent.",
+              "answers": [
+                "Tous"
+              ]
+            }
+          ]
+        }
+      ],
+      "ruleCards": [
+        {
+          "title": "Основное правило",
+          "text": "После beaucoup de и существительного во множественном числе глагол в этих примерах ставится во множественном. [[Tout]] согласуется с существительным: tout, toute, tous, toutes.\n\nПосле beaucoup de с существительным во множественном числе сказуемое ставится во множественном. Форма tout согласуется с существительным. Aide женского рода.",
+          "examples": [
+            [
+              "Beaucoup de maisons [[sont]] équipées.",
+              "Многие дома оснащены системой."
+            ],
+            [
+              "[[Toutes]] les lampes sont allumées.",
+              "Все лампы включены."
+            ],
+            [
+              "[[Tous]] les appareils fonctionnent.",
+              "Все приборы работают."
+            ],
+            [
+              "[[Toute]] la maison est connectée.",
+              "Весь дом подключён."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Нюансы и исключения",
+          "text": "Après beaucoup: de/d’. Aide — женского рода: une aide précieuse. Прилагательные и причастия должны согласоваться с тем существительным, которое они характеризуют.",
+          "examples": [
+            [
+              "[[Tout]] l’éclairage est éteint.",
+              "Всё освещение выключено."
+            ],
+            [
+              "Merci pour cette aide [[précieuse]].",
+              "Спасибо за ценную помощь."
+            ],
+            [
+              "Beaucoup d’appartements sont [[petits]].",
+              "Многие квартиры маленькие."
+            ],
+            [
+              "Il y a beaucoup [[de]] fenêtres dans les pièces.",
+              "В комнатах много окон."
+            ]
+          ],
+          "kind": "note"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "answers": [
+        "s’éteint"
+      ],
+      "rule": "S’éteindre описывает выключение света.",
+      "from": "s’étend",
+      "prompt": "о лампе"
+    },
+    {
+      "answers": [
+        "volets"
+      ],
+      "rule": "Volets обозначает ставни.",
+      "from": "volants",
+      "prompt": "ставни"
+    },
+    {
+      "answers": [
+        "frais supplémentaires"
+      ],
+      "rule": "Дополнительные расходы — frais supplémentaires.",
+      "from": "complémentaires",
+      "prompt": "дополнительные расходы"
+    },
+    {
+      "answers": [
+        "les fils électriques"
+      ],
+      "rule": "Провода — les fils. Прилагательное électriques согласуется во множественном числе.",
+      "from": "les filles électricité"
+    },
+    {
+      "answers": [
+        "il propose d’ouvrir"
+      ],
+      "rule": "После proposer перед инфинитивом ставится de.",
+      "from": "il propose ouvrir"
+    },
+    {
+      "answers": [
+        "aider à réduire"
+      ],
+      "rule": "После aider перед инфинитивом ставится à.",
+      "from": "aider réduire"
+    },
+    {
+      "answers": [
+        "appuyez sur la touche"
+      ],
+      "rule": "Нажать на кнопку — appuyer sur.",
+      "from": "appuyez la touche"
+    },
+    {
+      "answers": [
+        "sortir de la maison"
+      ],
+      "rule": "Исходную точку указывает de.",
+      "from": "sortir la maison"
+    },
+    {
+      "answers": [
+        "dont vous avez besoin"
+      ],
+      "rule": "В выражении avoir besoin сохраняется глагол avoir.",
+      "from": "dont vous besoin"
+    },
+    {
+      "answers": [
+        "si le propriétaire changeait"
+      ],
+      "rule": "В гипотезе с conditionnel после si нужен imparfait. В примере речь о владельце.",
+      "from": "si la propriétaire a changé"
+    },
+    {
+      "answers": [
+        "beaucoup de maisons sont vieilles"
+      ],
+      "rule": "При maisons глагол и прилагательное стоят во множественном числе.",
+      "from": "beaucoup de maisons est vieille"
+    },
+    {
+      "answers": [
+        "toutes les aides"
+      ],
+      "rule": "Aide в значении «помощь» женского рода.",
+      "from": "tous les aides"
+    }
+  ],
+  "notes": [
+    [
+      "Si je ne me trompe pas… / Sauf erreur de ma part…",
+      "Две формулы со значением «если я не ошибаюсь»."
+    ],
+    [
+      "Ça revient cher.",
+      "Так говорят о высокой стоимости."
+    ],
+    [
+      "Je vais me débrouiller.",
+      "Я справлюсь самостоятельно."
+    ]
+  ],
+  "errorExercises": [
+    {
+      "id": "formules",
+      "title": "Уточните формулировку",
+      "instruction": "Переведите выражения из разбора. Дополнительные задания закрепляют тему; следуйте инструкции в вопросе.",
+      "items": [
+        {
+          "q": "Спасибо, дальше я разберусь сама.",
+          "answers": [
+            "Merci, maintenant je vais me débrouiller."
+          ]
+        },
+        {
+          "q": "Если я не ошибаюсь, это обходится очень дорого.",
+          "answers": [
+            "Si je ne me trompe pas, ça revient très cher.",
+            "Sauf erreur de ma part, ça revient très cher."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Уход из дома запускает сценарий.",
+          "answers": [
+            "Le départ de la maison lance le scénario."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Уход из дома запускает сценарий.",
+          "answers": [
+            "Le départ de la maison lance le scénario."
+          ],
+          "pieces": [
+            "Le départ",
+            "de la",
+            "maison lance",
+            "le scénario."
+          ]
+        },
+        {
+          "q": "Переведите фразу: При возвращении домой включается свет.",
+          "answers": [
+            "À l’arrivée à la maison, la lumière s’allume."
+          ]
+        },
+        {
+          "q": "Соберите фразу: При возвращении домой включается свет.",
+          "answers": [
+            "À l’arrivée à la maison, la lumière s’allume."
+          ],
+          "pieces": [
+            "À l’arrivée",
+            "à la",
+            "maison, la",
+            "lumière s’allume."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Нажмите на нижнюю кнопку.",
+          "answers": [
+            "Appuyez sur la touche du bas."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Нажмите на нижнюю кнопку.",
+          "answers": [
+            "Appuyez sur la touche du bas."
+          ],
+          "pieces": [
+            "Appuyez",
+            "sur",
+            "la",
+            "touche",
+            "du",
+            "bas."
+          ]
+        },
+        {
+          "q": "Переведите фразу: Выберите нажатием соответствующий сценарий.",
+          "answers": [
+            "Cliquez sur le scénario correspondant."
+          ]
+        },
+        {
+          "q": "Соберите фразу: Выберите нажатием соответствующий сценарий.",
+          "answers": [
+            "Cliquez sur le scénario correspondant."
+          ],
+          "pieces": [
+            "Cliquez",
+            "sur",
+            "le",
+            "scénario",
+            "correspondant."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lesson-errors-v3",
+      "title": "Найдите и исправьте ошибку",
+      "instruction": "В исходных репликах найдите ошибку и перепишите фразу правильно. В заданиях с пропуском закрепите нужную конструкцию. Дополнительные фразы не являются новыми ошибками ученика.",
+      "items": [
+        {
+          "q": "Найдите ошибку и перепишите правильно: s’étend · о лампе",
+          "answers": [
+            "s’éteint"
+          ],
+          "explanation": "S’éteindre описывает выключение света."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: volants · ставни",
+          "answers": [
+            "volets"
+          ],
+          "explanation": "Volets обозначает ставни."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: complémentaires · дополнительные расходы",
+          "answers": [
+            "frais supplémentaires"
+          ],
+          "explanation": "Дополнительные расходы — frais supplémentaires."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: les filles électricité",
+          "answers": [
+            "les fils électriques"
+          ],
+          "explanation": "Провода — les fils. Прилагательное électriques согласуется во множественном числе."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: il propose ouvrir",
+          "answers": [
+            "il propose d’ouvrir"
+          ],
+          "explanation": "После proposer перед инфинитивом ставится de."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: aider réduire",
+          "answers": [
+            "aider à réduire"
+          ],
+          "explanation": "После aider перед инфинитивом ставится à."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: appuyez la touche",
+          "answers": [
+            "appuyez sur la touche"
+          ],
+          "explanation": "Нажать на кнопку — appuyer sur."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: sortir la maison",
+          "answers": [
+            "sortir de la maison"
+          ],
+          "explanation": "Исходную точку указывает de."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: dont vous besoin",
+          "answers": [
+            "dont vous avez besoin"
+          ],
+          "explanation": "В выражении avoir besoin сохраняется глагол avoir."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: si la propriétaire a changé",
+          "answers": [
+            "si le propriétaire changeait"
+          ],
+          "explanation": "В гипотезе с conditionnel после si нужен imparfait. В примере речь о владельце."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: beaucoup de maisons est vieille",
+          "answers": [
+            "beaucoup de maisons sont vieilles"
+          ],
+          "explanation": "При maisons глагол и прилагательное стоят во множественном числе."
+        },
+        {
+          "q": "Найдите ошибку и перепишите правильно: tous les aides",
+          "answers": [
+            "toutes les aides"
+          ],
+          "explanation": "Aide в значении «помощь» женского рода."
+        }
+      ]
+    }
+  ],
+  "final": {
+    "title": "Le scénario de départ",
+    "paragraphs": [
+      "— J’ai lancé le scénario « Départ de la maison ». Le chauffage {{0}} en mode éco et les {{1}} roulants se ferment. Pourtant, la lampe de l’entrée ne {{2}} pas.",
+      "— Vous parlez de la prise où vous branchez la lampe, {{3}} ? Appuyez {{4}} la touche et vérifiez que le voyant s’allume.",
+      "— Ah, la lampe n’est pas sur la prise connectée !",
+      "— Si vous la {{5}} sur la bonne prise, elle {{6}} avec les autres lumières.",
+      "— Je viens de faire un essai. L’{{7}} des lumières fonctionne. Le problème est {{8}} !",
+      "Quand je pars, le mode éco {{9}}.",
+      "Quand je reviens, le mode confort {{10}}.",
+      "Le voyant est {{11}}.",
+      "Il faut reparamétrer le {{12}}.",
+      "Avez-vous branché la {{13}} ?",
+      "La prise connectée {{14}}.",
+      "Le problème est déjà {{15}}.",
+      "Donc, j’appuie ici, {{16}} bien ça ?",
+      "Le scénario est prêt, {{17}}-ce pas ?",
+      "Le voyant s’est éteint. {{18}} bien le cas ?"
+    ],
+    "gaps": [
+      {
+        "answer": "se règle",
+        "options": [
+          "se règlent",
+          "régler",
+          "se règle"
+        ]
+      },
+      {
+        "answer": "volets",
+        "options": [
+          "volets",
+          "volants",
+          "voyants"
+        ]
+      },
+      {
+        "answer": "s’éteint",
+        "options": [
+          "s’éteignent",
+          "s’éteint",
+          "s’étend"
+        ]
+      },
+      {
+        "answer": "c’est bien ça",
+        "options": [
+          "c’est bien lui",
+          "il est bien là",
+          "c’est bien ça"
+        ]
+      },
+      {
+        "answer": "sur",
+        "options": [
+          "sur",
+          "à",
+          "de"
+        ]
+      },
+      {
+        "answer": "branchiez",
+        "options": [
+          "branchez",
+          "branchiez",
+          "brancheriez"
+        ]
+      },
+      {
+        "answer": "s’éteindrait",
+        "options": [
+          "s’éteignait",
+          "s’éteindra",
+          "s’éteindrait"
+        ]
+      },
+      {
+        "answer": "extinction",
+        "options": [
+          "extinction",
+          "ouverture",
+          "arrivée"
+        ]
+      },
+      {
+        "answer": "résolu",
+        "options": [
+          "résout",
+          "résolu",
+          "résoudre"
+        ]
+      },
+      {
+        "answer": "s’active",
+        "options": [
+          "s’active",
+          "départ",
+          "maison"
+        ]
+      },
+      {
+        "answer": "s’active",
+        "options": [
+          "départ",
+          "maison",
+          "s’active"
+        ]
+      },
+      {
+        "answer": "allumé",
+        "options": [
+          "maison",
+          "allumé",
+          "départ"
+        ]
+      },
+      {
+        "answer": "scénario",
+        "options": [
+          "scénario",
+          "départ",
+          "maison"
+        ]
+      },
+      {
+        "answer": "lampe",
+        "options": [
+          "départ",
+          "maison",
+          "lampe"
+        ]
+      },
+      {
+        "answer": "fonctionne",
+        "options": [
+          "maison",
+          "fonctionne",
+          "départ"
+        ]
+      },
+      {
+        "answer": "résolu",
+        "options": [
+          "résolu",
+          "départ",
+          "maison"
+        ]
+      },
+      {
+        "answer": "c’est",
+        "options": [
+          "départ",
+          "maison",
+          "c’est"
+        ]
+      },
+      {
+        "answer": "n’est",
+        "options": [
+          "maison",
+          "n’est",
+          "départ"
+        ]
+      },
+      {
+        "answer": "C’est",
+        "options": [
+          "C’est",
+          "départ",
+          "maison"
+        ]
+      }
+    ]
+  },
+  "sortDate": "2026-11-13"
+}

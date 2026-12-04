@@ -1,0 +1,2661 @@
+{
+  "id": "l20261201",
+  "date": "1 декабря",
+  "sortDate": "2026-12-01",
+  "art": "street",
+  "title": "Покупки и отзывы о ресторанах",
+  "subtitle": "Вы потренируетесь говорить о покупках и еде и составлять отзывы о ресторанах.",
+  "book": "Mon alter ego 2 · Dossier 2 «Agir en consommateur» · Leçon 1 «Faire des courses» (рабочая тетрадь) · Dossier 5 «Se distraire» · Leçon 1 «Choisir un restaurant, interagir au restaurant» · с. 82–85",
+  "vocab": [
+    [
+      "le cadre",
+      "обстановка, место (интерьер, вид)"
+    ],
+    [
+      "l’ambiance (f)",
+      "атмосфера"
+    ],
+    [
+      "la présentation des plats",
+      "подача блюд"
+    ],
+    [
+      "le service",
+      "обслуживание"
+    ],
+    [
+      "la qualité des plats",
+      "качество блюд"
+    ],
+    [
+      "le prix",
+      "цена"
+    ],
+    [
+      "un avis",
+      "отзыв, мнение"
+    ],
+    [
+      "une étoile",
+      "звезда (в оценке)"
+    ],
+    [
+      "la vue sur la mer",
+      "вид на море"
+    ],
+    [
+      "le personnel sympathique et professionnel",
+      "приятный и профессиональный персонал"
+    ],
+    [
+      "épicé(e) / trop épicé(e)",
+      "острый / слишком острый"
+    ],
+    [
+      "le service est trop lent",
+      "обслуживание слишком медленное"
+    ],
+    [
+      "une demi-heure entre chaque plat",
+      "полчаса между блюдами"
+    ],
+    [
+      "C’est une honte !",
+      "Это позор!"
+    ],
+    [
+      "mauvais(e)",
+      "плохой, невкусный"
+    ],
+    [
+      "C’est scandaleux de payer aussi cher.",
+      "Возмутительно платить так дорого."
+    ],
+    [
+      "Et encore, je suis gentil(le) !",
+      "И это я ещё добрый (добрая)!"
+    ],
+    [
+      "délicieux / délicieuse",
+      "очень вкусный"
+    ],
+    [
+      "excellent(e)",
+      "превосходный"
+    ],
+    [
+      "des prix corrects",
+      "нормальные, разумные цены"
+    ],
+    [
+      "être ravi(e) de",
+      "быть в восторге от"
+    ],
+    [
+      "Ça m’a plu.",
+      "Мне понравилось."
+    ],
+    [
+      "la cuisine japonaise",
+      "японская кухня"
+    ],
+    [
+      "changer sa façon de faire les courses",
+      "изменить свой способ делать покупки"
+    ],
+    [
+      "limiter les emballages",
+      "сократить упаковку"
+    ],
+    [
+      "bien manger",
+      "правильно питаться"
+    ],
+    [
+      "chez le boucher / le primeur / le poissonnier",
+      "у мясника / у продавца овощей и фруктов / у торговца рыбой"
+    ],
+    [
+      "les produits d’épicerie",
+      "бакалея (продукты бакалеи)"
+    ],
+    [
+      "en vrac",
+      "на развес"
+    ],
+    [
+      "les fruits et légumes de saison",
+      "сезонные фрукты и овощи"
+    ],
+    [
+      "une gourde",
+      "бутылка для воды (многоразовая)"
+    ],
+    [
+      "une barquette (de fraises)",
+      "лоток (клубники)"
+    ],
+    [
+      "la lessive",
+      "стиральный порошок"
+    ],
+    [
+      "le petit déjeuner / le déjeuner / le dîner",
+      "завтрак / обед / ужин"
+    ],
+    [
+      "dîner",
+      "ужинать"
+    ],
+    [
+      "un pain au chocolat",
+      "булочка с шоколадом"
+    ],
+    [
+      "sain(e) / l’alimentation (f)",
+      "здоровый (о еде) / питание"
+    ],
+    [
+      "la cantine",
+      "столовая"
+    ],
+    [
+      "une formule",
+      "комплексное меню"
+    ],
+    [
+      "végétarien / végétarienne",
+      "вегетарианский, вегетарианец"
+    ],
+    [
+      "le marché de Noël",
+      "рождественская ярмарка"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Ресторан и отзывы",
+      "size": 23
+    },
+    {
+      "title": "Покупки и еда",
+      "size": 18
+    }
+  ],
+  "notes": [
+    [
+      "luxueux / luxueuse",
+      "роскошный"
+    ],
+    [
+      "un yaourt",
+      "йогурт"
+    ],
+    [
+      "C’est de la viande.",
+      "Это мясо."
+    ],
+    [
+      "patienter",
+      "ждать, набраться терпения"
+    ],
+    [
+      "avoir un coup de cœur",
+      "сразу влюбиться (во что-то)"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "restaurant-word-meaning",
+      "title": "Слова в отзывах и покупках",
+      "instruction": "Подберите перевод или фразу по ситуации. В заданиях на перевод и сборку запишите фразу целиком.",
+      "items": [
+        {
+          "q": "le cadre",
+          "answers": [
+            "обстановка, место"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "l’ambiance",
+          "answers": [
+            "атмосфера"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "la présentation des plats",
+          "answers": [
+            "подача блюд"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "le service",
+          "answers": [
+            "обслуживание"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "épicé",
+          "answers": [
+            "острый"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "en vrac",
+          "answers": [
+            "на развес"
+          ],
+          "options": [
+            "обстановка, место",
+            "атмосфера",
+            "подача блюд",
+            "обслуживание",
+            "острый",
+            "на развес"
+          ]
+        },
+        {
+          "q": "Вы пишете о том, как выглядят блюда на тарелках. Как называется этот критерий?",
+          "answers": [
+            "la présentation des plats"
+          ],
+          "options": [
+            "la qualité des plats",
+            "la présentation des plats",
+            "le service"
+          ]
+        },
+        {
+          "q": "Вы покупаете бакалею без упаковки и платите по весу. Как это описать?",
+          "answers": [
+            "en vrac"
+          ],
+          "options": [
+            "épicé",
+            "en vrac",
+            "trop lent"
+          ]
+        },
+        {
+          "q": "Переведите «Обслуживание слишком медленное».",
+          "answers": [
+            "Le service est trop lent."
+          ]
+        },
+        {
+          "q": "Соберите «Я покупаю бакалею на развес».",
+          "answers": [
+            "J’achète les produits d’épicerie en vrac."
+          ],
+          "pieces": [
+            "J’achète",
+            "les produits d’épicerie",
+            "en vrac."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-tone",
+      "title": "Положительный или отрицательный отзыв",
+      "instruction": "Выберите «+» для положительного отзыва и «–» для отрицательного.",
+      "items": [
+        {
+          "q": "La cuisine est délicieuse.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Le service est trop lent.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "C’est une honte !",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Les prix sont très corrects.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "J’ai eu un coup de cœur pour ce restaurant.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Les plats sont mauvais.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Le personnel est sympathique et professionnel.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "C’est scandaleux de payer aussi cher.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Je suis ravie de cette expérience.",
+          "answers": [
+            "+"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        },
+        {
+          "q": "Il faut patienter une demi-heure entre chaque plat.",
+          "answers": [
+            "–"
+          ],
+          "options": [
+            "+",
+            "–"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-fill",
+      "title": "Подберите слова для отзыва",
+      "instruction": "Впишите пропущенное слово или выражение. Если дано указание перевести, запишите фразу целиком.",
+      "items": [
+        {
+          "q": "Le ___ avec vue sur la mer est agréable.",
+          "answers": [
+            "cadre"
+          ]
+        },
+        {
+          "q": "Le cadre avec ___ sur la mer est agréable.",
+          "answers": [
+            "vue"
+          ]
+        },
+        {
+          "q": "Je ne donne que quatre ___ sur cinq : le plat était un peu trop épicé pour moi.",
+          "answers": [
+            "étoiles"
+          ]
+        },
+        {
+          "q": "Je ne donne que quatre étoiles sur cinq : le plat était un peu trop ___ pour moi.",
+          "answers": [
+            "épicé"
+          ]
+        },
+        {
+          "q": "Dans ce restaurant, il faut ___ une demi-heure entre chaque plat.",
+          "answers": [
+            "patienter"
+          ]
+        },
+        {
+          "q": "C’est scandaleux de payer aussi ___.",
+          "answers": [
+            "cher"
+          ]
+        },
+        {
+          "q": "Après un très bon dîner, la cliente écrit : « Je ___ (в восторге от) cette expérience. »",
+          "answers": [
+            "suis ravie de"
+          ]
+        },
+        {
+          "q": "Le marché de Noël ? Oui, ___ (мне понравилось).",
+          "answers": [
+            "ça m’a plu"
+          ]
+        },
+        {
+          "q": "Вам сразу понравился ресторан. Закончите «J’___ (сразу влюбилась в) ce restaurant.»",
+          "answers": [
+            "ai eu un coup de cœur pour"
+          ]
+        },
+        {
+          "q": "Переведите «У этого ресторана есть вид на море», начав с Ce restaurant a.",
+          "answers": [
+            "Ce restaurant a une vue sur la mer."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shopping-and-dining",
+      "title": "В магазине и в ресторане",
+      "instruction": "Переведите, соберите фразу или выберите ответ по ситуации.",
+      "items": [
+        {
+          "q": "Соберите «Я покупаю сезонные фрукты и овощи».",
+          "answers": [
+            "J’achète des fruits et légumes de saison."
+          ],
+          "pieces": [
+            "J’achète",
+            "des fruits et légumes",
+            "de saison."
+          ]
+        },
+        {
+          "q": "Соберите «Я покупаю рыбу у торговца рыбой».",
+          "answers": [
+            "J’achète du poisson chez le poissonnier."
+          ],
+          "pieces": [
+            "J’achète",
+            "du poisson",
+            "chez le poissonnier."
+          ]
+        },
+        {
+          "q": "Переведите «Я завтракаю в столовой», употребив prendre и petit déjeuner.",
+          "answers": [
+            "Je prends mon petit déjeuner à la cantine.",
+            "Je prends le petit déjeuner à la cantine."
+          ]
+        },
+        {
+          "q": "Переведите «Я ужинаю в ресторане» (dîner).",
+          "answers": [
+            "Je dîne au restaurant."
+          ]
+        },
+        {
+          "q": "Переведите «Я в восторге от японской кухни» (говорит женщина, употребите être ravie).",
+          "answers": [
+            "Je suis ravie de la cuisine japonaise."
+          ]
+        },
+        {
+          "q": "В магазине вы хотите купить стиральный порошок. Как его попросить?",
+          "answers": [
+            "De la lessive, s’il vous plaît."
+          ],
+          "options": [
+            "Une gourde, s’il vous plaît.",
+            "De la lessive, s’il vous plaît.",
+            "Une barquette de fraises, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Вы покупаете клубнику в лотке. Что попросите?",
+          "answers": [
+            "Une barquette de fraises, s’il vous plaît."
+          ],
+          "options": [
+            "Une bouteille d’eau, s’il vous plaît.",
+            "Une barquette de fraises, s’il vous plaît.",
+            "Un pain au chocolat, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Je vais ___ pour acheter de la viande.",
+          "answers": [
+            "chez le boucher"
+          ],
+          "options": [
+            "chez le primeur",
+            "chez le boucher",
+            "chez le poissonnier"
+          ]
+        },
+        {
+          "q": "Dans ma ___, il y a de l’eau. (многоразовая бутылка)",
+          "answers": [
+            "gourde"
+          ]
+        },
+        {
+          "q": "Nous achetons des produits en vrac pour ___ (сократить упаковку).",
+          "answers": [
+            "limiter les emballages"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "articles",
+      "title": "Артикли с едой",
+      "rules": [
+        "Для отдельных порций и счётных продуктов используйте [[un, une, des]], для неопределённого количества — [[du, de la, de l’]]. С [[aimer, adorer, préférer, détester]] выбирайте [[le, la, l’, les]], когда говорите о продукте вообще."
+      ],
+      "examples": [
+        [
+          "Je mange une banane.",
+          "Я ем банан."
+        ],
+        [
+          "Vous avez des croissants ?",
+          "У вас есть круассаны?"
+        ],
+        [
+          "Je bois de l’eau.",
+          "Я пью воду."
+        ],
+        [
+          "J’aime les croissants.",
+          "Я люблю круассаны."
+        ],
+        [
+          "Je préfère la viande.",
+          "Я предпочитаю мясо."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикли с едой",
+          "text": "Для отдельных порций и счётных продуктов используйте [[un, une, des]], для неопределённого количества — [[du, de la, de l’]]. С [[aimer, adorer, préférer, détester]] выбирайте [[le, la, l’, les]], когда говорите о продукте вообще.",
+          "examples": [
+            [
+              "Je mange [[une]] banane.",
+              "Я ем банан."
+            ],
+            [
+              "Vous avez [[des]] croissants ?",
+              "У вас есть круассаны?"
+            ],
+            [
+              "Je bois [[de l’]]eau.",
+              "Я пью воду."
+            ],
+            [
+              "J’aime [[les]] croissants.",
+              "Я люблю круассаны."
+            ],
+            [
+              "Je préfère [[la]] viande.",
+              "Я предпочитаю мясо."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Артикли с едой",
+              "columns": [
+                {
+                  "label": "Когда"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Счётные продукты",
+                  "un, une, des"
+                ],
+                [
+                  "Неопределённое количество",
+                  "du, de la, de l’, des"
+                ],
+                [
+                  "Продукт вообще после глагола вкуса",
+                  "le, la, l’, les"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "articles-practice",
+          "title": "Артикли с едой",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Вы заказываете один багет. Что скажете?",
+              "answers": [
+                "Une baguette, s’il vous plaît."
+              ],
+              "options": [
+                "Du pain, s’il vous plaît.",
+                "Une baguette, s’il vous plaît.",
+                "Des baguettes, s’il vous plaît."
+              ]
+            },
+            {
+              "q": "Je voudrais ___ eau. (немного воды)",
+              "answers": [
+                "de l’"
+              ]
+            },
+            {
+              "q": "Je voudrais ___ viande. (немного мяса)",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "Переведите «Я ем рыбу» (порция без указания количества).",
+              "answers": [
+                "Je mange du poisson."
+              ]
+            },
+            {
+              "q": "Переведите «Я люблю клубнику» (aimer).",
+              "answers": [
+                "J’aime les fraises."
+              ]
+            },
+            {
+              "q": "Соберите «Я ненавижу рыбу».",
+              "answers": [
+                "Je déteste le poisson."
+              ],
+              "pieces": [
+                "Je déteste",
+                "le poisson."
+              ]
+            },
+            {
+              "q": "Соберите «Я предпочитаю мясо».",
+              "answers": [
+                "Je préfère la viande."
+              ],
+              "pieces": [
+                "Je préfère",
+                "la viande."
+              ]
+            },
+            {
+              "q": "Je prends ___ pain au chocolat. (одну булочку)",
+              "answers": [
+                "un"
+              ]
+            },
+            {
+              "q": "Nous achetons ___ légumes. (неопределённое число овощей)",
+              "answers": [
+                "des"
+              ]
+            },
+            {
+              "q": "Vous voulez ___ fromage ? (немного сыра)",
+              "answers": [
+                "du"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "articles-source",
+          "title": "Артикли в контексте",
+          "instruction": "Впишите артикль или de (d’) в каждый пропуск.",
+          "items": [
+            {
+              "q": "Le matin, je mange ___ pain au chocolat et je bois du café.",
+              "answers": [
+                "un"
+              ]
+            },
+            {
+              "q": "Le matin, je mange un pain au chocolat et je bois ___ café.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Tu aimes ___ poisson ? — Non, je déteste le poisson.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Tu aimes le poisson ? — Non, je déteste ___ poisson.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Je ne mange pas ___ viande.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je voudrais un kilo ___ tomates et une bouteille d’eau.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je voudrais un kilo de tomates et une bouteille ___ eau.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Vous avez ___ croissants ? — Non, nous n’avons pas de croissants.",
+              "answers": [
+                "des"
+              ]
+            },
+            {
+              "q": "Vous avez des croissants ? — Non, nous n’avons pas ___ croissants.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "J’adore ___ fraises.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Elle met ___ sucre dans son thé.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Ce n’est pas ___ poisson, c’est de la viande.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Ce n’est pas du poisson, c’est ___ viande.",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "Il y a beaucoup ___ monde au marché de Noël.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je prends ___ salade et un yaourt.",
+              "answers": [
+                "une"
+              ]
+            },
+            {
+              "q": "Je prends une salade et ___ yaourt.",
+              "answers": [
+                "un"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-articles",
+      "title": "Артикль после отрицания",
+      "rules": [
+        "После [[ne … pas]] формы un, une, des, du, de la, de l’ обычно заменяются на [[de]] или [[d’]] перед гласной.",
+        "Определённый артикль сохраняется после отрицания. После [[ce n’est pas]] также сохраняйте артикль."
+      ],
+      "examples": [
+        [
+          "Je ne mange pas de poisson.",
+          "Я не ем рыбу."
+        ],
+        [
+          "Je ne bois pas d’eau.",
+          "Я не пью воду."
+        ],
+        [
+          "Nous n’avons pas de croissants.",
+          "У нас нет круассанов."
+        ],
+        [
+          "Je n’ai pas de voiture.",
+          "У меня нет машины."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикль после отрицания",
+          "text": "После [[ne … pas]] формы un, une, des, du, de la, de l’ обычно заменяются на [[de]] или [[d’]] перед гласной.",
+          "examples": [
+            [
+              "Je ne mange pas [[de]] poisson.",
+              "Я не ем рыбу."
+            ],
+            [
+              "Je ne bois pas [[d’]]eau.",
+              "Я не пью воду."
+            ],
+            [
+              "Nous n’avons pas [[de]] croissants.",
+              "У нас нет круассанов."
+            ],
+            [
+              "Je n’ai pas [[de]] voiture.",
+              "У меня нет машины."
+            ]
+          ],
+          "kind": "rule"
+        },
+        {
+          "title": "Когда артикль сохраняется",
+          "text": "Определённый артикль сохраняется после отрицания. После [[ce n’est pas]] также сохраняйте артикль.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je n’aime pas [[le]] poisson.",
+              "Я не люблю рыбу."
+            ],
+            [
+              "Je n’aime pas [[les]] croissants.",
+              "Я не люблю круассаны."
+            ],
+            [
+              "Ce n’est pas [[du]] poisson, c’est de la viande.",
+              "Это не рыба, а мясо."
+            ],
+            [
+              "Ce n’est pas [[une]] salade, c’est du poisson.",
+              "Это не салат, а рыба."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negative-articles-practice",
+          "title": "Артикль после отрицания",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Je ne prends pas ___ salade.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous ne buvons pas ___ eau au dîner.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Ils n’achètent pas ___ fraises.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je ne mets pas ___ sucre dans mon café.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je ne déteste pas ___ viande. (мясо вообще) (мясо вообще)",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Ce n’est pas ___ poisson, c’est de la viande.",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Соберите «Я не пью кофе».",
+              "answers": [
+                "Je ne bois pas de café."
+              ],
+              "pieces": [
+                "Je ne bois pas",
+                "de café."
+              ]
+            },
+            {
+              "q": "Переведите «Я не люблю круассаны» (aimer).",
+              "answers": [
+                "Je n’aime pas les croissants."
+              ]
+            },
+            {
+              "q": "Переведите «Я не покупаю багет» (acheter).",
+              "answers": [
+                "Je n’achète pas de baguette."
+              ]
+            },
+            {
+              "q": "Вам сообщили, что в меню нет рыбы. Как передать это словами «У них нет рыбы»?",
+              "answers": [
+                "Ils n’ont pas de poisson."
+              ],
+              "options": [
+                "Ils n’ont pas du poisson.",
+                "Ils n’ont pas de poisson.",
+                "Ils n’ont pas le poisson."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity",
+      "title": "De после слов количества",
+      "rules": [
+        "После слов количества ставьте [[de]], а перед гласной — [[d’]]."
+      ],
+      "examples": [
+        [
+          "beaucoup de croissants",
+          "много круассанов"
+        ],
+        [
+          "un kilo de poisson",
+          "килограмм рыбы"
+        ],
+        [
+          "une bouteille d’eau",
+          "бутылка воды"
+        ],
+        [
+          "une barquette de fraises",
+          "лоток клубники"
+        ],
+        [
+          "un peu de sucre",
+          "немного сахара"
+        ],
+        [
+          "assez de pain",
+          "достаточно хлеба"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De после слов количества",
+          "text": "После слов количества ставьте [[de]], а перед гласной — [[d’]].",
+          "examples": [
+            [
+              "beaucoup [[de]] croissants",
+              "много круассанов"
+            ],
+            [
+              "un kilo [[de]] poisson",
+              "килограмм рыбы"
+            ],
+            [
+              "une bouteille [[d’]]eau",
+              "бутылка воды"
+            ],
+            [
+              "une barquette [[de]] fraises",
+              "лоток клубники"
+            ],
+            [
+              "un peu [[de]] sucre",
+              "немного сахара"
+            ],
+            [
+              "assez [[de]] pain",
+              "достаточно хлеба"
+            ]
+          ],
+          "kind": "rule"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quantity-practice",
+          "title": "De после слов количества",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Je voudrais deux kilos ___ tomates.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Je prends deux bouteilles ___ eau.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Il y a assez ___ légumes pour le dîner.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Elle met beaucoup ___ sucre dans son thé.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Nous avons assez ___ eau dans nos gourdes.",
+              "answers": [
+                "d’"
+              ]
+            },
+            {
+              "q": "Au marché, achetez trois barquettes ___ fraises.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Переведите «Я хочу немного кофе» (vouloir).",
+              "answers": [
+                "Je veux un peu de café."
+              ]
+            },
+            {
+              "q": "Переведите «Я покупаю килограмм рыбы».",
+              "answers": [
+                "J’achète un kilo de poisson."
+              ]
+            },
+            {
+              "q": "Соберите «У нас достаточно хлеба».",
+              "answers": [
+                "Nous avons assez de pain."
+              ],
+              "pieces": [
+                "Nous avons",
+                "assez de pain."
+              ]
+            },
+            {
+              "q": "Вы просите бутылку воды к ужину. Что скажете?",
+              "answers": [
+                "Une bouteille d’eau, s’il vous plaît."
+              ],
+              "options": [
+                "Une bouteille de l’eau, s’il vous plaît.",
+                "Une bouteille d’eau, s’il vous plaît.",
+                "Une bouteille de eau, s’il vous plaît."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "title": "Местоимение en",
+      "rules": [
+        "[[En]] заменяет существительное с неопределённым или частичным артиклем, с количеством, а также дополнение с de. Ставьте en перед глаголом, а в passé composé — перед вспомогательным глаголом.",
+        "Количество остаётся в конце фразы. В конструкции с инфинитивом ставьте [[en]] перед инфинитивом. В passé composé с en причастие сохраняет исходную форму."
+      ],
+      "examples": [
+        [
+          "Oui, j’en mange.",
+          "Да, я ем рыбу."
+        ],
+        [
+          "Je n’en mange pas.",
+          "Я не ем рыбу."
+        ],
+        [
+          "De la lessive ? J’en ai acheté.",
+          "Стиральный порошок? Я его купила."
+        ],
+        [
+          "Je ne peux en dire que du bien.",
+          "Я могу сказать об этом только хорошее."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Местоимение en",
+          "text": "[[En]] заменяет существительное с неопределённым или частичным артиклем, с количеством, а также дополнение с de. Ставьте en перед глаголом, а в passé composé — перед вспомогательным глаголом.",
+          "examples": [
+            [
+              "Oui, j’[[en]] mange.",
+              "Да, я ем рыбу."
+            ],
+            [
+              "Je n’[[en]] mange pas.",
+              "Я не ем рыбу."
+            ],
+            [
+              "De la lessive ? J’[[en]] ai acheté.",
+              "Стиральный порошок? Я его купила."
+            ],
+            [
+              "Je ne peux [[en]] dire que du bien.",
+              "Я могу сказать об этом только хорошее."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Местоимение en",
+              "columns": [
+                {
+                  "label": "Конструкция"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Настоящее время",
+                  "j’en mange"
+                ],
+                [
+                  "Отрицание",
+                  "je n’en mange pas"
+                ],
+                [
+                  "Passé composé",
+                  "j’en ai acheté"
+                ],
+                [
+                  "Перед инфинитивом",
+                  "elle va en commander deux"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Количество и положение en",
+          "text": "Количество остаётся в конце фразы. В конструкции с инфинитивом ставьте [[en]] перед инфинитивом. В passé composé с en причастие сохраняет исходную форму.",
+          "kind": "note",
+          "examples": [
+            [
+              "J’[[en]] ai [[un]].",
+              "У меня есть один (брат)."
+            ],
+            [
+              "J’[[en]] achète [[une]].",
+              "Я покупаю один (багет)."
+            ],
+            [
+              "Nous [[en]] voulons [[une barquette]].",
+              "Мы хотим один лоток клубники."
+            ],
+            [
+              "J’[[en]] bois [[beaucoup]].",
+              "Я пью его много (о кофе)."
+            ],
+            [
+              "Elle va [[en]] commander [[deux]].",
+              "Она собирается заказать две (пиццы)."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-practice",
+          "title": "Местоимение en",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Des croissants ? J’___ prends trois.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Vous avez du pain ? — Non, nous n’___ avons pas.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "De la viande ? Elle va ___ prendre.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Tu bois du thé ? — Oui, j’___ bois.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Des tomates ? J’___ ai acheté un kilo.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Du café ? Je n’___ bois plus.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Соберите «Я покупаю одну» (о бутылке воды).",
+              "answers": [
+                "J’en achète une."
+              ],
+              "pieces": [
+                "J’en achète",
+                "une."
+              ]
+            },
+            {
+              "q": "Переведите «Мы хотим две» (о порциях салата, употребите en и vouloir).",
+              "answers": [
+                "Nous en voulons deux."
+              ],
+              "options": [
+                "On en veut deux.",
+                "Nous en voulons deux."
+              ]
+            },
+            {
+              "q": "Вы съели много клубники. Как ответить с en на «Tu as mangé des fraises ?»?",
+              "answers": [
+                "Oui, j’en ai mangé beaucoup."
+              ],
+              "options": [
+                "Oui, j’ai en mangé beaucoup.",
+                "Oui, j’en ai mangé beaucoup.",
+                "Oui, j’en ai mangées beaucoup."
+              ]
+            },
+            {
+              "q": "Переведите «Я больше его не покупаю» (о сыре, du fromage).",
+              "answers": [
+                "Je n’en achète plus."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-source",
+          "title": "Ответы с en",
+          "instruction": "Ответьте целой фразой с en. Следуйте подсказкам в скобках и указаниям в последних пунктах.",
+          "items": [
+            {
+              "q": "Tu manges des fruits ? (oui)",
+              "answers": [
+                "Oui, j’en mange."
+              ]
+            },
+            {
+              "q": "Tu as une voiture ? (non)",
+              "answers": [
+                "Non, je n’en ai pas."
+              ]
+            },
+            {
+              "q": "Tu achètes combien de baguettes ? (deux)",
+              "answers": [
+                "J’en achète deux."
+              ]
+            },
+            {
+              "q": "Vous voulez des fraises ? (oui, une barquette)",
+              "answers": [
+                "Oui, nous en voulons une barquette.",
+                "Oui, on en veut une barquette.",
+                "Oui, j’en veux une barquette."
+              ]
+            },
+            {
+              "q": "Tu mets du sucre dans ton café ? (non, plus)",
+              "answers": [
+                "Non, je n’en mets plus."
+              ]
+            },
+            {
+              "q": "Tu as de l’eau dans ta chambre ? (oui, une bouteille)",
+              "answers": [
+                "Oui, j’en ai une bouteille."
+              ]
+            },
+            {
+              "q": "Elle va commander combien de pizzas ? (trois)",
+              "answers": [
+                "Elle va en commander trois."
+              ]
+            },
+            {
+              "q": "Tu as acheté de la lessive ? (oui)",
+              "answers": [
+                "Oui, j’en ai acheté."
+              ]
+            },
+            {
+              "q": "Соберите «Я выпила одну» (о бутылке воды).",
+              "answers": [
+                "J’en ai bu une."
+              ],
+              "pieces": [
+                "J’en ai",
+                "bu une."
+              ]
+            },
+            {
+              "q": "Переведите «Я могу сказать об этом только хорошее», употребив en.",
+              "answers": [
+                "Je ne peux en dire que du bien."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "object-pronouns",
+      "title": "Как выбрать en, le, la или les",
+      "rules": [
+        "С определённым артиклем или притяжательным словом используйте [[le, la, l’, les]]. Чтобы заменить продукт с частичным или неопределённым артиклем, используйте [[en]].",
+        "Если глагол требует [[à]] перед человеком, как [[parler à]], используйте [[lui]] для одного человека или [[leur]] для нескольких."
+      ],
+      "examples": [
+        [
+          "La viande, je la prends chez le boucher.",
+          "Мясо я покупаю у мясника."
+        ],
+        [
+          "Les produits d’épicerie, je les achète en vrac.",
+          "Бакалею я покупаю на развес."
+        ],
+        [
+          "Mon poisson, je l’achète chez le poissonnier.",
+          "Рыбу я покупаю у торговца рыбой."
+        ],
+        [
+          "Du sucre ? Je n’en mets plus.",
+          "Сахар? Я его больше не добавляю."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как выбрать en, le, la или les",
+          "text": "С определённым артиклем или притяжательным словом используйте [[le, la, l’, les]]. Чтобы заменить продукт с частичным или неопределённым артиклем, используйте [[en]].",
+          "examples": [
+            [
+              "La viande, je [[la]] prends chez le boucher.",
+              "Мясо я покупаю у мясника."
+            ],
+            [
+              "Les produits d’épicerie, je [[les]] achète en vrac.",
+              "Бакалею я покупаю на развес."
+            ],
+            [
+              "Mon poisson, je [[l’]]achète chez le poissonnier.",
+              "Рыбу я покупаю у торговца рыбой."
+            ],
+            [
+              "Du fromage ? Oui, j’[[en]] veux un morceau.",
+              "Сыра? Да, я хочу кусочек."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Как выбрать en, le, la или les",
+              "columns": [
+                {
+                  "label": "Что заменяем"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "du fromage, des légumes",
+                  "en"
+                ],
+                [
+                  "la viande",
+                  "la"
+                ],
+                [
+                  "mon poisson перед гласной",
+                  "l’"
+                ],
+                [
+                  "les produits d’épicerie",
+                  "les"
+                ],
+                [
+                  "à mon frère",
+                  "lui"
+                ],
+                [
+                  "à mes frères",
+                  "leur"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Если дополнение обозначает человека",
+          "text": "Если глагол требует [[à]] перед человеком, как [[parler à]], используйте [[lui]] для одного человека или [[leur]] для нескольких.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je parle [[à mon frère]].",
+              "Я говорю с братом."
+            ],
+            [
+              "Je [[lui]] parle.",
+              "Я говорю с ним."
+            ],
+            [
+              "Je parle [[à mes frères]].",
+              "Я говорю с братьями."
+            ],
+            [
+              "Je [[leur]] parle du restaurant.",
+              "Я рассказываю им о ресторане."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "object-pronouns-practice",
+          "title": "Как выбрать en, le, la или les",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Le fromage ? Je ___ préfère au poisson.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Ma salade ? Je ___ mange à la cantine.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Mon yaourt ? Je ___ ai mangé au petit déjeuner.",
+              "answers": [
+                "l’"
+              ]
+            },
+            {
+              "q": "Des fraises ? Je vais ___ acheter.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Les légumes de saison ? Nous ___ achetons au marché.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Du café ? Elle ___ boit au petit déjeuner.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Je parle à mon frère. Je ___ parle du restaurant.",
+              "answers": [
+                "lui"
+              ]
+            },
+            {
+              "q": "Переведите «Свои помидоры я покупаю у продавца овощей и фруктов», начав с Mes tomates.",
+              "answers": [
+                "Mes tomates, je les achète chez le primeur."
+              ]
+            },
+            {
+              "q": "Соберите «Клубнику я покупаю на рынке» (определённый артикль и местоимение).",
+              "answers": [
+                "Les fraises, je les achète au marché."
+              ],
+              "pieces": [
+                "Les fraises,",
+                "je les achète",
+                "au marché."
+              ]
+            },
+            {
+              "q": "У вас спрашивают, хотите ли вы сыра, и вы отвечаете «Да, хочу». Какой ответ заменяет du fromage?",
+              "answers": [
+                "Oui, j’en veux."
+              ],
+              "options": [
+                "Oui, je le veux.",
+                "Oui, j’en veux.",
+                "Oui, je lui veux."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "object-pronouns-source",
+          "title": "Местоимение вместо продукта",
+          "instruction": "Впишите en, le, la, l’ или les.",
+          "items": [
+            {
+              "q": "La viande, je ___ prends chez le boucher.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Du fromage ? Oui, j’___ veux un morceau.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Les produits d’épicerie, je ___ achète en vrac.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Des légumes ? J’___ mange tous les jours.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Mon poisson, je ___ achète chez le poissonnier.",
+              "answers": [
+                "l’"
+              ]
+            },
+            {
+              "q": "De l’eau ? J’___ prends toujours avec moi dans ma gourde.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Les fruits de saison, je ___ choisis chez le primeur.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Des frères ? J’___ ai un.",
+              "answers": [
+                "en"
+              ]
+            },
+            {
+              "q": "Ma gourde, je ___ prends pour aller au marché.",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Des tomates ? Nous ___ avons un kilo.",
+              "answers": [
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plaire",
+      "title": "Ça me plaît и ça m’a plu",
+      "rules": [
+        "В [[plaire à]] то, что нравится, является подлежащим. В настоящем времени «мне нравится» — [[ça me plaît]], а о прошлом говорят [[ça m’a plu]]. Причастие — [[plu]]."
+      ],
+      "examples": [
+        [
+          "Ça me plaît.",
+          "Мне нравится."
+        ],
+        [
+          "Ça m’a plu.",
+          "Мне понравилось."
+        ],
+        [
+          "Le marché de Noël ? Oui, ça m’a plu.",
+          "Рождественская ярмарка? Да, мне понравилось."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ça me plaît и ça m’a plu",
+          "text": "В [[plaire à]] то, что нравится, является подлежащим. В настоящем времени «мне нравится» — [[ça me plaît]], а о прошлом говорят [[ça m’a plu]]. Причастие — [[plu]].",
+          "examples": [
+            [
+              "[[Ça me plaît]].",
+              "Мне нравится."
+            ],
+            [
+              "[[Ça m’a plu]].",
+              "Мне понравилось."
+            ],
+            [
+              "Le marché de Noël ? Oui, [[ça m’a plu]].",
+              "Рождественская ярмарка? Да, мне понравилось."
+            ],
+            [
+              "Ce cadre [[me plaît]].",
+              "Мне нравится эта обстановка."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Ça me plaît и ça m’a plu",
+              "columns": [
+                {
+                  "label": "Время"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Настоящее",
+                  "ça me plaît"
+                ],
+                [
+                  "Passé composé",
+                  "ça m’a plu"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plaire-practice",
+          "title": "Ça me plaît и ça m’a plu",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Le cadre ? Ça ___. (мне нравится)",
+              "answers": [
+                "me plaît"
+              ]
+            },
+            {
+              "q": "La cuisine japonaise ? Ça ___. (мне понравилось)",
+              "answers": [
+                "m’a plu"
+              ]
+            },
+            {
+              "q": "Вы всё ещё сидите в ресторане и говорите, что вам здесь нравится. Что скажете?",
+              "answers": [
+                "Ça me plaît."
+              ],
+              "options": [
+                "Ça m’a plu.",
+                "Ça me plaît.",
+                "Ça ne me plaît pas."
+              ]
+            },
+            {
+              "q": "Переведите «Мне нравится эта атмосфера» (plaire, начните с Cette ambiance).",
+              "answers": [
+                "Cette ambiance me plaît."
+              ]
+            },
+            {
+              "q": "Переведите «Мне понравилось обслуживание» (plaire, начните с Le service).",
+              "answers": [
+                "Le service m’a plu."
+              ]
+            },
+            {
+              "q": "Переведите «Мне понравилась подача блюд» (plaire, начните с La présentation des plats).",
+              "answers": [
+                "La présentation des plats m’a plu."
+              ]
+            },
+            {
+              "q": "Соберите «Да, мне понравилось».",
+              "answers": [
+                "Oui, ça m’a plu."
+              ],
+              "pieces": [
+                "Oui,",
+                "ça",
+                "m’a plu."
+              ]
+            },
+            {
+              "q": "Соберите «Мне нравится вид на море», начав с La vue sur la mer.",
+              "answers": [
+                "La vue sur la mer me plaît."
+              ],
+              "pieces": [
+                "La vue sur la mer",
+                "me plaît."
+              ]
+            },
+            {
+              "q": "Le restaurant de la cantine ? Non, ça ne ___ pas. (мне не нравится, впишите пропущенную часть)",
+              "answers": [
+                "me plaît"
+              ]
+            },
+            {
+              "q": "Вчера вы сходили на рождественскую ярмарку и хотите сказать, что она вам понравилась. Закончите «Le marché de Noël ? Oui, …»",
+              "answers": [
+                "ça m’a plu."
+              ],
+              "options": [
+                "ça me plaît.",
+                "ça m’a plu.",
+                "ça ne m’a pas plu."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-meals",
+      "title": "Passé composé о еде и походе в ресторан",
+      "rules": [
+        "С [[manger, dîner, prendre, boire]] используйте avoir и причастия [[mangé, dîné, pris, bu]]. С [[aller]] используйте être и согласуйте причастие с подлежащим: о себе ученица говорит [[je suis allée]]."
+      ],
+      "examples": [
+        [
+          "Qu’est-ce que tu as mangé ?",
+          "Что ты ела?"
+        ],
+        [
+          "J’ai pris une salade et j’ai bu un café.",
+          "Я взяла салат и выпила кофе."
+        ],
+        [
+          "j’ai mangé",
+          "я ела"
+        ],
+        [
+          "j’ai dîné",
+          "я ужинала"
+        ],
+        [
+          "je suis allée",
+          "я сходила"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Passé composé о еде и походе в ресторан",
+          "text": "С [[manger, dîner, prendre, boire]] используйте avoir и причастия [[mangé, dîné, pris, bu]]. С [[aller]] используйте être и согласуйте причастие с подлежащим: о себе ученица говорит [[je suis allée]].",
+          "examples": [
+            [
+              "Qu’est-ce que tu [[as mangé]] ?",
+              "Что ты ела?"
+            ],
+            [
+              "J’[[ai pris]] une salade et j’[[ai bu]] un café.",
+              "Я взяла салат и выпила кофе."
+            ],
+            [
+              "J’[[ai dîné]] à la cantine.",
+              "Я ужинала в столовой."
+            ],
+            [
+              "Je [[suis allée]] au restaurant.",
+              "Я сходила в ресторан."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Passé composé о еде и походе в ресторан",
+              "columns": [
+                {
+                  "label": "Инфинитив"
+                },
+                {
+                  "label": "Forme au passé composé",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "manger",
+                  "j’ai mangé"
+                ],
+                [
+                  "dîner",
+                  "j’ai dîné"
+                ],
+                [
+                  "prendre",
+                  "j’ai pris"
+                ],
+                [
+                  "boire",
+                  "j’ai bu"
+                ],
+                [
+                  "aller",
+                  "je suis allée"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "past-meals-practice",
+          "title": "Passé composé о еде и походе в ресторан",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Hier, j’___ une salade. (manger, passé composé)",
+              "answers": [
+                "ai mangé"
+              ]
+            },
+            {
+              "q": "Hier, j’___ au restaurant. (dîner, passé composé)",
+              "answers": [
+                "ai dîné"
+              ]
+            },
+            {
+              "q": "Au petit déjeuner, j’___ de l’eau. (boire, passé composé)",
+              "answers": [
+                "ai bu"
+              ]
+            },
+            {
+              "q": "Au déjeuner, j’___ une formule. (prendre, passé composé)",
+              "answers": [
+                "ai pris"
+              ]
+            },
+            {
+              "q": "Hier, je ___ au marché de Noël. (aller, говорит женщина)",
+              "answers": [
+                "suis allée"
+              ]
+            },
+            {
+              "q": "Переведите «Я выпила кофе после ужина».",
+              "answers": [
+                "J’ai bu un café après le dîner."
+              ]
+            },
+            {
+              "q": "Переведите «Что ты ела?» (manger, passé composé).",
+              "answers": [
+                "Qu’est-ce que tu as mangé ?",
+                "Qu’as-tu mangé ?",
+                "Tu as mangé quoi ?"
+              ]
+            },
+            {
+              "q": "Переведите «Я поужинала в ресторане» (dîner).",
+              "answers": [
+                "J’ai dîné au restaurant."
+              ]
+            },
+            {
+              "q": "Соберите «Я взяла салат и выпила кофе».",
+              "answers": [
+                "J’ai pris une salade et j’ai bu un café."
+              ],
+              "pieces": [
+                "J’ai pris une salade",
+                "et",
+                "j’ai bu un café."
+              ]
+            },
+            {
+              "q": "Вы рассказываете о вчерашнем ужине. Как сказать «Я ела рыбу» с manger?",
+              "answers": [
+                "J’ai mangé du poisson."
+              ],
+              "options": [
+                "Je mange du poisson.",
+                "J’ai mangé du poisson.",
+                "Je suis mangée du poisson."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "superlative",
+      "title": "Превосходная степень",
+      "rules": [
+        "Чтобы сказать «самый» или «наименее», используйте [[le plus]] или [[le moins]]. Если речь о конкретном существительном, артикль и прилагательное согласуются с ним, как в [[la qualité la plus importante]]."
+      ],
+      "examples": [
+        [
+          "le plus important",
+          "самое важное"
+        ],
+        [
+          "le moins important",
+          "наименее важное"
+        ],
+        [
+          "la qualité la plus importante",
+          "самое важное качество"
+        ],
+        [
+          "Pour moi, le plus important, c’est la qualité des plats.",
+          "Для меня самое важное — качество блюд."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Превосходная степень",
+          "text": "Чтобы сказать «самый» или «наименее», используйте [[le plus]] или [[le moins]]. Если речь о конкретном существительном, артикль и прилагательное согласуются с ним, как в [[la qualité la plus importante]].",
+          "examples": [
+            [
+              "[[le plus important]]",
+              "самое важное"
+            ],
+            [
+              "[[le moins important]]",
+              "наименее важное"
+            ],
+            [
+              "la qualité [[la plus importante]]",
+              "самое важное качество"
+            ],
+            [
+              "Pour moi, [[le plus important]], c’est la qualité des plats.",
+              "Для меня самое важное — качество блюд."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Превосходная степень",
+              "columns": [
+                {
+                  "label": "Согласование"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской род",
+                  "le plus important"
+                ],
+                [
+                  "Женский род",
+                  "la plus importante"
+                ],
+                [
+                  "Множественное число",
+                  "les plats les plus épicés"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "superlative-practice",
+          "title": "Превосходная степень",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Pour moi, ___, c’est le service. (самое важное)",
+              "answers": [
+                "le plus important"
+              ]
+            },
+            {
+              "q": "Pour moi, ___, c’est le cadre. (наименее важное)",
+              "answers": [
+                "le moins important"
+              ]
+            },
+            {
+              "q": "la qualité ___ (самая важная)",
+              "answers": [
+                "la plus importante"
+              ]
+            },
+            {
+              "q": "les prix ___ (самые разумные, correct)",
+              "answers": [
+                "les plus corrects"
+              ]
+            },
+            {
+              "q": "le restaurant ___ (наименее дорогой)",
+              "answers": [
+                "le moins cher"
+              ]
+            },
+            {
+              "q": "la formule ___ (наименее дорогая)",
+              "answers": [
+                "la moins chère"
+              ]
+            },
+            {
+              "q": "Переведите «Для меня самое важное — атмосфера».",
+              "answers": [
+                "Pour moi, le plus important, c’est l’ambiance.",
+                "Pour moi, l’ambiance, c’est le plus important.",
+                "L’ambiance, c’est le plus important pour moi."
+              ]
+            },
+            {
+              "q": "Переведите «самые острые блюда» (épicé).",
+              "answers": [
+                "les plats les plus épicés"
+              ]
+            },
+            {
+              "q": "Соберите «самое дорогое комплексное меню» (formule).",
+              "answers": [
+                "la formule la plus chère"
+              ],
+              "pieces": [
+                "la formule",
+                "la plus chère"
+              ]
+            },
+            {
+              "q": "Вы выбираете блюдо с минимальной остротой. Что попросите?",
+              "answers": [
+                "Le plat le moins épicé, s’il vous plaît."
+              ],
+              "options": [
+                "Le plat le plus épicé, s’il vous plaît.",
+                "Le plat le moins épicé, s’il vous plaît.",
+                "Un plat trop épicé, s’il vous plaît."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restriction",
+      "title": "Ne … que — «только»",
+      "rules": [
+        "Ставьте [[ne]] перед глаголом, а [[que]] непосредственно перед тем, что ограничиваете. Перед гласной употребляйте n’ и qu’."
+      ],
+      "examples": [
+        [
+          "Je ne donne que quatre étoiles.",
+          "Я ставлю только четыре звезды."
+        ],
+        [
+          "Je n’en dis que du bien.",
+          "Я говорю об этом только хорошее."
+        ],
+        [
+          "Je ne peux en dire que du bien.",
+          "Я могу сказать об этом только хорошее."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ne … que — «только»",
+          "text": "Ставьте [[ne]] перед глаголом, а [[que]] непосредственно перед тем, что ограничиваете. Перед гласной употребляйте n’ и qu’.",
+          "examples": [
+            [
+              "Je [[ne]] donne [[que]] quatre étoiles.",
+              "Я ставлю только четыре звезды."
+            ],
+            [
+              "Je [[n’]]en dis [[que]] du bien.",
+              "Я говорю об этом только хорошее."
+            ],
+            [
+              "Je [[ne]] peux en dire [[que]] du bien.",
+              "Я могу сказать об этом только хорошее."
+            ],
+            [
+              "Je [[ne]] prends [[qu’]]une salade.",
+              "Я беру только салат."
+            ]
+          ],
+          "kind": "rule"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "restriction-practice",
+          "title": "Ne … que — «только»",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Je ne donne ___ trois étoiles. (только)",
+              "answers": [
+                "que"
+              ]
+            },
+            {
+              "q": "Je ne prends ___ un café. (только)",
+              "answers": [
+                "qu’"
+              ]
+            },
+            {
+              "q": "Il ___ boit que de l’eau. (только)",
+              "answers": [
+                "ne"
+              ]
+            },
+            {
+              "q": "Elle ___ achète que des légumes de saison. (только)",
+              "answers": [
+                "n’"
+              ]
+            },
+            {
+              "q": "Nous n’en prenons ___ deux. (только)",
+              "answers": [
+                "que"
+              ]
+            },
+            {
+              "q": "Au déjeuner, ils ne prennent ___ une formule. (только)",
+              "answers": [
+                "qu’"
+              ]
+            },
+            {
+              "q": "Переведите «Я ставлю только две звезды» (donner).",
+              "answers": [
+                "Je ne donne que deux étoiles."
+              ]
+            },
+            {
+              "q": "Переведите «Я ем только рыбу» (manger).",
+              "answers": [
+                "Je ne mange que du poisson."
+              ]
+            },
+            {
+              "q": "Соберите «Я покупаю только килограмм помидоров».",
+              "answers": [
+                "Je n’achète qu’un kilo de tomates."
+              ],
+              "pieces": [
+                "Je n’achète",
+                "qu’un kilo de tomates."
+              ]
+            },
+            {
+              "q": "Вы говорите, что к ужину пьёте только воду. Что скажете?",
+              "answers": [
+                "Au dîner, je ne bois que de l’eau."
+              ],
+              "options": [
+                "Au dîner, je ne bois pas d’eau.",
+                "Au dîner, je ne bois que de l’eau.",
+                "Au dîner, je ne bois plus d’eau."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hunger-thirst",
+      "title": "Avoir faim и avoir soif",
+      "rules": [
+        "Употребляйте [[avoir faim]], чтобы сказать, что хотите есть, и [[avoir soif]], чтобы сказать, что хотите пить. Спрягайте avoir. После отрицания формы faim и soif сохраняются."
+      ],
+      "examples": [
+        [
+          "J’ai faim.",
+          "Я хочу есть."
+        ],
+        [
+          "J’ai soif.",
+          "Я хочу пить."
+        ],
+        [
+          "Tu as faim ?",
+          "Ты хочешь есть?"
+        ],
+        [
+          "Non, je n’ai pas faim.",
+          "Нет, я не хочу есть."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Avoir faim и avoir soif",
+          "text": "Употребляйте [[avoir faim]], чтобы сказать, что хотите есть, и [[avoir soif]], чтобы сказать, что хотите пить. Спрягайте avoir. После отрицания формы faim и soif сохраняются.",
+          "examples": [
+            [
+              "J’[[ai faim]].",
+              "Я хочу есть."
+            ],
+            [
+              "J’[[ai soif]].",
+              "Я хочу пить."
+            ],
+            [
+              "Tu [[as faim]] ?",
+              "Ты хочешь есть?"
+            ],
+            [
+              "Non, je n’[[ai pas faim]].",
+              "Нет, я не хочу есть."
+            ]
+          ],
+          "kind": "rule",
+          "tables": [
+            {
+              "title": "Avoir faim и avoir soif",
+              "columns": [
+                {
+                  "label": "Что хотите сказать"
+                },
+                {
+                  "label": "Forme",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Я хочу есть",
+                  "j’ai faim"
+                ],
+                [
+                  "Я хочу пить",
+                  "j’ai soif"
+                ],
+                [
+                  "Я не хочу есть",
+                  "je n’ai pas faim"
+                ],
+                [
+                  "Я не хочу пить",
+                  "je n’ai pas soif"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "hunger-thirst-practice",
+          "title": "Avoir faim и avoir soif",
+          "instruction": "Впишите форму, выберите ответ или запишите целую фразу по указанию в задании.",
+          "items": [
+            {
+              "q": "Je prends une bouteille d’eau parce que j’___ (хочу пить).",
+              "answers": [
+                "ai soif"
+              ]
+            },
+            {
+              "q": "Elle va dîner parce qu’elle ___ (хочет есть).",
+              "answers": [
+                "a faim"
+              ]
+            },
+            {
+              "q": "Nous prenons une salade parce que nous ___ (хотим есть).",
+              "answers": [
+                "avons faim"
+              ]
+            },
+            {
+              "q": "Ils prennent de l’eau parce qu’ils ___ (хотят пить).",
+              "answers": [
+                "ont soif"
+              ]
+            },
+            {
+              "q": "Je viens de dîner, je ___ (не хочу есть).",
+              "answers": [
+                "n’ai pas faim"
+              ]
+            },
+            {
+              "q": "Elle vient de boire de l’eau, elle ___ (не хочет пить).",
+              "answers": [
+                "n’a pas soif"
+              ]
+            },
+            {
+              "q": "Переведите «Вы хотите пить?» (avoir soif).",
+              "answers": [
+                "Vous avez soif ?",
+                "Avez-vous soif ?",
+                "Est-ce que vous avez soif ?"
+              ]
+            },
+            {
+              "q": "Переведите «Ты хочешь есть?» (avoir faim).",
+              "answers": [
+                "Tu as faim ?",
+                "As-tu faim ?",
+                "Est-ce que tu as faim ?"
+              ]
+            },
+            {
+              "q": "Соберите «Нет, я не хочу пить».",
+              "answers": [
+                "Non, je n’ai pas soif."
+              ],
+              "pieces": [
+                "Non,",
+                "je n’ai pas soif."
+              ]
+            },
+            {
+              "q": "Вы проголодались перед обедом. Что скажете?",
+              "answers": [
+                "J’ai faim."
+              ],
+              "options": [
+                "J’ai soif.",
+                "J’ai faim.",
+                "Je n’ai pas faim."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Отзыв о любимом ресторане",
+    "instruction": "Напишите отзыв о любимом ресторане на французском языке в 5–7 предложениях. Используйте вопросы как план и отправьте отзыв преподавателю на проверку.",
+    "prompts": [
+      "О каком ресторане вы рассказываете?",
+      "Какая там кухня?",
+      "Какое блюдо вы обычно заказываете?",
+      "Как вы оцените качество блюд?",
+      "Как подают блюда?",
+      "Какая там обстановка?",
+      "Как вы опишете атмосферу?",
+      "Как вы оцените обслуживание?",
+      "Что вы скажете о ценах?",
+      "Сколько звёзд вы поставите ресторану и почему?"
+    ]
+  },
+  "final": {
+    "title": "От покупок до ужина",
+    "paragraphs": [
+      "Samedi, je {{0}} au marché. Chez le primeur, j’ai acheté un kilo {{1}} tomates. Il avait des fraises de saison. J’{{2}} ai pris une {{3}}. J’achète aussi des produits d’épicerie {{4}} pour limiter les emballages. Les légumes, je {{5}} choisis toujours chez le primeur. Pour le dîner, j’avais envie d’essayer un restaurant avec {{6}} sur la mer.",
+      "En arrivant au restaurant, je me dis : « J’{{7}} faim et j’{{8}} soif. » J’{{9}} une salade et j’{{10}} de l’eau. Je ne mange pas {{11}} viande et j’aime {{12}} légumes. La salade était {{13}}. Pour moi, le plus {{14}}, c’est la qualité des plats. La cuisine était excellente, mais le service était trop {{15}} et il fallait attendre une {{16}} entre chaque plat. Le cadre ? Ça m’a {{17}}. Dans mon {{18}}, je ne donne {{19}} quatre étoiles sur cinq à cause de l’attente."
+    ],
+    "gaps": [
+      {
+        "answer": "suis allée",
+        "options": [
+          "suis allée",
+          "ai allé",
+          "me suis allé"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "des",
+          "de",
+          "du"
+        ]
+      },
+      {
+        "answer": "en",
+        "options": [
+          "la",
+          "leur",
+          "en"
+        ]
+      },
+      {
+        "answer": "barquette",
+        "options": [
+          "barquette",
+          "bouteille",
+          "gourde"
+        ]
+      },
+      {
+        "answer": "en vrac",
+        "options": [
+          "trop épicés",
+          "en vrac",
+          "une demi-heure"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "le",
+          "lui",
+          "les"
+        ]
+      },
+      {
+        "answer": "vue",
+        "options": [
+          "vue",
+          "prix",
+          "étoile"
+        ]
+      },
+      {
+        "answer": "ai",
+        "options": [
+          "suis",
+          "ai",
+          "est"
+        ]
+      },
+      {
+        "answer": "ai",
+        "options": [
+          "suis",
+          "êtes",
+          "ai"
+        ]
+      },
+      {
+        "answer": "ai pris",
+        "options": [
+          "ai pris",
+          "ai prise",
+          "suis pris"
+        ]
+      },
+      {
+        "answer": "ai bu",
+        "options": [
+          "ai bue",
+          "ai bu",
+          "suis bue"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "du",
+          "un",
+          "de"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "les",
+          "du",
+          "de l’"
+        ]
+      },
+      {
+        "answer": "délicieuse",
+        "options": [
+          "délicieux",
+          "délicieuse",
+          "délicieuses"
+        ]
+      },
+      {
+        "answer": "important",
+        "options": [
+          "importante",
+          "importants",
+          "important"
+        ]
+      },
+      {
+        "answer": "lent",
+        "options": [
+          "lent",
+          "lente",
+          "lents"
+        ]
+      },
+      {
+        "answer": "demi-heure",
+        "options": [
+          "bouteille",
+          "demi-heure",
+          "gourde"
+        ]
+      },
+      {
+        "answer": "plu",
+        "options": [
+          "plaît",
+          "plaire",
+          "plu"
+        ]
+      },
+      {
+        "answer": "avis",
+        "options": [
+          "avis",
+          "ambiance",
+          "étoiles"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "qu’",
+          "que",
+          "quoi"
+        ]
+      }
+    ]
+  }
+}

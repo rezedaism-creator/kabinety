@@ -1,0 +1,1420 @@
+{
+  "id": "l20261119",
+  "date": "19 ноября",
+  "title": "Comparer son cadre de vie",
+  "subtitle": "Сравните районы и города, расскажите о переезде и закрепите plus, mieux, meilleur.",
+  "book": "Mon alter ego 2 · Dossier 3 · Comparaison et cadre de vie",
+  "art": "street",
+  "vocab": [
+    [
+      "emménager",
+      "переезжать в новое жильё"
+    ],
+    [
+      "le logement précédent",
+      "предыдущее жильё"
+    ],
+    [
+      "une pièce supplémentaire",
+      "дополнительная комната"
+    ],
+    [
+      "le chauffage",
+      "отопление"
+    ],
+    [
+      "l'isolation",
+      "утепление, изоляция"
+    ],
+    [
+      "un radiateur électrique",
+      "электрический радиатор"
+    ],
+    [
+      "un quartier moins animé",
+      "менее оживлённый район"
+    ],
+    [
+      "la circulation",
+      "движение транспорта"
+    ],
+    [
+      "les moyens de transport",
+      "виды транспорта"
+    ],
+    [
+      "accessible",
+      "доступный"
+    ],
+    [
+      "bien organisé",
+      "хорошо организованный"
+    ],
+    [
+      "les produits alimentaires",
+      "продукты питания"
+    ],
+    [
+      "de meilleure qualité",
+      "более высокого качества"
+    ],
+    [
+      "les habitants",
+      "жители"
+    ],
+    [
+      "le loyer élevé",
+      "высокая аренда"
+    ],
+    [
+      "plus loin du centre",
+      "дальше от центра"
+    ],
+    [
+      "la luminosité",
+      "освещённость, свет"
+    ],
+    [
+      "bien exposé",
+      "с удачной ориентацией по сторонам света"
+    ],
+    [
+      "renoncer à",
+      "отказаться от"
+    ],
+    [
+      "être prêt à faire un compromis",
+      "быть готовым пойти на компромисс"
+    ],
+    [
+      "les embouteillages",
+      "пробки"
+    ],
+    [
+      "une foule de touristes",
+      "толпа туристов"
+    ],
+    [
+      "le marché de Noël",
+      "рождественский рынок"
+    ],
+    [
+      "le charme",
+      "шарм"
+    ],
+    [
+      "une priorité",
+      "приоритет"
+    ],
+    [
+      "à proximité",
+      "поблизости"
+    ],
+    [
+      "au sud",
+      "на юге; на юг"
+    ],
+    [
+      "à l'ouest",
+      "на западе; на запад"
+    ],
+    [
+      "la surface",
+      "площадь"
+    ],
+    [
+      "ne plus entendre",
+      "больше не слышать"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "phrases-v4",
+      "title": "Переведите фразы",
+      "instruction": "Переведите короткую фразу целиком на французский. Подсказка указывает нужное выражение.",
+      "items": [
+        {
+          "q": "Я только что переехала.",
+          "answers": [
+            "Je viens d'emménager."
+          ],
+          "hint": "Используйте: emménager"
+        },
+        {
+          "q": "Моё предыдущее жильё было меньше.",
+          "answers": [
+            "Mon logement précédent était plus petit."
+          ],
+          "hint": "Используйте: le logement précédent"
+        },
+        {
+          "q": "Есть дополнительная комната.",
+          "answers": [
+            "Il y a une pièce supplémentaire."
+          ],
+          "hint": "Используйте: une pièce supplémentaire"
+        },
+        {
+          "q": "У меня меньше проблем с отоплением.",
+          "answers": [
+            "J'ai moins de problèmes de chauffage."
+          ],
+          "hint": "Используйте: le chauffage"
+        },
+        {
+          "q": "Утепление более высокого качества.",
+          "answers": [
+            "L'isolation est de meilleure qualité."
+          ],
+          "hint": "Используйте: l'isolation"
+        },
+        {
+          "q": "Электрический радиатор работает хорошо.",
+          "answers": [
+            "Le radiateur électrique fonctionne bien."
+          ],
+          "hint": "Используйте: un radiateur électrique"
+        },
+        {
+          "q": "Я предпочитаю менее оживлённый район.",
+          "answers": [
+            "Je préfère un quartier moins animé."
+          ],
+          "hint": "Используйте: un quartier moins animé"
+        },
+        {
+          "q": "Я больше не слышу движение транспорта.",
+          "answers": [
+            "Je n'entends plus la circulation."
+          ],
+          "hint": "Используйте: la circulation"
+        },
+        {
+          "q": "Здесь больше видов транспорта.",
+          "answers": [
+            "Il y a plus de moyens de transport."
+          ],
+          "hint": "Используйте: les moyens de transport"
+        },
+        {
+          "q": "Автобусы доступнее.",
+          "answers": [
+            "Les bus sont plus accessibles."
+          ],
+          "hint": "Используйте: accessible"
+        }
+      ]
+    },
+    {
+      "id": "situations-v4",
+      "title": "Выберите фразу по ситуации",
+      "instruction": "Прочитайте ситуацию по-русски и выберите подходящую французскую реплику.",
+      "items": [
+        {
+          "q": "Транспорт лучше организован.",
+          "answers": [
+            "Les transports sont mieux organisés."
+          ],
+          "options": [
+            "Les transports sont mieux organisés.",
+            "Cette ville a plus d'habitants.",
+            "Je cherche un appartement bien exposé.",
+            "Mon logement précédent était plus petit."
+          ]
+        },
+        {
+          "q": "Эти продукты питания лучше.",
+          "answers": [
+            "Ces produits alimentaires sont meilleurs."
+          ],
+          "options": [
+            "Ces produits alimentaires sont meilleurs.",
+            "Le loyer est plus élevé.",
+            "Je suis prête à renoncer au balcon.",
+            "Il y a une pièce supplémentaire."
+          ]
+        },
+        {
+          "q": "Качество лучше.",
+          "answers": [
+            "La qualité est meilleure."
+          ],
+          "options": [
+            "La qualité est meilleure.",
+            "J'habite plus loin du centre.",
+            "Je suis prête à faire un compromis.",
+            "J'ai moins de problèmes de chauffage."
+          ]
+        },
+        {
+          "q": "В этом городе больше жителей.",
+          "answers": [
+            "Cette ville a plus d'habitants."
+          ],
+          "options": [
+            "Cette ville a plus d'habitants.",
+            "La luminosité est une priorité.",
+            "Je viens d'emménager.",
+            "L'isolation est de meilleure qualité."
+          ]
+        },
+        {
+          "q": "Арендная плата выше.",
+          "answers": [
+            "Le loyer est plus élevé."
+          ],
+          "options": [
+            "Le loyer est plus élevé.",
+            "Je cherche un appartement bien exposé.",
+            "Mon logement précédent était plus petit.",
+            "Le radiateur électrique fonctionne bien."
+          ]
+        },
+        {
+          "q": "Я живу дальше от центра.",
+          "answers": [
+            "J'habite plus loin du centre."
+          ],
+          "options": [
+            "J'habite plus loin du centre.",
+            "Je suis prête à renoncer au balcon.",
+            "Il y a une pièce supplémentaire.",
+            "Je préfère un quartier moins animé."
+          ]
+        },
+        {
+          "q": "Освещённость — приоритет.",
+          "answers": [
+            "La luminosité est une priorité."
+          ],
+          "options": [
+            "La luminosité est une priorité.",
+            "Je suis prête à faire un compromis.",
+            "J'ai moins de problèmes de chauffage.",
+            "Je n'entends plus la circulation."
+          ]
+        },
+        {
+          "q": "Я ищу квартиру с удачной ориентацией по сторонам света.",
+          "answers": [
+            "Je cherche un appartement bien exposé."
+          ],
+          "options": [
+            "Je cherche un appartement bien exposé.",
+            "Je viens d'emménager.",
+            "L'isolation est de meilleure qualité.",
+            "Il y a plus de moyens de transport."
+          ]
+        },
+        {
+          "q": "Я готова отказаться от балкона.",
+          "answers": [
+            "Je suis prête à renoncer au balcon."
+          ],
+          "options": [
+            "Je suis prête à renoncer au balcon.",
+            "Mon logement précédent était plus petit.",
+            "Le radiateur électrique fonctionne bien.",
+            "Les bus sont plus accessibles."
+          ]
+        },
+        {
+          "q": "Я готова пойти на компромисс.",
+          "answers": [
+            "Je suis prête à faire un compromis."
+          ],
+          "options": [
+            "Je suis prête à faire un compromis.",
+            "Il y a une pièce supplémentaire.",
+            "Je préfère un quartier moins animé.",
+            "Les transports sont mieux organisés."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-v4",
+      "title": "Соберите конструкцию",
+      "instruction": "Нажимайте на фрагменты в нужном порядке, чтобы собрать предложение.",
+      "items": [
+        {
+          "q": "Транспорт лучше организован.",
+          "answers": [
+            "Les transports sont mieux organisés."
+          ],
+          "pieces": [
+            "Les",
+            "transports",
+            "sont",
+            "mieux",
+            "organisés."
+          ]
+        },
+        {
+          "q": "Эти продукты питания лучше.",
+          "answers": [
+            "Ces produits alimentaires sont meilleurs."
+          ],
+          "pieces": [
+            "Ces",
+            "produits",
+            "alimentaires",
+            "sont",
+            "meilleurs."
+          ]
+        },
+        {
+          "q": "Качество лучше.",
+          "answers": [
+            "La qualité est meilleure."
+          ],
+          "pieces": [
+            "La",
+            "qualité",
+            "est",
+            "meilleure."
+          ]
+        },
+        {
+          "q": "В этом городе больше жителей.",
+          "answers": [
+            "Cette ville a plus d'habitants."
+          ],
+          "pieces": [
+            "Cette",
+            "ville",
+            "a",
+            "plus",
+            "d'habitants."
+          ]
+        },
+        {
+          "q": "Арендная плата выше.",
+          "answers": [
+            "Le loyer est plus élevé."
+          ],
+          "pieces": [
+            "Le",
+            "loyer",
+            "est",
+            "plus",
+            "élevé."
+          ]
+        },
+        {
+          "q": "Я живу дальше от центра.",
+          "answers": [
+            "J'habite plus loin du centre."
+          ],
+          "pieces": [
+            "J'habite",
+            "plus",
+            "loin",
+            "du",
+            "centre."
+          ]
+        },
+        {
+          "q": "Освещённость — приоритет.",
+          "answers": [
+            "La luminosité est une priorité."
+          ],
+          "pieces": [
+            "La",
+            "luminosité",
+            "est",
+            "une",
+            "priorité."
+          ]
+        },
+        {
+          "q": "Я ищу квартиру с удачной ориентацией по сторонам света.",
+          "answers": [
+            "Je cherche un appartement bien exposé."
+          ],
+          "pieces": [
+            "Je",
+            "cherche",
+            "un",
+            "appartement",
+            "bien",
+            "exposé."
+          ]
+        },
+        {
+          "q": "Я готова отказаться от балкона.",
+          "answers": [
+            "Je suis prête à renoncer au balcon."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "prête",
+            "à",
+            "renoncer",
+            "au",
+            "balcon."
+          ]
+        },
+        {
+          "q": "Я готова пойти на компромисс.",
+          "answers": [
+            "Je suis prête à faire un compromis."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "prête",
+            "à",
+            "faire",
+            "un",
+            "compromis."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pairs-v4",
+      "title": "Сопоставьте всю лексику",
+      "instruction": "Выберите перевод каждого слова или выражения. Здесь представлена вся лексика из карточек.",
+      "matching": true,
+      "items": [
+        {
+          "q": "emménager",
+          "answers": [
+            "переезжать в новое жильё"
+          ],
+          "options": [
+            "переезжать в новое жильё",
+            "отопление",
+            "движение транспорта",
+            "продукты питания"
+          ]
+        },
+        {
+          "q": "le logement précédent",
+          "answers": [
+            "предыдущее жильё"
+          ],
+          "options": [
+            "предыдущее жильё",
+            "утепление, изоляция",
+            "виды транспорта",
+            "более высокого качества"
+          ]
+        },
+        {
+          "q": "une pièce supplémentaire",
+          "answers": [
+            "дополнительная комната"
+          ],
+          "options": [
+            "дополнительная комната",
+            "электрический радиатор",
+            "доступный",
+            "жители"
+          ]
+        },
+        {
+          "q": "le chauffage",
+          "answers": [
+            "отопление"
+          ],
+          "options": [
+            "отопление",
+            "менее оживлённый район",
+            "хорошо организованный",
+            "высокая аренда"
+          ]
+        },
+        {
+          "q": "l'isolation",
+          "answers": [
+            "утепление, изоляция"
+          ],
+          "options": [
+            "утепление, изоляция",
+            "движение транспорта",
+            "продукты питания",
+            "дальше от центра"
+          ]
+        },
+        {
+          "q": "un radiateur électrique",
+          "answers": [
+            "электрический радиатор"
+          ],
+          "options": [
+            "электрический радиатор",
+            "виды транспорта",
+            "более высокого качества",
+            "освещённость, свет"
+          ]
+        },
+        {
+          "q": "un quartier moins animé",
+          "answers": [
+            "менее оживлённый район"
+          ],
+          "options": [
+            "менее оживлённый район",
+            "доступный",
+            "жители",
+            "с удачной ориентацией по сторонам света"
+          ]
+        },
+        {
+          "q": "la circulation",
+          "answers": [
+            "движение транспорта"
+          ],
+          "options": [
+            "движение транспорта",
+            "хорошо организованный",
+            "высокая аренда",
+            "отказаться от"
+          ]
+        },
+        {
+          "q": "les moyens de transport",
+          "answers": [
+            "виды транспорта"
+          ],
+          "options": [
+            "виды транспорта",
+            "продукты питания",
+            "дальше от центра",
+            "быть готовым пойти на компромисс"
+          ]
+        },
+        {
+          "q": "accessible",
+          "answers": [
+            "доступный"
+          ],
+          "options": [
+            "доступный",
+            "более высокого качества",
+            "освещённость, свет",
+            "пробки"
+          ]
+        },
+        {
+          "q": "bien organisé",
+          "answers": [
+            "хорошо организованный"
+          ],
+          "options": [
+            "хорошо организованный",
+            "жители",
+            "с удачной ориентацией по сторонам света",
+            "толпа туристов"
+          ]
+        },
+        {
+          "q": "les produits alimentaires",
+          "answers": [
+            "продукты питания"
+          ],
+          "options": [
+            "продукты питания",
+            "высокая аренда",
+            "отказаться от",
+            "рождественский рынок"
+          ]
+        },
+        {
+          "q": "de meilleure qualité",
+          "answers": [
+            "более высокого качества"
+          ],
+          "options": [
+            "более высокого качества",
+            "дальше от центра",
+            "быть готовым пойти на компромисс",
+            "шарм"
+          ]
+        },
+        {
+          "q": "les habitants",
+          "answers": [
+            "жители"
+          ],
+          "options": [
+            "жители",
+            "освещённость, свет",
+            "пробки",
+            "приоритет"
+          ]
+        },
+        {
+          "q": "le loyer élevé",
+          "answers": [
+            "высокая аренда"
+          ],
+          "options": [
+            "высокая аренда",
+            "с удачной ориентацией по сторонам света",
+            "толпа туристов",
+            "поблизости"
+          ]
+        },
+        {
+          "q": "plus loin du centre",
+          "answers": [
+            "дальше от центра"
+          ],
+          "options": [
+            "дальше от центра",
+            "отказаться от",
+            "рождественский рынок",
+            "на юге; на юг"
+          ]
+        },
+        {
+          "q": "la luminosité",
+          "answers": [
+            "освещённость, свет"
+          ],
+          "options": [
+            "освещённость, свет",
+            "быть готовым пойти на компромисс",
+            "шарм",
+            "на западе; на запад"
+          ]
+        },
+        {
+          "q": "bien exposé",
+          "answers": [
+            "с удачной ориентацией по сторонам света"
+          ],
+          "options": [
+            "с удачной ориентацией по сторонам света",
+            "пробки",
+            "приоритет",
+            "площадь"
+          ]
+        },
+        {
+          "q": "renoncer à",
+          "answers": [
+            "отказаться от"
+          ],
+          "options": [
+            "отказаться от",
+            "толпа туристов",
+            "поблизости",
+            "больше не слышать"
+          ]
+        },
+        {
+          "q": "être prêt à faire un compromis",
+          "answers": [
+            "быть готовым пойти на компромисс"
+          ],
+          "options": [
+            "быть готовым пойти на компромисс",
+            "рождественский рынок",
+            "на юге; на юг",
+            "переезжать в новое жильё"
+          ]
+        },
+        {
+          "q": "les embouteillages",
+          "answers": [
+            "пробки"
+          ],
+          "options": [
+            "пробки",
+            "шарм",
+            "на западе; на запад",
+            "предыдущее жильё"
+          ]
+        },
+        {
+          "q": "une foule de touristes",
+          "answers": [
+            "толпа туристов"
+          ],
+          "options": [
+            "толпа туристов",
+            "приоритет",
+            "площадь",
+            "дополнительная комната"
+          ]
+        },
+        {
+          "q": "le marché de Noël",
+          "answers": [
+            "рождественский рынок"
+          ],
+          "options": [
+            "рождественский рынок",
+            "поблизости",
+            "больше не слышать",
+            "отопление"
+          ]
+        },
+        {
+          "q": "le charme",
+          "answers": [
+            "шарм"
+          ],
+          "options": [
+            "шарм",
+            "на юге; на юг",
+            "переезжать в новое жильё",
+            "утепление, изоляция"
+          ]
+        },
+        {
+          "q": "une priorité",
+          "answers": [
+            "приоритет"
+          ],
+          "options": [
+            "приоритет",
+            "на западе; на запад",
+            "предыдущее жильё",
+            "электрический радиатор"
+          ]
+        },
+        {
+          "q": "à proximité",
+          "answers": [
+            "поблизости"
+          ],
+          "options": [
+            "поблизости",
+            "площадь",
+            "дополнительная комната",
+            "менее оживлённый район"
+          ]
+        },
+        {
+          "q": "au sud",
+          "answers": [
+            "на юге; на юг"
+          ],
+          "options": [
+            "на юге; на юг",
+            "больше не слышать",
+            "отопление",
+            "движение транспорта"
+          ]
+        },
+        {
+          "q": "à l'ouest",
+          "answers": [
+            "на западе; на запад"
+          ],
+          "options": [
+            "на западе; на запад",
+            "переезжать в новое жильё",
+            "утепление, изоляция",
+            "виды транспорта"
+          ]
+        },
+        {
+          "q": "la surface",
+          "answers": [
+            "площадь"
+          ],
+          "options": [
+            "площадь",
+            "предыдущее жильё",
+            "электрический радиатор",
+            "доступный"
+          ]
+        },
+        {
+          "q": "ne plus entendre",
+          "answers": [
+            "больше не слышать"
+          ],
+          "options": [
+            "больше не слышать",
+            "дополнительная комната",
+            "менее оживлённый район",
+            "хорошо организованный"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "city",
+      "title": "Сравнить города и жизнь в них",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "С качеством: [[plus / moins / aussi + adjectif + que]]. С числом жителей, транспортом, работой: [[plus de / moins de / autant de + nom + que]]. С действием: [[verbe + plus / moins / autant + que]]. После que возможны существительное, ударное местоимение или придаточное.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Cette ville est plus dynamique que l'autre.",
+              "Этот город динамичнее другого."
+            ],
+            [
+              "Il y a moins de voitures ici.",
+              "Здесь меньше машин."
+            ],
+            [
+              "Nous avons autant de commerces qu'avant.",
+              "У нас столько же магазинов, сколько раньше."
+            ],
+            [
+              "Je marche plus qu'avant.",
+              "Я хожу пешком больше, чем раньше."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Сравнивайте однотипные предметы: [[le loyer de ce studio]] и [[celui de l’autre]], а не loyer и appartement. После que перед гласной — qu’: plus grand [[qu’avant]]. Для того же количества нельзя брать aussi: autant d’habitants. [[Logement]] — мужской род: mon logement.",
+          "kind": "note",
+          "examples": [
+            [
+              "Mon logement est plus loin du centre.",
+              "Моё жильё дальше от центра."
+            ],
+            [
+              "Ce loyer est plus élevé que celui du studio.",
+              "Эта аренда выше аренды студии."
+            ],
+            [
+              "Elle travaille autant que moi.",
+              "Она работает столько же, сколько я."
+            ],
+            [
+              "Il y a autant d'habitants dans les deux villes.",
+              "В обоих городах одинаковое число жителей."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "city-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "La première ville est ___ grande : 500 000 habitants contre 50 000. · Более крупная.",
+              "answers": [
+                "plus"
+              ],
+              "hint": "Более крупная."
+            },
+            {
+              "q": "Ce quartier est ___ animé : il y a peu de cafés. · Менее оживлённый.",
+              "answers": [
+                "moins"
+              ],
+              "hint": "Менее оживлённый."
+            },
+            {
+              "q": "Les deux rues sont ___ calmes l'une que l'autre. · Равное качество.",
+              "answers": [
+                "aussi"
+              ],
+              "hint": "Равное качество."
+            },
+            {
+              "q": "Il y a ___ transports : bus, tram et métro. · Больше транспорта.",
+              "answers": [
+                "plus de"
+              ],
+              "hint": "Больше транспорта."
+            },
+            {
+              "q": "Il y a ___ bruit dans la petite rue. · Меньше шума.",
+              "answers": [
+                "moins de"
+              ],
+              "hint": "Меньше шума."
+            },
+            {
+              "q": "Les deux villes ont ___ parcs : dix chacune. · Равное количество.",
+              "answers": [
+                "autant de"
+              ],
+              "hint": "Равное количество."
+            },
+            {
+              "q": "Je marche ___ qu'avant : une heure contre vingt minutes. · Больше действия.",
+              "answers": [
+                "plus"
+              ],
+              "hint": "Больше действия."
+            },
+            {
+              "q": "Elle travaille ___ que moi : huit heures aussi. · Столько же действия.",
+              "answers": [
+                "autant"
+              ],
+              "hint": "Столько же действия."
+            },
+            {
+              "q": "___ logement est loin du centre. · Моё жильё.",
+              "answers": [
+                "Mon"
+              ],
+              "hint": "Моё жильё."
+            },
+            {
+              "q": "Ce loyer est plus élevé que ___ du studio. · Замените le loyer.",
+              "answers": [
+                "celui"
+              ],
+              "hint": "Замените le loyer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plus",
+      "title": "Plus, mieux и meilleur: смысл и произношение",
+      "rules": [],
+      "examples": [],
+      "ruleCards": [
+        {
+          "title": "Правило",
+          "text": "[[Plus de pièces]] — больше комнат; [[plus calme]] — тише; [[ne…plus]] — больше не. В сравнении количества plus часто звучит [[/plys/]], перед согласной в сравнении качества — [[/ply/]], перед гласной возможна liaison [[/plyz/]]: plus élevé. В ne…plus конечный s не произносится.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Il y a plus de pièces. /plys/",
+              "Комнат больше."
+            ],
+            [
+              "Le quartier est plus calme. /ply/",
+              "Район тише."
+            ],
+            [
+              "Le loyer est plus élevé. /plyz/",
+              "Аренда выше."
+            ],
+            [
+              "Je n'entends plus les voitures. /ply/",
+              "Я больше не слышу машины."
+            ]
+          ]
+        },
+        {
+          "title": "Исключения и важные детали",
+          "text": "Это ориентир для типичных сочетаний, а не универсальное правило для любого положения plus. Письменные формы различайте по конструкции. [[Bon → meilleur]], [[bien → mieux]]; усилитель [[beaucoup]], а не très. Нельзя добавлять plus к meilleur или mieux. Записи сейчас не используются: смотрите транскрипцию и смысл.",
+          "kind": "note",
+          "examples": [
+            [
+              "Ces produits sont beaucoup meilleurs.",
+              "Эти продукты гораздо лучше."
+            ],
+            [
+              "Les transports sont mieux organisés.",
+              "Транспорт лучше организован."
+            ],
+            [
+              "Cette chambre est moins bien isolée.",
+              "Эта комната хуже утеплена."
+            ],
+            [
+              "Cette vue est aussi belle que l'autre.",
+              "Этот вид такой же красивый, как другой."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "plus-practice",
+          "title": "Примените правило",
+          "instruction": "Вставьте пропущенное слово или выражение. Контекст и перевод помогут выбрать форму.",
+          "items": [
+            {
+              "q": "Les produits sont beaucoup ___. · bon, мужской род, множественное число.",
+              "answers": [
+                "meilleurs"
+              ],
+              "hint": "bon, мужской род, множественное число."
+            },
+            {
+              "q": "La qualité est ___. · bon, женский род.",
+              "answers": [
+                "meilleure"
+              ],
+              "hint": "bon, женский род."
+            },
+            {
+              "q": "Les transports sont ___ organisés. · bien → mieux.",
+              "answers": [
+                "mieux"
+              ],
+              "hint": "bien → mieux."
+            },
+            {
+              "q": "La cuisine est ___ agencée. · Наречие.",
+              "answers": [
+                "mieux"
+              ],
+              "hint": "Наречие."
+            },
+            {
+              "q": "Le quartier est ___ calme. · Более тихий.",
+              "answers": [
+                "plus"
+              ],
+              "hint": "Более тихий."
+            },
+            {
+              "q": "Il y a plus ___ commerces. · Количество.",
+              "answers": [
+                "de"
+              ],
+              "hint": "Количество."
+            },
+            {
+              "q": "Je n'entends ___ la circulation. · Больше не слышу.",
+              "answers": [
+                "plus"
+              ],
+              "hint": "Больше не слышу."
+            },
+            {
+              "q": "Ce logement est ___ mieux situé. · Гораздо, не très.",
+              "answers": [
+                "beaucoup"
+              ],
+              "hint": "Гораздо, не très."
+            },
+            {
+              "q": "Cette chambre est aussi ___ isolée que l'autre. · После aussi.",
+              "answers": [
+                "bien"
+              ],
+              "hint": "После aussi."
+            },
+            {
+              "q": "Ce produit est moins ___ que l'autre. · После moins.",
+              "answers": [
+                "bon"
+              ],
+              "hint": "После moins."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "from": "Ma logement.",
+      "answers": [
+        "Mon logement."
+      ],
+      "rule": "Logement — мужской род."
+    },
+    {
+      "from": "Les produits sont très mieux en Suisse.",
+      "answers": [
+        "Les produits sont beaucoup meilleurs en Suisse."
+      ],
+      "rule": "Качество продуктов: meilleur, множественное число meilleurs; усиление beaucoup."
+    },
+    {
+      "from": "Un plus meilleur emplacement.",
+      "answers": [
+        "Un meilleur emplacement."
+      ],
+      "rule": "Meilleur уже сравнительная степень, plus не добавляют."
+    }
+  ],
+  "homework": {
+    "title": "Сравнить два места для жизни",
+    "instruction": "Напишите 10–12 предложений о двух районах или городах. Можно выбрать вымышленные места. Сохраните черновик или нажмите «Отправить преподавателю».",
+    "prompts": [
+      "Сравните жильё, транспорт, магазины, цены и атмосферу.",
+      "Используйте autant de, meilleur, mieux.",
+      "Добавьте ne…plus и объясните один компромисс."
+    ]
+  },
+  "final": {
+    "title": "Итог: примените всё вместе",
+    "paragraphs": [
+      "Mon nouveau logement est {{0}} grand : 45 m² contre 32.",
+      "Il a {{1}} pièces : deux contre une.",
+      "La chambre est {{2}} agencée.",
+      "L'isolation est de {{3}} qualité.",
+      "Je ne suis {{4}} réveillée par les voitures.",
+      "Le quartier est {{5}} bruyant : on entend moins de voitures.",
+      "La ville est {{6}} agréable que l'autre.",
+      "Nous avons {{7}} bus qu'avant.",
+      "Il y a moins {{8}}habitants ici.",
+      "Le loyer est plus élevé {{9}} celui de mon ancien studio.",
+      "Les produits sont beaucoup {{10}}.",
+      "Les transports sont {{11}} organisés.",
+      "Cette école est {{12}} loin : vingt minutes contre cinq.",
+      "{{13}} logement est excentré.",
+      "Il y a {{14}} circulation : presque aucune voiture.",
+      "Je marche {{15}} que ma sœur.",
+      "Je suis prête {{16}} faire un compromis.",
+      "Je renonce {{17}} balcon.",
+      "L'appartement est exposé {{18}} sud.",
+      "Des commerces se trouvent {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "plus",
+        "options": [
+          "plus",
+          "meilleure",
+          "autant de",
+          "mieux"
+        ]
+      },
+      {
+        "answer": "plus de",
+        "options": [
+          "plus de",
+          "plus",
+          "d'"
+        ]
+      },
+      {
+        "answer": "mieux",
+        "options": [
+          "mieux",
+          "moins",
+          "que",
+          "Mon"
+        ]
+      },
+      {
+        "answer": "meilleure",
+        "options": [
+          "meilleure",
+          "aussi",
+          "meilleurs",
+          "moins de"
+        ]
+      },
+      {
+        "answer": "plus",
+        "options": [
+          "plus",
+          "autant de",
+          "mieux",
+          "autant"
+        ]
+      },
+      {
+        "answer": "moins",
+        "options": [
+          "moins",
+          "d'",
+          "plus",
+          "à"
+        ]
+      },
+      {
+        "answer": "aussi",
+        "options": [
+          "aussi",
+          "que",
+          "Mon",
+          "au"
+        ]
+      },
+      {
+        "answer": "autant de",
+        "options": [
+          "autant de",
+          "meilleurs",
+          "moins de",
+          "au"
+        ]
+      },
+      {
+        "answer": "d'",
+        "options": [
+          "d'",
+          "mieux",
+          "autant",
+          "à proximité"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "que",
+          "plus",
+          "à"
+        ]
+      },
+      {
+        "answer": "meilleurs",
+        "options": [
+          "meilleurs",
+          "Mon",
+          "au",
+          "plus de"
+        ]
+      },
+      {
+        "answer": "mieux",
+        "options": [
+          "mieux",
+          "moins de",
+          "au"
+        ]
+      },
+      {
+        "answer": "plus",
+        "options": [
+          "plus",
+          "autant",
+          "à proximité",
+          "meilleure"
+        ]
+      },
+      {
+        "answer": "Mon",
+        "options": [
+          "Mon",
+          "à",
+          "plus"
+        ]
+      },
+      {
+        "answer": "moins de",
+        "options": [
+          "moins de",
+          "au",
+          "plus de",
+          "moins"
+        ]
+      },
+      {
+        "answer": "autant",
+        "options": [
+          "autant",
+          "au",
+          "mieux",
+          "aussi"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "à proximité",
+          "meilleure",
+          "autant de"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "plus",
+          "d'"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "au",
+          "plus de",
+          "moins",
+          "que"
+        ]
+      },
+      {
+        "answer": "à proximité",
+        "options": [
+          "à proximité",
+          "mieux",
+          "aussi",
+          "meilleurs"
+        ]
+      }
+    ]
+  },
+  "errorExercises": [
+    {
+      "id": "lesson-errors-v3",
+      "title": "Исправления и закрепление",
+      "instruction": "В репликах урока найдите ошибку и перепишите фразу правильно. Пункты «Тренировка по теме» — новые задания: заполните пропуск.",
+      "items": [
+        {
+          "q": "Реплика урока: Ma logement.",
+          "answers": [
+            "Mon logement."
+          ],
+          "explanation": "Logement — мужской род."
+        },
+        {
+          "q": "Реплика урока: Les produits sont très mieux en Suisse.",
+          "answers": [
+            "Les produits sont beaucoup meilleurs en Suisse."
+          ],
+          "explanation": "Качество продуктов: meilleur, множественное число meilleurs; усиление beaucoup."
+        },
+        {
+          "q": "Реплика урока: Un plus meilleur emplacement.",
+          "answers": [
+            "Un meilleur emplacement."
+          ],
+          "explanation": "Meilleur уже сравнительная степень, plus не добавляют."
+        },
+        {
+          "q": "Тренировка по теме: Mon nouveau logement est ___ grand : 45 m² contre 32. · Сравнение качества.",
+          "answers": [
+            "plus"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Il a ___ pièces : deux contre une. · Количество.",
+          "answers": [
+            "plus de"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: La chambre est ___ agencée. · bien.",
+          "answers": [
+            "mieux"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: L'isolation est de ___ qualité. · bon, féminin.",
+          "answers": [
+            "meilleure"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Je ne suis ___ réveillée par les voitures. · Больше не.",
+          "answers": [
+            "plus"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: Le quartier est ___ bruyant : on entend moins de voitures. · Менее шумный.",
+          "answers": [
+            "moins"
+          ]
+        },
+        {
+          "q": "Тренировка по теме: La ville est ___ agréable que l'autre. · Равное качество.",
+          "answers": [
+            "aussi"
+          ]
+        }
+      ]
+    }
+  ],
+  "sortDate": "2026-11-19"
+}

@@ -1,0 +1,2323 @@
+{
+  "id": "l20261127",
+  "date": "27 ноября",
+  "sortDate": "2026-11-27",
+  "art": "street",
+  "title": "В ресторане: заказ и отзыв",
+  "subtitle": "Вы потренируетесь выбирать блюда, делать заказ и говорить о том, что вам нравится.",
+  "book": "Édito A1 · Unité 3 «Qu’est-ce qu’on mange ?» · с. 52, 55",
+  "vocab": [
+    [
+      "l’addition",
+      "счёт"
+    ],
+    [
+      "L’addition, s’il vous plaît !",
+      "Счёт, пожалуйста!"
+    ],
+    [
+      "la carte / le menu",
+      "меню"
+    ],
+    [
+      "à la carte",
+      "по меню (блюда на выбор)"
+    ],
+    [
+      "la formule",
+      "комплексный обед (набор блюд по одной цене)"
+    ],
+    [
+      "le plat du jour",
+      "блюдо дня"
+    ],
+    [
+      "le chef / la cheffe",
+      "шеф-повар"
+    ],
+    [
+      "commander",
+      "заказывать"
+    ],
+    [
+      "l’entrée",
+      "закуска"
+    ],
+    [
+      "le plat",
+      "блюдо; основное блюдо; тарелка"
+    ],
+    [
+      "le dessert",
+      "десерт"
+    ],
+    [
+      "le sel, le poivre",
+      "соль, перец"
+    ],
+    [
+      "le sucre",
+      "сахар"
+    ],
+    [
+      "Sur place ou à emporter ?",
+      "Здесь или с собой?"
+    ],
+    [
+      "les boissons",
+      "напитки"
+    ],
+    [
+      "le café",
+      "кофе"
+    ],
+    [
+      "le café crème",
+      "кофе со сливками"
+    ],
+    [
+      "l’eau froide",
+      "холодная вода"
+    ],
+    [
+      "une carafe d’eau",
+      "графин воды"
+    ],
+    [
+      "le jus de fruits",
+      "фруктовый сок"
+    ],
+    [
+      "le soda",
+      "газированный напиток"
+    ],
+    [
+      "le thé",
+      "чай"
+    ],
+    [
+      "le vin rouge",
+      "красное вино"
+    ],
+    [
+      "le vin blanc",
+      "белое вино"
+    ],
+    [
+      "le vin rosé",
+      "розовое вино"
+    ],
+    [
+      "la blanquette de veau",
+      "бланкет из телятины (рагу в белом соусе)"
+    ],
+    [
+      "le croque-monsieur",
+      "горячий бутерброд с ветчиной и сыром"
+    ],
+    [
+      "l’omelette",
+      "омлет"
+    ],
+    [
+      "le magret de canard",
+      "утиная грудка"
+    ],
+    [
+      "le steak-frites",
+      "стейк с картофелем фри"
+    ],
+    [
+      "la quiche",
+      "киш (открытый пирог)"
+    ],
+    [
+      "les pâtes aux quatre fromages",
+      "паста с четырьмя видами сыра"
+    ],
+    [
+      "la glace au chocolat",
+      "шоколадное мороженое"
+    ],
+    [
+      "la glace à la fraise",
+      "клубничное мороженое"
+    ],
+    [
+      "la glace à la vanille",
+      "ванильное мороженое"
+    ],
+    [
+      "le gâteau au chocolat",
+      "шоколадный торт"
+    ],
+    [
+      "la tarte aux pommes",
+      "яблочный пирог"
+    ],
+    [
+      "la mangue",
+      "манго"
+    ],
+    [
+      "J’adore ta cuisine !",
+      "Обожаю твою кухню!"
+    ],
+    [
+      "C’est délicieux !",
+      "Очень вкусно!"
+    ],
+    [
+      "C’est bon, c’est sûr !",
+      "Вкусно, это точно!"
+    ],
+    [
+      "Ça n’a pas de goût.",
+      "Это безвкусно."
+    ],
+    [
+      "C’est mauvais.",
+      "Это невкусно, плохо."
+    ],
+    [
+      "C’est pas mal.",
+      "Неплохо."
+    ],
+    [
+      "détester",
+      "ненавидеть, терпеть не могу"
+    ],
+    [
+      "cuisiner",
+      "готовить (еду)"
+    ],
+    [
+      "la cuisine",
+      "кухня (помещение и еда)"
+    ],
+    [
+      "J’arrive !",
+      "Иду! Уже еду!"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "В ресторане",
+      "size": 14
+    },
+    {
+      "title": "Напитки",
+      "size": 11
+    },
+    {
+      "title": "Блюда и десерты",
+      "size": 13
+    },
+    {
+      "title": "Отзывы о ресторане",
+      "size": 10
+    }
+  ],
+  "notes": [
+    [
+      "la cerise",
+      "вишня, черешня"
+    ],
+    [
+      "en général",
+      "в целом, вообще"
+    ],
+    [
+      "toujours",
+      "всегда"
+    ],
+    [
+      "C’est cher.",
+      "Это дорого."
+    ],
+    [
+      "la maison",
+      "дом"
+    ],
+    [
+      "dire",
+      "сказать, говорить"
+    ],
+    [
+      "aujourd’hui",
+      "сегодня"
+    ],
+    [
+      "l’entrée / la sortie",
+      "вход / выход"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "menu-categories",
+      "title": "Разделы меню",
+      "instruction": "Укажите категорию. E — закуска, P — основное блюдо, D — десерт, B — напиток.",
+      "items": [
+        {
+          "q": "la tarte aux pommes",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "le café crème",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "le steak-frites",
+          "answers": [
+            "P"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "la soupe de légumes",
+          "answers": [
+            "E"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "la glace au chocolat",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "le jus de fruits",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "le magret de canard",
+          "answers": [
+            "P"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "la salade niçoise",
+          "answers": [
+            "E"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "В меню напитков вы выбираете le vin rosé.",
+          "answers": [
+            "B"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        },
+        {
+          "q": "После основного блюда вы заказываете le gâteau au chocolat.",
+          "answers": [
+            "D"
+          ],
+          "options": [
+            "E",
+            "P",
+            "D",
+            "B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurant-order",
+      "title": "От заказа до счёта",
+      "instruction": "Дополните реплики по ситуации или соберите фразу.",
+      "items": [
+        {
+          "q": "Aujourd’hui, quel est ___ ?",
+          "answers": [
+            "le plat du jour"
+          ],
+          "options": [
+            "la formule",
+            "le plat du jour",
+            "poivre"
+          ]
+        },
+        {
+          "q": "Je voudrais ___ entrée + plat, s’il vous plaît.",
+          "answers": [
+            "la formule"
+          ],
+          "options": [
+            "l’addition",
+            "la formule",
+            "commander"
+          ]
+        },
+        {
+          "q": "Du sel et du ___, s’il vous plaît.",
+          "answers": [
+            "poivre"
+          ],
+          "options": [
+            "délicieux",
+            "poivre",
+            "le plat du jour"
+          ]
+        },
+        {
+          "q": "Vous voulez ___ un dessert ?",
+          "answers": [
+            "commander"
+          ],
+          "options": [
+            "la formule",
+            "commander",
+            "poivre"
+          ]
+        },
+        {
+          "q": "Merci, c’est ___ !",
+          "answers": [
+            "délicieux"
+          ],
+          "options": [
+            "délicieux",
+            "l’addition",
+            "commander"
+          ]
+        },
+        {
+          "q": "Un café ? — Non, merci. ___, s’il vous plaît.",
+          "answers": [
+            "L’addition"
+          ],
+          "options": [
+            "Le plat du jour",
+            "La formule",
+            "L’addition"
+          ]
+        },
+        {
+          "q": "Вы хотите выбрать блюда отдельно. Je voudrais commander ___.",
+          "answers": [
+            "à la carte"
+          ],
+          "options": [
+            "à la carte",
+            "le plat du jour",
+            "l’addition"
+          ]
+        },
+        {
+          "q": "Уточните, будет ли клиент есть здесь или возьмёт заказ с собой.",
+          "answers": [
+            "Sur place ou à emporter ?"
+          ],
+          "pieces": [
+            "Sur place",
+            "ou",
+            "à emporter ?"
+          ]
+        },
+        {
+          "q": "Попросите кофе со сливками.",
+          "answers": [
+            "Un café crème, s’il vous plaît !"
+          ],
+          "pieces": [
+            "Un café crème,",
+            "s’il vous plaît !"
+          ]
+        },
+        {
+          "q": "Попросите соль. Du ___, s’il vous plaît.",
+          "answers": [
+            "sel"
+          ],
+          "options": [
+            "sel",
+            "sucre",
+            "café"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "restaurant-translation",
+      "title": "Реплики в ресторане",
+      "instruction": "Переведите на французский. В коротких просьбах сохраняйте вежливое обращение.",
+      "items": [
+        {
+          "q": "Счёт, пожалуйста!",
+          "answers": [
+            "L’addition, s’il vous plaît !",
+            "Je voudrais l’addition, s’il vous plaît !"
+          ]
+        },
+        {
+          "q": "Я обожаю шоколадный торт.",
+          "answers": [
+            "J’adore le gâteau au chocolat."
+          ]
+        },
+        {
+          "q": "Мои дети не любят рыбу.",
+          "answers": [
+            "Mes enfants n’aiment pas le poisson."
+          ]
+        },
+        {
+          "q": "Это неплохо.",
+          "answers": [
+            "C’est pas mal.",
+            "Ce n’est pas mal."
+          ]
+        },
+        {
+          "q": "Я ем в этом ресторане по четвергам.",
+          "answers": [
+            "Je mange dans ce restaurant le jeudi.",
+            "Le jeudi, je mange dans ce restaurant.",
+            "Je mange le jeudi dans ce restaurant."
+          ]
+        },
+        {
+          "q": "Графин воды, пожалуйста!",
+          "answers": [
+            "Une carafe d’eau, s’il vous plaît !",
+            "Je voudrais une carafe d’eau, s’il vous plaît !"
+          ]
+        },
+        {
+          "q": "Фруктовый сок, пожалуйста!",
+          "answers": [
+            "Un jus de fruits, s’il vous plaît !",
+            "Je voudrais un jus de fruits, s’il vous plaît !"
+          ]
+        },
+        {
+          "q": "Я обожаю твою кухню!",
+          "answers": [
+            "J’adore ta cuisine !"
+          ]
+        },
+        {
+          "q": "Я хочу заказать десерт (вежливая просьба).",
+          "answers": [
+            "Je voudrais commander un dessert.",
+            "Je voudrais commander un dessert, s’il vous plaît."
+          ]
+        },
+        {
+          "q": "Я предпочитаю ванильное мороженое.",
+          "answers": [
+            "Je préfère la glace à la vanille."
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "manger",
+      "title": "Manger в настоящем времени",
+      "rules": [
+        "Присоединяйте к основе [[mang-]] окончания первого спряжения. В форме с [[nous]] пишите [[mangeons]]."
+      ],
+      "examples": [
+        [
+          "je mange",
+          "я ем"
+        ],
+        [
+          "tu manges",
+          "ты ешь"
+        ],
+        [
+          "il / elle / on mange",
+          "он / она ест, мы едим"
+        ],
+        [
+          "nous mangeons",
+          "мы едим"
+        ],
+        [
+          "vous mangez",
+          "вы едите"
+        ],
+        [
+          "ils / elles mangent",
+          "они едят"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Manger в настоящем времени",
+          "text": "Присоединяйте к основе [[mang-]] окончания первого спряжения. В форме с [[nous]] пишите [[mangeons]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[je mange]]",
+              "я ем"
+            ],
+            [
+              "[[tu manges]]",
+              "ты ешь"
+            ],
+            [
+              "[[il / elle / on mange]]",
+              "он / она ест, мы едим"
+            ],
+            [
+              "[[nous mangeons]]",
+              "мы едим"
+            ],
+            [
+              "[[vous mangez]]",
+              "вы едите"
+            ],
+            [
+              "[[ils / elles mangent]]",
+              "они едят"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы manger",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "je mange",
+                  "я ем"
+                ],
+                [
+                  "tu manges",
+                  "ты ешь"
+                ],
+                [
+                  "il / elle / on mange",
+                  "он / она ест, мы едим"
+                ],
+                [
+                  "nous mangeons",
+                  "мы едим"
+                ],
+                [
+                  "vous mangez",
+                  "вы едите"
+                ],
+                [
+                  "ils / elles mangent",
+                  "они едят"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Одинаковое звучание и форма nous",
+          "text": "Формы [[mange]], [[manges]] и [[mangent]] звучат одинаково. В [[mangeons]] буква e сохраняет звук [ʒ] перед o.",
+          "kind": "note",
+          "examples": [
+            [
+              "je [[mange]]",
+              "я ем"
+            ],
+            [
+              "tu [[manges]]",
+              "ты ешь"
+            ],
+            [
+              "ils [[mangent]]",
+              "они едят"
+            ],
+            [
+              "nous [[mangeons]]",
+              "мы едим"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "manger-practice",
+          "title": "Manger в настоящем времени",
+          "instruction": "Вставьте форму manger или соберите фразу.",
+          "items": [
+            {
+              "q": "Je ___ au restaurant le jeudi.",
+              "answers": [
+                "mange"
+              ]
+            },
+            {
+              "q": "Nous ___ des pâtes aux quatre fromages.",
+              "answers": [
+                "mangeons"
+              ]
+            },
+            {
+              "q": "Mes enfants ne ___ pas de poisson.",
+              "answers": [
+                "mangent"
+              ]
+            },
+            {
+              "q": "Vous ___ de la viande ?",
+              "answers": [
+                "mangez"
+              ]
+            },
+            {
+              "q": "Tu ___ un dessert ?",
+              "answers": [
+                "manges"
+              ]
+            },
+            {
+              "q": "Elle ___ une quiche.",
+              "answers": [
+                "mange"
+              ]
+            },
+            {
+              "q": "On ___ au Picknick aujourd’hui.",
+              "answers": [
+                "mange"
+              ]
+            },
+            {
+              "q": "Выберите форму для ils. Ils ___ de la blanquette de veau.",
+              "answers": [
+                "mangent"
+              ],
+              "options": [
+                "mange",
+                "mangent",
+                "mangez"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мы едим рыбу».",
+              "answers": [
+                "Nous mangeons du poisson."
+              ],
+              "pieces": [
+                "Nous",
+                "mangeons",
+                "du poisson."
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Вы едите в ресторане?» с прямым порядком слов.",
+              "answers": [
+                "Vous mangez au restaurant ?"
+              ],
+              "pieces": [
+                "Vous",
+                "mangez",
+                "au restaurant ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taste-articles",
+      "title": "Определённый артикль после глаголов вкуса",
+      "rules": [
+        "Когда говорите, что вам нравится или что вы терпеть не можете, после [[aimer]], [[adorer]], [[préférer]] и [[détester]] выбирайте [[le]], [[la]], [[l’]] или [[les]]."
+      ],
+      "examples": [
+        [
+          "J’adore le magret de canard.",
+          "Я обожаю утиную грудку."
+        ],
+        [
+          "Mes enfants n’aiment pas le poisson.",
+          "Мои дети не любят рыбу."
+        ],
+        [
+          "J’aime le vin en général.",
+          "Я люблю вино вообще."
+        ],
+        [
+          "Tu aimes la glace à la vanille ?",
+          "Ты любишь ванильное мороженое?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Определённый артикль после глаголов вкуса",
+          "text": "Когда говорите, что вам нравится или что вы терпеть не можете, после [[aimer]], [[adorer]], [[préférer]] и [[détester]] выбирайте [[le]], [[la]], [[l’]] или [[les]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[J’adore le magret de canard.]]",
+              "Я обожаю утиную грудку."
+            ],
+            [
+              "[[Mes enfants n’aiment pas le poisson.]]",
+              "Мои дети не любят рыбу."
+            ],
+            [
+              "[[J’aime le vin en général.]]",
+              "Я люблю вино вообще."
+            ],
+            [
+              "[[Tu aimes la glace à la vanille ?]]",
+              "Ты любишь ванильное мороженое?"
+            ]
+          ]
+        },
+        {
+          "title": "Артикль при отрицании",
+          "text": "После [[ne pas aimer]] артикль сохраняется, когда речь о вкусе.",
+          "kind": "note",
+          "examples": [
+            [
+              "Je n’aime pas [[le]] poisson.",
+              "Я не люблю рыбу."
+            ],
+            [
+              "Tu n’aimes pas [[la]] quiche.",
+              "Ты не любишь киш."
+            ],
+            [
+              "Il n’aime pas [[l’]]eau froide.",
+              "Он не любит холодную воду."
+            ],
+            [
+              "Nous n’aimons pas [[les]] pâtes aux quatre fromages.",
+              "Мы не любим пасту с четырьмя видами сыра."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "taste-articles-practice",
+          "title": "Определённый артикль после глаголов вкуса",
+          "instruction": "Вставьте артикль или соберите фразу о вкусе.",
+          "items": [
+            {
+              "q": "J’adore ___ magret de canard.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Mes enfants détestent ___ légumes.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Tu aimes ___ glace à la vanille ?",
+              "answers": [
+                "la"
+              ]
+            },
+            {
+              "q": "Vous préférez ___ eau froide en général ?",
+              "answers": [
+                "l’"
+              ]
+            },
+            {
+              "q": "Elle adore ___ pâtes aux quatre fromages.",
+              "answers": [
+                "les"
+              ]
+            },
+            {
+              "q": "Je n’aime pas ___ thé.",
+              "answers": [
+                "le"
+              ],
+              "options": [
+                "du",
+                "le",
+                "la"
+              ]
+            },
+            {
+              "q": "Tu préfères ___ tarte aux pommes ?",
+              "answers": [
+                "la"
+              ],
+              "options": [
+                "le",
+                "de la",
+                "la"
+              ]
+            },
+            {
+              "q": "Nous aimons ___ omelette.",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "de l’",
+                "l’",
+                "le"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я люблю фруктовый сок».",
+              "answers": [
+                "J’aime le jus de fruits."
+              ],
+              "pieces": [
+                "J’aime",
+                "le jus de fruits."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я предпочитаю клубничное мороженое».",
+              "answers": [
+                "Je préfère la glace à la fraise."
+              ],
+              "pieces": [
+                "Je préfère",
+                "la glace",
+                "à la fraise."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partitive",
+      "title": "Частичный артикль в заказе",
+      "rules": [
+        "Для неопределённого количества еды или напитка употребляйте [[du]], [[de la]], [[de l’]] или [[des]]."
+      ],
+      "examples": [
+        [
+          "Ils commandent du poisson.",
+          "Они заказывают рыбу."
+        ],
+        [
+          "Je mange de la viande.",
+          "Я ем мясо."
+        ],
+        [
+          "Je bois de l’eau.",
+          "Я пью воду."
+        ],
+        [
+          "Nous mangeons des pâtes aux quatre fromages.",
+          "Мы едим пасту с четырьмя видами сыра."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Частичный артикль в заказе",
+          "text": "Для неопределённого количества еды или напитка употребляйте [[du]], [[de la]], [[de l’]] или [[des]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Ils commandent du poisson.]]",
+              "Они заказывают рыбу."
+            ],
+            [
+              "[[Je mange de la viande.]]",
+              "Я ем мясо."
+            ],
+            [
+              "[[Je bois de l’eau.]]",
+              "Я пью воду."
+            ],
+            [
+              "[[Nous mangeons des pâtes aux quatre fromages.]]",
+              "Мы едим пасту с четырьмя видами сыра."
+            ]
+          ]
+        },
+        {
+          "title": "После указания количества",
+          "text": "После [[un peu]] употребляйте [[de]], перед гласной — [[d’]].",
+          "kind": "note",
+          "examples": [
+            [
+              "un peu [[de]] légumes",
+              "немного овощей"
+            ],
+            [
+              "un peu [[de]] sucre",
+              "немного сахара"
+            ],
+            [
+              "un peu [[de]] poisson",
+              "немного рыбы"
+            ],
+            [
+              "un peu [[d’]]eau",
+              "немного воды"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "partitive-practice",
+          "title": "Частичный артикль в заказе",
+          "instruction": "Дополните фразы. Если есть пропуск, впишите артикль или de после указания количества.",
+          "items": [
+            {
+              "q": "Au restaurant, je commande ___ poisson. (Впишите частичный артикль.)",
+              "answers": [
+                "du"
+              ]
+            },
+            {
+              "q": "Je bois ___ eau froide. (Впишите частичный артикль.)",
+              "answers": [
+                "de l’"
+              ]
+            },
+            {
+              "q": "Je voudrais ___ blanquette de veau, s’il vous plaît. (Впишите частичный артикль.)",
+              "answers": [
+                "de la"
+              ]
+            },
+            {
+              "q": "Nous mangeons ___ pâtes aux quatre fromages.",
+              "answers": [
+                "des"
+              ]
+            },
+            {
+              "q": "Je voudrais un peu ___ sucre, s’il vous plaît.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "On mange un peu ___ légumes.",
+              "answers": [
+                "de"
+              ]
+            },
+            {
+              "q": "Tu bois ___ thé ? (Выберите частичный артикль.)",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "du",
+                "le",
+                "de la"
+              ]
+            },
+            {
+              "q": "Elle mange ___ glace à la fraise. (Выберите частичный артикль.)",
+              "answers": [
+                "de la"
+              ],
+              "options": [
+                "la",
+                "du",
+                "de la"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я ем мясо».",
+              "answers": [
+                "Je mange de la viande."
+              ],
+              "pieces": [
+                "Je mange",
+                "de la viande."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я пью фруктовый сок».",
+              "answers": [
+                "Je bois du jus de fruits."
+              ],
+              "pieces": [
+                "Je bois",
+                "du jus de fruits."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evaluation",
+      "title": "Оценка вкуса",
+      "rules": [
+        "Оцените блюдо прилагательными [[bon]], [[délicieux]] или [[mauvais]]. В реплике [[Ce n’est pas mal]] слово [[mal]] — наречие."
+      ],
+      "examples": [
+        [
+          "C’est bon.",
+          "Это вкусно."
+        ],
+        [
+          "C’est délicieux !",
+          "Очень вкусно!"
+        ],
+        [
+          "C’est mauvais.",
+          "Это невкусно, плохо."
+        ],
+        [
+          "Ça n’a pas de goût.",
+          "Это безвкусно."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Оценка вкуса",
+          "text": "Оцените блюдо прилагательными [[bon]], [[délicieux]] или [[mauvais]]. В реплике [[Ce n’est pas mal]] слово [[mal]] — наречие.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[C’est bon.]]",
+              "Это вкусно."
+            ],
+            [
+              "[[C’est délicieux !]]",
+              "Очень вкусно!"
+            ],
+            [
+              "[[C’est mauvais.]]",
+              "Это невкусно, плохо."
+            ],
+            [
+              "[[Ça n’a pas de goût.]]",
+              "Это безвкусно."
+            ]
+          ]
+        },
+        {
+          "title": "Разговорная и письменная формы",
+          "text": "В разговоре [[ne]] часто опускают. Для письменного отзыва используйте полное [[ne … pas]].",
+          "kind": "note",
+          "examples": [
+            [
+              "[[Ce n’est pas mal.]]",
+              "Это неплохо."
+            ],
+            [
+              "[[C’est pas mal.]]",
+              "Это неплохо (разговорная форма)."
+            ],
+            [
+              "[[Ce n’est pas bon.]]",
+              "Это невкусно."
+            ],
+            [
+              "[[C’est pas bon.]]",
+              "Это невкусно (разговорная форма)."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "evaluation-practice",
+          "title": "Оценка вкуса",
+          "instruction": "Выберите отзыв по ситуации, переведите реплику или соберите её из фрагментов.",
+          "items": [
+            {
+              "q": "Похвалите блюдо словами «Это вкусно».",
+              "answers": [
+                "C’est bon."
+              ],
+              "options": [
+                "C’est bon.",
+                "C’est mauvais.",
+                "Ça n’a pas de goût."
+              ]
+            },
+            {
+              "q": "Вам очень понравился десерт. Скажите «Очень вкусно!»",
+              "answers": [
+                "C’est délicieux !"
+              ],
+              "options": [
+                "Ça n’a pas de goût.",
+                "C’est délicieux !",
+                "Ce n’est pas bon."
+              ]
+            },
+            {
+              "q": "Вы хотите сказать, что у блюда совсем нет вкуса.",
+              "answers": [
+                "Ça n’a pas de goût."
+              ],
+              "options": [
+                "C’est délicieux !",
+                "Ça n’a pas de goût.",
+                "C’est bon."
+              ]
+            },
+            {
+              "q": "Блюдо невкусное. Выразите оценку словом mauvais.",
+              "answers": [
+                "C’est mauvais."
+              ],
+              "options": [
+                "C’est pas mal.",
+                "C’est mauvais.",
+                "C’est bon."
+              ]
+            },
+            {
+              "q": "В письменном отзыве скажите «Это неплохо».",
+              "answers": [
+                "Ce n’est pas mal."
+              ],
+              "pieces": [
+                "Ce n’est",
+                "pas",
+                "mal."
+              ]
+            },
+            {
+              "q": "Прямо скажите «Это невкусно», используя отрицание и bon.",
+              "answers": [
+                "Ce n’est pas bon."
+              ],
+              "pieces": [
+                "Ce n’est",
+                "pas",
+                "bon."
+              ]
+            },
+            {
+              "q": "Переведите «Вкусно, это точно!»",
+              "answers": [
+                "C’est bon, c’est sûr !"
+              ]
+            },
+            {
+              "q": "Передайте разговорное «Это неплохо».",
+              "answers": [
+                "C’est pas mal."
+              ]
+            },
+            {
+              "q": "Дополните похвалу повару прилагательным. J’adore ta cuisine. C’est ___ ! (очень вкусно)",
+              "answers": [
+                "délicieux"
+              ]
+            },
+            {
+              "q": "Какое слово в Ce n’est pas mal означает «плохо»?",
+              "answers": [
+                "mal"
+              ],
+              "options": [
+                "pas",
+                "mal",
+                "bon"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quel",
+      "title": "Вопросы с quel",
+      "rules": [
+        "Согласуйте [[quel]] с существительным по роду и числу. Все четыре формы звучат одинаково."
+      ],
+      "examples": [
+        [
+          "Quel est le plat du jour ?",
+          "Какое сегодня блюдо дня?"
+        ],
+        [
+          "Quels desserts il y a dans la formule ?",
+          "Какие десерты входят в комплексный обед?"
+        ],
+        [
+          "Quels desserts il y a aujourd’hui ?",
+          "Какие десерты есть сегодня?"
+        ],
+        [
+          "Quelle boisson vous préférez ?",
+          "Какой напиток вы предпочитаете?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вопросы с quel",
+          "text": "Согласуйте [[quel]] с существительным по роду и числу. Все четыре формы звучат одинаково.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Quel est le plat du jour ?]]",
+              "Какое сегодня блюдо дня?"
+            ],
+            [
+              "[[Quels desserts il y a dans la formule ?]]",
+              "Какие десерты входят в комплексный обед?"
+            ],
+            [
+              "[[Quels desserts il y a aujourd’hui ?]]",
+              "Какие десерты есть сегодня?"
+            ],
+            [
+              "[[Quelle boisson vous préférez ?]]",
+              "Какой напиток вы предпочитаете?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Четыре формы quel",
+              "columns": [
+                {
+                  "label": "Форма",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Согласование"
+                }
+              ],
+              "rows": [
+                [
+                  "quel",
+                  "мужской род, единственное число"
+                ],
+                [
+                  "quelle",
+                  "женский род, единственное число"
+                ],
+                [
+                  "quels",
+                  "мужской род, множественное число"
+                ],
+                [
+                  "quelles",
+                  "женский род, множественное число"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "quel-practice",
+          "title": "Вопросы с quel",
+          "instruction": "Вставьте форму quel, соберите вопрос или переведите его.",
+          "items": [
+            {
+              "q": "___ est le plat du jour ?",
+              "answers": [
+                "Quel"
+              ]
+            },
+            {
+              "q": "___ desserts il y a aujourd’hui ?",
+              "answers": [
+                "Quels"
+              ]
+            },
+            {
+              "q": "___ boisson vous préférez ?",
+              "answers": [
+                "Quelle"
+              ]
+            },
+            {
+              "q": "___ boissons vous commandez ?",
+              "answers": [
+                "Quelles"
+              ]
+            },
+            {
+              "q": "___ entrées il y a dans la formule ?",
+              "answers": [
+                "Quelles"
+              ]
+            },
+            {
+              "q": "___ vin vous préférez ?",
+              "answers": [
+                "Quel"
+              ]
+            },
+            {
+              "q": "___ plats il y a dans la formule ?",
+              "answers": [
+                "Quels"
+              ]
+            },
+            {
+              "q": "___ est la formule du jour ?",
+              "answers": [
+                "Quelle"
+              ],
+              "options": [
+                "Quels",
+                "Quelle",
+                "Quel"
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Какое мороженое вы предпочитаете?» с инверсией.",
+              "answers": [
+                "Quelle glace préférez-vous ?"
+              ],
+              "pieces": [
+                "Quelle glace",
+                "préférez-vous ?"
+              ]
+            },
+            {
+              "q": "Переведите «Какой десерт вы заказываете?» Начните с quel.",
+              "answers": [
+                "Quel dessert vous commandez ?",
+                "Quel dessert commandez-vous ?",
+                "Quel dessert est-ce que vous commandez ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days",
+      "title": "Дни недели и регулярность",
+      "rules": [
+        "[[Le]] перед днём недели указывает на регулярность. Название дня без артикля может обозначать конкретный день. [[Aujourd’hui]] означает «сегодня»."
+      ],
+      "examples": [
+        [
+          "Je mange le jeudi au Picknick.",
+          "Я ем по четвергам в ресторане Picknick."
+        ],
+        [
+          "le jeudi",
+          "по четвергам"
+        ],
+        [
+          "jeudi",
+          "в этот четверг"
+        ],
+        [
+          "aujourd’hui",
+          "сегодня"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Дни недели и регулярность",
+          "text": "[[Le]] перед днём недели указывает на регулярность. Название дня без артикля может обозначать конкретный день. [[Aujourd’hui]] означает «сегодня».",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Je mange le jeudi au Picknick.]]",
+              "Я ем по четвергам в ресторане Picknick."
+            ],
+            [
+              "[[le jeudi]]",
+              "по четвергам"
+            ],
+            [
+              "[[jeudi]]",
+              "в этот четверг"
+            ],
+            [
+              "[[aujourd’hui]]",
+              "сегодня"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "days-practice",
+          "title": "Дни недели и регулярность",
+          "instruction": "Учитывайте, говорится ли о привычке или о конкретном дне. Вставьте нужное выражение или соберите фразу.",
+          "items": [
+            {
+              "q": "Je mange ___ au Picknick. (по четвергам)",
+              "answers": [
+                "le jeudi"
+              ]
+            },
+            {
+              "q": "___, je mange une quiche. (сегодня)",
+              "answers": [
+                "Aujourd’hui"
+              ]
+            },
+            {
+              "q": "Nous mangeons au restaurant ___. (в этот четверг)",
+              "answers": [
+                "jeudi"
+              ]
+            },
+            {
+              "q": "Elle commande des pâtes ___. (по средам)",
+              "answers": [
+                "le mercredi"
+              ]
+            },
+            {
+              "q": "Vous mangez au restaurant ___. (в эту пятницу)",
+              "answers": [
+                "vendredi"
+              ]
+            },
+            {
+              "q": "Je commande une glace ___. (по субботам)",
+              "answers": [
+                "le samedi"
+              ],
+              "options": [
+                "samedi",
+                "le samedi",
+                "aujourd’hui"
+              ]
+            },
+            {
+              "q": "On mange au restaurant ___. (по воскресеньям)",
+              "answers": [
+                "le dimanche"
+              ],
+              "options": [
+                "dimanche",
+                "le dimanche",
+                "jeudi"
+              ]
+            },
+            {
+              "q": "Tu commandes une quiche ___. (в этот вторник)",
+              "answers": [
+                "mardi"
+              ],
+              "options": [
+                "le mardi",
+                "mardi",
+                "le mercredi"
+              ]
+            },
+            {
+              "q": "Соберите фразу «По понедельникам я ем омлет».",
+              "answers": [
+                "Le lundi, je mange une omelette."
+              ],
+              "pieces": [
+                "Le lundi,",
+                "je mange",
+                "une omelette."
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Сегодня вы едите в ресторане?» с прямым порядком слов.",
+              "answers": [
+                "Aujourd’hui, vous mangez au restaurant ?"
+              ],
+              "pieces": [
+                "Aujourd’hui,",
+                "vous mangez",
+                "au restaurant ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessives",
+      "title": "Притяжательные формы mon, ma, mes, ta, tes",
+      "rules": [
+        "Выбирайте притяжательную форму по роду и числу того, о чём говорите. Для «мой / моя / мои» используйте [[mon]], [[ma]], [[mes]], для «твой / твоя / твои» в примерах урока — [[ta]], [[tes]]."
+      ],
+      "examples": [
+        [
+          "J’aime cuisiner pour ma famille et mes amis.",
+          "Я люблю готовить для своей семьи и друзей."
+        ],
+        [
+          "J’adore ta cuisine !",
+          "Обожаю твою кухню!"
+        ],
+        [
+          "tes entrées",
+          "твои закуски"
+        ],
+        [
+          "tes plats",
+          "твои блюда"
+        ],
+        [
+          "mon ami",
+          "мой друг"
+        ],
+        [
+          "ma petite amie",
+          "моя девушка"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Притяжательные формы mon, ma, mes, ta, tes",
+          "text": "Выбирайте притяжательную форму по роду и числу того, о чём говорите. Для «мой / моя / мои» используйте [[mon]], [[ma]], [[mes]], для «твой / твоя / твои» в примерах урока — [[ta]], [[tes]].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[J’aime cuisiner pour ma famille et mes amis.]]",
+              "Я люблю готовить для своей семьи и друзей."
+            ],
+            [
+              "[[J’adore ta cuisine !]]",
+              "Обожаю твою кухню!"
+            ],
+            [
+              "[[tes entrées]]",
+              "твои закуски"
+            ],
+            [
+              "[[tes plats]]",
+              "твои блюда"
+            ],
+            [
+              "[[mon ami]]",
+              "мой друг"
+            ],
+            [
+              "[[ma petite amie]]",
+              "моя девушка"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "possessives-practice",
+          "title": "Притяжательные формы mon, ma, mes, ta, tes",
+          "instruction": "Вставьте притяжательную форму или соберите фразу.",
+          "items": [
+            {
+              "q": "J’aime cuisiner pour ___ famille. (своей)",
+              "answers": [
+                "ma"
+              ]
+            },
+            {
+              "q": "Je cuisine pour ___ amis. (своих)",
+              "answers": [
+                "mes"
+              ]
+            },
+            {
+              "q": "J’adore ___ cuisine. (твою)",
+              "answers": [
+                "ta"
+              ]
+            },
+            {
+              "q": "J’adore ___ entrées. (твои)",
+              "answers": [
+                "tes"
+              ]
+            },
+            {
+              "q": "Je mange au restaurant avec ___ ami. (моим другом)",
+              "answers": [
+                "mon"
+              ]
+            },
+            {
+              "q": "Je mange au restaurant avec ___ petite amie. (моей девушкой)",
+              "answers": [
+                "ma"
+              ]
+            },
+            {
+              "q": "___ petit ami commande du thé. (мой парень)",
+              "answers": [
+                "Mon"
+              ]
+            },
+            {
+              "q": "J’adore ___ plats. (твои)",
+              "answers": [
+                "tes"
+              ],
+              "options": [
+                "ma",
+                "ta",
+                "tes"
+              ]
+            },
+            {
+              "q": "Соберите фразу «Мои дети не любят рыбу».",
+              "answers": [
+                "Mes enfants n’aiment pas le poisson."
+              ],
+              "pieces": [
+                "Mes enfants",
+                "n’aiment pas",
+                "le poisson."
+              ]
+            },
+            {
+              "q": "Соберите фразу «Я готовлю для своей семьи».",
+              "answers": [
+                "Je cuisine pour ma famille."
+              ],
+              "pieces": [
+                "Je cuisine",
+                "pour",
+                "ma famille."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou-ou",
+      "title": "Ou и où",
+      "rules": [
+        "Пишите [[ou]], когда даёте выбор («или»), и [[où]], когда спрашиваете о месте («где», «куда»). Обе формы звучат [u]."
+      ],
+      "examples": [
+        [
+          "une entrée ou un dessert",
+          "закуска или десерт"
+        ],
+        [
+          "Où est le restaurant ?",
+          "Где ресторан?"
+        ],
+        [
+          "Un café ou un thé ?",
+          "Кофе или чай?"
+        ],
+        [
+          "Sur place ou à emporter ?",
+          "Здесь или с собой?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ou и où",
+          "text": "Пишите [[ou]], когда даёте выбор («или»), и [[où]], когда спрашиваете о месте («где», «куда»). Обе формы звучат [u].",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[une entrée ou un dessert]]",
+              "закуска или десерт"
+            ],
+            [
+              "[[Où est le restaurant ?]]",
+              "Где ресторан?"
+            ],
+            [
+              "[[Un café ou un thé ?]]",
+              "Кофе или чай?"
+            ],
+            [
+              "[[Sur place ou à emporter ?]]",
+              "Здесь или с собой?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ou-ou-practice",
+          "title": "Ou и où",
+          "instruction": "Выберите или впишите ou либо où. В последних заданиях соберите реплику или переведите вопрос.",
+          "items": [
+            {
+              "q": "Un café ___ un thé ?",
+              "answers": [
+                "ou"
+              ]
+            },
+            {
+              "q": "___ est le restaurant Picknick ?",
+              "answers": [
+                "Où"
+              ]
+            },
+            {
+              "q": "Une entrée ___ un dessert ?",
+              "answers": [
+                "ou"
+              ]
+            },
+            {
+              "q": "___ est la sortie ?",
+              "answers": [
+                "Où"
+              ],
+              "options": [
+                "Ou",
+                "Où"
+              ]
+            },
+            {
+              "q": "Du vin rouge ___ du vin blanc ?",
+              "answers": [
+                "ou"
+              ],
+              "options": [
+                "où",
+                "ou"
+              ]
+            },
+            {
+              "q": "Vous mangez ___ aujourd’hui ?",
+              "answers": [
+                "où"
+              ],
+              "options": [
+                "où",
+                "ou"
+              ]
+            },
+            {
+              "q": "Une glace au chocolat ___ à la fraise ?",
+              "answers": [
+                "ou"
+              ]
+            },
+            {
+              "q": "___ est la carte ?",
+              "answers": [
+                "Où"
+              ]
+            },
+            {
+              "q": "Соберите вопрос «Здесь или с собой?»",
+              "answers": [
+                "Sur place ou à emporter ?"
+              ],
+              "pieces": [
+                "Sur place",
+                "ou",
+                "à emporter ?"
+              ]
+            },
+            {
+              "q": "Переведите «Где вы едите по четвергам?»",
+              "answers": [
+                "Où mangez-vous le jeudi ?",
+                "Où vous mangez le jeudi ?",
+                "Vous mangez où le jeudi ?",
+                "Où est-ce que vous mangez le jeudi ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Как читать слова из меню",
+      "rules": [
+        "Конечное [[e]] без знака обычно не читается. Буква [[é]] передаёт звук [e]. Конечная согласная часто не читается. В словах [[sel]] и [[chef]] конечные согласные произносятся.",
+        "В изученных словах [[-tion]] читается [sjɔ̃], [[oi]] — [wa], а [[ch]] — [ʃ].",
+        "Между гласными [[ss]] читается [s], а одиночное [[s]] — [z].",
+        "Буква [[h]] сама по себе не даёт звука. В слове [[thé]] слышится твёрдое [t]. Читайте [[ch]] как сочетание букв."
+      ],
+      "examples": [
+        [
+          "l’addition",
+          "счёт"
+        ],
+        [
+          "le poivre",
+          "перец"
+        ],
+        [
+          "le dessert",
+          "десерт"
+        ],
+        [
+          "le thé",
+          "чай"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Окончания и ударение на письме",
+          "text": "Конечное [[e]] без знака обычно не читается. Буква [[é]] передаёт звук [e]. Конечная согласная часто не читается. В словах [[sel]] и [[chef]] конечные согласные произносятся.",
+          "kind": "rule",
+          "examples": [
+            [
+              "la cart[[e]]",
+              "меню"
+            ],
+            [
+              "la formul[[e]]",
+              "комплексный обед"
+            ],
+            [
+              "le caf[[é]]",
+              "кофе"
+            ],
+            [
+              "l’entr[[é]]e",
+              "закуска"
+            ],
+            [
+              "le ju[[s]] de frui[[ts]]",
+              "фруктовый сок"
+            ],
+            [
+              "le se[[l]]",
+              "соль"
+            ],
+            [
+              "le che[[f]]",
+              "шеф-повар"
+            ]
+          ]
+        },
+        {
+          "title": "Сочетания букв",
+          "text": "В изученных словах [[-tion]] читается [sjɔ̃], [[oi]] — [wa], а [[ch]] — [ʃ].",
+          "kind": "rule",
+          "examples": [
+            [
+              "l’addi[[tion]]",
+              "счёт"
+            ],
+            [
+              "la révolu[[tion]]",
+              "революция"
+            ],
+            [
+              "le p[[oi]]vre",
+              "перец"
+            ],
+            [
+              "m[[oi]]",
+              "я (самостоятельная форма)"
+            ],
+            [
+              "une b[[oi]]sson",
+              "напиток"
+            ],
+            [
+              "le [[ch]]ef",
+              "шеф-повар"
+            ]
+          ]
+        },
+        {
+          "title": "S и SS между гласными",
+          "text": "Между гласными [[ss]] читается [s], а одиночное [[s]] — [z].",
+          "kind": "rule",
+          "examples": [
+            [
+              "le de[[ss]]ert",
+              "десерт"
+            ],
+            [
+              "le dé[[s]]ert",
+              "пустыня"
+            ],
+            [
+              "le poi[[ss]]on",
+              "рыба"
+            ],
+            [
+              "le poi[[s]]on",
+              "яд"
+            ]
+          ]
+        },
+        {
+          "title": "Буква h",
+          "text": "Буква [[h]] сама по себе не даёт звука. В слове [[thé]] слышится твёрдое [t]. Читайте [[ch]] как сочетание букв.",
+          "kind": "rule",
+          "examples": [
+            [
+              "le t[[h]]é",
+              "чай"
+            ],
+            [
+              "le [[ch]]ef",
+              "шеф-повар"
+            ],
+            [
+              "le [[ch]]ocolat",
+              "шоколад"
+            ],
+            [
+              "Un t[[h]]é, s’il vous plaît !",
+              "Чай, пожалуйста!"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reading-practice",
+          "title": "От букв к звукам",
+          "instruction": "Выберите ответ по написанию и значению слова.",
+          "items": [
+            {
+              "q": "Какое слово означает «десерт» и содержит [s] между гласными?",
+              "answers": [
+                "le dessert"
+              ],
+              "options": [
+                "le désert",
+                "le dessert"
+              ]
+            },
+            {
+              "q": "Какое слово означает «рыба» и содержит [s] между гласными?",
+              "answers": [
+                "le poisson"
+              ],
+              "options": [
+                "le poisson",
+                "le poison"
+              ]
+            },
+            {
+              "q": "Как звучит выделенное буквосочетание в l’addi[[tion]]?",
+              "answers": [
+                "[sjɔ̃]"
+              ],
+              "options": [
+                "[tjɔ̃]",
+                "[sjɔ̃]"
+              ]
+            },
+            {
+              "q": "Как звучит выделенное буквосочетание в une b[[oi]]sson?",
+              "answers": [
+                "[wa]"
+              ],
+              "options": [
+                "[oi]",
+                "[wa]"
+              ]
+            },
+            {
+              "q": "Как звучит выделенное буквосочетание в le [[ch]]ef?",
+              "answers": [
+                "[ʃ]"
+              ],
+              "options": [
+                "[ʃ]",
+                "[k]"
+              ]
+            },
+            {
+              "q": "В каком слове конечная выделенная буква читается как [e]?",
+              "answers": [
+                "café"
+              ],
+              "options": [
+                "café",
+                "carte"
+              ]
+            },
+            {
+              "q": "В каком слове слышится конечный согласный?",
+              "answers": [
+                "sel"
+              ],
+              "options": [
+                "jus",
+                "sel"
+              ]
+            },
+            {
+              "q": "Какой записи соответствует le thé?",
+              "answers": [
+                "[te]"
+              ],
+              "options": [
+                "[the]",
+                "[te]"
+              ]
+            },
+            {
+              "q": "Какая буква между гласными передаёт [z] в слове «пустыня»?",
+              "answers": [
+                "s"
+              ],
+              "options": [
+                "s",
+                "ss"
+              ]
+            },
+            {
+              "q": "Какое сочетание букв передаёт [wa] в слове poivre?",
+              "answers": [
+                "oi"
+              ],
+              "options": [
+                "oi",
+                "ou"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Меню вашего ресторана",
+    "instruction": "Составьте меню своего ресторана на французском. Включите две закуски, два основных блюда, два десерта и напитки. Укажите цены и отправьте меню преподавателю.",
+    "prompts": [
+      "Дайте меню заголовок.",
+      "Укажите первую закуску.",
+      "Укажите вторую закуску.",
+      "Укажите первое основное блюдо.",
+      "Укажите второе основное блюдо.",
+      "Укажите первый десерт.",
+      "Укажите второй десерт.",
+      "Укажите один напиток.",
+      "Предложите ещё один напиток.",
+      "Укажите цену каждой позиции."
+    ]
+  },
+  "final": {
+    "title": "Обед в ресторане Picknick",
+    "paragraphs": [
+      "Le jeudi, nous {{0}} au restaurant Picknick. Aujourd’hui, je demande : « {{1}} est le plat du jour ? {{2}} entrées il y a dans la formule ? » Pour choisir une boisson, mon ami me demande si je préfère un thé {{3}} un café. J’aime {{4}} café en général, mais aujourd’hui je voudrais {{5}} eau froide. Je demande une {{6}} d’eau.",
+      "Mon ami aime {{7}} pâtes aux quatre fromages. Il en commande, et moi, je voudrais {{8}} blanquette de veau. J’ajoute : « Du sel et du {{9}}, s’il vous plaît ! » Mon ami demande : « {{10}} dessert tu préfères ? » Je réponds : « J’adore {{11}} tarte aux pommes. » Il préfère manger {{12}} glace à la vanille.",
+      "Je goûte la tarte et je dis : « C’est {{13}}, c’est sûr ! » Mon ami écrit dans son avis : « Ce {{14}} pas mal. » Il commande souvent cette glace et je lui demande : « Vous {{15}} ici tous les deux le vendredi, toi et ton ami ? » Il répond : « Oui, {{16}} vendredi, on mange ici. » Je demande {{17}} est la sortie, puis je dis : « {{18}}, s’il vous plaît ! » On me répond : « J’{{19}} ! »"
+    ],
+    "gaps": [
+      {
+        "answer": "mangeons",
+        "options": [
+          "mangent",
+          "mangeons",
+          "mangez"
+        ]
+      },
+      {
+        "answer": "Quel",
+        "options": [
+          "Quelle",
+          "Quel",
+          "Quels"
+        ]
+      },
+      {
+        "answer": "Quelles",
+        "options": [
+          "Quels",
+          "Quel",
+          "Quelles"
+        ]
+      },
+      {
+        "answer": "ou",
+        "options": [
+          "ou",
+          "où"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "le",
+          "la",
+          "les"
+        ]
+      },
+      {
+        "answer": "de l’",
+        "options": [
+          "du",
+          "de l’",
+          "de la"
+        ]
+      },
+      {
+        "answer": "carafe",
+        "options": [
+          "formule",
+          "carafe",
+          "dessert"
+        ]
+      },
+      {
+        "answer": "les",
+        "options": [
+          "du",
+          "le",
+          "les"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de la",
+          "du",
+          "de l’"
+        ]
+      },
+      {
+        "answer": "poivre",
+        "options": [
+          "poivre",
+          "addition",
+          "entrée"
+        ]
+      },
+      {
+        "answer": "Quel",
+        "options": [
+          "Quelle",
+          "Quel",
+          "Quels"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "les",
+          "le",
+          "la"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "du",
+          "de l’",
+          "de la"
+        ]
+      },
+      {
+        "answer": "bon",
+        "options": [
+          "bons",
+          "bonne",
+          "bon"
+        ]
+      },
+      {
+        "answer": "n’est",
+        "options": [
+          "n’est",
+          "ne",
+          "n’êtes"
+        ]
+      },
+      {
+        "answer": "mangez",
+        "options": [
+          "mangeons",
+          "mangez",
+          "mangent"
+        ]
+      },
+      {
+        "answer": "le",
+        "options": [
+          "la",
+          "les",
+          "le"
+        ]
+      },
+      {
+        "answer": "où",
+        "options": [
+          "ou",
+          "où"
+        ]
+      },
+      {
+        "answer": "L’addition",
+        "options": [
+          "L’addition",
+          "Sur place",
+          "À emporter"
+        ]
+      },
+      {
+        "answer": "arrive",
+        "options": [
+          "arrivez",
+          "arrivent",
+          "arrive"
+        ]
+      }
+    ]
+  }
+}
