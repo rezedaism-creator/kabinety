@@ -1,0 +1,2142 @@
+{
+  "sortDate": "2026-12-04",
+  "id": "l20261204",
+  "date": "4 декабря",
+  "art": "phone",
+  "title": "Дружба и встречи спустя годы",
+  "subtitle": "Вы потренируетесь рассказывать о дружбе, вспоминать встречи и передавать чужие слова.",
+  "book": "Mon alter ego 3 · Dossier 4 · Leçon 2 и Leçon 1 · с. 76–81",
+  "vocab": [
+    [
+      "se retrouver / retrouver qqn",
+      "снова встретиться (после разлуки, по договорённости) / встретить, найти кого-то"
+    ],
+    [
+      "rencontrer qqn (par hasard)",
+      "встретить кого-то (случайно), познакомиться"
+    ],
+    [
+      "les retrouvailles (f pl)",
+      "встреча после долгой разлуки"
+    ],
+    [
+      "une journée de retrouvailles",
+      "встреча выпускников"
+    ],
+    [
+      "rester en lien / en contact avec qqn",
+      "оставаться на связи с кем-то"
+    ],
+    [
+      "garder le contact",
+      "поддерживать связь"
+    ],
+    [
+      "entretenir des liens",
+      "поддерживать отношения (entretenir une maison, une voiture — содержать в хорошем состоянии)"
+    ],
+    [
+      "revoir qqn / se revoir",
+      "снова увидеть кого-то / снова увидеться"
+    ],
+    [
+      "se voir régulièrement",
+      "регулярно видеться"
+    ],
+    [
+      "côtoyer qqn",
+      "общаться с кем-то, регулярно пересекаться"
+    ],
+    [
+      "tisser des liens / créer des liens",
+      "налаживать, завязывать связи"
+    ],
+    [
+      "reprendre contact avec qqn",
+      "возобновить общение"
+    ],
+    [
+      "rétablir le contact",
+      "восстановить связь"
+    ],
+    [
+      "perdre qqn de vue / se perdre de vue",
+      "потерять кого-то из виду / потерять друг друга из виду"
+    ],
+    [
+      "s’éloigner",
+      "отдалиться"
+    ],
+    [
+      "couper les ponts avec qqn",
+      "порвать отношения с кем-то, «сжечь мосты»"
+    ],
+    [
+      "les anciens élèves du lycée",
+      "бывшие ученики лицея"
+    ],
+    [
+      "célébrer le cinquantième anniversaire de leur bac",
+      "отметить 50 лет со дня получения бакалавриата"
+    ],
+    [
+      "le bac (le baccalauréat)",
+      "выпускной экзамен в конце лицея (аттестат о полном среднем образовании)"
+    ],
+    [
+      "un bachelier, une bachelière",
+      "выпускник, сдавший бак"
+    ],
+    [
+      "le brevet (des collèges)",
+      "экзамен в конце коллежа (у нас — после 9-го класса)"
+    ],
+    [
+      "la licence / le master",
+      "бакалавриат в университете (3 года) / магистратура"
+    ],
+    [
+      "l’émotion des retrouvailles",
+      "волнение от встречи"
+    ],
+    [
+      "avoir les cheveux gris",
+      "быть седым"
+    ],
+    [
+      "pour cause",
+      "и неспроста, и не без причины"
+    ],
+    [
+      "la camaraderie",
+      "товарищество, дружба между одноклассниками"
+    ],
+    [
+      "intact(e)",
+      "нетронутый, сохранившийся в прежнем виде"
+    ],
+    [
+      "la fraternité",
+      "братство"
+    ],
+    [
+      "la fratrie",
+      "братья и сёстры одной семьи"
+    ],
+    [
+      "l’ami(e) de l’époque",
+      "тогдашний друг, подруга того времени"
+    ],
+    [
+      "un super copain",
+      "отличный приятель"
+    ],
+    [
+      "la plupart de…",
+      "большинство…"
+    ],
+    [
+      "au fil des années",
+      "с годами, с течением времени"
+    ],
+    [
+      "remettre des noms sur des visages",
+      "вспомнить, как зовут людей, которых видишь"
+    ],
+    [
+      "volontairement",
+      "намеренно, сознательно"
+    ],
+    [
+      "être déçu(e) que + subjonctif",
+      "быть разочарованным тем, что…"
+    ],
+    [
+      "reconnaître qqn",
+      "узнать кого-то"
+    ],
+    [
+      "plaisanter",
+      "шутить"
+    ],
+    [
+      "changer de tête",
+      "измениться внешне"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Как меняются отношения",
+      "size": 16
+    },
+    {
+      "title": "Встреча выпускников",
+      "size": 23
+    }
+  ],
+  "notes": [
+    [
+      "être dans sa bulle",
+      "быть в своём «пузыре», в своём кругу"
+    ],
+    [
+      "se faire des amis",
+      "заводить друзей"
+    ],
+    [
+      "devenir amis",
+      "подружиться, стать друзьями"
+    ],
+    [
+      "maîtriser la compréhension orale",
+      "хорошо владеть аудированием"
+    ],
+    [
+      "prendre des notes",
+      "делать записи, конспектировать"
+    ],
+    [
+      "s’habituer à qqch",
+      "привыкать к чему-то"
+    ],
+    [
+      "être confronté(e) à un problème",
+      "столкнуться с проблемой"
+    ],
+    [
+      "compréhensible",
+      "понятный"
+    ],
+    [
+      "être à l’aise avec qqn",
+      "чувствовать себя комфортно с кем-то"
+    ],
+    [
+      "souffrir du manque de communication",
+      "страдать от нехватки общения"
+    ],
+    [
+      "sociable",
+      "общительный"
+    ],
+    [
+      "extraverti(e) / introverti(e)",
+      "экстраверт / интроверт"
+    ],
+    [
+      "se renfermer",
+      "замыкаться в себе"
+    ],
+    [
+      "recherché(e) / sollicité(e)",
+      "востребованный"
+    ],
+    [
+      "un(e) ancien(ne) camarade de classe",
+      "бывший одноклассник, бывшая одноклассница"
+    ],
+    [
+      "plus souvent",
+      "чаще"
+    ],
+    [
+      "ça va s’arranger",
+      "всё наладится"
+    ]
+  ],
+  "errors": [],
+  "topics": [
+    {
+      "id": "time-markers",
+      "title": "Указатели времени в косвенной речи",
+      "rules": [
+        "Сохраняйте указатель, если он по-прежнему обозначает тот же день или период на момент пересказа. Если точка отсчёта сместилась, отсчитывайте время от исходного разговора."
+      ],
+      "examples": [
+        [
+          "Elle m’a dit qu’elle travaillait à la maison [[aujourd’hui]].",
+          "Она сказала мне, что сегодня работает дома."
+        ],
+        [
+          "Le 25 octobre, elle m’a dit qu’elle travaillait à la maison [[ce jour-là]].",
+          "25 октября она сказала мне, что в тот день работает дома."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Указатели времени в косвенной речи",
+          "text": "Сохраняйте указатель, если он по-прежнему обозначает тот же день или период на момент пересказа. Если точка отсчёта сместилась, отсчитывайте время от исходного разговора.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Elle m’a dit qu’elle travaillait à la maison [[aujourd’hui]].",
+              "Она сказала мне, что сегодня работает дома."
+            ],
+            [
+              "Le 25 octobre, elle m’a dit qu’elle travaillait à la maison [[ce jour-là]].",
+              "25 октября она сказала мне, что в тот день работает дома."
+            ],
+            [
+              "Elle m’a dit qu’elle était rentrée [[hier]].",
+              "Она сказала мне, что вернулась вчера."
+            ],
+            [
+              "Il m’a dit qu’il arriverait [[le lendemain]].",
+              "Он сказал мне, что приедет на следующий день."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Точка отсчёта",
+              "columns": [
+                {
+                  "label": "Та же",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Сместилась",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "aujourd’hui",
+                  "ce jour-là"
+                ],
+                [
+                  "hier",
+                  "la veille"
+                ],
+                [
+                  "demain",
+                  "le lendemain"
+                ],
+                [
+                  "l’année prochaine",
+                  "l’année suivante"
+                ],
+                [
+                  "la semaine dernière",
+                  "la semaine précédente"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-time-markers",
+          "title": "Указатели времени в косвенной речи",
+          "instruction": "Сейчас вечер 4 декабря. Передайте слова в косвенной речи, начиная с подлежащего и m’a dit в каждом ответе.",
+          "items": [
+            {
+              "q": "Ce matin, Anne m’a dit : « Je travaille à la maison aujourd’hui. »",
+              "answers": [
+                "Anne m’a dit qu’elle travaillait à la maison aujourd’hui."
+              ]
+            },
+            {
+              "q": "Le 2 novembre, Paul m’a dit : « Je travaille à la maison aujourd’hui. »",
+              "answers": [
+                "Paul m’a dit qu’il travaillait à la maison ce jour-là."
+              ]
+            },
+            {
+              "q": "Ce matin, Marie m’a dit : « Je suis rentrée hier. »",
+              "answers": [
+                "Marie m’a dit qu’elle était rentrée hier."
+              ]
+            },
+            {
+              "q": "En octobre, Marie m’a dit : « Je suis rentrée hier. »",
+              "answers": [
+                "Marie m’a dit qu’elle était rentrée la veille."
+              ]
+            },
+            {
+              "q": "Ce matin, mon frère m’a dit : « J’arriverai demain. »",
+              "answers": [
+                "Mon frère m’a dit qu’il arriverait demain."
+              ]
+            },
+            {
+              "q": "Le mois dernier, mon frère m’a dit : « J’arriverai demain. »",
+              "answers": [
+                "Mon frère m’a dit qu’il arriverait le lendemain."
+              ]
+            },
+            {
+              "q": "Hier, mon amie m’a dit : « Je viendrai te voir l’année prochaine. »",
+              "answers": [
+                "Mon amie m’a dit qu’elle viendrait me voir l’année prochaine."
+              ]
+            },
+            {
+              "q": "En 2020, mon amie m’a dit : « Je viendrai te voir l’année prochaine. »",
+              "answers": [
+                "Mon amie m’a dit qu’elle viendrait me voir l’année suivante."
+              ]
+            },
+            {
+              "q": "Ce matin, mon amie m’a dit : « J’ai revu mes camarades la semaine dernière. »",
+              "answers": [
+                "Mon amie m’a dit qu’elle avait revu ses camarades la semaine dernière."
+              ]
+            },
+            {
+              "q": "En octobre, mon amie m’a dit : « J’ai revu mes camarades la semaine dernière. »",
+              "answers": [
+                "Mon amie m’a dit qu’elle avait revu ses camarades la semaine précédente."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reported-tenses",
+      "title": "Согласование времён при пересказе",
+      "rules": [
+        "После вводящего глагола в прошедшем présent переходит в imparfait, passé composé — в plus-que-parfait, futur simple — в conditionnel présent. Указатель времени выбирайте по смыслу."
+      ],
+      "examples": [
+        [
+          "Elle m’a dit qu’elle [[travaillait]] à la maison aujourd’hui.",
+          "Она сказала мне, что сегодня работает дома."
+        ],
+        [
+          "Elle m’a dit qu’elle [[était rentrée]] la veille.",
+          "Она сказала мне, что вернулась накануне."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование времён при пересказе",
+          "text": "После вводящего глагола в прошедшем présent переходит в imparfait, passé composé — в plus-que-parfait, futur simple — в conditionnel présent. Указатель времени выбирайте по смыслу.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Elle m’a dit qu’elle [[travaillait]] à la maison aujourd’hui.",
+              "Она сказала мне, что сегодня работает дома."
+            ],
+            [
+              "Elle m’a dit qu’elle [[était rentrée]] la veille.",
+              "Она сказала мне, что вернулась накануне."
+            ],
+            [
+              "Il m’a dit qu’il [[arriverait]] demain.",
+              "Он сказал мне, что приедет завтра."
+            ],
+            [
+              "Je lui ai dit que je [[viendrais]] l’année prochaine.",
+              "Я сказал ему, что приеду в следующем году."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-reported-tenses",
+          "title": "Согласование времён при пересказе",
+          "instruction": "Передайте слова в косвенной речи. В репликах с nous говоривший входит в группу бывших одноклассников, о которой вы рассказываете со стороны. В последней такой реплике группа состоит из женщин.",
+          "items": [
+            {
+              "q": "Elle a dit : « Je garde le contact. »",
+              "answers": [
+                "Elle a dit qu’elle gardait le contact."
+              ]
+            },
+            {
+              "q": "Il a dit : « Je côtoie mes anciens camarades. »",
+              "answers": [
+                "Il a dit qu’il côtoyait ses anciens camarades."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Je suis à l’aise. »",
+              "answers": [
+                "Elle a dit qu’elle était à l’aise."
+              ]
+            },
+            {
+              "q": "Il a dit : « J’ai reconnu mon ami. »",
+              "answers": [
+                "Il a dit qu’il avait reconnu son ami."
+              ]
+            },
+            {
+              "q": "Elle a dit : « J’ai repris contact. »",
+              "answers": [
+                "Elle a dit qu’elle avait repris contact."
+              ]
+            },
+            {
+              "q": "Il a dit : « Nous nous sommes retrouvés. »",
+              "answers": [
+                "Il a dit qu’ils s’étaient retrouvés."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Je reverrai mes amis. »",
+              "answers": [
+                "Elle a dit qu’elle reverrait ses amis."
+              ]
+            },
+            {
+              "q": "Il a dit : « Je resterai en contact. »",
+              "answers": [
+                "Il a dit qu’il resterait en contact."
+              ]
+            },
+            {
+              "q": "Elle a dit : « Nous nous reverrons. »",
+              "answers": [
+                "Elle a dit qu’elles se reverraient."
+              ]
+            },
+            {
+              "q": "Il a dit : « Mes amis me manquent. »",
+              "answers": [
+                "Il a dit que ses amis lui manquaient."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yes-no",
+      "title": "Общий вопрос в косвенной речи",
+      "rules": [
+        "Вопрос с ответом «да» или «нет» вводите через si. После si сохраняйте прямой порядок слов и убирайте est-ce que.",
+        "Перед il и ils пишите s’il и s’ils. Перед elle и elles сохраняйте si."
+      ],
+      "examples": [
+        [
+          "Elle m’a demandé [[si j’avais réussi]] mon examen.",
+          "Она спросила меня, успешно ли я сдала экзамен."
+        ],
+        [
+          "Elle m’a demandé [[si j’habitais]] toujours en France.",
+          "Она спросила меня, живу ли я всё ещё во Франции."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Общий вопрос в косвенной речи",
+          "text": "Вопрос с ответом «да» или «нет» вводите через si. После si сохраняйте прямой порядок слов и убирайте est-ce que.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Elle m’a demandé [[si j’avais réussi]] mon examen.",
+              "Она спросила меня, успешно ли я сдала экзамен."
+            ],
+            [
+              "Elle m’a demandé [[si j’habitais]] toujours en France.",
+              "Она спросила меня, живу ли я всё ещё во Франции."
+            ],
+            [
+              "Elle m’a demandé [[si nous étions restées]] en contact.",
+              "Она спросила меня, остались ли мы на связи."
+            ],
+            [
+              "Elle m’a demandé [[si mon mari était]] content de son nouveau travail.",
+              "Она спросила меня, доволен ли мой муж новой работой."
+            ]
+          ]
+        },
+        {
+          "title": "Элизия si",
+          "text": "Перед il и ils пишите s’il и s’ils. Перед elle и elles сохраняйте si.",
+          "kind": "note",
+          "examples": [
+            [
+              "Il m’a demandé [[s’il]] pouvait venir.",
+              "Он спросил меня, может ли он прийти."
+            ],
+            [
+              "Je lui ai demandé [[si elle]] était contente.",
+              "Я спросила его, довольна ли она."
+            ],
+            [
+              "Elle m’a demandé [[s’ils]] se voyaient régulièrement.",
+              "Она спросила, регулярно ли они видятся."
+            ],
+            [
+              "Il a demandé [[si elles]] gardaient le contact.",
+              "Он спросил, поддерживают ли они связь."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-yes-no",
+          "title": "Общий вопрос в косвенной речи",
+          "instruction": "Передайте вопросы в косвенной речи, начиная с «Elle m’a demandé…». Если в прямом вопросе звучит vous, речь о вас и вашей подруге.",
+          "items": [
+            {
+              "q": "« Tu as réussi ton examen ? »",
+              "answers": [
+                "Elle m’a demandé si j’avais réussi mon examen."
+              ]
+            },
+            {
+              "q": "« Tu habites toujours en France ? »",
+              "answers": [
+                "Elle m’a demandé si j’habitais toujours en France."
+              ]
+            },
+            {
+              "q": "« Vous êtes restées en contact ? »",
+              "answers": [
+                "Elle m’a demandé si nous étions restées en contact."
+              ]
+            },
+            {
+              "q": "« Ton mari est content de son nouveau travail ? »",
+              "answers": [
+                "Elle m’a demandé si mon mari était content de son nouveau travail."
+              ]
+            },
+            {
+              "q": "« Est-ce que tes amis te manquent ? »",
+              "answers": [
+                "Elle m’a demandé si mes amis me manquaient."
+              ]
+            },
+            {
+              "q": "« Tu les as reconnus ? »",
+              "answers": [
+                "Elle m’a demandé si je les avais reconnus."
+              ]
+            },
+            {
+              "q": "« Est-ce qu’il reviendra ? »",
+              "answers": [
+                "Elle m’a demandé s’il reviendrait."
+              ]
+            },
+            {
+              "q": "« Est-ce qu’ils se voient régulièrement ? »",
+              "answers": [
+                "Elle m’a demandé s’ils se voyaient régulièrement."
+              ]
+            },
+            {
+              "q": "« Elle gardera le contact ? »",
+              "answers": [
+                "Elle m’a demandé si elle garderait le contact."
+              ]
+            },
+            {
+              "q": "Соберите косвенный вопрос «Она спросила, шутил ли он».",
+              "answers": [
+                "Elle m’a demandé s’il plaisantait."
+              ],
+              "pieces": [
+                "Elle m’a demandé",
+                "s’il",
+                "plaisantait."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open-questions",
+      "title": "Вопрос со словом quand или qu’est-ce que",
+      "rules": [
+        "В косвенном вопросе quand остаётся, а qu’est-ce que переходит в ce que. После них ставьте подлежащее перед глаголом."
+      ],
+      "examples": [
+        [
+          "Elle m’a demandé [[ce que je faisais]] le week-end.",
+          "Она спросила меня, что я делаю по выходным."
+        ],
+        [
+          "Elle m’a demandé [[quand nous nous étions revues]].",
+          "Она спросила меня, когда мы снова увиделись."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вопрос со словом quand или qu’est-ce que",
+          "text": "В косвенном вопросе quand остаётся, а qu’est-ce que переходит в ce que. После них ставьте подлежащее перед глаголом.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Elle m’a demandé [[ce que je faisais]] le week-end.",
+              "Она спросила меня, что я делаю по выходным."
+            ],
+            [
+              "Elle m’a demandé [[quand nous nous étions revues]].",
+              "Она спросила меня, когда мы снова увиделись."
+            ],
+            [
+              "Il m’a demandé [[ce que je faisais]] à la maison.",
+              "Он спросил меня, что я делаю дома."
+            ],
+            [
+              "Je lui ai demandé [[quand il arriverait]].",
+              "Я спросила его, когда он приедет."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-open-questions",
+          "title": "Вопрос со словом quand или qu’est-ce que",
+          "instruction": "Передайте вопросы в косвенной речи, начиная с «Elle m’a demandé…». Если в прямом вопросе звучит vous, речь о вас и вашей подруге.",
+          "items": [
+            {
+              "q": "« Qu’est-ce que tu fais le week-end ? »",
+              "answers": [
+                "Elle m’a demandé ce que je faisais le week-end."
+              ]
+            },
+            {
+              "q": "« Quand est-ce que vous vous êtes revues ? »",
+              "answers": [
+                "Elle m’a demandé quand nous nous étions revues."
+              ]
+            },
+            {
+              "q": "« Quand est-ce que tu arriveras ? »",
+              "answers": [
+                "Elle m’a demandé quand j’arriverais."
+              ]
+            },
+            {
+              "q": "« Qu’est-ce que tes camarades ont fait ? »",
+              "answers": [
+                "Elle m’a demandé ce que mes camarades avaient fait."
+              ]
+            },
+            {
+              "q": "« Quand as-tu repris contact avec lui ? »",
+              "answers": [
+                "Elle m’a demandé quand j’avais repris contact avec lui."
+              ]
+            },
+            {
+              "q": "« Quand pars-tu ? »",
+              "answers": [
+                "Elle m’a demandé quand je partais."
+              ]
+            },
+            {
+              "q": "« Qu’est-ce que tu feras demain ? » (сегодня, до наступления завтра)",
+              "answers": [
+                "Elle m’a demandé ce que je ferais demain."
+              ]
+            },
+            {
+              "q": "« Quand est-ce que tes amis se sont retrouvés ? »",
+              "answers": [
+                "Elle m’a demandé quand mes amis s’étaient retrouvés."
+              ]
+            },
+            {
+              "q": "« Qu’est-ce que tu as fait après le lycée ? »",
+              "answers": [
+                "Elle m’a demandé ce que j’avais fait après le lycée."
+              ]
+            },
+            {
+              "q": "Соберите «Она спросила меня, когда я вернусь».",
+              "answers": [
+                "Elle m’a demandé quand je rentrerais."
+              ],
+              "pieces": [
+                "Elle m’a demandé",
+                "quand je",
+                "rentrerais."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar-dates",
+      "title": "Артикль в датах",
+      "rules": [
+        "Перед числом в дате ставьте le. В промежутке от одной даты до другой используйте du … au …."
+      ],
+      "examples": [
+        [
+          "[[le 4 décembre]]",
+          "4 декабря"
+        ],
+        [
+          "Nous sommes [[le 4 décembre]].",
+          "Сегодня 4 декабря."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикль в датах",
+          "text": "Перед числом в дате ставьте le. В промежутке от одной даты до другой используйте du … au ….",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[le 4 décembre]]",
+              "4 декабря"
+            ],
+            [
+              "Nous sommes [[le 4 décembre]].",
+              "Сегодня 4 декабря."
+            ],
+            [
+              "[[le 24 juin]]",
+              "24 июня"
+            ],
+            [
+              "[[du 4 au 10 décembre]]",
+              "с 4 по 10 декабря"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-calendar-dates",
+          "title": "Артикль в датах",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Переведите «Встреча состоится 24 июня». Начните с Les retrouvailles auront lieu.",
+              "answers": [
+                "Les retrouvailles auront lieu le 24 juin."
+              ]
+            },
+            {
+              "q": "Соберите «Сегодня 4 декабря».",
+              "answers": [
+                "Nous sommes le 4 décembre."
+              ],
+              "pieces": [
+                "Nous sommes",
+                "le",
+                "4 décembre."
+              ]
+            },
+            {
+              "q": "Выберите дату для приглашения на встречу 10 декабря.",
+              "answers": [
+                "le 10 décembre"
+              ],
+              "options": [
+                "au 10 décembre",
+                "du 10 décembre",
+                "le 10 décembre"
+              ]
+            },
+            {
+              "q": "Переведите «с 4 по 10 декабря».",
+              "answers": [
+                "du 4 au 10 décembre"
+              ]
+            },
+            {
+              "q": "Переведите «с 24 по 26 июня».",
+              "answers": [
+                "du 24 au 26 juin"
+              ]
+            },
+            {
+              "q": "Вставьте артикль даты. Je reverrai mes amis ___ 5 décembre.",
+              "answers": [
+                "le"
+              ]
+            },
+            {
+              "q": "Переведите дату в начале сообщения «25 октября».",
+              "answers": [
+                "Le 25 octobre"
+              ]
+            },
+            {
+              "q": "Вставьте сокращённые формы в той последовательности, в которой они встречаются. Les anciens élèves se retrouvent ___ 2 ___ 4 novembre. Напишите две формы через пробел.",
+              "answers": [
+                "du au"
+              ]
+            },
+            {
+              "q": "Переведите «Встреча выпускников состоится 2 ноября». Используйте La journée de retrouvailles aura lieu.",
+              "answers": [
+                "La journée de retrouvailles aura lieu le 2 novembre."
+              ]
+            },
+            {
+              "q": "Продолжите Nous sommes, указав сегодняшнюю дату в диалоге: 24 июня. Напишите целое предложение.",
+              "answers": [
+                "Nous sommes le 24 juin."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weekdays",
+      "title": "Артикль с днями недели",
+      "rules": [
+        "День недели без артикля указывает на конкретный день. Артикль le перед днём недели обычно обозначает регулярность."
+      ],
+      "examples": [
+        [
+          "[[lundi]]",
+          "в понедельник"
+        ],
+        [
+          "[[le lundi]]",
+          "по понедельникам"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикль с днями недели",
+          "text": "День недели без артикля указывает на конкретный день. Артикль le перед днём недели обычно обозначает регулярность.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[lundi]]",
+              "в понедельник"
+            ],
+            [
+              "[[le lundi]]",
+              "по понедельникам"
+            ],
+            [
+              "On se retrouve [[lundi]].",
+              "Встретимся в понедельник."
+            ],
+            [
+              "On se voit [[le lundi]].",
+              "Мы видимся по понедельникам."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-weekdays",
+          "title": "Артикль с днями недели",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Переведите «Мы снова увидимся в понедельник». Используйте nous и se revoir.",
+              "answers": [
+                "Nous nous reverrons lundi.",
+                "Lundi, nous nous reverrons."
+              ]
+            },
+            {
+              "q": "Выберите, как сказать, что вы с подругой видитесь по понедельникам.",
+              "answers": [
+                "On se voit le lundi."
+              ],
+              "options": [
+                "On se voit lundi.",
+                "On se verra lundi.",
+                "On se voit le lundi."
+              ]
+            },
+            {
+              "q": "Соберите «Она увидится с бывшими одноклассниками в субботу».",
+              "answers": [
+                "Elle reverra ses anciens camarades de classe samedi."
+              ],
+              "pieces": [
+                "Elle reverra",
+                "ses anciens camarades de classe",
+                "samedi."
+              ]
+            },
+            {
+              "q": "Переведите «По пятницам мы регулярно видимся». Используйте nous.",
+              "answers": [
+                "Le vendredi, nous nous voyons régulièrement.",
+                "Nous nous voyons régulièrement le vendredi."
+              ]
+            },
+            {
+              "q": "Договорённость на один раз: On se retrouve ___ (в среду).",
+              "answers": [
+                "mercredi"
+              ]
+            },
+            {
+              "q": "Привычка: Ils se voient ___ (по воскресеньям).",
+              "answers": [
+                "le dimanche"
+              ]
+            },
+            {
+              "q": "Переведите «Во вторник я возобновила общение с подругой». Начните с Mardi и используйте reprendre contact.",
+              "answers": [
+                "Mardi, j’ai repris contact avec une amie.",
+                "Mardi, j’ai repris contact avec mon amie."
+              ]
+            },
+            {
+              "q": "Выберите фразу про один конкретный четверг.",
+              "answers": [
+                "On se reverra jeudi."
+              ],
+              "options": [
+                "On se voit le jeudi.",
+                "On se retrouve tous les jeudis.",
+                "On se reverra jeudi."
+              ]
+            },
+            {
+              "q": "Переведите «Они встретились в пятницу». Используйте elles и se retrouver.",
+              "answers": [
+                "Elles se sont retrouvées vendredi.",
+                "Vendredi, elles se sont retrouvées."
+              ]
+            },
+            {
+              "q": "Переведите «По субботам она видится со своими бывшими одноклассниками». Используйте voir.",
+              "answers": [
+                "Le samedi, elle voit ses anciens camarades de classe.",
+                "Elle voit ses anciens camarades de classe le samedi."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memory-tenses",
+      "title": "Времена в рассказе о прошлом",
+      "rules": [
+        "Используйте imparfait для фона, состояния и привычки, passé composé для завершённого события, plus-que-parfait для события, предшествовавшего другому моменту в прошлом.",
+        "Возраст как фон выражайте через imparfait. Чтобы сказать, что вам исполнилось пятнадцать, используйте passé composé."
+      ],
+      "examples": [
+        [
+          "On [[était]] bonnes copines.",
+          "Мы были хорошими подругами."
+        ],
+        [
+          "Nous [[sommes devenues]] amies.",
+          "Мы подружились."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Времена в рассказе о прошлом",
+          "text": "Используйте imparfait для фона, состояния и привычки, passé composé для завершённого события, plus-que-parfait для события, предшествовавшего другому моменту в прошлом.",
+          "kind": "rule",
+          "examples": [
+            [
+              "On [[était]] bonnes copines.",
+              "Мы были хорошими подругами."
+            ],
+            [
+              "Nous [[sommes devenues]] amies.",
+              "Мы подружились."
+            ],
+            [
+              "Ils ne [[s’étaient pas revus]] depuis 1973.",
+              "Они не виделись с 1973 года."
+            ],
+            [
+              "Nous nous [[étions perdues]] de vue.",
+              "Мы потеряли друг друга из виду."
+            ]
+          ]
+        },
+        {
+          "title": "Возраст в рассказе",
+          "text": "Возраст как фон выражайте через imparfait. Чтобы сказать, что вам исполнилось пятнадцать, используйте passé composé.",
+          "kind": "note",
+          "examples": [
+            [
+              "Quand j’[[avais]] quinze ans…",
+              "Когда мне было пятнадцать…"
+            ],
+            [
+              "Quand j’[[ai eu]] quinze ans…",
+              "Когда мне исполнилось пятнадцать…"
+            ],
+            [
+              "On se voyait régulièrement quand j’[[avais]] quinze ans.",
+              "Мы регулярно виделись, когда мне было пятнадцать."
+            ],
+            [
+              "Quand elle [[a eu]] quinze ans, elle a rencontré une amie au collège.",
+              "Когда ей исполнилось пятнадцать, она познакомилась с подругой в коллеже."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-memory-tenses",
+          "title": "Времена в рассказе о прошлом",
+          "instruction": "Вставьте нужные формы в рассказе двух подруг. В остальных заданиях следуйте указаниям к фразам.",
+          "items": [
+            {
+              "q": "Quand j’(avoir) ___ quinze ans, j’(rencontrer) ___ Claire au collège. Напишите две формы через запятую.",
+              "answers": [
+                "avais, ai rencontré"
+              ]
+            },
+            {
+              "q": "Nous (devenir) ___ amies très vite.",
+              "answers": [
+                "sommes devenues"
+              ]
+            },
+            {
+              "q": "Après le lycée, nous (se perdre) ___ de vue.",
+              "answers": [
+                "nous sommes perdues"
+              ]
+            },
+            {
+              "q": "Dix ans plus tard, nous (se retrouver) ___ à la journée de retrouvailles.",
+              "answers": [
+                "nous sommes retrouvées"
+              ]
+            },
+            {
+              "q": "Au moment des retrouvailles, nous (ne pas se voir) ___ depuis dix ans.",
+              "answers": [
+                "ne nous étions pas vues"
+              ]
+            },
+            {
+              "q": "Ce jour-là, il (faire) ___ beau et tout le monde (être) ___ ému. Напишите две формы через запятую.",
+              "answers": [
+                "faisait, était"
+              ]
+            },
+            {
+              "q": "Depuis ce jour-là, nous (rester) ___ en contact. Используйте passé composé.",
+              "answers": [
+                "sommes restées"
+              ]
+            },
+            {
+              "q": "До встречи я уже возобновила общение с одной подругой. Выберите форму, обозначающую предшествование.",
+              "answers": [
+                "J’avais déjà repris contact avec une amie."
+              ],
+              "options": [
+                "Je reprenais déjà contact avec une amie.",
+                "J’ai déjà repris contact avec une amie.",
+                "J’avais déjà repris contact avec une amie."
+              ]
+            },
+            {
+              "q": "Соберите «В лицее мы регулярно виделись».",
+              "answers": [
+                "Au lycée, nous nous voyions régulièrement."
+              ],
+              "pieces": [
+                "Au lycée,",
+                "nous nous voyions",
+                "régulièrement."
+              ]
+            },
+            {
+              "q": "Переведите «Когда мне исполнилось пятнадцать, я познакомилась с подругой». Начните с Quand и используйте rencontrer.",
+              "answers": [
+                "Quand j’ai eu quinze ans, j’ai rencontré une amie."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronominal",
+      "title": "Согласование местоименных глаголов",
+      "rules": [
+        "В сложных временах местоименные глаголы употребляются с être. В выражениях se retrouver, se revoir, se perdre de vue и s’éloigner согласуйте причастие с подлежащим."
+      ],
+      "examples": [
+        [
+          "Elles se sont [[perdues]] de vue.",
+          "Они потеряли друг друга из виду."
+        ],
+        [
+          "Nous nous sommes [[retrouvées]].",
+          "Мы снова встретились."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование местоименных глаголов",
+          "text": "В сложных временах местоименные глаголы употребляются с être. В выражениях se retrouver, se revoir, se perdre de vue и s’éloigner согласуйте причастие с подлежащим.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Elles se sont [[perdues]] de vue.",
+              "Они потеряли друг друга из виду."
+            ],
+            [
+              "Nous nous sommes [[retrouvées]].",
+              "Мы снова встретились."
+            ],
+            [
+              "Elles se sont [[éloignées]].",
+              "Они отдалились."
+            ],
+            [
+              "Ils ne s’étaient pas [[revus]] depuis 1973.",
+              "Они не виделись с 1973 года."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-pronominal",
+          "title": "Согласование местоименных глаголов",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Соберите «Подруги снова встретились».",
+              "answers": [
+                "Les amies se sont retrouvées."
+              ],
+              "pieces": [
+                "Les amies",
+                "se sont",
+                "retrouvées."
+              ]
+            },
+            {
+              "q": "Переведите «После лицея мы (женщины) потеряли друг друга из виду». Начните с Après le lycée.",
+              "answers": [
+                "Après le lycée, nous nous sommes perdues de vue."
+              ]
+            },
+            {
+              "q": "Выберите фразу про двух мужчин.",
+              "answers": [
+                "Ils se sont éloignés."
+              ],
+              "options": [
+                "Ils se sont éloignées.",
+                "Ils se sont éloigné.",
+                "Ils se sont éloignés."
+              ]
+            },
+            {
+              "q": "Выберите фразу про двух женщин, которые снова увиделись вчера.",
+              "answers": [
+                "Elles se sont revues hier."
+              ],
+              "options": [
+                "Elles se sont revus hier.",
+                "Elles se sont revu hier.",
+                "Elles se sont revues hier."
+              ]
+            },
+            {
+              "q": "Поставьте se retrouver в passé composé. Mes amis ___ (снова встретились) devant le lycée.",
+              "answers": [
+                "se sont retrouvés"
+              ]
+            },
+            {
+              "q": "Поставьте se perdre de vue в plus-que-parfait. Les deux amies ___ (потеряли друг друга из виду) bien avant les retrouvailles.",
+              "answers": [
+                "s’étaient perdues de vue"
+              ]
+            },
+            {
+              "q": "Переведите «Мы (мужчины) снова увиделись 4 декабря». Используйте nous.",
+              "answers": [
+                "Nous nous sommes revus le 4 décembre.",
+                "Le 4 décembre, nous nous sommes revus."
+              ]
+            },
+            {
+              "q": "Поставьте s’éloigner в passé composé. Ma copine ___ (отдалилась) au fil des années.",
+              "answers": [
+                "s’est éloignée"
+              ]
+            },
+            {
+              "q": "Поставьте se retrouver в passé composé. Mon ami et sa sœur ___ (снова встретились) après le lycée.",
+              "answers": [
+                "se sont retrouvés"
+              ]
+            },
+            {
+              "q": "Соберите «До встречи выпускниц они не виделись десять лет».",
+              "answers": [
+                "Avant les retrouvailles, elles ne s’étaient pas vues depuis dix ans."
+              ],
+              "pieces": [
+                "Avant les retrouvailles,",
+                "elles ne s’étaient pas vues",
+                "depuis dix ans."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "easy",
+      "title": "Facile de и facile à",
+      "rules": [
+        "В безличной конструкции il est или c’est ставьте de перед инфинитивом. Если подлежащее обозначает то, на что направлено действие инфинитива, ставьте à. Это различие действует и с difficile."
+      ],
+      "examples": [
+        [
+          "[[Il est plus facile de]] communiquer avec les gens du Sud.",
+          "С людьми с юга легче общаться."
+        ],
+        [
+          "[[C’est difficile de]] se faire des amis.",
+          "Трудно заводить друзей."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Facile de и facile à",
+          "text": "В безличной конструкции il est или c’est ставьте de перед инфинитивом. Если подлежащее обозначает то, на что направлено действие инфинитива, ставьте à. Это различие действует и с difficile.",
+          "kind": "rule",
+          "examples": [
+            [
+              "[[Il est plus facile de]] communiquer avec les gens du Sud.",
+              "С людьми с юга легче общаться."
+            ],
+            [
+              "[[C’est difficile de]] se faire des amis.",
+              "Трудно заводить друзей."
+            ],
+            [
+              "Ce texte est [[facile à]] comprendre.",
+              "Этот текст легко понять."
+            ],
+            [
+              "Les gens du Sud sont [[faciles à]] comprendre.",
+              "Людей с юга легко понять."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-easy",
+          "title": "Facile de и facile à",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Соберите «С этим текстом легко разобраться».",
+              "answers": [
+                "Ce texte est facile à comprendre."
+              ],
+              "pieces": [
+                "Ce texte",
+                "est facile",
+                "à comprendre."
+              ]
+            },
+            {
+              "q": "Переведите «Легко поддерживать связь». Используйте garder le contact.",
+              "answers": [
+                "Il est facile de garder le contact.",
+                "C’est facile de garder le contact."
+              ]
+            },
+            {
+              "q": "Выберите реплику о трудности знакомства с новыми людьми.",
+              "answers": [
+                "Il est difficile de se faire des amis."
+              ],
+              "options": [
+                "Il est difficile à se faire des amis.",
+                "Il est difficile se faire des amis.",
+                "Il est difficile de se faire des amis."
+              ]
+            },
+            {
+              "q": "Вставьте всю конструкцию с facile. Ces noms ___ (легко запомнить) retenir.",
+              "answers": [
+                "sont faciles à"
+              ]
+            },
+            {
+              "q": "Вставьте всю безличную конструкцию с difficile. ___ (трудно) remettre des noms sur des visages.",
+              "answers": [
+                "Il est difficile de",
+                "C’est difficile de"
+              ]
+            },
+            {
+              "q": "Переведите «Эти лица легко узнать». Используйте ces visages.",
+              "answers": [
+                "Ces visages sont faciles à reconnaître."
+              ]
+            },
+            {
+              "q": "Переведите «Трудно возобновить общение». Используйте reprendre contact.",
+              "answers": [
+                "Il est difficile de reprendre contact.",
+                "C’est difficile de reprendre contact."
+              ]
+            },
+            {
+              "q": "Вставьте всю конструкцию с difficile. Ses anciens camarades ___ (трудно узнать) reconnaître.",
+              "answers": [
+                "sont difficiles à"
+              ]
+            },
+            {
+              "q": "Переделайте фразу Il est facile de comprendre ces textes. Начните с Ces textes.",
+              "answers": [
+                "Ces textes sont faciles à comprendre."
+              ]
+            },
+            {
+              "q": "Переделайте фразу Ce nom est difficile à retenir. Начните с Il est.",
+              "answers": [
+                "Il est difficile de retenir ce nom."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manquer",
+      "title": "Кому чего не хватает: manquer",
+      "rules": [
+        "С manque или manquent согласуется то, чего не хватает. Человека, которому этого не хватает, обозначайте косвенным дополнением. В безличном обороте il me manque глагол остаётся в единственном числе."
+      ],
+      "examples": [
+        [
+          "La communication [[me manque]].",
+          "Мне не хватает общения."
+        ],
+        [
+          "Mes amis [[me manquent]].",
+          "Мне не хватает друзей."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Кому чего не хватает: manquer",
+          "text": "С manque или manquent согласуется то, чего не хватает. Человека, которому этого не хватает, обозначайте косвенным дополнением. В безличном обороте il me manque глагол остаётся в единственном числе.",
+          "kind": "rule",
+          "examples": [
+            [
+              "La communication [[me manque]].",
+              "Мне не хватает общения."
+            ],
+            [
+              "Mes amis [[me manquent]].",
+              "Мне не хватает друзей."
+            ],
+            [
+              "[[Il me manque]] la communication.",
+              "Мне не хватает общения."
+            ],
+            [
+              "Mes anciennes camarades [[me manquent]].",
+              "Мне не хватает бывших одноклассниц."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-manquer",
+          "title": "Кому чего не хватает: manquer",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Переведите «Мне не хватает моей подруги». Начните с Mon amie.",
+              "answers": [
+                "Mon amie me manque."
+              ]
+            },
+            {
+              "q": "Выберите «Нам не хватает наших друзей».",
+              "answers": [
+                "Nos amis nous manquent."
+              ],
+              "options": [
+                "Nos amis nous manque.",
+                "Nous manquons à nos amis.",
+                "Nos amis nous manquent."
+              ]
+            },
+            {
+              "q": "Соберите «Ей не хватает общения».",
+              "answers": [
+                "La communication lui manque."
+              ],
+              "pieces": [
+                "La communication",
+                "lui",
+                "manque."
+              ]
+            },
+            {
+              "q": "Переведите «Вам не хватает ваших друзей?». Используйте vous как дополнение при manquer.",
+              "answers": [
+                "Vos amis vous manquent ?",
+                "Est-ce que vos amis vous manquent ?",
+                "Vos amis vous manquent-ils ?"
+              ]
+            },
+            {
+              "q": "Вставьте конструкцию с manquer. Ses anciennes camarades ___ (ему не хватает).",
+              "answers": [
+                "lui manquent"
+              ]
+            },
+            {
+              "q": "Замените à Paul на местоимение. La communication manque à Paul.",
+              "answers": [
+                "La communication lui manque."
+              ]
+            },
+            {
+              "q": "Переведите «Им не хватает общения». Начните с La communication.",
+              "answers": [
+                "La communication leur manque."
+              ]
+            },
+            {
+              "q": "Переведите «Тебе не хватает твоего друга?». Начните с Ton ami.",
+              "answers": [
+                "Ton ami te manque ?",
+                "Ton ami te manque-t-il ?"
+              ]
+            },
+            {
+              "q": "Преобразуйте La communication me manque. Начните с Il me manque.",
+              "answers": [
+                "Il me manque la communication."
+              ]
+            },
+            {
+              "q": "Переведите «Нам не хватает общения». Используйте безличное il.",
+              "answers": [
+                "Il nous manque la communication."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "souffrir",
+      "title": "Предлог de после souffrir",
+      "rules": [
+        "Причину страдания вводите через de. С артиклями le и les предлог сливается в du и des, перед гласной de сокращается до d’."
+      ],
+      "examples": [
+        [
+          "Je [[souffre du]] manque de communication.",
+          "Я страдаю от нехватки общения."
+        ],
+        [
+          "Elle [[souffre de]] la distance.",
+          "Она страдает из-за расстояния."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предлог de после souffrir",
+          "text": "Причину страдания вводите через de. С артиклями le и les предлог сливается в du и des, перед гласной de сокращается до d’.",
+          "kind": "rule",
+          "examples": [
+            [
+              "Je [[souffre du]] manque de communication.",
+              "Я страдаю от нехватки общения."
+            ],
+            [
+              "Elle [[souffre de]] la distance.",
+              "Она страдает из-за расстояния."
+            ],
+            [
+              "Il [[souffre d’]]un manque de communication.",
+              "Он страдает от нехватки общения."
+            ],
+            [
+              "Ils [[souffrent des]] difficultés de communication.",
+              "Они страдают из-за трудностей в общении."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "practice-souffrir",
+          "title": "Предлог de после souffrir",
+          "instruction": "Выполните задания по указаниям к каждому пункту.",
+          "items": [
+            {
+              "q": "Переведите «Мы страдаем от нехватки общения». Используйте nous.",
+              "answers": [
+                "Nous souffrons du manque de communication.",
+                "Nous souffrons d’un manque de communication."
+              ]
+            },
+            {
+              "q": "Соберите «Она страдает из-за расстояния».",
+              "answers": [
+                "Elle souffre de la distance."
+              ],
+              "pieces": [
+                "Elle",
+                "souffre de",
+                "la distance."
+              ]
+            },
+            {
+              "q": "Вставьте глагол и предлог. Il ___ (страдает из-за) la distance.",
+              "answers": [
+                "souffre de"
+              ]
+            },
+            {
+              "q": "Выберите фразу с правильным предлогом и артиклем.",
+              "answers": [
+                "Elle souffre du manque de communication."
+              ],
+              "options": [
+                "Elle souffre de le manque de communication.",
+                "Elle souffre au manque de communication.",
+                "Elle souffre du manque de communication."
+              ]
+            },
+            {
+              "q": "Переведите «Они страдают из-за этих трудностей в общении». Используйте ils и ces difficultés de communication.",
+              "answers": [
+                "Ils souffrent de ces difficultés de communication."
+              ]
+            },
+            {
+              "q": "Соберите «В прошлом она страдала от нехватки общения».",
+              "answers": [
+                "À l’époque, elle souffrait du manque de communication."
+              ],
+              "pieces": [
+                "À l’époque,",
+                "elle souffrait",
+                "du manque de communication."
+              ]
+            },
+            {
+              "q": "Поставьте souffrir в imparfait. Nous ___ (страдали из-за) la distance.",
+              "answers": [
+                "souffrions de"
+              ]
+            },
+            {
+              "q": "Переведите «Вы страдаете из-за расстояния?». Используйте vous.",
+              "answers": [
+                "Vous souffrez de la distance ?",
+                "Est-ce que vous souffrez de la distance ?",
+                "Souffrez-vous de la distance ?"
+              ]
+            },
+            {
+              "q": "Вставьте выражение с souffrir. Je ___ (страдаю от нехватки общения) dans ce nouveau pays.",
+              "answers": [
+                "souffre du manque de communication",
+                "souffre d’un manque de communication"
+              ]
+            },
+            {
+              "q": "Переведите «Я страдала от нехватки общения». Используйте imparfait.",
+              "answers": [
+                "Je souffrais du manque de communication.",
+                "Je souffrais d’un manque de communication."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "relations-in-context",
+      "title": "Как меняются отношения",
+      "instruction": "Заполните пропуски. Вписывайте всю конструкцию, которая соответствует русской подсказке, и учитывайте форму глагола.",
+      "items": [
+        {
+          "q": "Друзья говорят о себе: Après le lycée, nous ___ (потеряли друг друга из виду) : je ne savais plus où il habitait.",
+          "answers": [
+            "nous sommes perdus de vue"
+          ]
+        },
+        {
+          "q": "Elle a décidé de ___ (порвать отношения с) son ancien associé : elle ne veut plus jamais le voir.",
+          "answers": [
+            "couper les ponts avec"
+          ]
+        },
+        {
+          "q": "Malgré la distance, nous avons toujours réussi à ___ (поддерживать связь) grâce aux messages. Используйте garder.",
+          "answers": [
+            "garder le contact"
+          ]
+        },
+        {
+          "q": "Les ___ (встреча после долгой разлуки) des bacheliers de 1973 ont eu lieu devant le lycée.",
+          "answers": [
+            "retrouvailles"
+          ]
+        },
+        {
+          "q": "Dans un nouveau pays, il faut du temps pour ___ (завязать связи с) les voisins.",
+          "answers": [
+            "tisser des liens avec",
+            "créer des liens avec"
+          ]
+        },
+        {
+          "q": "Avec les années, nos intérêts sont devenus différents et nous avons commencé à ___ (отдаляться).",
+          "answers": [
+            "nous éloigner"
+          ]
+        },
+        {
+          "q": "Je ___ (регулярно пересекаюсь с) mes collègues tous les jours, mais je ne les connais pas vraiment. Используйте côtoyer.",
+          "answers": [
+            "côtoie"
+          ]
+        },
+        {
+          "q": "Vingt ans après, il a trouvé mon profil sur Internet et il a voulu ___ (возобновить общение). Используйте reprendre.",
+          "answers": [
+            "reprendre contact"
+          ]
+        },
+        {
+          "q": "Depuis les retrouvailles, nous ___ (регулярно видимся). Используйте nous и se voir.",
+          "answers": [
+            "nous voyons régulièrement"
+          ]
+        },
+        {
+          "q": "Après la rencontre, elle veut ___ (восстановить связь с) son amie de l’époque. Используйте rétablir.",
+          "answers": [
+            "rétablir le contact avec"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meaning-in-context",
+      "title": "Выражения и ситуации",
+      "instruction": "Выберите объяснение французского выражения или реплику, которая подходит к ситуации.",
+      "items": [
+        {
+          "q": "Что означает rester en lien?",
+          "answers": [
+            "garder le contact"
+          ],
+          "options": [
+            "se revoir après une séparation",
+            "rompre volontairement une relation",
+            "garder le contact"
+          ]
+        },
+        {
+          "q": "Что означает se perdre de vue?",
+          "answers": [
+            "ne plus avoir de nouvelles l’un de l’autre"
+          ],
+          "options": [
+            "garder le contact",
+            "fréquenter qqn régulièrement",
+            "ne plus avoir de nouvelles l’un de l’autre"
+          ]
+        },
+        {
+          "q": "Что означает couper les ponts?",
+          "answers": [
+            "rompre volontairement une relation"
+          ],
+          "options": [
+            "se souvenir du nom d’une personne",
+            "se revoir après une séparation",
+            "rompre volontairement une relation"
+          ]
+        },
+        {
+          "q": "Что означает se retrouver?",
+          "answers": [
+            "se revoir après une séparation"
+          ],
+          "options": [
+            "ne plus avoir de nouvelles l’un de l’autre",
+            "rompre volontairement une relation",
+            "se revoir après une séparation"
+          ]
+        },
+        {
+          "q": "Что означает côtoyer qqn?",
+          "answers": [
+            "fréquenter qqn régulièrement"
+          ],
+          "options": [
+            "se souvenir du nom d’une personne",
+            "rompre volontairement une relation",
+            "fréquenter qqn régulièrement"
+          ]
+        },
+        {
+          "q": "Что означает remettre un nom sur un visage?",
+          "answers": [
+            "se souvenir du nom d’une personne"
+          ],
+          "options": [
+            "garder le contact",
+            "se revoir après une séparation",
+            "se souvenir du nom d’une personne"
+          ]
+        },
+        {
+          "q": "Вы узнали подругу, хотя она изменилась внешне. Как сказать, что она изменилась внешне?",
+          "answers": [
+            "Elle a changé de tête."
+          ],
+          "options": [
+            "Elle plaisantait.",
+            "Elle a coupé les ponts.",
+            "Elle a changé de tête."
+          ]
+        },
+        {
+          "q": "Что отмечают выпускники через 50 лет после сдачи bac?",
+          "answers": [
+            "le cinquantième anniversaire de leur bac"
+          ],
+          "options": [
+            "la fin de leur licence",
+            "le brevet des collèges",
+            "le cinquantième anniversaire de leur bac"
+          ]
+        },
+        {
+          "q": "В рассказе речь о братьях и сёстрах одной семьи. Какое слово подходит?",
+          "answers": [
+            "la fratrie"
+          ],
+          "options": [
+            "la camaraderie",
+            "la fraternité",
+            "la fratrie"
+          ]
+        },
+        {
+          "q": "Дружба бывших одноклассников сохранилась в прежнем виде. Какая фраза это передаёт?",
+          "answers": [
+            "Leur camaraderie est restée intacte."
+          ],
+          "options": [
+            "Leur camaraderie s’est affaiblie.",
+            "Ils ont coupé les ponts.",
+            "Leur camaraderie est restée intacte."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translate-relationships",
+      "title": "Дружба в коротких фразах",
+      "instruction": "Переведите короткие фразы на французский. В заданиях с фрагментами соберите фразу.",
+      "items": [
+        {
+          "q": "Мы потеряли друг друга из виду после лицея. Используйте nous.",
+          "answers": [
+            "Nous nous sommes perdus de vue après le lycée.",
+            "Nous nous sommes perdues de vue après le lycée.",
+            "Après le lycée, nous nous sommes perdus de vue.",
+            "Après le lycée, nous nous sommes perdues de vue."
+          ]
+        },
+        {
+          "q": "Я поддерживаю связь с бывшими одноклассниками.",
+          "answers": [
+            "Je garde le contact avec mes anciens camarades de classe.",
+            "Je reste en contact avec mes anciens camarades de classe.",
+            "Je reste en lien avec mes anciens camarades de classe."
+          ]
+        },
+        {
+          "q": "Во Франции мне трудно заводить друзей.",
+          "answers": [
+            "En France, c’est difficile pour moi de me faire des amis.",
+            "En France, il m’est difficile de me faire des amis.",
+            "C’est difficile pour moi de me faire des amis en France.",
+            "J’ai du mal à me faire des amis en France."
+          ]
+        },
+        {
+          "q": "Мне комфортно с людьми с юга.",
+          "answers": [
+            "Je suis à l’aise avec les gens du Sud.",
+            "Je me sens à l’aise avec les gens du Sud."
+          ]
+        },
+        {
+          "q": "Мне не хватает общения. Используйте manquer или souffrir, если говорите о том, как переживаете нехватку общения.",
+          "answers": [
+            "La communication me manque.",
+            "Je souffre du manque de communication.",
+            "Il me manque la communication.",
+            "Je souffre d’un manque de communication."
+          ]
+        },
+        {
+          "q": "До этой встречи они не виделись с 1973 года. Используйте ils.",
+          "answers": [
+            "Avant cette rencontre, ils ne s’étaient pas revus depuis 1973.",
+            "Ils ne s’étaient pas revus depuis 1973 avant cette rencontre.",
+            "Avant cette rencontre, ils ne s’étaient pas vus depuis 1973."
+          ]
+        },
+        {
+          "q": "Соберите «С годами мы отдалились» (женщины).",
+          "answers": [
+            "Au fil des années, nous nous sommes éloignées."
+          ],
+          "pieces": [
+            "Au fil des années,",
+            "nous nous sommes",
+            "éloignées."
+          ]
+        },
+        {
+          "q": "Переведите «Она случайно встретила своего тогдашнего друга». Используйте rencontrer.",
+          "answers": [
+            "Elle a rencontré son ami de l’époque par hasard.",
+            "Elle a rencontré par hasard son ami de l’époque.",
+            "Par hasard, elle a rencontré son ami de l’époque."
+          ]
+        },
+        {
+          "q": "Соберите «Большинство выпускников узнали своего бывшего одноклассника».",
+          "answers": [
+            "La plupart des bacheliers ont reconnu leur ancien camarade de classe."
+          ],
+          "pieces": [
+            "La plupart des bacheliers",
+            "ont reconnu",
+            "leur ancien camarade de classe."
+          ]
+        },
+        {
+          "q": "Переведите «С годами они завязали связи с соседями». Используйте ils и tisser или créer.",
+          "answers": [
+            "Au fil des années, ils ont tissé des liens avec les voisins.",
+            "Ils ont tissé des liens avec les voisins au fil des années.",
+            "Au fil des années, ils ont créé des liens avec les voisins.",
+            "Ils ont créé des liens avec les voisins au fil des années."
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "История одной дружбы",
+    "instruction": "Расскажите письменно об одной дружбе из вашей жизни в 10–12 предложениях. Используйте не меньше шести выражений из словаря урока и времена imparfait, passé composé и plus-que-parfait. Отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "Когда и где вы познакомились?",
+      "Какими были обстоятельства знакомства?",
+      "Как началась ваша дружба?",
+      "Как часто вы виделись поначалу?",
+      "Что изменилось со временем?",
+      "Что уже произошло к моменту важной встречи или перемены в отношениях?",
+      "Был ли период, когда вы отдалились или потеряли друг друга из виду?",
+      "Как вы поддерживали или возобновили общение?",
+      "Как складываются ваши отношения сейчас?",
+      "Что значит для вас эта дружба сегодня?"
+    ]
+  },
+  "final": {
+    "title": "Une journée de retrouvailles",
+    "paragraphs": [
+      "{{0}} 24 juin, les {{1}} élèves d’un lycée se sont retrouvés pour célébrer le cinquantième anniversaire de leur {{2}}. Quand ils {{3}} quinze ans, ils se voyaient {{4}} au lycée. Après le bac, certains {{5}} perdus de vue. Deux anciens camarades ne s’étaient pas {{6}} depuis cinquante ans.",
+      "Le jour des {{7}}, ils avaient les cheveux {{8}} et avaient parfois du mal à remettre des noms sur des {{9}}. Une ancienne camarade a expliqué qu’elle avait retrouvé une amie sur Internet {{10}}, le 23 juin. Elle lui a demandé {{11}} elle comptait venir et à quelle heure elle {{12}}.",
+      "Le soir, un ancien élève a dit à son ami qu’il était heureux de le revoir {{13}}. Il lui a dit aussi que leurs conversations lui {{14}}. Son ami a répondu : « C’est facile {{15}} garder le contact maintenant. » Ils ont décidé de se {{16}} plus souvent. Avant de partir, ils ont {{17}} avec d’autres anciens camarades et leur ont promis de les revoir. {{18}} des anciens élèves avaient changé de tête, mais leur camaraderie était restée {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "Le",
+        "options": [
+          "Le",
+          "Au",
+          "Du"
+        ]
+      },
+      {
+        "answer": "anciens",
+        "options": [
+          "anciennes",
+          "anciens",
+          "ancien"
+        ]
+      },
+      {
+        "answer": "bac",
+        "options": [
+          "fratrie",
+          "camaraderie",
+          "bac"
+        ]
+      },
+      {
+        "answer": "avaient",
+        "options": [
+          "avaient",
+          "avaient eu",
+          "ont"
+        ]
+      },
+      {
+        "answer": "régulièrement",
+        "options": [
+          "régulier",
+          "régulièrement",
+          "régulières"
+        ]
+      },
+      {
+        "answer": "se sont",
+        "options": [
+          "se sont été",
+          "se sont avoir",
+          "se sont"
+        ]
+      },
+      {
+        "answer": "revus",
+        "options": [
+          "revus",
+          "revues",
+          "revoir"
+        ]
+      },
+      {
+        "answer": "retrouvailles",
+        "options": [
+          "retrouver",
+          "retrouvailles",
+          "camaraderie"
+        ]
+      },
+      {
+        "answer": "gris",
+        "options": [
+          "grises",
+          "grise",
+          "gris"
+        ]
+      },
+      {
+        "answer": "visages",
+        "options": [
+          "visages",
+          "fratries",
+          "contacts"
+        ]
+      },
+      {
+        "answer": "la veille",
+        "options": [
+          "le lendemain",
+          "la veille",
+          "l’année suivante"
+        ]
+      },
+      {
+        "answer": "si",
+        "options": [
+          "est-ce que",
+          "s’",
+          "si"
+        ]
+      },
+      {
+        "answer": "arriverait",
+        "options": [
+          "arriverait",
+          "arriver",
+          "arriveraient"
+        ]
+      },
+      {
+        "answer": "aujourd’hui",
+        "options": [
+          "aujourd’hier",
+          "aujourd’hui",
+          "l’année suivante"
+        ]
+      },
+      {
+        "answer": "manquaient",
+        "options": [
+          "manquait",
+          "manquer",
+          "manquaient"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "de",
+          "à",
+          "du"
+        ]
+      },
+      {
+        "answer": "voir",
+        "options": [
+          "voient",
+          "voir",
+          "vus"
+        ]
+      },
+      {
+        "answer": "repris contact",
+        "options": [
+          "coupé les ponts",
+          "perdus de vue",
+          "repris contact"
+        ]
+      },
+      {
+        "answer": "La plupart",
+        "options": [
+          "La plupart",
+          "Le lendemain",
+          "La camaraderie"
+        ]
+      },
+      {
+        "answer": "intacte",
+        "options": [
+          "intacts",
+          "intacte",
+          "intact"
+        ]
+      }
+    ]
+  }
+}
