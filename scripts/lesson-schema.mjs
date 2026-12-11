@@ -11,6 +11,41 @@ const list = (value, max, check) => {
 const strings = (value, max = 200) => list(value, max, item => string(item, 16000, 'Текст', true));
 const pair = value => { if (!Array.isArray(value) || value.length !== 2) fail(422, 'Некорректная пара слов.'); value.forEach(item => string(item, 4000, 'Словарь', true)); };
 
+const smiley = /\p{Extended_Pictographic}|\p{Regional_Indicator}|\u20e3|[:;=8][-^']?[)(DPp\/\\]|\^_\^/u;
+function warmupText(value, label) {
+  string(value, 16000, label);
+  if (smiley.test(value)) fail(422, 'В разминке не должно быть смайликов.');
+}
+
+function validateWarmup(warmup) {
+  if (!object(warmup)) fail(422, 'Некорректная разминка.');
+  warmupText(warmup.title, 'Название разминки');
+  warmupText(warmup.instruction, 'Задание разминки');
+  if (/[\r\n\u2028\u2029]/u.test(warmup.instruction)) fail(422, 'Инструкция разминки должна занимать одну строку.');
+  if (!Array.isArray(warmup.items) || warmup.items.length < 6 || warmup.items.length > 8) fail(422, 'В разминке должно быть от 6 до 8 заданий.');
+  let longAnswers = 0;
+  for (const item of warmup.items) {
+    if (!object(item) || 'audio' in item || 'free' in item) fail(422, 'Некорректное задание разминки.');
+    warmupText(item.q, 'Вопрос');
+    list(item.answers, 200, answer => warmupText(answer, 'Ответ'));
+    if (!item.answers.length) fail(422, 'Добавьте ответ к заданию разминки.');
+    const answers = item.answers.map(answer => answer.trim());
+    for (const key of ['hint', 'explanation']) if (item[key] !== undefined) warmupText(item[key], key);
+    if (item.options !== undefined) {
+      if (item.pieces !== undefined || !Array.isArray(item.options) || item.options.length < 2 || item.options.length > 4) fail(422, 'Добавьте от 2 до 4 вариантов ответа.');
+      item.options.forEach(option => warmupText(option, 'Вариант ответа'));
+      const options = item.options.map(option => option.trim());
+      if (new Set(options).size !== options.length || !options.some(option => answers.includes(option))) fail(422, 'Проверьте варианты ответа в разминке.');
+    } else if (item.pieces !== undefined) {
+      list(item.pieces, 200, piece => warmupText(piece, 'Фрагмент'));
+      if (item.pieces.length < 2 || !answers.includes(item.pieces.map(piece => piece.trim()).join(' '))) fail(422, 'Фрагменты разминки должны составлять правильный ответ.');
+    } else if (answers.some(answer => answer.split(/\s+/u).length > 3)) {
+      longAnswers++;
+    }
+  }
+  if (longAnswers > 1) fail(422, 'В разминке допускается только один длинный ответ.');
+}
+
 export function validateLesson(input) {
   if (!object(input) || !safeId(input.id)) fail(422, 'У урока должен быть постоянный номер.');
   string(input.date, 100, 'Дата');
@@ -32,7 +67,8 @@ export function validateLesson(input) {
     else if (value !== null && typeof value !== 'boolean' && !(typeof value === 'number' && Number.isFinite(value))) fail(422, 'Некорректное значение.');
   };
   walk(input);
-  const exerciseIds = new Set();
+  if (input.warmup !== undefined) validateWarmup(input.warmup);
+  const exerciseIds = new Set(input.warmup ? ['warmup'] : []);
   const exercise = ex => {
     if (!object(ex) || !safeId(ex.id) || exerciseIds.has(ex.id) || ['final', 'pairs', 'corrections'].includes(ex.id)) fail(422, 'Номера упражнений должны быть уникальными.');
     exerciseIds.add(ex.id);
@@ -53,7 +89,7 @@ export function validateLesson(input) {
     });
     if (input.vocabGroups.reduce((sum, group) => sum + group.size, 0) !== input.vocab.length) fail(422, 'Рубрики должны охватывать весь словарь.');
   }
-  const topicIds = new Set();
+  const topicIds = new Set(input.warmup ? ['warmup'] : []);
   list(input.topics, 100, topic => {
     if (!object(topic) || !safeId(topic.id) || topicIds.has(topic.id)) fail(422, 'Проверьте номера разделов.');
     topicIds.add(topic.id); string(topic.title, 2000, 'Раздел'); strings(topic.rules); list(topic.examples, 300, pair); list(topic.exercises, 100, exercise);

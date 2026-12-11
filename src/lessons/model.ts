@@ -50,6 +50,7 @@ export interface Lesson {
   subtitle: string;
   book: string;
   art: Illustration;
+  warmup?: { title: string; instruction: string; items: Question[] };
   vocab: Pair[];
   vocabGroups?: { title: string; size: number }[];
   vocabularyExercises: Exercise[];
@@ -124,9 +125,12 @@ export function writingExercises(lesson: Lesson): Exercise[] {
   return [...lesson.vocabularyExercises, ...lesson.topics.flatMap(topic => topic.exercises)].filter(ex => ex.free);
 }
 
+export const warmupKey = (lessonId: string, index: number) => lessonId + '/warmup/' + index;
+
 export function answerKeys(lesson: Lesson): string[] {
   const exercises = [...vocabularyPractice(lesson), ...lesson.topics.flatMap(t => t.exercises).filter(ex => !ex.free), ...errorPractice(lesson)];
   return [
+    ...(lesson.warmup?.items.map((_, i) => warmupKey(lesson.id, i)) ?? []),
     ...exercises.flatMap(ex => ex.items.map((_, i) => lesson.id + '/' + ex.id + '/' + i)),
     ...lesson.final.gaps.map((_, i) => lesson.id + '/final/' + i),
   ];

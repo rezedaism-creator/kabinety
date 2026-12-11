@@ -261,3 +261,26 @@
   .carnet *, .carnet *::before, .carnet *::after { animation: none !important; transition: none !important; }
 }
 
+
+.carnet .warmup .exercise-body { padding-top: 15px; }
+.carnet .warmup button { min-height: 44px; }
+.carnet .warmup .options button,.carnet .warmup .assembled button { max-width: 100%; overflow-wrap: anywhere; }
+.carnet .warmup .options button:disabled { opacity: 1; }
+
+.carnet .direct-warmup {
+  width: min(100% - 32px, 620px);
+  margin-inline: auto;
+  padding-block: clamp(24px, 6vw, 64px) 24px;
+  overflow-wrap: anywhere;
+}
+.carnet .direct-warmup h1 { font: 650 clamp(24px, 5vw, 36px)/1.2 var(--serif); }
+.carnet .direct-warmup-topic { margin-top: 6px; color: var(--quiet); }
+.carnet .direct-warmup .warmup { margin-top: 20px; border: 0; background: transparent; box-shadow: none; }
+.carnet .direct-warmup .exercise-body { padding: 0; }
+.carnet .direct-warmup .question-box { background: #fffdf9; }
+.carnet .direct-warmup footer { margin-top: 20px; color: var(--quiet); font-size: 13px; }
+.carnet .direct-warmup footer a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; }
+
+@media (max-width: 540px) {
+  .carnet .direct-warmup .question-box > .options button { flex: 1 0 100%; }
+}

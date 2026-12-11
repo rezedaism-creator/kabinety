@@ -1,0 +1,7 @@
+{
+  "id": "test-warmup",
+  "name": "Тестовая разминка",
+  "description": "Тестовая разминка.",
+  "storageKey": "test-warmup-carnet-v1",
+  "cover": "house"
+}
