@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>La marche · B1</title>
+<style>
+:root{color-scheme:light;--ink:#203c38;--green:#174e49;--paper:#fffdf7;}*{box-sizing:border-box}body{margin:0;background:#f5f0e6;color:var(--ink);font:17px/1.5 system-ui,-apple-system,sans-serif}main{max-width:1050px;margin:auto;padding:24px 4vw 45px}header{position:relative;overflow:hidden;background:var(--green);color:#fff6df;padding:28px 6%;border-radius:20px}header:after{content:'';position:absolute;right:-35px;top:-75px;width:210px;height:210px;border:32px solid #33766a;border-radius:50%;pointer-events:none}header small{position:relative;z-index:1;letter-spacing:.08em;font-size:14px}h1{font:clamp(42px,7vw,68px)/1.05 Georgia,serif;margin:14px 0}header p{position:relative;z-index:1;color:#e0eddc;margin:0;max-width:610px}button{font:inherit;color:inherit;border:1px solid #a9b3a6;border-radius:9px;background:white;min-height:44px;padding:10px 15px;cursor:pointer;overflow-wrap:anywhere}button:hover:not(:disabled){filter:brightness(.96)}button:focus-visible{outline:3px solid #a35600;outline-offset:3px}.primary{background:var(--green);color:white;border-color:var(--green)}article{margin-top:20px;background:var(--paper);border-radius:18px;padding:clamp(18px,4vw,42px);box-shadow:0 3px 17px #584f3010}h2,h3{font-family:Georgia,serif;line-height:1.2}h2{font-size:clamp(27px,4vw,34px);margin:0 0 12px}.intro{margin:0 0 18px}.tools{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:15px 0 9px}.tools strong{font-size:16px}.actions{display:flex;flex-wrap:wrap;gap:8px}progress{appearance:none;display:block;width:100%;height:8px;border:0;border-radius:10px;overflow:hidden;background:#dce4d9}progress::-webkit-progress-bar{background:#dce4d9}progress::-webkit-progress-value{background:#37806e}progress::-moz-progress-bar{background:#37806e}.muted,footer{font-size:14px;color:#4d635c}.passage p{font:21px/1.95 Georgia,serif;margin:19px 0}.speaker{font:700 15px/1.4 system-ui;display:block;color:#82502f;margin:18px 0 7px}.gap{font:600 15px/1.5 system-ui;vertical-align:baseline;max-width:100%;background:#fff0bc;text-align:left;padding:9px 12px;margin:3px 2px;border-color:#a77629}.gap.solved{background:#d5ebdc;border:1px solid #699f84;color:#174e49}.complete{background:#d5ebdc;border-radius:12px;padding:20px;margin-top:24px}.complete h3{margin:0 0 8px}footer{margin:20px 5px 0}dialog{border:0;border-radius:18px;background:var(--paper);color:var(--ink);width:min(590px,calc(100% - 28px));max-height:calc(100dvh - 28px);padding:clamp(20px,4vw,32px);box-shadow:0 15px 90px #082a3650;overflow:auto}dialog::backdrop{background:#102e36a8}.dialog-actions{display:flex;gap:10px;flex-wrap:wrap}.dialog-actions button{flex:1}#reset-dialog p{max-width:45ch}[hidden]{display:none!important}@media(max-width:600px){main{padding-top:14px}header{padding:24px 22px}header:after{right:-100px}.passage p{font-size:19px;line-height:1.9}.tools{align-items:flex-start}.actions{width:100%}.actions button{flex:1}.gap{font-size:15px}article{padding:21px 17px}.dialog-actions{flex-direction:column}}@media(prefers-reduced-motion:no-preference){button{transition:background .15s}} 
+</style>
+</head>
+<body>
+<main>
+<header><small>ALTER EGO · B1 · DOSSIER 1 / LEÇON 1</small><h1 lang="fr">La marche</h1><p>Ходьба и хорошее самочувствие · Интервью · Piste 02</p></header>
+<article><h2 id="mode-title">Вспомнить по-русски</h2><p class="intro" id="instructions">Прочитайте диалог вслух, заменяя русские подсказки французскими выражениями. Нажмите на подсказку, чтобы открыть ответ прямо в тексте. Нажмите ещё раз, чтобы его скрыть.</p>
+<div class="tools"><strong id="count" role="status" aria-live="polite"></strong><div class="actions"><button id="reset">Сбросить</button></div></div>
+<progress id="progress" max="20" value="0" aria-label="Пройденные пропуски"></progress>
+<div class="passage" id="passage" lang="fr"></div>
+<p class="muted">Alter Ego B1 · Dossier 1 · Leçon 1 · Piste 02 · Comprendre, activité 11. Конец доступного фрагмента.</p>
+<section id="complete" class="complete" hidden><h3>Все 20 выражений пройдены</h3><p id="result"></p></section>
+</article>
+<footer id="storage-note">Прогресс хранится только в этом браузере.</footer>
+</main>
+<dialog id="reset-dialog" aria-labelledby="reset-title"><h2 id="reset-title">Начать заново?</h2><p>Открытые выражения и прогресс будут сброшены.</p><div class="dialog-actions"><button id="cancel-reset">Отмена</button><button id="confirm-reset" class="primary">Сбросить всё</button></div></dialog>
+<script>
+'use strict';
+const textParts = [
+['Journaliste', 'Bonjour à toutes et à tous, soyez les bienvenus dans Grand bien vous fasse ! Ce matin, nous allons parler de randonnée. C’est une activité qui {0}, sauf un peu de temps et une bonne paire de chaussures. La marche, {1}, {2}, nous le verrons… Les Français font moins d’activités sportives, ces dernières années. On marche {3}, car on passe plus de temps chez soi. Pourtant, la randonnée {4}. Mais quels sont {5} ? Comment la pratiquer ? Nous recevons un médecin généraliste amateur de marche à pied pour en parler. Bonjour Julien Grandgeorge.'],
+['Julien Grandgeorge', 'Bonjour.'],
+['Journaliste', 'L’Organisation mondiale de la santé a listé une série de bienfaits de la marche à pied. Vous pouvez nous en parler ?'],
+['Julien Grandgeorge', 'Vous le savez sans doute, la marche permet de {6}, mais elle aide aussi à réduire certaines maladies : les maladies cardiovasculaires, l’hypertension. Elle permet aussi de {7}.'],
+['Journaliste', 'Et elle est aussi {8} ?'],
+['Julien Grandgeorge', 'Tout à fait. La marche a {9}, surtout la marche solitaire dans la nature. On ne marche pas pour aller au travail, on ne marche pas {10}, on marche seulement pour faire bouger son corps. La marche nous aide à {11}. Rien de mieux pour {12} ! Elle provoque alors des ressentis agréables, elle favorise aussi la méditation, la créativité, {13}. Il existe d’ailleurs une marche méditative où on se concentre sur les mouvements réalisés pendant la marche.'],
+['Journaliste', 'Mais, justement, est-ce que nous savons vraiment tous marcher ?'],
+['Julien Grandgeorge', 'Ce n’est pas si simple. Car pour avancer, il faut un peu {14} et donc {15}. On avance alors le pied pour {16}. Il est nécessaire de bien bouger les bras, de {17}. La marche doit être légère.'],
+['Journaliste', 'Et à quelle fréquence faut-il marcher ?'],
+['Julien Grandgeorge', 'On parle souvent de dix mille pas par jour. Mais en fait, l’OMS recommande de {18}. Nous avons parlé de la randonnée, c’est bien, mais marcher pour aller au travail, {19} suffisent']
+];
+// Французские выражения сохранены в форме из исходного скриншота.
+const gaps = [
+['ne coûte rien', 'ничего не стоит'],
+['un jeu d’enfant', 'очень простое дело'],
+['en apparence', 'на первый взгляд'],
+['de moins en moins', 'всё меньше и меньше'],
+['rencontre un énorme succès', 'пользуется огромным успехом'],
+['les bienfaits de la marche', 'полезные свойства ходьбы'],
+['se maintenir en forme', 'поддерживать себя в форме'],
+['lutter contre le diabète et l’obésité', 'бороться с диабетом и ожирением'],
+['bénéfique pour notre santé mentale', 'полезна для нашего психического здоровья'],
+['des effets positifs sur le cerveau', 'положительное воздействие на мозг'],
+['dans un but particulier', 'с определённой целью'],
+['lutter contre le stress', 'бороться со стрессом'],
+['nettoyer son esprit', 'прояснить мысли, освободить сознание'],
+['l’apaisement du corps et de l’esprit', 'успокоение тела и духа'],
+['se pencher', 'наклониться'],
+['se mettre en déséquilibre', 'вывести себя из равновесия'],
+['se stabiliser', 'восстановить устойчивость'],
+['poser correctement le pied', 'правильно ставить стопу'],
+['marcher trente minutes par jour', 'ходить тридцать минут в день'],
+['faire un tour dans le quartier', 'прогуляться по кварталу']
+];
+const KEY = 'marche-b1-7f3c9e-v1';
+const $ = id => document.getElementById(id);
+// Сохраняем прежний формат хранилища, чтобы не потерять уже открытые выражения.
+const fresh = () => ({mode:1,choice:Array(20).fill(0),recall:Array(20).fill(0)});
+let state=fresh(), storageAvailable=true;
+try {
+ const saved=JSON.parse(localStorage.getItem(KEY));
+ if(saved && [saved.choice,saved.recall].every(a=>Array.isArray(a)&&a.length===20&&a.every(v=>[0,1,2].includes(v)))) {
+  state={mode:1,choice:saved.choice,recall:saved.recall};
+ }
+} catch {storageAvailable=false;}
+function save(){
+ try{localStorage.setItem(KEY,JSON.stringify(state));}catch{storageAvailable=false;}
+ $('storage-note').textContent=storageAvailable?'Прогресс хранится только в этом браузере.':'Сохранение в этом браузере недоступно. Вы можете продолжать без сохранения.';
+}
+function add(tag,text,parent){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el;}
+function render(){
+ const done=state.recall.filter(Boolean).length;
+ $('count').textContent=`Пройдено: ${done} / 20`;
+ $('progress').value=done;
+ const box=$('passage');box.replaceChildren();
+ for(const [speaker,body] of textParts){
+  const p=document.createElement('p');add('span',speaker+' :',p).className='speaker';
+  body.split(/(\{\d+\})/).forEach(part=>{
+   if(!/^\{\d+\}$/.test(part)){p.append(part);return;}
+   const i=Number(part.slice(1,-1)),shown=state.recall[i]===1,b=document.createElement('button');
+   b.type='button';b.id='gap-'+i;b.className='gap';
+   if(shown)b.classList.add('solved');
+   b.textContent=(i+1)+' · '+(shown?gaps[i][0]:gaps[i][1]);b.lang=shown?'fr':'ru';
+   b.setAttribute('aria-label',`Пропуск ${i+1}: ${shown?gaps[i][0]:gaps[i][1]}`);
+   b.setAttribute('aria-expanded',shown);
+   b.onclick=()=>{state.recall[i]=shown?2:1;save();render();$('gap-'+i).focus();};
+   p.append(b);
+  });
+  box.append(p);
+ }
+ $('complete').hidden=done!==20;
+ $('result').textContent='Прочитайте диалог ещё раз. Нажимайте на французские выражения, чтобы скрыть их и повторить по русским подсказкам.';
+}
+$('reset').onclick=()=>$('reset-dialog').showModal();
+$('cancel-reset').onclick=()=>$('reset-dialog').close();
+$('confirm-reset').onclick=()=>{state=fresh();save();render();$('reset-dialog').close();$('reset').focus();};
+render();save();
+</script>
+</body>
+</html>
