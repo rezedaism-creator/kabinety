@@ -3,11 +3,12 @@ import { validateLesson } from './lesson-schema.mjs';
 
 export const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 
-export async function readCabinets() {
+export async function readCabinets(codes) {
   const entries = await readdir('content', { withFileTypes: true });
   const cabinets = [];
   const storageKeys = new Set();
   for (const { name: code } of entries.filter(entry => entry.isDirectory())) {
+    if (codes && !codes.has(code)) continue;
     if (!/^[a-z0-9]{8}$/.test(code)) throw new Error('Некорректное имя папки в content.');
     const dir = 'content/' + code;
     const { name, description, storageKey, cover } = await readJson(dir + '/profile.json');

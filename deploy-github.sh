@@ -4,7 +4,7 @@
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 npm run check >/dev/null
-npm run build >/dev/null
+node scripts/update-lessons.mjs --auto
 git add -A
 if git diff --cached --quiet; then
   echo "Изменений нет, публиковать нечего."

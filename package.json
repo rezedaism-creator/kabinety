@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
+    "update:lessons": "node scripts/update-lessons.mjs",
     "build": "tsc --noEmit && node scripts/build.mjs",
     "check": "tsc --noEmit && node scripts/check.mjs",
     "check:content": "node scripts/check.mjs --content-only",
