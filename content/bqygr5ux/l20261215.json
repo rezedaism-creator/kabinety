@@ -1,0 +1,479 @@
+{
+  "id": "l20261215",
+  "date": "15 декабря",
+  "sortDate": "2026-12-15",
+  "title": "Как предложить изменения в квартале",
+  "subtitle": "Обращение в мэрию, subjonctif и разговор о воспитании",
+  "art": "street",
+  "book": "Français · Révision",
+  "vocab": [
+    [
+      "un passage piéton",
+      "пешеходный переход"
+    ],
+    [
+      "un trottoir",
+      "тротуар"
+    ],
+    [
+      "un ralentisseur",
+      "лежачий полицейский"
+    ],
+    [
+      "la circulation",
+      "дорожное движение"
+    ],
+    [
+      "les nuisances sonores",
+      "шум, мешающий жителям"
+    ],
+    [
+      "une pétition",
+      "петиция"
+    ],
+    [
+      "aménager un parc",
+      "благоустроить парк"
+    ],
+    [
+      "limiter la vitesse",
+      "ограничить скорость"
+    ],
+    [
+      "prendre des mesures",
+      "принять меры"
+    ],
+    [
+      "tenir compte de",
+      "учитывать"
+    ],
+    [
+      "fixer des limites",
+      "устанавливать границы"
+    ],
+    [
+      "donner son avis",
+      "высказывать своё мнение"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Слова по теме",
+      "size": 6
+    },
+    {
+      "title": "Полезные выражения",
+      "size": 6
+    }
+  ],
+  "warmup": {
+    "title": "Разминка · 3–5 мин",
+    "instruction": "Выбери перевод или подходящее продолжение фразы.",
+    "items": [
+      {
+        "q": "Безопасность пешеходов",
+        "options": [
+          "la vitesse des voitures",
+          "le bruit des motos",
+          "la sécurité des piétons"
+        ],
+        "answers": [
+          "la sécurité des piétons"
+        ]
+      },
+      {
+        "q": "Il faut que tu ___ prudent.",
+        "options": [
+          "être",
+          "sois",
+          "es"
+        ],
+        "answers": [
+          "sois"
+        ]
+      },
+      {
+        "q": "Une voiture roule sur la chaussée. Un piéton marche sur ___.",
+        "options": [
+          "le moteur",
+          "le trottoir",
+          "le volant"
+        ],
+        "answers": [
+          "le trottoir"
+        ]
+      },
+      {
+        "q": "La mairie veut que les conducteurs ___ attention.",
+        "options": [
+          "fassent",
+          "faire",
+          "font"
+        ],
+        "answers": [
+          "fassent"
+        ]
+      },
+      {
+        "q": "Как попросить мэрию действовать?",
+        "options": [
+          "Depuis quand habitez-vous ici ?",
+          "Quand avez-vous déménagé ?",
+          "Pourriez-vous intervenir ?"
+        ],
+        "answers": [
+          "Pourriez-vous intervenir ?"
+        ]
+      },
+      {
+        "q": "Nous savons que la rue ___ étroite.",
+        "options": [
+          "soit",
+          "est",
+          "être"
+        ],
+        "answers": [
+          "est"
+        ]
+      },
+      {
+        "q": "«Дать детям высказаться»",
+        "options": [
+          "punir les enfants",
+          "laisser les enfants s’exprimer",
+          "ignorer les enfants"
+        ],
+        "answers": [
+          "laisser les enfants s’exprimer"
+        ]
+      },
+      {
+        "q": "Pour ___ le bruit, fermons la fenêtre.",
+        "options": [
+          "réduisons",
+          "réduise",
+          "réduire"
+        ],
+        "answers": [
+          "réduire"
+        ]
+      }
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "lex15",
+      "title": "Словарь в обратную сторону",
+      "instruction": "Выбери французский вариант.",
+      "items": [
+        {
+          "q": "пешеходный переход",
+          "answers": [
+            "un passage piéton"
+          ],
+          "options": [
+            "prendre des mesures",
+            "un passage piéton",
+            "la circulation"
+          ]
+        },
+        {
+          "q": "тротуар",
+          "answers": [
+            "un trottoir"
+          ],
+          "options": [
+            "un trottoir",
+            "les nuisances sonores",
+            "tenir compte de"
+          ]
+        },
+        {
+          "q": "лежачий полицейский",
+          "answers": [
+            "un ralentisseur"
+          ],
+          "options": [
+            "une pétition",
+            "fixer des limites",
+            "un ralentisseur"
+          ]
+        },
+        {
+          "q": "дорожное движение",
+          "answers": [
+            "la circulation"
+          ],
+          "options": [
+            "la circulation",
+            "aménager un parc",
+            "donner son avis"
+          ]
+        },
+        {
+          "q": "шум, мешающий жителям",
+          "answers": [
+            "les nuisances sonores"
+          ],
+          "options": [
+            "les nuisances sonores",
+            "un passage piéton",
+            "limiter la vitesse"
+          ]
+        },
+        {
+          "q": "петиция",
+          "answers": [
+            "une pétition"
+          ],
+          "options": [
+            "un trottoir",
+            "une pétition",
+            "prendre des mesures"
+          ]
+        },
+        {
+          "q": "благоустроить парк",
+          "answers": [
+            "aménager un parc"
+          ],
+          "options": [
+            "un ralentisseur",
+            "aménager un parc",
+            "tenir compte de"
+          ]
+        },
+        {
+          "q": "ограничить скорость",
+          "answers": [
+            "limiter la vitesse"
+          ],
+          "options": [
+            "limiter la vitesse",
+            "fixer des limites",
+            "la circulation"
+          ]
+        },
+        {
+          "q": "принять меры",
+          "answers": [
+            "prendre des mesures"
+          ],
+          "options": [
+            "les nuisances sonores",
+            "donner son avis",
+            "prendre des mesures"
+          ]
+        },
+        {
+          "q": "учитывать",
+          "answers": [
+            "tenir compte de"
+          ],
+          "options": [
+            "tenir compte de",
+            "un passage piéton",
+            "une pétition"
+          ]
+        },
+        {
+          "q": "устанавливать границы",
+          "answers": [
+            "fixer des limites"
+          ],
+          "options": [
+            "aménager un parc",
+            "un trottoir",
+            "fixer des limites"
+          ]
+        },
+        {
+          "q": "высказывать своё мнение",
+          "answers": [
+            "donner son avis"
+          ],
+          "options": [
+            "limiter la vitesse",
+            "donner son avis",
+            "un ralentisseur"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "gram15",
+      "title": "Indicatif ou subjonctif ?",
+      "rules": [
+        "После je constate que и утвердительного je pense que сообщаем факт или мнение в indicatif. После il faut que, je souhaite que и pour que нужен subjonctif.",
+        "Если действие выполняет тот же человек, после pour обычно ставим инфинитив. Сравни pour traverser и pour que les enfants puissent traverser."
+      ],
+      "examples": [
+        [
+          "Je constate que la rue est dangereuse.",
+          "Я вижу, что улица опасна."
+        ],
+        [
+          "Je souhaite que la rue soit plus sûre.",
+          "Я хочу, чтобы улица стала безопаснее."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "choix15",
+          "title": "В контексте",
+          "instruction": "Выбери подходящий вариант.",
+          "items": [
+            {
+              "q": "Il faut que la mairie ___ vite.",
+              "answers": [
+                "agisse"
+              ],
+              "options": [
+                "agisse",
+                "agit",
+                "agir"
+              ]
+            },
+            {
+              "q": "Je constate que les voitures ___ trop vite.",
+              "answers": [
+                "vont"
+              ],
+              "options": [
+                "aller",
+                "aillent",
+                "vont"
+              ]
+            },
+            {
+              "q": "Il faut que nous ___ une solution.",
+              "answers": [
+                "trouvions"
+              ],
+              "options": [
+                "trouvions",
+                "trouvons",
+                "trouver"
+              ]
+            },
+            {
+              "q": "Je pense que ce projet ___ utile.",
+              "answers": [
+                "est"
+              ],
+              "options": [
+                "soit",
+                "est",
+                "être"
+              ]
+            },
+            {
+              "q": "Pour que les enfants ___ traverser, il faut un feu.",
+              "answers": [
+                "puissent"
+              ],
+              "options": [
+                "puissent",
+                "peuvent",
+                "pouvoir"
+              ]
+            },
+            {
+              "q": "Je souhaite que vous ___ compte de notre avis.",
+              "answers": [
+                "teniez"
+              ],
+              "options": [
+                "tenez",
+                "tenir",
+                "teniez"
+              ]
+            },
+            {
+              "q": "Nous écrivons pour ___ la situation.",
+              "answers": [
+                "améliorer"
+              ],
+              "options": [
+                "améliorer",
+                "améliore",
+                "améliorons"
+              ]
+            },
+            {
+              "q": "Il faut que les parents ___ à l’écoute.",
+              "answers": [
+                "soient"
+              ],
+              "options": [
+                "soient",
+                "sont",
+                "être"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Письмо и устная практика",
+    "instruction": "Подготовь ответ по опорам.",
+    "prompts": [
+      "Напиши в мэрию 5–6 фраз. Опиши проблему, назови последствие и предложи решение.",
+      "Сравни воспитание раньше и сейчас. Начни с Je pense que… и Il faut que…",
+      "Les parents doivent-ils toujours tenir compte de l’avis de leurs enfants ?"
+    ]
+  },
+  "final": {
+    "title": "Восстанови текст",
+    "paragraphs": [
+      "Devant l’école, les voitures roulent trop {{0}}. Nous avons signé une {{1}} pour demander un passage {{2}}. Nous souhaitons que la mairie {{3}} des mesures pour que les enfants {{4}} traverser en sécurité."
+    ],
+    "gaps": [
+      {
+        "answer": "vite",
+        "options": [
+          "vitesse",
+          "rapides",
+          "vite"
+        ]
+      },
+      {
+        "answer": "pétition",
+        "options": [
+          "pétition",
+          "limite",
+          "circulation"
+        ]
+      },
+      {
+        "answer": "piéton",
+        "options": [
+          "mairie",
+          "trottoir",
+          "piéton"
+        ]
+      },
+      {
+        "answer": "prenne",
+        "options": [
+          "prendre",
+          "prenne",
+          "prend"
+        ]
+      },
+      {
+        "answer": "puissent",
+        "options": [
+          "pouvoir",
+          "peuvent",
+          "puissent"
+        ]
+      }
+    ]
+  }
+}

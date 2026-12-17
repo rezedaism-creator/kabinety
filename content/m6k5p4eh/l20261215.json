@@ -1,0 +1,479 @@
+{
+  "id": "l20261215",
+  "date": "15 декабря",
+  "sortDate": "2026-12-15",
+  "title": "Отпуск и бронирование отеля",
+  "subtitle": "Как выбрать вид отдыха, узнать цену и забронировать номер",
+  "art": "house",
+  "book": "Français · Révision",
+  "vocab": [
+    [
+      "une croisière",
+      "круиз"
+    ],
+    [
+      "une micro-aventure",
+      "небольшое приключение рядом с домом"
+    ],
+    [
+      "le WWOOFing",
+      "помощь на ферме в обмен на проживание и питание"
+    ],
+    [
+      "une ferme",
+      "ферма"
+    ],
+    [
+      "une agence de voyages",
+      "туристическое агентство"
+    ],
+    [
+      "partir en vacances",
+      "уехать в отпуск"
+    ],
+    [
+      "une chambre double",
+      "номер на двоих"
+    ],
+    [
+      "une nuit",
+      "ночь"
+    ],
+    [
+      "le petit déjeuner",
+      "завтрак"
+    ],
+    [
+      "compris dans le prix",
+      "включённый в стоимость"
+    ],
+    [
+      "réserver une chambre",
+      "забронировать номер"
+    ],
+    [
+      "par personne",
+      "с человека"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Слова по теме",
+      "size": 6
+    },
+    {
+      "title": "Полезные выражения",
+      "size": 6
+    }
+  ],
+  "warmup": {
+    "title": "Разминка · 3–5 мин",
+    "instruction": "Выбери перевод или подходящее продолжение фразы.",
+    "items": [
+      {
+        "q": "Где можно жить и помогать с животными во время WWOOFing ?",
+        "options": [
+          "dans une agence",
+          "dans une ferme",
+          "sur un paquebot"
+        ],
+        "answers": [
+          "dans une ferme"
+        ]
+      },
+      {
+        "q": "Je ___ une chambre, s’il vous plaît.",
+        "options": [
+          "veux-tu",
+          "voudrais",
+          "voudrez"
+        ],
+        "answers": [
+          "voudrais"
+        ]
+      },
+      {
+        "q": "Un voyage en bateau avec des escales, c’est…",
+        "options": [
+          "un vol direct",
+          "une promenade à pied",
+          "une croisière"
+        ],
+        "answers": [
+          "une croisière"
+        ]
+      },
+      {
+        "q": "La taxe est ___ dans le prix ?",
+        "options": [
+          "compris",
+          "comprises",
+          "comprise"
+        ],
+        "answers": [
+          "comprise"
+        ]
+      },
+      {
+        "q": "Как уточнить стоимость номера?",
+        "options": [
+          "Vous partez quand ?",
+          "Où est la gare ?",
+          "C’est combien par nuit ?"
+        ],
+        "answers": [
+          "C’est combien par nuit ?"
+        ]
+      },
+      {
+        "q": "Nous restons du 3 ___ 6 juin.",
+        "options": [
+          "à la",
+          "au",
+          "aux"
+        ],
+        "answers": [
+          "au"
+        ]
+      },
+      {
+        "q": "Короткое приключение недалеко от дома",
+        "options": [
+          "un voyage d’affaires",
+          "un tour du monde",
+          "une micro-aventure"
+        ],
+        "answers": [
+          "une micro-aventure"
+        ]
+      },
+      {
+        "q": "Deux petits déjeuners à 6,50 €, ça fait…",
+        "options": [
+          "treize euros",
+          "six euros",
+          "vingt euros"
+        ],
+        "answers": [
+          "treize euros"
+        ]
+      }
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "lex15",
+      "title": "Словарь в обратную сторону",
+      "instruction": "Выбери французский вариант.",
+      "items": [
+        {
+          "q": "круиз",
+          "answers": [
+            "une croisière"
+          ],
+          "options": [
+            "le petit déjeuner",
+            "une croisière",
+            "une ferme"
+          ]
+        },
+        {
+          "q": "небольшое приключение рядом с домом",
+          "answers": [
+            "une micro-aventure"
+          ],
+          "options": [
+            "une micro-aventure",
+            "compris dans le prix",
+            "une agence de voyages"
+          ]
+        },
+        {
+          "q": "помощь на ферме в обмен на проживание и питание",
+          "answers": [
+            "le WWOOFing"
+          ],
+          "options": [
+            "le WWOOFing",
+            "réserver une chambre",
+            "partir en vacances"
+          ]
+        },
+        {
+          "q": "ферма",
+          "answers": [
+            "une ferme"
+          ],
+          "options": [
+            "une ferme",
+            "une chambre double",
+            "par personne"
+          ]
+        },
+        {
+          "q": "туристическое агентство",
+          "answers": [
+            "une agence de voyages"
+          ],
+          "options": [
+            "une agence de voyages",
+            "une croisière",
+            "une nuit"
+          ]
+        },
+        {
+          "q": "уехать в отпуск",
+          "answers": [
+            "partir en vacances"
+          ],
+          "options": [
+            "le petit déjeuner",
+            "une micro-aventure",
+            "partir en vacances"
+          ]
+        },
+        {
+          "q": "номер на двоих",
+          "answers": [
+            "une chambre double"
+          ],
+          "options": [
+            "une chambre double",
+            "le WWOOFing",
+            "compris dans le prix"
+          ]
+        },
+        {
+          "q": "ночь",
+          "answers": [
+            "une nuit"
+          ],
+          "options": [
+            "réserver une chambre",
+            "une ferme",
+            "une nuit"
+          ]
+        },
+        {
+          "q": "завтрак",
+          "answers": [
+            "le petit déjeuner"
+          ],
+          "options": [
+            "une agence de voyages",
+            "par personne",
+            "le petit déjeuner"
+          ]
+        },
+        {
+          "q": "включённый в стоимость",
+          "answers": [
+            "compris dans le prix"
+          ],
+          "options": [
+            "compris dans le prix",
+            "une croisière",
+            "partir en vacances"
+          ]
+        },
+        {
+          "q": "забронировать номер",
+          "answers": [
+            "réserver une chambre"
+          ],
+          "options": [
+            "une micro-aventure",
+            "une chambre double",
+            "réserver une chambre"
+          ]
+        },
+        {
+          "q": "с человека",
+          "answers": [
+            "par personne"
+          ],
+          "options": [
+            "par personne",
+            "le WWOOFing",
+            "une nuit"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "gram15",
+      "title": "À la réception",
+      "rules": [
+        "Je voudrais + существительное или инфинитив — вежливая просьба. Je voudrais une chambre. Je voudrais réserver.",
+        "Для дат используй du… au… Для длительности бронирования — pour deux nuits. Compris согласуется с существительным. Le petit déjeuner est compris. Les boissons sont comprises."
+      ],
+      "examples": [
+        [
+          "Je voudrais réserver une chambre pour deux nuits.",
+          "Я хотела бы забронировать номер на две ночи."
+        ],
+        [
+          "Le petit déjeuner est compris ?",
+          "Завтрак включён?"
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "choix15",
+          "title": "В контексте",
+          "instruction": "Выбери подходящий вариант.",
+          "items": [
+            {
+              "q": "Je voudrais ___ une chambre.",
+              "answers": [
+                "réserver"
+              ],
+              "options": [
+                "réserver",
+                "réserve",
+                "réservez"
+              ]
+            },
+            {
+              "q": "Nous restons ___ 12 au 14 mai.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "de la",
+                "des",
+                "du"
+              ]
+            },
+            {
+              "q": "Le petit déjeuner est ___ dans le prix ?",
+              "answers": [
+                "compris"
+              ],
+              "options": [
+                "comprise",
+                "compris",
+                "comprises"
+              ]
+            },
+            {
+              "q": "Je voudrais une chambre ___ deux personnes.",
+              "answers": [
+                "pour"
+              ],
+              "options": [
+                "chez",
+                "pour",
+                "par"
+              ]
+            },
+            {
+              "q": "Les boissons sont ___ ?",
+              "answers": [
+                "comprises"
+              ],
+              "options": [
+                "compris",
+                "comprises",
+                "comprise"
+              ]
+            },
+            {
+              "q": "Le petit déjeuner coûte 6,50 € ___ personne.",
+              "answers": [
+                "par"
+              ],
+              "options": [
+                "dans",
+                "chez",
+                "par"
+              ]
+            },
+            {
+              "q": "Vous avez une chambre ___ ?",
+              "answers": [
+                "libre"
+              ],
+              "options": [
+                "libres",
+                "libre",
+                "librement"
+              ]
+            },
+            {
+              "q": "Du 12 au 14 mai, ça fait deux ___.",
+              "answers": [
+                "nuits"
+              ],
+              "options": [
+                "nuits",
+                "nuit",
+                "nuire"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "À vous de parler",
+    "instruction": "Подготовь ответ по опорам.",
+    "prompts": [
+      "Выбери круиз или отдых на ферме. Скажи две фразы с Je préfère… и parce que…",
+      "Позвони в отель. Назови даты, количество гостей и спроси о завтраке.",
+      "Завтрак стоит 6,50 € с человека. Сколько заплатят двое за два утра? Назови сумму по-французски."
+    ]
+  },
+  "final": {
+    "title": "Восстанови текст",
+    "paragraphs": [
+      "Bonjour, je {{0}} réserver une chambre {{1}} pour deux personnes, {{2}} 12 au 14 mai. Est-ce que le petit déjeuner est {{3}} dans le prix ? Sinon, combien coûte-t-il {{4}} personne ?"
+    ],
+    "gaps": [
+      {
+        "answer": "voudrais",
+        "options": [
+          "voudrais",
+          "voulez",
+          "voudrait"
+        ]
+      },
+      {
+        "answer": "double",
+        "options": [
+          "doubles",
+          "deux",
+          "double"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "de la",
+          "des"
+        ]
+      },
+      {
+        "answer": "compris",
+        "options": [
+          "comprise",
+          "comprises",
+          "compris"
+        ]
+      },
+      {
+        "answer": "par",
+        "options": [
+          "par",
+          "chez",
+          "dans"
+        ]
+      }
+    ]
+  }
+}

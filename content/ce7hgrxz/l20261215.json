@@ -1,0 +1,479 @@
+{
+  "id": "l20261215",
+  "date": "15 декабря",
+  "sortDate": "2026-12-15",
+  "title": "Питание и доступ к медицинской помощи",
+  "subtitle": "DELF · Как объяснить причину и связать аргументы",
+  "art": "radio",
+  "book": "Français · Révision",
+  "vocab": [
+    [
+      "une alimentation équilibrée",
+      "сбалансированное питание"
+    ],
+    [
+      "le régime méditerranéen",
+      "средиземноморская диета"
+    ],
+    [
+      "les habitudes alimentaires",
+      "пищевые привычки"
+    ],
+    [
+      "la santé mentale",
+      "психическое здоровье"
+    ],
+    [
+      "le bien-être",
+      "благополучие"
+    ],
+    [
+      "un lien entre deux faits",
+      "связь между двумя фактами"
+    ],
+    [
+      "prendre rendez-vous",
+      "записаться на приём"
+    ],
+    [
+      "un médecin généraliste",
+      "врач общей практики"
+    ],
+    [
+      "un délai d’attente",
+      "срок ожидания"
+    ],
+    [
+      "l’accès aux soins",
+      "доступ к медицинской помощи"
+    ],
+    [
+      "faute de temps",
+      "за неимением времени"
+    ],
+    [
+      "tout à la fois",
+      "всё одновременно"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Слова по теме",
+      "size": 6
+    },
+    {
+      "title": "Полезные выражения",
+      "size": 6
+    }
+  ],
+  "warmup": {
+    "title": "Разминка · 3–5 мин",
+    "instruction": "Выбери перевод или подходящее продолжение фразы.",
+    "items": [
+      {
+        "q": "Взять талон на приём, договориться о встрече",
+        "options": [
+          "prendre rendez-vous",
+          "perdre du temps",
+          "faire les courses"
+        ],
+        "answers": [
+          "prendre rendez-vous"
+        ]
+      },
+      {
+        "q": "___ la grève, le centre est resté fermé.",
+        "options": [
+          "À cause de",
+          "Puisque",
+          "Grâce au"
+        ],
+        "answers": [
+          "À cause de"
+        ]
+      },
+      {
+        "q": "Что означает un créneau disponible ?",
+        "options": [
+          "повторный звонок",
+          "свободное время для записи",
+          "причина отказа"
+        ],
+        "answers": [
+          "свободное время для записи"
+        ]
+      },
+      {
+        "q": "___ tu connais le numéro, appelle le cabinet.",
+        "options": [
+          "Puisque",
+          "Faute de",
+          "Grâce à"
+        ],
+        "answers": [
+          "Puisque"
+        ]
+      },
+      {
+        "q": "Что означает une annulation ?",
+        "options": [
+          "отмена",
+          "подтверждение",
+          "консультация"
+        ],
+        "answers": [
+          "отмена"
+        ]
+      },
+      {
+        "q": "___ cette aide, nous avons gagné du temps.",
+        "options": [
+          "Puisque",
+          "Grâce à",
+          "À cause du"
+        ],
+        "answers": [
+          "Grâce à"
+        ]
+      },
+      {
+        "q": "Как сказать «привычки в питании»?",
+        "options": [
+          "les habitudes alimentaires",
+          "les frais médicaux",
+          "les horaires de travail"
+        ],
+        "answers": [
+          "les habitudes alimentaires"
+        ]
+      },
+      {
+        "q": "Il n’y a plus de place. ___ je rappellerai demain.",
+        "options": [
+          "Faute de",
+          "Grâce à",
+          "C’est pourquoi"
+        ],
+        "answers": [
+          "C’est pourquoi"
+        ]
+      }
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "lex15",
+      "title": "Словарь в обратную сторону",
+      "instruction": "Выбери французский вариант.",
+      "items": [
+        {
+          "q": "сбалансированное питание",
+          "answers": [
+            "une alimentation équilibrée"
+          ],
+          "options": [
+            "la santé mentale",
+            "une alimentation équilibrée",
+            "un délai d’attente"
+          ]
+        },
+        {
+          "q": "средиземноморская диета",
+          "answers": [
+            "le régime méditerranéen"
+          ],
+          "options": [
+            "l’accès aux soins",
+            "le régime méditerranéen",
+            "le bien-être"
+          ]
+        },
+        {
+          "q": "пищевые привычки",
+          "answers": [
+            "les habitudes alimentaires"
+          ],
+          "options": [
+            "les habitudes alimentaires",
+            "un lien entre deux faits",
+            "faute de temps"
+          ]
+        },
+        {
+          "q": "психическое здоровье",
+          "answers": [
+            "la santé mentale"
+          ],
+          "options": [
+            "tout à la fois",
+            "la santé mentale",
+            "prendre rendez-vous"
+          ]
+        },
+        {
+          "q": "благополучие",
+          "answers": [
+            "le bien-être"
+          ],
+          "options": [
+            "une alimentation équilibrée",
+            "le bien-être",
+            "un médecin généraliste"
+          ]
+        },
+        {
+          "q": "связь между двумя фактами",
+          "answers": [
+            "un lien entre deux faits"
+          ],
+          "options": [
+            "un lien entre deux faits",
+            "un délai d’attente",
+            "le régime méditerranéen"
+          ]
+        },
+        {
+          "q": "записаться на приём",
+          "answers": [
+            "prendre rendez-vous"
+          ],
+          "options": [
+            "les habitudes alimentaires",
+            "prendre rendez-vous",
+            "l’accès aux soins"
+          ]
+        },
+        {
+          "q": "врач общей практики",
+          "answers": [
+            "un médecin généraliste"
+          ],
+          "options": [
+            "un médecin généraliste",
+            "la santé mentale",
+            "faute de temps"
+          ]
+        },
+        {
+          "q": "срок ожидания",
+          "answers": [
+            "un délai d’attente"
+          ],
+          "options": [
+            "le bien-être",
+            "un délai d’attente",
+            "tout à la fois"
+          ]
+        },
+        {
+          "q": "доступ к медицинской помощи",
+          "answers": [
+            "l’accès aux soins"
+          ],
+          "options": [
+            "l’accès aux soins",
+            "une alimentation équilibrée",
+            "un lien entre deux faits"
+          ]
+        },
+        {
+          "q": "за неимением времени",
+          "answers": [
+            "faute de temps"
+          ],
+          "options": [
+            "le régime méditerranéen",
+            "faute de temps",
+            "prendre rendez-vous"
+          ]
+        },
+        {
+          "q": "всё одновременно",
+          "answers": [
+            "tout à la fois"
+          ],
+          "options": [
+            "les habitudes alimentaires",
+            "tout à la fois",
+            "un médecin généraliste"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "gram15",
+      "title": "Exprimer la cause et la conséquence",
+      "rules": [
+        "À cause de обычно указывает на причину с нежелательным результатом, grâce à — на благоприятную. После них ставим существительное. De + le даёт du, à + le даёт au.",
+        "Puisque вводит уже известную или очевидную причину с подлежащим и глаголом. C’est pourquoi вводит следствие."
+      ],
+      "examples": [
+        [
+          "Puisque tu as déjà un rendez-vous, garde-le.",
+          "Раз ты уже записался, сохрани эту запись."
+        ],
+        [
+          "Grâce à une annulation, j’ai pu venir plus tôt.",
+          "Благодаря отмене чужой записи я смог прийти раньше."
+        ]
+      ],
+      "exercises": [
+        {
+          "id": "choix15",
+          "title": "В контексте",
+          "instruction": "Выбери подходящий вариант.",
+          "items": [
+            {
+              "q": "___ tu es déjà ici, restons un peu.",
+              "answers": [
+                "Puisque"
+              ],
+              "options": [
+                "Puisque",
+                "Grâce à",
+                "À cause de"
+              ]
+            },
+            {
+              "q": "Le cabinet a fermé ___ la panne de courant.",
+              "answers": [
+                "à cause de"
+              ],
+              "options": [
+                "grâce au",
+                "à cause de",
+                "puisque"
+              ]
+            },
+            {
+              "q": "___ ce service, j’ai obtenu une réponse rapide.",
+              "answers": [
+                "Grâce à"
+              ],
+              "options": [
+                "Grâce à",
+                "Grâce au",
+                "Puisque"
+              ]
+            },
+            {
+              "q": "Le délai est long. ___ je cherche une autre solution.",
+              "answers": [
+                "C’est pourquoi"
+              ],
+              "options": [
+                "C’est pourquoi",
+                "Grâce à",
+                "À cause de"
+              ]
+            },
+            {
+              "q": "Je n’ai pas cuisiné ___ temps.",
+              "answers": [
+                "faute de"
+              ],
+              "options": [
+                "grâce au",
+                "puisque",
+                "faute de"
+              ]
+            },
+            {
+              "q": "___ le cabinet est fermé, rappelons demain.",
+              "answers": [
+                "Puisque"
+              ],
+              "options": [
+                "Grâce à",
+                "À cause du",
+                "Puisque"
+              ]
+            },
+            {
+              "q": "La consultation a été retardée à cause ___ bruit.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "au",
+                "de le",
+                "du"
+              ]
+            },
+            {
+              "q": "Grâce ___ nouveau site, on peut réserver en ligne.",
+              "answers": [
+                "au"
+              ],
+              "options": [
+                "à le",
+                "du",
+                "au"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "homework": {
+    "title": "Подготовка к DELF",
+    "instruction": "Подготовь ответ по опорам.",
+    "prompts": [
+      "Выбери одно задание и сформулируй позицию, два аргумента и пример.",
+      "Как нехватка времени влияет на питание? Используй faute de и c’est pourquoi.",
+      "Les consultations en ligne facilitent-elles l’accès aux soins pour tout le monde ? Приведи также одно ограничение."
+    ]
+  },
+  "final": {
+    "title": "Восстанови текст",
+    "paragraphs": [
+      "Je voulais prendre {{0}} chez un médecin {{1}}. Le délai {{2}} était de trois semaines. En rappelant le secrétariat, j’ai appris qu’un créneau s’était libéré. {{3}} une annulation, j’ai pu obtenir une consultation dès le lendemain. C’est {{4}} je conseille de rappeler le secrétariat."
+    ],
+    "gaps": [
+      {
+        "answer": "rendez-vous",
+        "options": [
+          "rendez-vous",
+          "soins",
+          "attente"
+        ]
+      },
+      {
+        "answer": "généraliste",
+        "options": [
+          "généralement",
+          "généralistes",
+          "généraliste"
+        ]
+      },
+      {
+        "answer": "d’attente",
+        "options": [
+          "attend",
+          "attendre",
+          "d’attente"
+        ]
+      },
+      {
+        "answer": "Grâce à",
+        "options": [
+          "Grâce au",
+          "Grâce à",
+          "Puisque"
+        ]
+      },
+      {
+        "answer": "pourquoi",
+        "options": [
+          "grâce",
+          "pourquoi",
+          "cause"
+        ]
+      }
+    ]
+  }
+}
