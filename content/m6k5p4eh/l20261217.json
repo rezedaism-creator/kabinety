@@ -1,0 +1,3199 @@
+{
+  "id": "l20261217",
+  "date": "17 декабря",
+  "sortDate": "2026-12-17",
+  "art": "house",
+  "title": "Как забронировать номер в отеле",
+  "subtitle": "Вы потренируетесь сравнивать варианты отдыха, называть даты и уточнять условия бронирования.",
+  "book": "Édito A1 · Unité 9 «Bonnes vacances !» · Документ B «Hôtel Atlantique, j’écoute !» · с. 131",
+  "vocab": [
+    [
+      "Hôtel Atlantique, j’écoute !",
+      "«Отель Атлантик», слушаю вас!"
+    ],
+    [
+      "réserver une chambre",
+      "забронировать номер"
+    ],
+    [
+      "À quelles dates ?",
+      "На какие даты?"
+    ],
+    [
+      "une arrivée ; un départ",
+      "заезд ; выезд"
+    ],
+    [
+      "C’est pour combien de personnes ?",
+      "На сколько человек?"
+    ],
+    [
+      "un adulte / un enfant / un bébé",
+      "взрослый / ребёнок / малыш"
+    ],
+    [
+      "une chambre simple / double / familiale",
+      "одноместный / двухместный / семейный номер"
+    ],
+    [
+      "un lit double / un lit simple / un lit bébé",
+      "двуспальная / односпальная / детская кровать"
+    ],
+    [
+      "une chambre avec vue sur la mer / vue sur rue",
+      "номер с видом на море / с видом на улицу"
+    ],
+    [
+      "Combien coûte… ? / La chambre est à 140 € la nuit.",
+      "Сколько стоит…? / Номер стоит 140 € за ночь."
+    ],
+    [
+      "le petit-déjeuner (n’est pas) compris",
+      "завтрак (не) включён"
+    ],
+    [
+      "par jour et par personne",
+      "в день на человека"
+    ],
+    [
+      "les petits animaux sont acceptés",
+      "размещение с небольшими животными разрешено"
+    ],
+    [
+      "un parking privé / un parking public",
+      "частная парковка / общественная парковка"
+    ],
+    [
+      "à côté de l’hôtel / près de l’hôtel",
+      "рядом с отелем"
+    ],
+    [
+      "À quel nom, s’il vous plaît ?",
+      "На чьё имя, пожалуйста?"
+    ],
+    [
+      "Je vous en prie.",
+      "Пожалуйста (в ответ на «спасибо»)."
+    ],
+    [
+      "la mer / la montagne / la campagne / la ville",
+      "море / горы / загород (деревня) / город"
+    ],
+    [
+      "au nord / à l’est / à l’ouest",
+      "на севере / на востоке / на западе"
+    ],
+    [
+      "bronzer",
+      "загорать"
+    ],
+    [
+      "faire du surf ; la planche",
+      "заниматься сёрфингом ; доска (для сёрфинга)"
+    ],
+    [
+      "faire de la randonnée",
+      "ходить в пеший поход"
+    ],
+    [
+      "monter / descendre",
+      "подниматься / спускаться"
+    ],
+    [
+      "faire du ski / skier",
+      "кататься на лыжах"
+    ],
+    [
+      "à 10 minutes à pied",
+      "в 10 минутах пешком"
+    ],
+    [
+      "un village traditionnel",
+      "традиционная деревня"
+    ],
+    [
+      "calme / relaxant(e)",
+      "спокойный / расслабляющий"
+    ],
+    [
+      "sportif, sportive / écologique",
+      "спортивный / экологичный"
+    ],
+    [
+      "dangereux, dangereuse",
+      "опасный, опасная"
+    ],
+    [
+      "bon(ne) / délicieux, délicieuse",
+      "вкусный, хороший / восхитительный (очень вкусный)"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Бронирование гостиницы",
+      "size": 17
+    },
+    {
+      "title": "Отдых, природа и занятия в отпуске",
+      "size": 13
+    }
+  ],
+  "notes": [
+    [
+      "au sud",
+      "на юге"
+    ],
+    [
+      "tourner / reformuler une phrase",
+      "перевернуть / переформулировать фразу"
+    ],
+    [
+      "une image",
+      "картинка, изображение"
+    ],
+    [
+      "surtout",
+      "особенно"
+    ],
+    [
+      "un souvenir ; se souvenir de",
+      "воспоминание ; помнить о"
+    ],
+    [
+      "se baigner / nager",
+      "купаться / плавать"
+    ],
+    [
+      "essayer (j’ai essayé)",
+      "пробовать (я пробовала)"
+    ],
+    [
+      "pour rien",
+      "зря, ни для чего"
+    ],
+    [
+      "dépenser beaucoup d’argent",
+      "потратить много денег"
+    ],
+    [
+      "beaucoup de temps",
+      "много времени"
+    ],
+    [
+      "les yeux (m) rouges",
+      "красные глаза"
+    ],
+    [
+      "la peau rouge",
+      "красная кожа"
+    ],
+    [
+      "le sable (plein de sable)",
+      "песок (весь в песке)"
+    ],
+    [
+      "Ça ne vaut pas le coup.",
+      "Оно того не стоит."
+    ],
+    [
+      "un coup de foudre / un coup de cœur",
+      "любовь с первого взгляда / то, что сразу покорило"
+    ],
+    [
+      "un désir ; une envie ; un plaisir",
+      "желание ; охота, желание ; удовольствие"
+    ],
+    [
+      "goûter la cuisine locale",
+      "попробовать местную кухню"
+    ],
+    [
+      "sa femme",
+      "его жена"
+    ],
+    [
+      "janvier",
+      "январь"
+    ],
+    [
+      "tout le séjour",
+      "всё время пребывания"
+    ]
+  ],
+  "errors": [],
+  "errorExercises": [],
+  "topics": [
+    {
+      "id": "compare",
+      "title": "Сравнение прилагательных",
+      "rules": [
+        "Перед прилагательным поставьте [[plus]], [[aussi]] или [[moins]], после него — [[que]]. Согласуйте прилагательное с тем, что описываете. Если поменять объекты местами, plus и moins меняются местами, а aussi остаётся."
+      ],
+      "examples": [
+        [
+          "La chambre familiale est plus grande que la chambre simple.",
+          "Семейный номер больше одноместного."
+        ],
+        [
+          "Les vacances en ville sont moins sportives que les vacances à la montagne.",
+          "Отдых в городе менее спортивный, чем в горах."
+        ],
+        [
+          "Le vélo est plus écologique que la voiture.",
+          "Велосипед экологичнее машины."
+        ],
+        [
+          "La voiture est moins écologique que le vélo.",
+          "Машина менее экологична, чем велосипед."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Сравнение прилагательных",
+          "text": "Перед прилагательным поставьте [[plus]], [[aussi]] или [[moins]], после него — [[que]]. Согласуйте прилагательное с тем, что описываете. Если поменять объекты местами, plus и moins меняются местами, а aussi остаётся.",
+          "examples": [
+            [
+              "La chambre familiale est [[plus grande que]] la chambre simple.",
+              "Семейный номер больше одноместного."
+            ],
+            [
+              "Les vacances en ville sont [[moins sportives que]] les vacances à la montagne.",
+              "Отдых в городе менее спортивный, чем в горах."
+            ],
+            [
+              "Le vélo est [[plus écologique que]] la voiture.",
+              "Велосипед экологичнее машины."
+            ],
+            [
+              "La voiture est [[moins écologique que]] le vélo.",
+              "Машина менее экологична, чем велосипед."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравнение прилагательных",
+              "columns": [
+                {
+                  "label": "Смысл"
+                },
+                {
+                  "label": "Конструкция"
+                }
+              ],
+              "rows": [
+                [
+                  "Более… чем",
+                  "plus … que"
+                ],
+                [
+                  "Такой же… как",
+                  "aussi … que"
+                ],
+                [
+                  "Менее… чем",
+                  "moins … que"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "compare-practice",
+          "title": "Сравнение прилагательных",
+          "instruction": "В первых пяти фразах поменяйте объекты местами и сохраните смысл и лексику. Для bons используйте meilleurs. Далее выберите форму.",
+          "items": [
+            {
+              "q": "La chambre avec vue sur rue est moins chère que la chambre avec vue sur la mer.",
+              "answers": [
+                "La chambre avec vue sur la mer est plus chère que la chambre avec vue sur rue."
+              ]
+            },
+            {
+              "q": "Le vélo est plus écologique que la voiture.",
+              "answers": [
+                "La voiture est moins écologique que le vélo."
+              ]
+            },
+            {
+              "q": "Les croissants du supermarché sont moins bons que les croissants de l’hôtel.",
+              "answers": [
+                "Les croissants de l’hôtel sont meilleurs que les croissants du supermarché."
+              ]
+            },
+            {
+              "q": "En été, il fait plus chaud qu’en hiver.",
+              "answers": [
+                "En hiver, il fait moins chaud qu’en été.",
+                "Il fait moins chaud en hiver qu’en été."
+              ]
+            },
+            {
+              "q": "Les vacances à la mer sont moins calmes que les vacances à la montagne.",
+              "answers": [
+                "Les vacances à la montagne sont plus calmes que les vacances à la mer."
+              ]
+            },
+            {
+              "q": "La chambre double est ___ grande que la chambre familiale. (такая же)",
+              "answers": [
+                "aussi"
+              ],
+              "options": [
+                "plus",
+                "aussi",
+                "moins"
+              ]
+            },
+            {
+              "q": "Les chambres sont plus ___ que le camping.",
+              "answers": [
+                "chères"
+              ],
+              "options": [
+                "cher",
+                "chers",
+                "chères"
+              ]
+            },
+            {
+              "q": "La randonnée est moins ___ que le surf.",
+              "answers": [
+                "dangereuse"
+              ],
+              "options": [
+                "dangereuse",
+                "dangereux",
+                "dangereuses"
+              ]
+            },
+            {
+              "q": "Les vacances sont aussi ___ à la mer qu’à la montagne.",
+              "answers": [
+                "sportives"
+              ],
+              "options": [
+                "sportive",
+                "sportives",
+                "sportifs"
+              ]
+            },
+            {
+              "q": "Le village est ___ calme que la ville. (более)",
+              "answers": [
+                "plus"
+              ],
+              "options": [
+                "moins",
+                "aussi",
+                "plus"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elision",
+      "title": "Когда que становится qu’",
+      "rules": [
+        "Перед гласной или немым h замените [[que]] на [[qu’]]. Смотрите на ближайшее слово. В l’hôtel первая буква — l, поэтому пишите que. В que, qui, quel и quatre буква u после q не произносится."
+      ],
+      "examples": [
+        [
+          "À la montagne, c’est plus calme qu’à la mer.",
+          "В горах спокойнее, чем на море."
+        ],
+        [
+          "Il fait plus chaud qu’en hiver.",
+          "Теплее, чем зимой."
+        ],
+        [
+          "Le camping est moins cher que l’hôtel.",
+          "Кемпинг дешевле отеля."
+        ],
+        [
+          "Il fait moins chaud qu’en été.",
+          "Прохладнее, чем летом."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Когда que становится qu’",
+          "text": "Перед гласной или немым h замените [[que]] на [[qu’]]. Смотрите на ближайшее слово. В l’hôtel первая буква — l, поэтому пишите que. В que, qui, quel и quatre буква u после q не произносится.",
+          "examples": [
+            [
+              "À la montagne, c’est plus calme [[qu’à]] la mer.",
+              "В горах спокойнее, чем на море."
+            ],
+            [
+              "Il fait plus chaud [[qu’en]] hiver.",
+              "Теплее, чем зимой."
+            ],
+            [
+              "Le camping est moins cher [[que]] l’hôtel.",
+              "Кемпинг дешевле отеля."
+            ],
+            [
+              "Il fait moins chaud [[qu’en]] été.",
+              "Прохладнее, чем летом."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Когда que становится qu’",
+              "columns": [
+                {
+                  "label": "Дальше стоит"
+                },
+                {
+                  "label": "Пример"
+                }
+              ],
+              "rows": [
+                [
+                  "Согласная",
+                  "que la mer"
+                ],
+                [
+                  "Гласная",
+                  "qu’à la mer"
+                ],
+                [
+                  "Артикль l’",
+                  "que l’hôtel"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "elision-practice",
+          "title": "Когда que становится qu’",
+          "instruction": "Выберите написание с учётом следующего слова.",
+          "items": [
+            {
+              "q": "En ville, c’est moins calme ___ la campagne.",
+              "answers": [
+                "qu’à"
+              ],
+              "options": [
+                "que à",
+                "qu’à"
+              ]
+            },
+            {
+              "q": "Il fait plus chaud en août ___ janvier.",
+              "answers": [
+                "qu’en"
+              ],
+              "options": [
+                "qu’en",
+                "que en"
+              ]
+            },
+            {
+              "q": "La chambre coûte plus cher ___ le parking.",
+              "answers": [
+                "que"
+              ],
+              "options": [
+                "qu’",
+                "que"
+              ]
+            },
+            {
+              "q": "Le ski est aussi sportif ___ la randonnée.",
+              "answers": [
+                "que"
+              ],
+              "options": [
+                "que",
+                "qu’"
+              ]
+            },
+            {
+              "q": "Un lit simple est moins grand ___ (чем двуспальная).",
+              "answers": [
+                "qu’un lit double"
+              ],
+              "options": [
+                "que un lit double",
+                "qu’un lit double"
+              ]
+            },
+            {
+              "q": "La mer est plus calme ___ été.",
+              "answers": [
+                "qu’en"
+              ],
+              "options": [
+                "qu’en",
+                "que en"
+              ]
+            },
+            {
+              "q": "Le camping est moins cher ___ l’hôtel Atlantique.",
+              "answers": [
+                "que"
+              ],
+              "options": [
+                "qu’",
+                "que"
+              ]
+            },
+            {
+              "q": "La cuisine est meilleure ici ___ Biarritz.",
+              "answers": [
+                "qu’à"
+              ],
+              "options": [
+                "qu’à",
+                "que à"
+              ]
+            },
+            {
+              "q": "Les vacances sont plus relaxantes ___ la mer. (чем на море)",
+              "answers": [
+                "qu’à"
+              ],
+              "options": [
+                "que à",
+                "qu’à"
+              ]
+            },
+            {
+              "q": "La chambre est plus grande ___ (чем одноместный номер).",
+              "answers": [
+                "qu’une chambre simple"
+              ],
+              "options": [
+                "qu’une chambre simple",
+                "que une chambre simple"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "better",
+      "title": "Как сказать «лучше»",
+      "rules": [
+        "Для «лучше» вместо plus bon используйте [[meilleur]]. Форма зависит от рода и числа существительного. В значениях «такой же хороший» и «менее хороший» сохраняйте bon."
+      ],
+      "examples": [
+        [
+          "Les croissants de l’hôtel sont meilleurs que les croissants du supermarché.",
+          "Круассаны в отеле лучше, чем в супермаркете."
+        ],
+        [
+          "La cuisine est meilleure au Bistrot de la mer que chez Albert.",
+          "В «Морском бистро» кухня лучше, чем у Альбера."
+        ],
+        [
+          "Les croissants du supermarché sont moins bons que les croissants de l’hôtel.",
+          "Круассаны в супермаркете хуже, чем в отеле."
+        ],
+        [
+          "La cuisine est aussi bonne qu’à l’hôtel.",
+          "Кухня такая же хорошая, как в отеле."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сказать «лучше»",
+          "text": "Для «лучше» вместо plus bon используйте [[meilleur]]. Форма зависит от рода и числа существительного. В значениях «такой же хороший» и «менее хороший» сохраняйте bon.",
+          "examples": [
+            [
+              "Les croissants de l’hôtel sont [[meilleurs]] que les croissants du supermarché.",
+              "Круассаны в отеле лучше, чем в супермаркете."
+            ],
+            [
+              "La cuisine est [[meilleure]] au Bistrot de la mer que chez Albert.",
+              "В «Морском бистро» кухня лучше, чем у Альбера."
+            ],
+            [
+              "Les croissants du supermarché sont [[moins bons]] que les croissants de l’hôtel.",
+              "Круассаны в супермаркете хуже, чем в отеле."
+            ],
+            [
+              "La cuisine est [[aussi bonne]] qu’à l’hôtel.",
+              "Кухня такая же хорошая, как в отеле."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как сказать «лучше»",
+              "columns": [
+                {
+                  "label": "Род"
+                },
+                {
+                  "label": "Единственное число"
+                },
+                {
+                  "label": "Множественное число"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской",
+                  "bon → meilleur",
+                  "bons → meilleurs"
+                ],
+                [
+                  "Женский",
+                  "bonne → meilleure",
+                  "bonnes → meilleures"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "better-practice",
+          "title": "Как сказать «лучше»",
+          "instruction": "Выберите форму с учётом смысла, рода и числа.",
+          "items": [
+            {
+              "q": "Le petit-déjeuner est ___ ici. (лучше)",
+              "answers": [
+                "meilleur"
+              ],
+              "options": [
+                "meilleure",
+                "plus bon",
+                "meilleur"
+              ]
+            },
+            {
+              "q": "La cuisine locale est ___ ici. (лучше)",
+              "answers": [
+                "meilleure"
+              ],
+              "options": [
+                "meilleure",
+                "meilleur",
+                "plus bonne"
+              ]
+            },
+            {
+              "q": "Les restaurants sont ___ en ville. (лучше)",
+              "answers": [
+                "meilleurs"
+              ],
+              "options": [
+                "meilleur",
+                "meilleurs",
+                "meilleures"
+              ]
+            },
+            {
+              "q": "Les chambres sont ___ au sud. (лучше)",
+              "answers": [
+                "meilleures"
+              ],
+              "options": [
+                "meilleurs",
+                "meilleure",
+                "meilleures"
+              ]
+            },
+            {
+              "q": "Le croissant est ___ que celui de l’hôtel. (такой же вкусный)",
+              "answers": [
+                "aussi bon"
+              ],
+              "options": [
+                "aussi bon",
+                "aussi bonne",
+                "meilleur"
+              ]
+            },
+            {
+              "q": "La cuisine est ___ que chez Albert. (менее вкусная)",
+              "answers": [
+                "moins bonne"
+              ],
+              "options": [
+                "meilleure",
+                "moins bonne",
+                "moins bon"
+              ]
+            },
+            {
+              "q": "Les petits-déjeuners sont ___ qu’au camping. (такие же хорошие)",
+              "answers": [
+                "aussi bons"
+              ],
+              "options": [
+                "aussi bonnes",
+                "meilleurs",
+                "aussi bons"
+              ]
+            },
+            {
+              "q": "Les vacances sont ___ en ville. (менее хорошие)",
+              "answers": [
+                "moins bonnes"
+              ],
+              "options": [
+                "moins bonnes",
+                "moins bons",
+                "meilleures"
+              ]
+            },
+            {
+              "q": "Ce restaurant est ___ que le bistrot. (лучше)",
+              "answers": [
+                "meilleur"
+              ],
+              "options": [
+                "meilleure",
+                "meilleur",
+                "meilleurs"
+              ]
+            },
+            {
+              "q": "Cette chambre est ___ que la chambre simple. (лучше)",
+              "answers": [
+                "meilleure"
+              ],
+              "options": [
+                "meilleures",
+                "meilleur",
+                "meilleure"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "Se souvenir de — помнить",
+      "rules": [
+        "Спрягайте [[se souvenir]] как venir. Возвратное местоимение меняется вместе с лицом. Перед дополнением ставьте [[de]]. В отрицании ne стоит перед местоимением, pas — после глагола."
+      ],
+      "examples": [
+        [
+          "Vous vous souvenez des questions ?",
+          "Вы помните вопросы?"
+        ],
+        [
+          "Je me souviens de cet hôtel.",
+          "Я помню этот отель."
+        ],
+        [
+          "Je ne me souviens pas du nom de cet hôtel.",
+          "Я не помню название этого отеля."
+        ],
+        [
+          "Nous nous souvenons très bien de ce restaurant.",
+          "Мы очень хорошо помним этот ресторан."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Se souvenir de — помнить",
+          "text": "Спрягайте [[se souvenir]] как venir. Возвратное местоимение меняется вместе с лицом. Перед дополнением ставьте [[de]]. В отрицании ne стоит перед местоимением, pas — после глагола.",
+          "examples": [
+            [
+              "Vous [[vous souvenez des]] questions ?",
+              "Вы помните вопросы?"
+            ],
+            [
+              "Je [[me souviens de]] cet hôtel.",
+              "Я помню этот отель."
+            ],
+            [
+              "Je [[ne me souviens pas]] du nom de cet hôtel.",
+              "Я не помню название этого отеля."
+            ],
+            [
+              "Nous [[nous souvenons]] très bien de ce restaurant.",
+              "Мы очень хорошо помним этот ресторан."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Se souvenir de — помнить",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Настоящее время"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "me souviens"
+                ],
+                [
+                  "tu",
+                  "te souviens"
+                ],
+                [
+                  "il, elle, on",
+                  "se souvient"
+                ],
+                [
+                  "nous",
+                  "nous souvenons"
+                ],
+                [
+                  "vous",
+                  "vous souvenez"
+                ],
+                [
+                  "ils, elles",
+                  "se souviennent"
+                ]
+              ]
+            },
+            {
+              "title": "Предлог и артикль",
+              "columns": [
+                {
+                  "label": "Сочетание"
+                },
+                {
+                  "label": "Пример"
+                }
+              ],
+              "rows": [
+                [
+                  "de + le → du",
+                  "du départ"
+                ],
+                [
+                  "de + les → des",
+                  "des questions"
+                ],
+                [
+                  "de + la",
+                  "de la date"
+                ],
+                [
+                  "de + l’",
+                  "de l’hôtel"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "memory-practice",
+          "title": "Se souvenir de — помнить",
+          "instruction": "Впишите всю пропущенную часть с se souvenir, включая отрицание и предлог, если они нужны.",
+          "items": [
+            {
+              "q": "Je ___ (не помню название) de cet hôtel.",
+              "answers": [
+                "ne me souviens pas du nom"
+              ]
+            },
+            {
+              "q": "Tu ___ (помнишь о) nos vacances à Biarritz ?",
+              "answers": [
+                "te souviens de"
+              ]
+            },
+            {
+              "q": "Nous ___ (очень хорошо помним, très bien) ce restaurant.",
+              "answers": [
+                "nous souvenons très bien de"
+              ]
+            },
+            {
+              "q": "Elle ___ (не помнит дату) du départ.",
+              "answers": [
+                "ne se souvient pas de la date"
+              ]
+            },
+            {
+              "q": "Ils ___ (помнят о традиционных деревнях, с определённым артиклем).",
+              "answers": [
+                "se souviennent des villages traditionnels"
+              ]
+            },
+            {
+              "q": "Vous ___ (помните о) cet hôtel ?",
+              "answers": [
+                "vous souvenez de"
+              ]
+            },
+            {
+              "q": "On ___ (помним о море).",
+              "answers": [
+                "se souvient de la mer"
+              ]
+            },
+            {
+              "q": "Elles ___ (не помнят об этом пребывании, ce séjour).",
+              "answers": [
+                "ne se souviennent pas de ce séjour"
+              ]
+            },
+            {
+              "q": "Il ___ (помнит о своём отдыхе, son séjour).",
+              "answers": [
+                "se souvient de son séjour"
+              ]
+            },
+            {
+              "q": "Je ___ (помню вопросы, с определённым артиклем).",
+              "answers": [
+                "me souviens des questions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "period",
+      "title": "С какого по какое число",
+      "rules": [
+        "Для периода используйте [[du … au …]]. Если месяц один, достаточно назвать его в конце. Если месяцы разные, назовите оба."
+      ],
+      "examples": [
+        [
+          "du 18 au 23 août",
+          "с 18 по 23 августа"
+        ],
+        [
+          "du 18 décembre au 2 janvier",
+          "с 18 декабря по 2 января"
+        ],
+        [
+          "du premier au cinq janvier",
+          "с 1 по 5 января"
+        ],
+        [
+          "du deux au dix décembre",
+          "со 2 по 10 декабря"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "С какого по какое число",
+          "text": "Для периода используйте [[du … au …]]. Если месяц один, достаточно назвать его в конце. Если месяцы разные, назовите оба.",
+          "examples": [
+            [
+              "[[du]] 18 [[au]] 23 août",
+              "с 18 по 23 августа"
+            ],
+            [
+              "[[du]] 18 décembre [[au]] 2 janvier",
+              "с 18 декабря по 2 января"
+            ],
+            [
+              "[[du]] premier [[au]] cinq janvier",
+              "с 1 по 5 января"
+            ],
+            [
+              "[[du]] deux [[au]] dix décembre",
+              "со 2 по 10 декабря"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "С какого по какое число",
+              "columns": [
+                {
+                  "label": "Граница"
+                },
+                {
+                  "label": "Слияние"
+                },
+                {
+                  "label": "Пример"
+                }
+              ],
+              "rows": [
+                [
+                  "Начало",
+                  "de + le → du",
+                  "du 18 décembre"
+                ],
+                [
+                  "Конец",
+                  "à + le → au",
+                  "au 2 janvier"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "period-practice",
+          "title": "С какого по какое число",
+          "instruction": "Впишите весь период словами. Если месяц один, укажите его один раз в конце.",
+          "items": [
+            {
+              "q": "Je voudrais réserver une chambre ___ (с 1 по 5 января).",
+              "answers": [
+                "du premier au cinq janvier"
+              ]
+            },
+            {
+              "q": "Nous restons à l’hôtel ___ (с 18 по 23 августа).",
+              "answers": [
+                "du dix-huit au vingt-trois août"
+              ]
+            },
+            {
+              "q": "Mes vacances sont ___ (со 2 по 10 декабря).",
+              "answers": [
+                "du deux au dix décembre"
+              ]
+            },
+            {
+              "q": "Nous restons à Biarritz ___ (с 18 декабря по 2 января).",
+              "answers": [
+                "du dix-huit décembre au deux janvier"
+              ]
+            },
+            {
+              "q": "Je suis à la mer ___ (с 3 по 5 августа).",
+              "answers": [
+                "du trois au cinq août"
+              ]
+            },
+            {
+              "q": "La chambre est réservée ___ (с 1 по 10 декабря).",
+              "answers": [
+                "du premier au dix décembre"
+              ]
+            },
+            {
+              "q": "Elle reste en ville ___ (с 5 по 18 января).",
+              "answers": [
+                "du cinq au dix-huit janvier"
+              ]
+            },
+            {
+              "q": "On fait du ski ___ (со 2 по 5 января).",
+              "answers": [
+                "du deux au cinq janvier"
+              ]
+            },
+            {
+              "q": "Ils sont à la campagne ___ (с 10 по 23 августа).",
+              "answers": [
+                "du dix au vingt-trois août"
+              ]
+            },
+            {
+              "q": "Vous restez ici ___ (с 23 декабря по 1 января) ?",
+              "answers": [
+                "du vingt-trois décembre au premier janvier"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "title": "Как прочитать дату",
+      "rules": [
+        "Только для первого числа используйте [[le premier]]. Для остальных дат после le называйте обычное количество."
+      ],
+      "examples": [
+        [
+          "le premier janvier",
+          "1 января"
+        ],
+        [
+          "le deux janvier",
+          "2 января"
+        ],
+        [
+          "le dix-huit décembre",
+          "18 декабря"
+        ],
+        [
+          "le vingt-trois août",
+          "23 августа"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как прочитать дату",
+          "text": "Только для первого числа используйте [[le premier]]. Для остальных дат после le называйте обычное количество.",
+          "examples": [
+            [
+              "le [[premier]] janvier",
+              "1 января"
+            ],
+            [
+              "le [[deux]] janvier",
+              "2 января"
+            ],
+            [
+              "le [[dix-huit]] décembre",
+              "18 декабря"
+            ],
+            [
+              "le [[vingt-trois]] août",
+              "23 августа"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как прочитать дату",
+              "columns": [
+                {
+                  "label": "Дата"
+                },
+                {
+                  "label": "Чтение"
+                }
+              ],
+              "rows": [
+                [
+                  "1er janvier",
+                  "le premier janvier"
+                ],
+                [
+                  "2 janvier",
+                  "le deux janvier"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "day-practice",
+          "title": "Как прочитать дату",
+          "instruction": "Запишите указанную дату словами с артиклем le.",
+          "items": [
+            {
+              "q": "Заезд — 1 августа",
+              "answers": [
+                "le premier août"
+              ]
+            },
+            {
+              "q": "Выезд — 2 декабря",
+              "answers": [
+                "le deux décembre"
+              ]
+            },
+            {
+              "q": "Заезд — 3 января",
+              "answers": [
+                "le trois janvier"
+              ]
+            },
+            {
+              "q": "Выезд — 5 августа",
+              "answers": [
+                "le cinq août"
+              ]
+            },
+            {
+              "q": "Заезд — 10 декабря",
+              "answers": [
+                "le dix décembre"
+              ]
+            },
+            {
+              "q": "Выезд — 18 января",
+              "answers": [
+                "le dix-huit janvier"
+              ]
+            },
+            {
+              "q": "Заезд — 23 августа",
+              "answers": [
+                "le vingt-trois août"
+              ]
+            },
+            {
+              "q": "Выезд — 1 декабря",
+              "answers": [
+                "le premier décembre"
+              ]
+            },
+            {
+              "q": "Заезд — 2 января",
+              "answers": [
+                "le deux janvier"
+              ]
+            },
+            {
+              "q": "Выезд — 10 января",
+              "answers": [
+                "le dix janvier"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "possessive",
+      "title": "Son, sa или ses",
+      "rules": [
+        "Выбирайте [[son]], [[sa]] или [[ses]] по роду и числу существительного. Пол владельца на выбор формы не влияет."
+      ],
+      "examples": [
+        [
+          "sa grande famille",
+          "его или её большая семья"
+        ],
+        [
+          "sa femme",
+          "его жена"
+        ],
+        [
+          "ses enfants",
+          "его или её дети"
+        ],
+        [
+          "son séjour",
+          "его или её пребывание"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Son, sa или ses",
+          "text": "Выбирайте [[son]], [[sa]] или [[ses]] по роду и числу существительного. Пол владельца на выбор формы не влияет.",
+          "examples": [
+            [
+              "[[sa]] grande famille",
+              "его или её большая семья"
+            ],
+            [
+              "[[sa]] femme",
+              "его жена"
+            ],
+            [
+              "[[ses]] enfants",
+              "его или её дети"
+            ],
+            [
+              "[[son]] séjour",
+              "его или её пребывание"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Son, sa или ses",
+              "columns": [
+                {
+                  "label": "Число и род"
+                },
+                {
+                  "label": "Форма"
+                },
+                {
+                  "label": "Пример"
+                }
+              ],
+              "rows": [
+                [
+                  "Ед. ч., мужской род",
+                  "son",
+                  "son séjour"
+                ],
+                [
+                  "Ед. ч., женский род",
+                  "sa",
+                  "sa famille"
+                ],
+                [
+                  "Мн. ч., оба рода",
+                  "ses",
+                  "ses enfants"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "possessive-practice",
+          "title": "Son, sa или ses",
+          "instruction": "Выберите притяжательное прилагательное. Для двух пропусков выберите пару по порядку.",
+          "items": [
+            {
+              "q": "Jérôme voyage avec ___ grande famille.",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "son",
+                "ses",
+                "sa"
+              ]
+            },
+            {
+              "q": "Il réserve une chambre pour ___ femme et ___ enfants.",
+              "answers": [
+                "sa, ses"
+              ],
+              "options": [
+                "sa, ses",
+                "son, ses",
+                "sa, son"
+              ]
+            },
+            {
+              "q": "Elle aime ___ séjour au sud de la France.",
+              "answers": [
+                "son"
+              ],
+              "options": [
+                "ses",
+                "son",
+                "sa"
+              ]
+            },
+            {
+              "q": "Elle réserve ___ chambre.",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "son",
+                "ses",
+                "sa"
+              ]
+            },
+            {
+              "q": "Il prend ___ planche.",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "sa",
+                "son",
+                "ses"
+              ]
+            },
+            {
+              "q": "Elle aime ___ village.",
+              "answers": [
+                "son"
+              ],
+              "options": [
+                "ses",
+                "son",
+                "sa"
+              ]
+            },
+            {
+              "q": "Il passe ___ vacances à la montagne.",
+              "answers": [
+                "ses"
+              ],
+              "options": [
+                "sa",
+                "son",
+                "ses"
+              ]
+            },
+            {
+              "q": "Elle prend ___ petit-déjeuner.",
+              "answers": [
+                "son"
+              ],
+              "options": [
+                "son",
+                "sa",
+                "ses"
+              ]
+            },
+            {
+              "q": "Il aime ___ ville.",
+              "answers": [
+                "sa"
+              ],
+              "options": [
+                "son",
+                "sa",
+                "ses"
+              ]
+            },
+            {
+              "q": "Elle se souvient de ___ hôtel.",
+              "answers": [
+                "son"
+              ],
+              "options": [
+                "sa",
+                "ses",
+                "son"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sounds",
+      "title": "Mer, mère и maire",
+      "rules": [
+        "Эти слова звучат одинаково. Артикль [[le]] указывает на мэра. Чтобы различить [[la mer]] и [[la mère]], опирайтесь на смысл фразы."
+      ],
+      "examples": [
+        [
+          "la mer",
+          "море"
+        ],
+        [
+          "la mère",
+          "мать"
+        ],
+        [
+          "le maire",
+          "мэр"
+        ],
+        [
+          "avec vue sur la mer",
+          "с видом на море"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Mer, mère и maire",
+          "text": "Эти слова звучат одинаково. Артикль [[le]] указывает на мэра. Чтобы различить [[la mer]] и [[la mère]], опирайтесь на смысл фразы.",
+          "examples": [
+            [
+              "la [[mer]]",
+              "море"
+            ],
+            [
+              "la [[mère]]",
+              "мать"
+            ],
+            [
+              "le [[maire]]",
+              "мэр"
+            ],
+            [
+              "avec vue sur la [[mer]]",
+              "с видом на море"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Mer, mère и maire",
+              "columns": [
+                {
+                  "label": "Слово"
+                },
+                {
+                  "label": "Род"
+                },
+                {
+                  "label": "Перевод"
+                }
+              ],
+              "rows": [
+                [
+                  "la mer",
+                  "женский",
+                  "море"
+                ],
+                [
+                  "la mère",
+                  "женский",
+                  "мать"
+                ],
+                [
+                  "le maire",
+                  "мужской",
+                  "мэр"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "sounds-practice",
+          "title": "Mer, mère и maire",
+          "instruction": "Выберите слово по смыслу и артиклю.",
+          "items": [
+            {
+              "q": "On se baigne dans la ___.",
+              "answers": [
+                "mer"
+              ],
+              "options": [
+                "mère",
+                "maire",
+                "mer"
+              ]
+            },
+            {
+              "q": "La ___ de cet enfant réserve une chambre.",
+              "answers": [
+                "mère"
+              ],
+              "options": [
+                "mère",
+                "mer",
+                "maire"
+              ]
+            },
+            {
+              "q": "Le ___ du village est à l’hôtel.",
+              "answers": [
+                "maire"
+              ],
+              "options": [
+                "mère",
+                "maire",
+                "mer"
+              ]
+            },
+            {
+              "q": "Je voudrais une chambre avec vue sur la ___.",
+              "answers": [
+                "mer"
+              ],
+              "options": [
+                "maire",
+                "mère",
+                "mer"
+              ]
+            },
+            {
+              "q": "Il voyage avec sa ___.",
+              "answers": [
+                "mère"
+              ],
+              "options": [
+                "mère",
+                "mer",
+                "maire"
+              ]
+            },
+            {
+              "q": "Elle se souvient du ___ de la ville.",
+              "answers": [
+                "maire"
+              ],
+              "options": [
+                "mère",
+                "maire",
+                "mer"
+              ]
+            },
+            {
+              "q": "Nous aimons nager dans la ___.",
+              "answers": [
+                "mer"
+              ],
+              "options": [
+                "mère",
+                "maire",
+                "mer"
+              ]
+            },
+            {
+              "q": "La ___ du bébé prend le petit-déjeuner.",
+              "answers": [
+                "mère"
+              ],
+              "options": [
+                "mère",
+                "maire",
+                "mer"
+              ]
+            },
+            {
+              "q": "Les vacances à la ___ sont relaxantes.",
+              "answers": [
+                "mer"
+              ],
+              "options": [
+                "maire",
+                "mer",
+                "mère"
+              ]
+            },
+            {
+              "q": "Le ___ réserve une chambre pour sa famille.",
+              "answers": [
+                "maire"
+              ],
+              "options": [
+                "mère",
+                "mer",
+                "maire"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duty",
+      "title": "Devoir — быть должным",
+      "rules": [
+        "Согласуйте [[devoir]] с подлежащим. Второй глагол оставьте в начальной форме без предлога."
+      ],
+      "examples": [
+        [
+          "Vous devez prendre la planche.",
+          "Вы должны взять доску."
+        ],
+        [
+          "Je dois réserver une chambre.",
+          "Я должен забронировать номер."
+        ],
+        [
+          "Elle doit prendre la planche.",
+          "Она должна взять доску."
+        ],
+        [
+          "Nous devons réserver deux chambres.",
+          "Мы должны забронировать два номера."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Devoir — быть должным",
+          "text": "Согласуйте [[devoir]] с подлежащим. Второй глагол оставьте в начальной форме без предлога.",
+          "examples": [
+            [
+              "Vous [[devez prendre]] la planche.",
+              "Вы должны взять доску."
+            ],
+            [
+              "Je [[dois réserver]] une chambre.",
+              "Я должен забронировать номер."
+            ],
+            [
+              "Elle [[doit prendre]] la planche.",
+              "Она должна взять доску."
+            ],
+            [
+              "Nous [[devons réserver]] deux chambres.",
+              "Мы должны забронировать два номера."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Devoir — быть должным",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Devoir"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "dois"
+                ],
+                [
+                  "tu",
+                  "dois"
+                ],
+                [
+                  "il, elle, on",
+                  "doit"
+                ],
+                [
+                  "nous",
+                  "devons"
+                ],
+                [
+                  "vous",
+                  "devez"
+                ],
+                [
+                  "ils, elles",
+                  "doivent"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "duty-practice",
+          "title": "Devoir — быть должным",
+          "instruction": "Впишите форму devoir в настоящем времени.",
+          "items": [
+            {
+              "q": "Je ___ (должен) réserver un lit bébé.",
+              "answers": [
+                "dois"
+              ]
+            },
+            {
+              "q": "Tu ___ (должен) prendre la planche.",
+              "answers": [
+                "dois"
+              ]
+            },
+            {
+              "q": "Elle ___ (должна) réserver une chambre double.",
+              "answers": [
+                "doit"
+              ]
+            },
+            {
+              "q": "Nous ___ (должны) monter.",
+              "answers": [
+                "devons"
+              ]
+            },
+            {
+              "q": "Vous ___ (должны) descendre.",
+              "answers": [
+                "devez"
+              ]
+            },
+            {
+              "q": "Ils ___ (должны) prendre la voiture.",
+              "answers": [
+                "doivent"
+              ]
+            },
+            {
+              "q": "On ___ (нужно) réserver le parking.",
+              "answers": [
+                "doit"
+              ]
+            },
+            {
+              "q": "Les enfants ___ (должны) nager.",
+              "answers": [
+                "doivent"
+              ]
+            },
+            {
+              "q": "Il ___ (должен) prendre le vélo.",
+              "answers": [
+                "doit"
+              ]
+            },
+            {
+              "q": "Elles ___ (должны) rester à l’hôtel.",
+              "answers": [
+                "doivent"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "title": "À для цены и расстояния",
+      "rules": [
+        "После être ставьте [[à]] перед ценой или временем в пути. Для цены за ночь добавьте la nuit, для пути пешком — à pied."
+      ],
+      "examples": [
+        [
+          "Les chambres sont à 140 € la nuit.",
+          "Номера стоят 140 евро за ночь."
+        ],
+        [
+          "La mer est à 10 minutes à pied.",
+          "До моря 10 минут пешком."
+        ],
+        [
+          "La chambre est à 140 € la nuit.",
+          "Номер стоит 140 евро за ночь."
+        ],
+        [
+          "Le village est à 10 minutes à pied.",
+          "До деревни 10 минут пешком."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "À для цены и расстояния",
+          "text": "После être ставьте [[à]] перед ценой или временем в пути. Для цены за ночь добавьте la nuit, для пути пешком — à pied.",
+          "examples": [
+            [
+              "Les chambres [[sont à]] 140 € la nuit.",
+              "Номера стоят 140 евро за ночь."
+            ],
+            [
+              "La mer [[est à]] 10 minutes à pied.",
+              "До моря 10 минут пешком."
+            ],
+            [
+              "La chambre [[est à]] 140 € la nuit.",
+              "Номер стоит 140 евро за ночь."
+            ],
+            [
+              "Le village [[est à]] 10 minutes à pied.",
+              "До деревни 10 минут пешком."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "À для цены и расстояния",
+              "columns": [
+                {
+                  "label": "Значение"
+                },
+                {
+                  "label": "Образец"
+                }
+              ],
+              "rows": [
+                [
+                  "Цена",
+                  "être à 140 € la nuit"
+                ],
+                [
+                  "Расстояние",
+                  "être à 10 minutes à pied"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "price-practice",
+          "title": "À для цены и расстояния",
+          "instruction": "Соберите фразу с être à по переводу.",
+          "items": [
+            {
+              "q": "До парковки пять минут пешком.",
+              "pieces": [
+                "Le parking",
+                "est à",
+                "cinq minutes",
+                "à pied."
+              ],
+              "answers": [
+                "Le parking est à cinq minutes à pied."
+              ]
+            },
+            {
+              "q": "Семейный номер стоит 140 евро за ночь.",
+              "pieces": [
+                "La chambre familiale",
+                "est à",
+                "140 €",
+                "la nuit."
+              ],
+              "answers": [
+                "La chambre familiale est à 140 € la nuit."
+              ]
+            },
+            {
+              "q": "До отеля десять минут пешком.",
+              "pieces": [
+                "L’hôtel",
+                "est à",
+                "dix minutes",
+                "à pied."
+              ],
+              "answers": [
+                "L’hôtel est à dix minutes à pied."
+              ]
+            },
+            {
+              "q": "Двухместные номера стоят 140 евро за ночь.",
+              "pieces": [
+                "Les chambres doubles",
+                "sont à",
+                "140 €",
+                "la nuit."
+              ],
+              "answers": [
+                "Les chambres doubles sont à 140 € la nuit."
+              ]
+            },
+            {
+              "q": "До пляжа три минуты пешком.",
+              "pieces": [
+                "La plage",
+                "est à",
+                "trois minutes",
+                "à pied."
+              ],
+              "answers": [
+                "La plage est à trois minutes à pied."
+              ]
+            },
+            {
+              "q": "Завтрак стоит 7,50 евро.",
+              "pieces": [
+                "Le petit-déjeuner",
+                "est",
+                "à",
+                "7,50 €."
+              ],
+              "answers": [
+                "Le petit-déjeuner est à 7,50 €."
+              ]
+            },
+            {
+              "q": "До ресторанов две минуты пешком.",
+              "pieces": [
+                "Les restaurants",
+                "sont à",
+                "deux minutes",
+                "à pied."
+              ],
+              "answers": [
+                "Les restaurants sont à deux minutes à pied."
+              ]
+            },
+            {
+              "q": "До супермаркета десять минут пешком.",
+              "pieces": [
+                "Le supermarché",
+                "est à",
+                "dix minutes",
+                "à pied."
+              ],
+              "answers": [
+                "Le supermarché est à dix minutes à pied."
+              ]
+            },
+            {
+              "q": "Номер с видом на море стоит 140 евро за ночь.",
+              "pieces": [
+                "La chambre",
+                "avec vue sur la mer",
+                "est à",
+                "140 €",
+                "la nuit."
+              ],
+              "answers": [
+                "La chambre avec vue sur la mer est à 140 € la nuit."
+              ]
+            },
+            {
+              "q": "До кемпинга восемнадцать минут пешком.",
+              "pieces": [
+                "Le camping",
+                "est à",
+                "dix-huit minutes",
+                "à pied."
+              ],
+              "answers": [
+                "Le camping est à dix-huit minutes à pied."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rate",
+      "title": "Par в тарифах",
+      "rules": [
+        "Чтобы указать, за какую единицу берут плату, поставьте [[par]] перед существительным без артикля. Повторите par перед каждой единицей."
+      ],
+      "examples": [
+        [
+          "par jour",
+          "в день"
+        ],
+        [
+          "par personne",
+          "на человека"
+        ],
+        [
+          "par jour et par personne",
+          "в день на человека"
+        ],
+        [
+          "C’est 7,50 € par jour et par personne.",
+          "Это 7,50 евро в день на человека."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Par в тарифах",
+          "text": "Чтобы указать, за какую единицу берут плату, поставьте [[par]] перед существительным без артикля. Повторите par перед каждой единицей.",
+          "examples": [
+            [
+              "[[par jour]]",
+              "в день"
+            ],
+            [
+              "[[par personne]]",
+              "на человека"
+            ],
+            [
+              "[[par jour et par personne]]",
+              "в день на человека"
+            ],
+            [
+              "C’est 7,50 € [[par jour et par personne]].",
+              "Это 7,50 евро в день на человека."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Par в тарифах",
+              "columns": [
+                {
+                  "label": "Единица"
+                },
+                {
+                  "label": "Тариф"
+                }
+              ],
+              "rows": [
+                [
+                  "День",
+                  "par jour"
+                ],
+                [
+                  "Человек",
+                  "par personne"
+                ],
+                [
+                  "Ночь",
+                  "par nuit"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "rate-practice",
+          "title": "Par в тарифах",
+          "instruction": "Выберите тариф, который соответствует условию.",
+          "items": [
+            {
+              "q": "Завтрак оплачивается за каждого гостя. C’est 7,50 € ___.",
+              "answers": [
+                "par personne"
+              ],
+              "options": [
+                "par chambre",
+                "par personne"
+              ]
+            },
+            {
+              "q": "Парковка оплачивается за день. C’est 5 € ___.",
+              "answers": [
+                "par jour"
+              ],
+              "options": [
+                "par jour",
+                "par personne"
+              ]
+            },
+            {
+              "q": "Оплата за номер. C’est 140 € ___.",
+              "answers": [
+                "par chambre"
+              ],
+              "options": [
+                "par adulte",
+                "par chambre"
+              ]
+            },
+            {
+              "q": "Цена за одну ночь. C’est 140 € ___.",
+              "answers": [
+                "par nuit"
+              ],
+              "options": [
+                "par nuit",
+                "par enfant"
+              ]
+            },
+            {
+              "q": "Завтрак за день на человека. C’est 7,50 € ___.",
+              "answers": [
+                "par jour et par personne"
+              ],
+              "options": [
+                "par jour et par chambre",
+                "par jour et par personne"
+              ]
+            },
+            {
+              "q": "Тариф для каждого взрослого. C’est 10 € ___.",
+              "answers": [
+                "par adulte"
+              ],
+              "options": [
+                "par adulte",
+                "par enfant"
+              ]
+            },
+            {
+              "q": "Цена за каждого ребёнка. C’est 5 € ___.",
+              "answers": [
+                "par enfant"
+              ],
+              "options": [
+                "par adulte",
+                "par enfant"
+              ]
+            },
+            {
+              "q": "Парковка за каждую машину. C’est 7,50 € ___.",
+              "answers": [
+                "par voiture"
+              ],
+              "options": [
+                "par voiture",
+                "par chambre"
+              ]
+            },
+            {
+              "q": "Тариф за ночь на человека. C’est 23 € ___.",
+              "answers": [
+                "par nuit et par personne"
+              ],
+              "options": [
+                "par nuit et par chambre",
+                "par nuit et par personne"
+              ]
+            },
+            {
+              "q": "Тариф за день на двоих взрослых вместе. C’est 18 € ___.",
+              "answers": [
+                "par jour pour deux adultes"
+              ],
+              "options": [
+                "par jour pour deux adultes",
+                "par jour et par adulte"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infinitive",
+      "title": "Существительное + à + инфинитив",
+      "rules": [
+        "После существительного поставьте [[à]] и начальную форму глагола. Так можно сказать, что можно или нужно сделать с названным предметом."
+      ],
+      "examples": [
+        [
+          "Il y a beaucoup d’activités à faire.",
+          "Есть много занятий, которыми можно заняться."
+        ],
+        [
+          "Il y a des villages traditionnels à visiter.",
+          "Есть традиционные деревни, которые можно посетить."
+        ],
+        [
+          "une chambre à réserver",
+          "номер, который нужно забронировать"
+        ],
+        [
+          "la cuisine locale à goûter",
+          "местная кухня, которую стоит попробовать"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Существительное + à + инфинитив",
+          "text": "После существительного поставьте [[à]] и начальную форму глагола. Так можно сказать, что можно или нужно сделать с названным предметом.",
+          "examples": [
+            [
+              "Il y a beaucoup d’activités [[à faire]].",
+              "Есть много занятий, которыми можно заняться."
+            ],
+            [
+              "Il y a des villages traditionnels [[à visiter]].",
+              "Есть традиционные деревни, которые можно посетить."
+            ],
+            [
+              "une chambre [[à réserver]]",
+              "номер, который нужно забронировать"
+            ],
+            [
+              "la cuisine locale [[à goûter]]",
+              "местная кухня, которую стоит попробовать"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Существительное + à + инфинитив",
+              "columns": [
+                {
+                  "label": "Существительное"
+                },
+                {
+                  "label": "Связка"
+                },
+                {
+                  "label": "Инфинитив"
+                }
+              ],
+              "rows": [
+                [
+                  "des activités",
+                  "à",
+                  "faire"
+                ],
+                [
+                  "des villages",
+                  "à",
+                  "visiter"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "infinitive-practice",
+          "title": "Существительное + à + инфинитив",
+          "instruction": "Выберите продолжение, которое передаёт смысл подсказки.",
+          "items": [
+            {
+              "q": "des villages ___ (которые можно посетить)",
+              "answers": [
+                "à visiter"
+              ],
+              "options": [
+                "à goûter",
+                "visiter",
+                "à visiter"
+              ]
+            },
+            {
+              "q": "une chambre ___ (которую нужно забронировать)",
+              "answers": [
+                "à réserver"
+              ],
+              "options": [
+                "à réserver",
+                "réserver",
+                "à nager"
+              ]
+            },
+            {
+              "q": "des activités ___ (которыми можно заняться)",
+              "answers": [
+                "à faire"
+              ],
+              "options": [
+                "à bronzer",
+                "à faire",
+                "faire"
+              ]
+            },
+            {
+              "q": "des croissants ___ (которые стоит попробовать)",
+              "answers": [
+                "à goûter"
+              ],
+              "options": [
+                "à visiter",
+                "goûter",
+                "à goûter"
+              ]
+            },
+            {
+              "q": "une planche ___ (которую нужно взять)",
+              "answers": [
+                "à prendre"
+              ],
+              "options": [
+                "à prendre",
+                "prendre",
+                "à réserver"
+              ]
+            },
+            {
+              "q": "une ville ___ (которую стоит посетить)",
+              "answers": [
+                "à visiter"
+              ],
+              "options": [
+                "visiter",
+                "à visiter",
+                "à skier"
+              ]
+            },
+            {
+              "q": "deux chambres doubles ___ (которые нужно забронировать)",
+              "answers": [
+                "à réserver"
+              ],
+              "options": [
+                "à bronzer",
+                "réserver",
+                "à réserver"
+              ]
+            },
+            {
+              "q": "une phrase ___ (которую нужно переформулировать)",
+              "answers": [
+                "à reformuler"
+              ],
+              "options": [
+                "à reformuler",
+                "reformuler",
+                "à goûter"
+              ]
+            },
+            {
+              "q": "la cuisine locale ___ (которую стоит попробовать)",
+              "answers": [
+                "à goûter"
+              ],
+              "options": [
+                "à visiter",
+                "à goûter",
+                "goûter"
+              ]
+            },
+            {
+              "q": "un vélo ___ (который нужно взять)",
+              "answers": [
+                "à prendre"
+              ],
+              "options": [
+                "prendre",
+                "à faire",
+                "à prendre"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "title": "Faire со спортивными занятиями",
+      "rules": [
+        "После [[faire]] перед названием занятия мужского рода ставьте [[du]], женского — [[de la]]. О лыжах также можно сказать одним глаголом skier."
+      ],
+      "examples": [
+        [
+          "faire du surf",
+          "заниматься сёрфингом"
+        ],
+        [
+          "faire du ski",
+          "кататься на лыжах"
+        ],
+        [
+          "faire de la randonnée",
+          "ходить в пеший поход"
+        ],
+        [
+          "J’aime faire de la randonnée.",
+          "Я люблю ходить в пешие походы."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Faire со спортивными занятиями",
+          "text": "После [[faire]] перед названием занятия мужского рода ставьте [[du]], женского — [[de la]]. О лыжах также можно сказать одним глаголом skier.",
+          "examples": [
+            [
+              "[[faire du]] surf",
+              "заниматься сёрфингом"
+            ],
+            [
+              "[[faire du]] ski",
+              "кататься на лыжах"
+            ],
+            [
+              "[[faire de la]] randonnée",
+              "ходить в пеший поход"
+            ],
+            [
+              "J’aime [[faire de la]] randonnée.",
+              "Я люблю ходить в пешие походы."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Faire со спортивными занятиями",
+              "columns": [
+                {
+                  "label": "Занятие"
+                },
+                {
+                  "label": "Сочетание"
+                }
+              ],
+              "rows": [
+                [
+                  "le surf",
+                  "faire du surf"
+                ],
+                [
+                  "le ski",
+                  "faire du ski"
+                ],
+                [
+                  "la randonnée",
+                  "faire de la randonnée"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "sports-practice",
+          "title": "Faire со спортивными занятиями",
+          "instruction": "Соберите фразу с faire по переводу.",
+          "items": [
+            {
+              "q": "Я люблю заниматься сёрфингом.",
+              "pieces": [
+                "J’aime",
+                "faire",
+                "du",
+                "surf."
+              ],
+              "answers": [
+                "J’aime faire du surf."
+              ]
+            },
+            {
+              "q": "Зимой можно кататься на лыжах.",
+              "pieces": [
+                "En hiver,",
+                "on peut",
+                "faire",
+                "du ski."
+              ],
+              "answers": [
+                "En hiver, on peut faire du ski."
+              ]
+            },
+            {
+              "q": "Вы любите ходить в пешие походы?",
+              "pieces": [
+                "Vous aimez",
+                "faire",
+                "de la",
+                "randonnée ?"
+              ],
+              "answers": [
+                "Vous aimez faire de la randonnée ?"
+              ]
+            },
+            {
+              "q": "На море я предпочитаю заниматься сёрфингом.",
+              "pieces": [
+                "À la mer,",
+                "je préfère",
+                "faire",
+                "du surf."
+              ],
+              "answers": [
+                "À la mer, je préfère faire du surf."
+              ]
+            },
+            {
+              "q": "В горах она любит кататься на лыжах.",
+              "pieces": [
+                "À la montagne,",
+                "elle aime",
+                "faire",
+                "du ski."
+              ],
+              "answers": [
+                "À la montagne, elle aime faire du ski."
+              ]
+            },
+            {
+              "q": "Летом мы любим ходить в пешие походы.",
+              "pieces": [
+                "En été,",
+                "nous aimons",
+                "faire",
+                "de la randonnée."
+              ],
+              "answers": [
+                "En été, nous aimons faire de la randonnée."
+              ]
+            },
+            {
+              "q": "В Биаррице можно заниматься сёрфингом.",
+              "pieces": [
+                "À Biarritz,",
+                "on peut",
+                "faire",
+                "du surf."
+              ],
+              "answers": [
+                "À Biarritz, on peut faire du surf."
+              ]
+            },
+            {
+              "q": "В январе я хотел бы кататься на лыжах.",
+              "pieces": [
+                "En janvier,",
+                "je voudrais",
+                "faire",
+                "du ski."
+              ],
+              "answers": [
+                "En janvier, je voudrais faire du ski."
+              ]
+            },
+            {
+              "q": "Вы предпочитаете ходить в пешие походы или кататься на лыжах?",
+              "pieces": [
+                "Vous préférez",
+                "faire de la randonnée",
+                "ou",
+                "faire du ski ?"
+              ],
+              "answers": [
+                "Vous préférez faire de la randonnée ou faire du ski ?"
+              ]
+            },
+            {
+              "q": "Дети любят заниматься сёрфингом.",
+              "pieces": [
+                "Les enfants",
+                "aiment",
+                "faire",
+                "du surf."
+              ],
+              "answers": [
+                "Les enfants aiment faire du surf."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "hotel",
+      "title": "Условия проживания",
+      "instruction": "Выберите перевод каждого выражения из описания отеля.",
+      "items": [
+        {
+          "q": "une chambre avec vue sur rue",
+          "answers": [
+            "номер с видом на улицу"
+          ],
+          "options": [
+            "номер с видом на море",
+            "семейный номер",
+            "номер с видом на улицу"
+          ]
+        },
+        {
+          "q": "le petit-déjeuner compris",
+          "answers": [
+            "завтрак включён"
+          ],
+          "options": [
+            "завтрак включён",
+            "завтрак не включён",
+            "завтрак на двоих"
+          ]
+        },
+        {
+          "q": "un parking public",
+          "answers": [
+            "общественная парковка"
+          ],
+          "options": [
+            "парковка рядом с отелем",
+            "общественная парковка",
+            "частная парковка"
+          ]
+        },
+        {
+          "q": "à 10 minutes à pied",
+          "answers": [
+            "в 10 минутах пешком"
+          ],
+          "options": [
+            "в 10 минутах на машине",
+            "в 10 минутах на велосипеде",
+            "в 10 минутах пешком"
+          ]
+        },
+        {
+          "q": "par jour et par personne",
+          "answers": [
+            "в день на человека"
+          ],
+          "options": [
+            "в день на человека",
+            "за ночь за номер",
+            "за всё пребывание"
+          ]
+        },
+        {
+          "q": "tout le séjour",
+          "answers": [
+            "всё время пребывания"
+          ],
+          "options": [
+            "день заезда",
+            "всё время пребывания",
+            "дата выезда"
+          ]
+        },
+        {
+          "q": "les animaux acceptés",
+          "answers": [
+            "можно с животными"
+          ],
+          "options": [
+            "только с небольшими животными",
+            "без животных",
+            "можно с животными"
+          ]
+        },
+        {
+          "q": "un lit double",
+          "answers": [
+            "двуспальная кровать"
+          ],
+          "options": [
+            "двуспальная кровать",
+            "двухместный номер",
+            "детская кровать"
+          ]
+        },
+        {
+          "q": "À quel nom, s’il vous plaît ?",
+          "answers": [
+            "На чьё имя, пожалуйста?"
+          ],
+          "options": [
+            "На сколько человек?",
+            "На чьё имя, пожалуйста?",
+            "На какие даты?"
+          ]
+        },
+        {
+          "q": "près de l’hôtel",
+          "answers": [
+            "рядом с отелем"
+          ],
+          "options": [
+            "в отеле",
+            "рядом с морем",
+            "рядом с отелем"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holiday",
+      "title": "На море и в горах",
+      "instruction": "Впишите выражение по подсказке или выберите подходящий вариант.",
+      "items": [
+        {
+          "q": "À la plage, on peut ___ (загорать) au soleil et ___ (купаться) dans la mer. Запишите через запятую.",
+          "answers": [
+            "bronzer, se baigner"
+          ]
+        },
+        {
+          "q": "Dans les montagnes, j’aime ___ (ходить в пеший поход, faire).",
+          "answers": [
+            "faire de la randonnée",
+            "faire des randonnées",
+            "faire une randonnée"
+          ]
+        },
+        {
+          "q": "Je préfère une chambre avec ___ (видом на море), même si c’est plus cher.",
+          "answers": [
+            "vue sur la mer",
+            "vue sur mer",
+            "une vue sur la mer",
+            "une vue sur mer"
+          ]
+        },
+        {
+          "q": "Le petit-déjeuner n’est pas ___ (включён), c’est 7,50 € par personne.",
+          "answers": [
+            "compris",
+            "inclus"
+          ]
+        },
+        {
+          "q": "Il y a beaucoup de restaurants pour ___ (попробовать местную кухню, goûter).",
+          "answers": [
+            "goûter la cuisine locale",
+            "goûter à la cuisine locale"
+          ]
+        },
+        {
+          "q": "Est-ce que l’hôtel a un ___ (частная парковка) pour notre voiture ?",
+          "answers": [
+            "parking privé"
+          ]
+        },
+        {
+          "q": "Вы хотите заниматься сёрфингом. Что нужно взять?",
+          "answers": [
+            "la planche"
+          ],
+          "options": [
+            "le lit bébé",
+            "la voiture",
+            "la planche"
+          ]
+        },
+        {
+          "q": "Вы спускаетесь с горы. Какой глагол подходит?",
+          "answers": [
+            "descendre"
+          ],
+          "options": [
+            "descendre",
+            "monter",
+            "bronzer"
+          ]
+        },
+        {
+          "q": "В объявлении сказано «à l’ouest». Где отель?",
+          "answers": [
+            "на западе"
+          ],
+          "options": [
+            "на севере",
+            "на западе",
+            "на востоке"
+          ]
+        },
+        {
+          "q": "Вы едете с малышом. Что попросить в номер?",
+          "answers": [
+            "un lit bébé"
+          ],
+          "options": [
+            "un parking privé",
+            "une planche",
+            "un lit bébé"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "title": "Звонок в гостиницу",
+      "instruction": "Переведите реплики на французский, собрав их из фрагментов.",
+      "items": [
+        {
+          "q": "Я хотел бы забронировать семейный номер.",
+          "pieces": [
+            "Je voudrais",
+            "réserver",
+            "une chambre",
+            "familiale."
+          ],
+          "answers": [
+            "Je voudrais réserver une chambre familiale."
+          ]
+        },
+        {
+          "q": "На сколько человек?",
+          "pieces": [
+            "C’est",
+            "pour",
+            "combien",
+            "de personnes ?"
+          ],
+          "answers": [
+            "C’est pour combien de personnes ?"
+          ]
+        },
+        {
+          "q": "На двоих взрослых и одного ребёнка.",
+          "pieces": [
+            "C’est pour",
+            "deux adultes",
+            "et",
+            "un enfant."
+          ],
+          "answers": [
+            "C’est pour deux adultes et un enfant."
+          ]
+        },
+        {
+          "q": "Сколько стоит одноместный номер?",
+          "pieces": [
+            "Combien",
+            "coûte",
+            "la chambre",
+            "simple ?"
+          ],
+          "answers": [
+            "Combien coûte la chambre simple ?"
+          ]
+        },
+        {
+          "q": "Номер стоит 140 евро за ночь.",
+          "pieces": [
+            "La chambre",
+            "est à",
+            "140 €",
+            "la nuit."
+          ],
+          "answers": [
+            "La chambre est à 140 € la nuit."
+          ]
+        },
+        {
+          "q": "Я предпочитаю номер с видом на улицу.",
+          "pieces": [
+            "Je préfère",
+            "une chambre",
+            "avec vue",
+            "sur rue."
+          ],
+          "answers": [
+            "Je préfère une chambre avec vue sur rue."
+          ]
+        },
+        {
+          "q": "Рядом с отелем есть общественная парковка.",
+          "pieces": [
+            "Il y a",
+            "un parking public",
+            "à côté",
+            "de l’hôtel."
+          ],
+          "answers": [
+            "Il y a un parking public à côté de l’hôtel."
+          ]
+        },
+        {
+          "q": "Небольшие животные разрешены.",
+          "pieces": [
+            "Les petits",
+            "animaux",
+            "sont",
+            "acceptés."
+          ],
+          "answers": [
+            "Les petits animaux sont acceptés."
+          ]
+        },
+        {
+          "q": "На какие даты вы хотите забронировать номер?",
+          "pieces": [
+            "À quelles dates",
+            "voulez-vous",
+            "réserver",
+            "une chambre ?"
+          ],
+          "answers": [
+            "À quelles dates voulez-vous réserver une chambre ?"
+          ]
+        },
+        {
+          "q": "Море в десяти минутах ходьбы.",
+          "pieces": [
+            "La mer",
+            "est à",
+            "dix minutes",
+            "à pied."
+          ],
+          "answers": [
+            "La mer est à dix minutes à pied."
+          ]
+        }
+      ]
+    }
+  ],
+  "warmup": {
+    "title": "Разминка",
+    "instruction": "Выполните 7 заданий за 3–5 минут. Выберите вариант, впишите форму, переведите выражения и соберите фразу.",
+    "items": [
+      {
+        "q": "À la campagne, c’est plus calme ___ la ville.",
+        "answers": [
+          "qu’à"
+        ],
+        "options": [
+          "que à",
+          "qu’à"
+        ]
+      },
+      {
+        "q": "La cuisine est ___ au Bistrot de la mer que chez Albert.",
+        "answers": [
+          "meilleure"
+        ],
+        "options": [
+          "meilleure",
+          "plus bonne"
+        ]
+      },
+      {
+        "q": "Je ne me ___ (помню, se souvenir) pas de son prénom.",
+        "answers": [
+          "souviens"
+        ]
+      },
+      {
+        "q": "С 1 по 3 января",
+        "answers": [
+          "du premier au trois janvier"
+        ],
+        "options": [
+          "du premier au trois janvier",
+          "du premier au troisième janvier"
+        ]
+      },
+      {
+        "q": "Переведите с неопределённым артиклем «номер с видом на море».",
+        "pieces": [
+          "une",
+          "chambre",
+          "avec",
+          "vue",
+          "sur",
+          "la",
+          "mer"
+        ],
+        "answers": [
+          "une chambre avec vue sur la mer",
+          "une chambre avec vue sur mer",
+          "une chambre vue mer",
+          "une chambre donnant sur la mer"
+        ]
+      },
+      {
+        "q": "Переведите с goûter «попробовать местную кухню».",
+        "answers": [
+          "goûter la cuisine locale",
+          "goûter à la cuisine locale"
+        ]
+      },
+      {
+        "q": "Завтрак не включён.",
+        "pieces": [
+          "Le",
+          "petit-déjeuner",
+          "n’est",
+          "pas",
+          "compris."
+        ],
+        "answers": [
+          "Le petit-déjeuner n’est pas compris."
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "Диалог с сотрудником отеля",
+    "instruction": "Напишите по-французски диалог о бронировании номера из 6–8 реплик и пришлите его преподавателю на проверку.",
+    "prompts": [
+      "Укажите даты заезда и выезда.",
+      "Скажите, сколько будет гостей и какой номер вам нужен.",
+      "Уточните цену за ночь и узнайте, включён ли завтрак.",
+      "Спросите о парковке или о размещении с животными."
+    ]
+  },
+  "final": {
+    "title": "Семейный отдых в Биаррице",
+    "paragraphs": [
+      "Je voudrais {{0}} une chambre à Biarritz {{1}} 18 {{2}} 23 août. Nous sommes deux adultes et un bébé. Je préfère une chambre {{3}} avec un lit double et un lit {{4}}. La chambre avec vue {{5}} la mer est plus chère {{6}} la chambre avec vue sur rue, mais elle est aussi plus {{7}}.",
+      "La chambre est {{8}} 140 € la nuit. Le petit-déjeuner n’est pas {{9}}. Il coûte 7,50 € par jour et {{10}} personne. Il y a un parking privé à côté {{11}} l’hôtel. La plage est à dix minutes {{12}} pied.",
+      "Je {{13}} souviens très bien de nos vacances à la montagne. Cette année, je préfère la mer. J’aime faire {{14}} surf et je {{15}} prendre ma planche. Ma femme préfère faire {{16}} randonnée. Il y a des villages traditionnels {{17}} visiter. Nous aimons aussi {{18}} la cuisine locale. Ici, les croissants sont {{19}} que les croissants du supermarché !"
+    ],
+    "gaps": [
+      {
+        "answer": "réserver",
+        "options": [
+          "nager",
+          "bronzer",
+          "réserver"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "du",
+          "au",
+          "de"
+        ]
+      },
+      {
+        "answer": "au",
+        "options": [
+          "à",
+          "au",
+          "du"
+        ]
+      },
+      {
+        "answer": "familiale",
+        "options": [
+          "familiales",
+          "familiale",
+          "familial"
+        ]
+      },
+      {
+        "answer": "bébé",
+        "options": [
+          "mer",
+          "rue",
+          "bébé"
+        ]
+      },
+      {
+        "answer": "sur",
+        "options": [
+          "sur",
+          "à",
+          "par"
+        ]
+      },
+      {
+        "answer": "que",
+        "options": [
+          "qu’",
+          "de",
+          "que"
+        ]
+      },
+      {
+        "answer": "grande",
+        "options": [
+          "grand",
+          "grands",
+          "grande"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "par",
+          "du"
+        ]
+      },
+      {
+        "answer": "compris",
+        "options": [
+          "comprises",
+          "compris",
+          "comprise"
+        ]
+      },
+      {
+        "answer": "par",
+        "options": [
+          "à",
+          "par",
+          "du"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "du",
+          "des",
+          "de"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "en",
+          "sur"
+        ]
+      },
+      {
+        "answer": "me",
+        "options": [
+          "te",
+          "se",
+          "me"
+        ]
+      },
+      {
+        "answer": "du",
+        "options": [
+          "de la",
+          "des",
+          "du"
+        ]
+      },
+      {
+        "answer": "dois",
+        "options": [
+          "dois",
+          "doit",
+          "devez"
+        ]
+      },
+      {
+        "answer": "de la",
+        "options": [
+          "de le",
+          "de la",
+          "du"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "du",
+          "à",
+          "par"
+        ]
+      },
+      {
+        "answer": "goûter",
+        "options": [
+          "monter",
+          "bronzer",
+          "goûter"
+        ]
+      },
+      {
+        "answer": "meilleurs",
+        "options": [
+          "meilleurs",
+          "meilleures",
+          "meilleur"
+        ]
+      }
+    ]
+  }
+}

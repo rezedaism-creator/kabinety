@@ -1,0 +1,2936 @@
+{
+  "id": "l20261217",
+  "sortDate": "2026-12-17",
+  "date": "17 декабря",
+  "art": "house",
+  "title": "Родители и подростки",
+  "subtitle": "Вы потренируетесь говорить о доверии и конфликтах в семье и заменять дополнения местоимениями.",
+  "book": "Mon alter ego 3 · Dossier 4 · Leçon 2 · с. 82–87",
+  "vocab": [
+    [
+      "une émission",
+      "передача (радио- или телепередача)"
+    ],
+    [
+      "l’adolescence (f)",
+      "подростковый возраст"
+    ],
+    [
+      "un(e) ado / un(e) adolescent(e)",
+      "подросток"
+    ],
+    [
+      "se libérer de l’autorité des parents",
+      "освободиться от родительского авторитета"
+    ],
+    [
+      "s’engager dans des relations amicales ou amoureuses",
+      "погружаться в дружеские или любовные отношения, отдаваться им"
+    ],
+    [
+      "donner un sens à sa vie",
+      "придать смысл своей жизни"
+    ],
+    [
+      "se sentir désorienté(e)",
+      "чувствовать себя дезориентированным, растерянным"
+    ],
+    [
+      "ne pas se sentir à sa place",
+      "чувствовать себя не на своём месте"
+    ],
+    [
+      "s’interroger sur son identité, son image, son corps",
+      "задаваться вопросами о своей личности, образе, теле"
+    ],
+    [
+      "en tant que parents / grands-parents",
+      "в качестве / будучи родителями, бабушками и дедушками"
+    ],
+    [
+      "accompagner son ado",
+      "поддерживать, сопровождать своего подростка"
+    ],
+    [
+      "traverser des crises",
+      "проходить через кризисы"
+    ],
+    [
+      "surmonter les incompréhensions / les difficultés",
+      "преодолевать недопонимание / трудности"
+    ],
+    [
+      "résoudre les conflits",
+      "решать конфликты"
+    ],
+    [
+      "un comportement",
+      "поведение"
+    ],
+    [
+      "dépasser quelqu’un (des comportements qui nous dépassent)",
+      "выходить за рамки понимания, быть выше чьих-то сил"
+    ],
+    [
+      "des relations tendues",
+      "напряжённые отношения"
+    ],
+    [
+      "se mettre d’accord (sur)",
+      "договориться (о чём-то)"
+    ],
+    [
+      "se fier à qqn / faire confiance à qqn",
+      "доверять кому-то"
+    ],
+    [
+      "se méfier de qqn",
+      "не доверять кому-то, остерегаться кого-то"
+    ],
+    [
+      "se confier à qqn",
+      "довериться кому-то, поделиться сокровенным"
+    ],
+    [
+      "ne pas s’entendre (avec qqn)",
+      "не ладить (с кем-то)"
+    ],
+    [
+      "se disputer / une dispute",
+      "ссориться / ссора"
+    ],
+    [
+      "discuter / communiquer / dialoguer",
+      "обсуждать / общаться / вести диалог"
+    ],
+    [
+      "établir / rétablir",
+      "установить / восстановить"
+    ],
+    [
+      "ça se passe (très) bien / mal entre nous",
+      "у нас всё складывается (очень) хорошо / плохо"
+    ],
+    [
+      "être sur la même longueur d’onde",
+      "быть на одной волне"
+    ],
+    [
+      "être dans l’opposition / s’opposer à qqn",
+      "быть в оппозиции / противостоять, противоречить кому-то"
+    ],
+    [
+      "être mal à l’aise (avec qqn / en + предмет / à + инф.)",
+      "чувствовать себя неловко, некомфортно"
+    ],
+    [
+      "mettre qqn mal à l’aise",
+      "ставить кого-то в неловкое положение"
+    ],
+    [
+      "avoir des tabous",
+      "иметь запретные темы"
+    ],
+    [
+      "être enfant unique / fille unique",
+      "быть единственным ребёнком / единственной дочерью"
+    ],
+    [
+      "un(e) camarade de classe",
+      "одноклассник / одноклассница"
+    ],
+    [
+      "ma compagne / mon compagnon",
+      "моя спутница жизни (гражданская жена) / мой спутник жизни"
+    ],
+    [
+      "mentir — un mensonge",
+      "лгать — ложь"
+    ],
+    [
+      "punir — une punition",
+      "наказывать — наказание"
+    ],
+    [
+      "frustrer — une frustration",
+      "фрустрировать, расстраивать — фрустрация, разочарование"
+    ],
+    [
+      "être tendu — une tension",
+      "быть напряжённым — напряжение, напряжённость"
+    ],
+    [
+      "témoigner — un témoignage",
+      "делиться опытом, свидетельствовать — свидетельство, рассказ о личном опыте"
+    ],
+    [
+      "un extrait",
+      "отрывок"
+    ],
+    [
+      "un psy / un psychiatre / un pédopsychiatre",
+      "психолог, психиатр / детский психиатр"
+    ],
+    [
+      "être coopératif / coopérative",
+      "быть готовым к сотрудничеству, идти на контакт"
+    ],
+    [
+      "ranger sa chambre / mettre la table",
+      "убираться в комнате / накрывать на стол"
+    ],
+    [
+      "épuiser (ça m’épuisait)",
+      "выматывать, изнурять (это меня выматывало)"
+    ],
+    [
+      "établir certaines règles / respecter les règles (les horaires)",
+      "установить определённые правила / соблюдать правила (расписание)"
+    ],
+    [
+      "la communication est fluide",
+      "общение идёт легко, плавно"
+    ],
+    [
+      "manifester son mal-être",
+      "проявлять внутреннее неблагополучие, плохое эмоциональное состояние"
+    ],
+    [
+      "se montrer compréhensif / compréhensive",
+      "проявлять понимание"
+    ],
+    [
+      "rester à l’écoute de son enfant",
+      "прислушиваться к своему ребёнку, быть готовым выслушать"
+    ],
+    [
+      "gérer une situation",
+      "справляться с ситуацией"
+    ],
+    [
+      "alerter sur quelque chose",
+      "бить тревогу, предупреждать о чём-то"
+    ],
+    [
+      "des résultats qui baissent",
+      "падающая успеваемость, снижающиеся оценки"
+    ],
+    [
+      "aborder le sujet",
+      "затрагивать тему"
+    ],
+    [
+      "emmener voir un psy",
+      "отвести к психологу / психиатру"
+    ],
+    [
+      "ça va s’arranger",
+      "всё наладится"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Подростковый возраст и кризисы",
+      "size": 16
+    },
+    {
+      "title": "Отношения и доверие",
+      "size": 18
+    },
+    {
+      "title": "От глагола к существительному",
+      "size": 5
+    },
+    {
+      "title": "Рассказы родителей и комментарий психиатра",
+      "size": 16
+    }
+  ],
+  "notes": [
+    [
+      "Grand bien vous fasse !",
+      "«На здоровье! / Пусть вам это пойдёт на пользу!» (название передачи; глагол faire в subjonctif)"
+    ],
+    [
+      "le sens (≠ le sentiment)",
+      "смысл (≠ чувство): donner un sens à sa vie — придать смысл своей жизни"
+    ],
+    [
+      "en tant que",
+      "в качестве, будучи (не «в то время как» — это tandis que)"
+    ],
+    [
+      "une attitude (≠ une habitude)",
+      "отношение, манера поведения (≠ привычка)"
+    ],
+    [
+      "une onde (≠ une vague)",
+      "физическая волна, радиоволна (как в micro-ondes; ≠ морская волна): être sur la même longueur d’onde"
+    ],
+    [
+      "se renfermer",
+      "замыкаться в себе, закрываться от других"
+    ],
+    [
+      "crier / un cri (≠ créer / une création)",
+      "кричать / крик (≠ создавать / создание)"
+    ],
+    [
+      "menacer / une menace",
+      "угрожать / угроза"
+    ],
+    [
+      "se désintéresser de qqn / qqch",
+      "потерять интерес к кому-то / чему-то (в отличие от s’intéresser à)"
+    ],
+    [
+      "baisser (les résultats baissent)",
+      "снижаться, падать (оценки падают)"
+    ]
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "formation",
+      "title": "Слова одной семьи",
+      "instruction": "Напишите соответствующий глагол в инфинитиве или существительное с неопределённым артиклем.",
+      "items": [
+        {
+          "q": "mentir",
+          "answers": [
+            "un mensonge"
+          ]
+        },
+        {
+          "q": "une punition",
+          "answers": [
+            "punir"
+          ]
+        },
+        {
+          "q": "crier",
+          "answers": [
+            "un cri"
+          ]
+        },
+        {
+          "q": "une menace",
+          "answers": [
+            "menacer"
+          ]
+        },
+        {
+          "q": "frustrer",
+          "answers": [
+            "une frustration"
+          ]
+        },
+        {
+          "q": "être tendu",
+          "answers": [
+            "une tension"
+          ]
+        },
+        {
+          "q": "témoigner",
+          "answers": [
+            "un témoignage"
+          ]
+        },
+        {
+          "q": "se disputer",
+          "answers": [
+            "une dispute"
+          ]
+        },
+        {
+          "q": "un mensonge",
+          "answers": [
+            "mentir"
+          ]
+        },
+        {
+          "q": "un témoignage",
+          "answers": [
+            "témoigner"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expressions",
+      "title": "Разговор в семье",
+      "instruction": "Впишите выражение целиком. Используйте слова être, se renfermer, établir, alerter, surmonter, se méfier, se sentir, résoudre, mettre и rester.",
+      "items": [
+        {
+          "q": "Avec ma meilleure amie, nous nous comprenons sans parler : nous ___ (на одной волне).",
+          "answers": [
+            "sommes sur la même longueur d’onde"
+          ]
+        },
+        {
+          "q": "Quand ses parents abordent le sujet du collège, Tom ___ (замыкается в себе) et refuse de parler.",
+          "answers": [
+            "se renferme"
+          ]
+        },
+        {
+          "q": "Pour retrouver le calme, la mère et la fille ont décidé d’___ (установить определённые правила).",
+          "answers": [
+            "établir certaines règles"
+          ]
+        },
+        {
+          "q": "Les professeurs ont dû ___ (предупредить родителей) parce que les résultats scolaires baissaient.",
+          "answers": [
+            "alerter les parents"
+          ]
+        },
+        {
+          "q": "Il est important de dialoguer pour ___ (вместе преодолевать кризисы подросткового возраста).",
+          "answers": [
+            "surmonter ensemble les crises de l’adolescence",
+            "surmonter les crises de l’adolescence ensemble"
+          ]
+        },
+        {
+          "q": "Je ne connais pas bien cette personne, donc je ___ (немного её остерегаюсь).",
+          "answers": [
+            "me méfie un peu d’elle"
+          ]
+        },
+        {
+          "q": "Dans un groupe que je ne connais pas, je ___ (иногда чувствую себя неловко).",
+          "answers": [
+            "me sens parfois mal à l’aise",
+            "me sens quelquefois mal à l’aise"
+          ]
+        },
+        {
+          "q": "Le dialogue nous aide à ___ (решать конфликты).",
+          "answers": [
+            "résoudre les conflits",
+            "résoudre des conflits"
+          ]
+        },
+        {
+          "q": "Avant de discuter, nous devons ___ (накрыть на стол).",
+          "answers": [
+            "mettre la table"
+          ]
+        },
+        {
+          "q": "En tant que parents, nous voulons ___ (быть готовыми выслушать нашего ребёнка).",
+          "answers": [
+            "rester à l’écoute de notre enfant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traduire",
+      "title": "Как сказать по-французски",
+      "instruction": "Переведите фразы с опорой на выражения урока. Там, где даны фрагменты, соберите из них перевод.",
+      "items": [
+        {
+          "q": "У нас с подругой всё складывается очень хорошо, мы никогда не ссоримся. Начните с Ça se passe и используйте nous.",
+          "answers": [
+            "Ça se passe très bien entre mon amie et moi, nous ne nous disputons jamais.",
+            "Ça se passe très bien entre mon amie et moi et nous ne nous disputons jamais.",
+            "Ça se passe très bien avec mon amie, nous ne nous disputons jamais."
+          ]
+        },
+        {
+          "q": "В качестве родителей важно оставаться готовыми выслушать своего подростка. Начните с En tant que parents, il est important…",
+          "answers": [
+            "En tant que parents, il est important de rester à l’écoute de son adolescent.",
+            "En tant que parents, il est important de rester à l’écoute de son ado.",
+            "En tant que parents, il est important de rester à l’écoute de son adolescente.",
+            "En tant que parents, il est important de rester à l’écoute de notre ado.",
+            "En tant que parents, il est important de rester à l’écoute de notre adolescent.",
+            "En tant que parents, il est important de rester à l’écoute de notre adolescente."
+          ]
+        },
+        {
+          "q": "Она придала смысл своей жизни и чувствует себя независимой.",
+          "answers": [
+            "Elle a donné un sens à sa vie et elle se sent indépendante.",
+            "Elle a donné un sens à sa vie et se sent indépendante."
+          ]
+        },
+        {
+          "q": "Он решил отвести сына к психологу, потому что его оценки падают. Используйте emmener и psy.",
+          "answers": [
+            "Il a décidé d’emmener son fils voir un psy parce que ses résultats baissent.",
+            "Il a décidé d’emmener son fils chez un psy parce que ses résultats baissent.",
+            "Il a décidé d’emmener son fils voir un psy car ses résultats baissent.",
+            "Il a décidé d’emmener son fils chez un psy car ses résultats baissent."
+          ]
+        },
+        {
+          "q": "У нас напряжённые отношения.",
+          "answers": [
+            "Nous avons des relations tendues."
+          ],
+          "pieces": [
+            "Nous avons",
+            "des relations",
+            "tendues."
+          ]
+        },
+        {
+          "q": "Она не чувствует себя на своём месте.",
+          "answers": [
+            "Elle ne se sent pas à sa place."
+          ],
+          "pieces": [
+            "Elle",
+            "ne se sent pas",
+            "à sa place."
+          ]
+        },
+        {
+          "q": "Его родители проявляют понимание.",
+          "answers": [
+            "Ses parents se montrent compréhensifs."
+          ],
+          "pieces": [
+            "Ses parents",
+            "se montrent",
+            "compréhensifs."
+          ]
+        },
+        {
+          "q": "Моя дочь готова идти на контакт.",
+          "answers": [
+            "Ma fille est coopérative."
+          ],
+          "pieces": [
+            "Ma fille",
+            "est",
+            "coopérative."
+          ]
+        },
+        {
+          "q": "Мы договорились о расписании.",
+          "answers": [
+            "Nous nous sommes mis d’accord sur les horaires.",
+            "Nous nous sommes mises d’accord sur les horaires."
+          ],
+          "pieces": [
+            "Nous",
+            "nous sommes",
+            "mis d’accord",
+            "sur les horaires."
+          ]
+        },
+        {
+          "q": "Я хочу затронуть эту тему.",
+          "answers": [
+            "Je veux aborder ce sujet."
+          ],
+          "pieces": [
+            "Je veux",
+            "aborder",
+            "ce sujet."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situations",
+      "title": "Что происходит в семье?",
+      "instruction": "Выберите выражение, которое точнее всего передаёт ситуацию.",
+      "items": [
+        {
+          "q": "Подросток растерян и не понимает, как поступить.",
+          "answers": [
+            "Il se sent désorienté."
+          ],
+          "options": [
+            "Il est coopératif.",
+            "Il se sent désorienté.",
+            "Il est enfant unique."
+          ]
+        },
+        {
+          "q": "Родители и дочь без труда обсуждают любые вопросы.",
+          "answers": [
+            "La communication est fluide."
+          ],
+          "options": [
+            "Ils ont des tabous.",
+            "La communication est fluide.",
+            "Ils ne s’entendent pas."
+          ]
+        },
+        {
+          "q": "Сын делится с отцом сокровенным.",
+          "answers": [
+            "Il se confie à lui."
+          ],
+          "options": [
+            "Il se méfie de lui.",
+            "Il s’oppose à lui.",
+            "Il se confie à lui."
+          ]
+        },
+        {
+          "q": "Мать говорит, что ссоры отнимали у неё все силы.",
+          "answers": [
+            "Ça m’épuisait."
+          ],
+          "options": [
+            "Ça va s’arranger.",
+            "Ça se passe bien.",
+            "Ça m’épuisait."
+          ]
+        },
+        {
+          "q": "У ребёнка нет братьев и сестёр.",
+          "answers": [
+            "Il est enfant unique."
+          ],
+          "options": [
+            "Il est enfant unique.",
+            "Il est dans l’opposition.",
+            "Il est mal à l’aise."
+          ]
+        },
+        {
+          "q": "В передаче звучит личная история отца.",
+          "answers": [
+            "un témoignage"
+          ],
+          "options": [
+            "une punition",
+            "un témoignage",
+            "une menace"
+          ]
+        },
+        {
+          "q": "Оценки стали хуже.",
+          "answers": [
+            "Ses résultats baissent."
+          ],
+          "options": [
+            "Ses résultats baissent.",
+            "Il respecte les horaires.",
+            "Il range sa chambre."
+          ]
+        },
+        {
+          "q": "Отец уверен, что всё наладится.",
+          "answers": [
+            "Ça va s’arranger."
+          ],
+          "options": [
+            "Ça nous dépasse.",
+            "Ça se passe mal.",
+            "Ça va s’arranger."
+          ]
+        },
+        {
+          "q": "Дочь хочет стать свободнее от власти родителей.",
+          "answers": [
+            "se libérer de l’autorité des parents"
+          ],
+          "options": [
+            "respecter les horaires",
+            "se libérer de l’autorité des parents",
+            "rétablir la communication"
+          ]
+        },
+        {
+          "q": "Подросток спрашивает себя, кто он.",
+          "answers": [
+            "s’interroger sur son identité"
+          ],
+          "options": [
+            "s’interroger sur son identité",
+            "se montrer compréhensif",
+            "mettre la table"
+          ]
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "id": "coi",
+      "title": "Кому? Местоимение перед глаголом",
+      "rules": [
+        "С parler, demander, répondre, raconter, poser une question и faire confiance заменяйте à + лицо местоимением перед глаголом. Lui значит и «ему», и «ей», leur — «им». Перед инфинитивом ставьте местоимение рядом с ним."
+      ],
+      "examples": [
+        [
+          "Je lui parle.",
+          "Я говорю ему или ей."
+        ],
+        [
+          "Je lui demande.",
+          "Я спрашиваю у него или у неё."
+        ],
+        [
+          "Je ne veux pas tout leur raconter.",
+          "Я не хочу им всё рассказывать."
+        ],
+        [
+          "Tom ne leur répond plus.",
+          "Том им больше не отвечает."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Кому? Местоимение перед глаголом",
+          "text": "С parler, demander, répondre, raconter, poser une question и faire confiance заменяйте à + лицо местоимением перед глаголом. [[Lui]] значит и «ему», и «ей», [[leur]] — «им». Перед инфинитивом ставьте местоимение рядом с ним.",
+          "examples": [
+            [
+              "Je [[lui]] parle.",
+              "Я говорю ему или ей."
+            ],
+            [
+              "Je [[lui]] demande.",
+              "Я спрашиваю у него или у неё."
+            ],
+            [
+              "Je ne veux pas tout [[leur]] raconter.",
+              "Я не хочу им всё рассказывать."
+            ],
+            [
+              "Tom ne [[leur]] répond plus.",
+              "Том им больше не отвечает."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Личные местоимения",
+              "columns": [
+                {
+                  "label": "О ком речь"
+                },
+                {
+                  "label": "Перед глаголом"
+                },
+                {
+                  "label": "После à"
+                },
+                {
+                  "label": "После de"
+                }
+              ],
+              "rows": [
+                [
+                  "я",
+                  "me",
+                  "à moi",
+                  "de moi"
+                ],
+                [
+                  "ты",
+                  "te",
+                  "à toi",
+                  "de toi"
+                ],
+                [
+                  "он",
+                  "lui",
+                  "à lui",
+                  "de lui"
+                ],
+                [
+                  "она",
+                  "lui",
+                  "à elle",
+                  "d’elle"
+                ],
+                [
+                  "мы",
+                  "nous",
+                  "à nous",
+                  "de nous"
+                ],
+                [
+                  "вы",
+                  "vous",
+                  "à vous",
+                  "de vous"
+                ],
+                [
+                  "они (м. или смешанная группа)",
+                  "leur",
+                  "à eux",
+                  "d’eux"
+                ],
+                [
+                  "они (ж.)",
+                  "leur",
+                  "à elles",
+                  "d’elles"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "coi-practice",
+          "title": "Кому? Местоимение перед глаголом",
+          "instruction": "Выберите местоимение для указанного собеседника.",
+          "items": [
+            {
+              "q": "Je parle à ma sœur. → Je ___ parle.",
+              "answers": [
+                "lui"
+              ],
+              "options": [
+                "leur",
+                "les",
+                "lui"
+              ]
+            },
+            {
+              "q": "Tu réponds à tes parents. → Tu ___ réponds.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Elle fait confiance à son fils. → Elle ___ fait confiance.",
+              "answers": [
+                "lui"
+              ],
+              "options": [
+                "lui",
+                "leur",
+                "les"
+              ]
+            },
+            {
+              "q": "Il raconte tout à ses amis. → Il ___ raconte tout.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "leur",
+                "lui",
+                "les"
+              ]
+            },
+            {
+              "q": "Vous posez une question au psy. → Vous ___ posez une question.",
+              "answers": [
+                "lui"
+              ],
+              "options": [
+                "leur",
+                "les",
+                "lui"
+              ]
+            },
+            {
+              "q": "Nous parlons à nos filles. → Nous ___ parlons.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "lui",
+                "leur",
+                "les"
+              ]
+            },
+            {
+              "q": "Elle ___ demande de mettre la table. (мне)",
+              "answers": [
+                "me"
+              ],
+              "options": [
+                "lui",
+                "me",
+                "leur",
+                "les"
+              ]
+            },
+            {
+              "q": "Je ___ réponds. (тебе)",
+              "answers": [
+                "te"
+              ],
+              "options": [
+                "lui",
+                "leur",
+                "les",
+                "te"
+              ]
+            },
+            {
+              "q": "Il ___ fait confiance. (нам)",
+              "answers": [
+                "nous"
+              ],
+              "options": [
+                "nous",
+                "lui",
+                "leur",
+                "les"
+              ]
+            },
+            {
+              "q": "Je veux ___ raconter cette histoire. (вам)",
+              "answers": [
+                "vous"
+              ],
+              "options": [
+                "lui",
+                "leur",
+                "les",
+                "vous"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reflexive",
+      "title": "Возвратный глагол с à",
+      "rules": [
+        "После s’adresser, s’habituer, s’intéresser, s’opposer, se fier и se confier сохраняйте à и выбирайте ударное местоимение по роду и числу человека. Возвратное местоимение остаётся перед глаголом."
+      ],
+      "examples": [
+        [
+          "Je m’adresse à lui.",
+          "Я обращаюсь к нему."
+        ],
+        [
+          "Je m’habitue à elle.",
+          "Я привыкаю к ней."
+        ],
+        [
+          "Je me confie à elle.",
+          "Я ей доверяюсь."
+        ],
+        [
+          "Il ne s’oppose plus à moi.",
+          "Он мне больше не противится."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Возвратный глагол с à",
+          "text": "После s’adresser, s’habituer, s’intéresser, s’opposer, se fier и se confier сохраняйте [[à]] и выбирайте ударное местоимение по роду и числу человека. Возвратное местоимение остаётся перед глаголом.",
+          "examples": [
+            [
+              "Je m’adresse [[à lui]].",
+              "Я обращаюсь к нему."
+            ],
+            [
+              "Je m’habitue [[à elle]].",
+              "Я привыкаю к ней."
+            ],
+            [
+              "Je me confie [[à elle]].",
+              "Я ей доверяюсь."
+            ],
+            [
+              "Il ne s’oppose plus [[à moi]].",
+              "Он мне больше не противится."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "reflexive-practice",
+          "title": "Возвратный глагол с à",
+          "instruction": "Замените названного человека или группу сочетанием предлога и местоимения.",
+          "items": [
+            {
+              "q": "Je m’adresse au psy. → Je m’adresse…",
+              "answers": [
+                "à lui"
+              ],
+              "options": [
+                "de lui",
+                "à lui",
+                "à elle"
+              ]
+            },
+            {
+              "q": "Elle se confie à sa mère. → Elle se confie…",
+              "answers": [
+                "à elle"
+              ],
+              "options": [
+                "à elle",
+                "d’elle",
+                "à lui"
+              ]
+            },
+            {
+              "q": "Il s’oppose à ses parents. → Il s’oppose…",
+              "answers": [
+                "à eux"
+              ],
+              "options": [
+                "d’eux",
+                "à elles",
+                "à eux"
+              ]
+            },
+            {
+              "q": "Tu te fies à tes amies. → Tu te fies…",
+              "answers": [
+                "à elles"
+              ],
+              "options": [
+                "à elles",
+                "d’elles",
+                "à eux"
+              ]
+            },
+            {
+              "q": "Nous nous habituons à notre professeure. → Nous nous habituons…",
+              "answers": [
+                "à elle"
+              ],
+              "options": [
+                "d’elle",
+                "à elle",
+                "à lui"
+              ]
+            },
+            {
+              "q": "Vous vous intéressez à votre fils. → Vous vous intéressez…",
+              "answers": [
+                "à lui"
+              ],
+              "options": [
+                "de lui",
+                "à elle",
+                "à lui"
+              ]
+            },
+            {
+              "q": "Ils se confient à leurs grands-parents. → Ils se confient…",
+              "answers": [
+                "à eux"
+              ],
+              "options": [
+                "d’eux",
+                "à elles",
+                "à eux"
+              ]
+            },
+            {
+              "q": "Je me fie à mes camarades de classe (девушки). → Je me fie…",
+              "answers": [
+                "à elles"
+              ],
+              "options": [
+                "à elles",
+                "d’elles",
+                "à eux"
+              ]
+            },
+            {
+              "q": "Elle s’adresse à son père. → Elle s’adresse…",
+              "answers": [
+                "à lui"
+              ],
+              "options": [
+                "de lui",
+                "à lui",
+                "à elle"
+              ]
+            },
+            {
+              "q": "Il s’habitue à ses camarades (мальчики). → Il s’habitue…",
+              "answers": [
+                "à eux"
+              ],
+              "options": [
+                "d’eux",
+                "à elles",
+                "à eux"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tonic",
+      "title": "Penser à и похожие выражения",
+      "rules": [
+        "У penser à, songer à, faire attention à, faire appel à, tenir à и renoncer à сохраняйте à + ударное местоимение после глагола, если речь о человеке."
+      ],
+      "examples": [
+        [
+          "Je pense à lui.",
+          "Я думаю о нём."
+        ],
+        [
+          "Je pense à elle.",
+          "Я думаю о ней."
+        ],
+        [
+          "Ils savent que tu penses à eux.",
+          "Они знают, что ты думаешь о них."
+        ],
+        [
+          "Je fais appel à eux.",
+          "Я обращаюсь к ним за помощью."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Penser à и похожие выражения",
+          "text": "У penser à, songer à, faire attention à, faire appel à, tenir à и renoncer à сохраняйте [[à + ударное местоимение]] после глагола, если речь о человеке.",
+          "examples": [
+            [
+              "Je pense [[à lui]].",
+              "Я думаю о нём."
+            ],
+            [
+              "Je pense [[à elle]].",
+              "Я думаю о ней."
+            ],
+            [
+              "Ils savent que tu penses [[à eux]].",
+              "Они знают, что ты думаешь о них."
+            ],
+            [
+              "Je fais appel [[à eux]].",
+              "Я обращаюсь к ним за помощью."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "tonic-practice",
+          "title": "Penser à и похожие выражения",
+          "instruction": "Соберите фразы, сохраняя предлог перед местоимением.",
+          "items": [
+            {
+              "q": "Я думаю о ней.",
+              "answers": [
+                "Je pense à elle."
+              ],
+              "pieces": [
+                "Je",
+                "pense",
+                "à elle."
+              ]
+            },
+            {
+              "q": "Мы обращаемся к ним за помощью.",
+              "answers": [
+                "Nous faisons appel à eux."
+              ],
+              "pieces": [
+                "Nous",
+                "faisons appel",
+                "à eux."
+              ]
+            },
+            {
+              "q": "Она дорожит им.",
+              "answers": [
+                "Elle tient à lui."
+              ],
+              "pieces": [
+                "Elle",
+                "tient",
+                "à lui."
+              ]
+            },
+            {
+              "q": "Я часто думаю о них.",
+              "answers": [
+                "Je songe souvent à elles."
+              ],
+              "pieces": [
+                "Je",
+                "songe souvent",
+                "à elles."
+              ]
+            },
+            {
+              "q": "Он обращает внимание на меня.",
+              "answers": [
+                "Il fait attention à moi."
+              ],
+              "pieces": [
+                "Il",
+                "fait attention",
+                "à moi."
+              ]
+            },
+            {
+              "q": "Вы думаете о нас.",
+              "answers": [
+                "Vous pensez à nous."
+              ],
+              "pieces": [
+                "Vous",
+                "pensez",
+                "à nous."
+              ]
+            },
+            {
+              "q": "Они дорожат тобой.",
+              "answers": [
+                "Ils tiennent à toi."
+              ],
+              "pieces": [
+                "Ils",
+                "tiennent",
+                "à toi."
+              ]
+            },
+            {
+              "q": "Она обращается к вам за помощью.",
+              "answers": [
+                "Elle fait appel à vous."
+              ],
+              "pieces": [
+                "Elle",
+                "fait appel",
+                "à vous."
+              ]
+            },
+            {
+              "q": "Я не хочу от неё отказываться.",
+              "answers": [
+                "Je ne veux pas renoncer à elle."
+              ],
+              "pieces": [
+                "Je ne veux pas",
+                "renoncer",
+                "à elle."
+              ]
+            },
+            {
+              "q": "Мы думаем о нём.",
+              "answers": [
+                "Nous songeons à lui."
+              ],
+              "pieces": [
+                "Nous",
+                "songeons",
+                "à lui."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-person",
+      "title": "Предлог de перед местоимением",
+      "rules": [
+        "Если речь о человеке, после s’occuper, se méfier, se séparer, se souvenir, s’éloigner, se désintéresser и avoir besoin сохраняйте de. Перед elle, eux и elles пишите d’. У глаголов с противоположным значением предлог может меняться."
+      ],
+      "examples": [
+        [
+          "Je me suis séparée de lui.",
+          "Я рассталась с ним."
+        ],
+        [
+          "Il n’a plus besoin de moi.",
+          "Я ему больше не нужна."
+        ],
+        [
+          "Je me souviens bien d’elle.",
+          "Я хорошо её помню."
+        ],
+        [
+          "Je ne me désintéresse pas d’elle.",
+          "Я не теряю к ней интереса."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предлог de перед местоимением",
+          "text": "Если речь о человеке, после s’occuper, se méfier, se séparer, se souvenir, s’éloigner, se désintéresser и avoir besoin сохраняйте [[de]]. Перед elle, eux и elles пишите [[d’]]. У глаголов с противоположным значением предлог может меняться.",
+          "examples": [
+            [
+              "Je me suis séparée [[de lui]].",
+              "Я рассталась с ним."
+            ],
+            [
+              "Il n’a plus besoin [[de moi]].",
+              "Я ему больше не нужна."
+            ],
+            [
+              "Je me souviens bien [[d’elle]].",
+              "Я хорошо её помню."
+            ],
+            [
+              "Je ne me désintéresse pas [[d’elle]].",
+              "Я не теряю к ней интереса."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Как меняется предлог",
+              "columns": [
+                {
+                  "label": "С à"
+                },
+                {
+                  "label": "С de"
+                }
+              ],
+              "rows": [
+                [
+                  "s’intéresser à elle",
+                  "se désintéresser d’elle"
+                ],
+                [
+                  "se fier à lui",
+                  "se méfier de lui"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "de-person-practice",
+          "title": "Предлог de перед местоимением",
+          "instruction": "Выберите правильное продолжение фразы.",
+          "items": [
+            {
+              "q": "Je me souviens… (неё)",
+              "answers": [
+                "d’elle"
+              ],
+              "options": [
+                "à elle",
+                "d’elle"
+              ]
+            },
+            {
+              "q": "Il a besoin… (нас)",
+              "answers": [
+                "de nous"
+              ],
+              "options": [
+                "à nous",
+                "de nous"
+              ]
+            },
+            {
+              "q": "Elle se méfie… (него)",
+              "answers": [
+                "de lui"
+              ],
+              "options": [
+                "de lui",
+                "à lui"
+              ]
+            },
+            {
+              "q": "Je m’éloigne… (них, девушки)",
+              "answers": [
+                "d’elles"
+              ],
+              "options": [
+                "à elles",
+                "d’elles"
+              ]
+            },
+            {
+              "q": "Tu t’occupes… (них, родители)",
+              "answers": [
+                "d’eux"
+              ],
+              "options": [
+                "à eux",
+                "d’eux"
+              ]
+            },
+            {
+              "q": "Nous nous souvenons… (вас)",
+              "answers": [
+                "de vous"
+              ],
+              "options": [
+                "de vous",
+                "à vous"
+              ]
+            },
+            {
+              "q": "Elle s’est séparée… (него)",
+              "answers": [
+                "de lui"
+              ],
+              "options": [
+                "à lui",
+                "de lui"
+              ]
+            },
+            {
+              "q": "Il se désintéresse… (неё)",
+              "answers": [
+                "d’elle"
+              ],
+              "options": [
+                "à elle",
+                "d’elle"
+              ]
+            },
+            {
+              "q": "Ils ont besoin… (тебя)",
+              "answers": [
+                "de toi"
+              ],
+              "options": [
+                "à toi",
+                "de toi"
+              ]
+            },
+            {
+              "q": "Vous vous méfiez… (меня)",
+              "answers": [
+                "de moi"
+              ],
+              "options": [
+                "de moi",
+                "à moi"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "y",
+      "title": "À + предмет или занятие → y",
+      "rules": [
+        "Заменяйте à + предмет, понятие или занятие на y перед глаголом. В passé composé ставьте y перед вспомогательным глаголом."
+      ],
+      "examples": [
+        [
+          "Je pense à ce projet.",
+          "Я думаю об этом проекте."
+        ],
+        [
+          "J’y pense.",
+          "Я об этом думаю."
+        ],
+        [
+          "Je joue au foot.",
+          "Я играю в футбол."
+        ],
+        [
+          "J’y joue.",
+          "Я в него играю."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "À + предмет или занятие → y",
+          "text": "Заменяйте à + предмет, понятие или занятие на [[y]] перед глаголом. В passé composé ставьте y перед вспомогательным глаголом.",
+          "examples": [
+            [
+              "Je pense [[à ce projet]].",
+              "Я думаю об этом проекте."
+            ],
+            [
+              "J’[[y]] pense.",
+              "Я об этом думаю."
+            ],
+            [
+              "Je joue [[au foot]].",
+              "Я играю в футбол."
+            ],
+            [
+              "J’[[y]] joue.",
+              "Я в него играю."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "y-practice",
+          "title": "À + предмет или занятие → y",
+          "instruction": "Выберите y или en, ориентируясь на предлог в исходной фразе.",
+          "items": [
+            {
+              "q": "Nous pensons au projet. → Nous ___ pensons.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Il parle de cette émission. → Il ___ parle.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Il joue au foot. → Il ___ joue.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Elle s’intéresse à cette émission. → Elle s’___ intéresse.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Tu te souviens du témoignage. → Tu t’___ souviens.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Je m’habitue aux règles. → Je m’___ habitue.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Ils font attention aux horaires. → Ils ___ font attention.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Nous avons besoin de dialogue. → Nous ___ avons besoin.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Vous voulez réfléchir à cette situation. → Vous voulez ___ réfléchir.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Tu as pensé à ce problème. → Tu ___ as pensé.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en",
+      "title": "De + предмет или событие → en",
+      "rules": [
+        "Вместо de + предмет или событие ставьте en перед глаголом, после возвратного местоимения. Для людей здесь сохраняйте de и ударную форму."
+      ],
+      "examples": [
+        [
+          "Je ne me souviens pas de cette histoire.",
+          "Я не помню эту историю."
+        ],
+        [
+          "Je ne m’en souviens pas.",
+          "Я об этом не помню."
+        ],
+        [
+          "Je ne me souviens pas d’eux.",
+          "Я их не помню."
+        ],
+        [
+          "Elle ne s’en souvient plus.",
+          "Она об этом больше не помнит."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "De + предмет или событие → en",
+          "text": "Вместо de + предмет или событие ставьте [[en]] перед глаголом, после возвратного местоимения. Для людей здесь сохраняйте de и ударную форму.",
+          "examples": [
+            [
+              "Je ne me souviens pas [[de cette histoire]].",
+              "Я не помню эту историю."
+            ],
+            [
+              "Je ne [[m’en]] souviens pas.",
+              "Я об этом не помню."
+            ],
+            [
+              "Je ne me souviens pas [[d’eux]].",
+              "Я их не помню."
+            ],
+            [
+              "Elle ne [[s’en]] souvient plus.",
+              "Она об этом больше не помнит."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "en-practice",
+          "title": "De + предмет или событие → en",
+          "instruction": "Выберите y или en, ориентируясь на предлог в исходной фразе.",
+          "items": [
+            {
+              "q": "Je me souviens de la dispute. → Je m’___ souviens.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Tu joues au foot. → Tu ___ joues.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Nous parlons du projet. → Nous ___ parlons.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Il a besoin de règles. → Il ___ a besoin.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Tu penses à cette crise. → Tu ___ penses.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Ils se désintéressent du projet. → Ils s’___ désintéressent.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Vous vous souvenez du cri. → Vous vous ___ souvenez.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "en",
+                "y"
+              ]
+            },
+            {
+              "q": "Je réfléchis à ce problème. → J’___ réfléchis.",
+              "answers": [
+                "y"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Elle veut parler du conflit. → Elle veut ___ parler.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            },
+            {
+              "q": "Je n’ai plus besoin de cette table. → Je n’___ ai plus besoin.",
+              "answers": [
+                "en"
+              ],
+              "options": [
+                "y",
+                "en"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "replace",
+          "title": "Люди, события и занятия",
+          "instruction": "Перепишите фразу целиком, заменив слова в скобках местоимением.",
+          "items": [
+            {
+              "q": "Clara s’est adressée (au psychologue).",
+              "answers": [
+                "Clara s’est adressée à lui."
+              ]
+            },
+            {
+              "q": "Tom ne répond plus (à ses parents).",
+              "answers": [
+                "Tom ne leur répond plus."
+              ]
+            },
+            {
+              "q": "Virginie s’est séparée (de son mari) il y a quatre ans.",
+              "answers": [
+                "Virginie s’est séparée de lui il y a quatre ans."
+              ]
+            },
+            {
+              "q": "Je pense souvent (à mes grands-parents).",
+              "answers": [
+                "Je pense souvent à eux."
+              ]
+            },
+            {
+              "q": "Tu te méfies (de cette personne) ?",
+              "answers": [
+                "Tu te méfies d’elle ?",
+                "Te méfies-tu d’elle ?",
+                "Est-ce que tu te méfies d’elle ?"
+              ]
+            },
+            {
+              "q": "Nous avons beaucoup réfléchi (à ce problème).",
+              "answers": [
+                "Nous y avons beaucoup réfléchi."
+              ]
+            },
+            {
+              "q": "Elle ne se souvient plus (de cette dispute).",
+              "answers": [
+                "Elle ne s’en souvient plus."
+              ]
+            },
+            {
+              "q": "Il s’est vite habitué (à sa nouvelle professeure).",
+              "answers": [
+                "Il s’est vite habitué à elle."
+              ]
+            },
+            {
+              "q": "Nous jouons (au foot).",
+              "answers": [
+                "Nous y jouons."
+              ]
+            },
+            {
+              "q": "Je ne veux pas parler (de ce conflit).",
+              "answers": [
+                "Je ne veux pas en parler."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etre",
+      "title": "Возвратные глаголы в passé composé",
+      "rules": [
+        "Используйте être в настоящем времени. Возвратное местоимение поставьте перед être. В приведённых конструкциях согласуйте причастие с подлежащим."
+      ],
+      "examples": [
+        [
+          "Elle s’est adressée à lui.",
+          "Она обратилась к нему."
+        ],
+        [
+          "Je me suis séparée de lui.",
+          "Я рассталась с ним."
+        ],
+        [
+          "Il s’est renfermé.",
+          "Он замкнулся в себе."
+        ],
+        [
+          "Clara s’est adressée à lui.",
+          "Клара обратилась к нему."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Возвратные глаголы в passé composé",
+          "text": "Используйте [[être]] в настоящем времени. Возвратное местоимение поставьте перед être. В приведённых конструкциях согласуйте причастие с подлежащим.",
+          "examples": [
+            [
+              "Elle [[s’est adressée]] à lui.",
+              "Она обратилась к нему."
+            ],
+            [
+              "Je [[me suis séparée]] de lui.",
+              "Я рассталась с ним."
+            ],
+            [
+              "Il [[s’est renfermé]].",
+              "Он замкнулся в себе."
+            ],
+            [
+              "Clara [[s’est adressée]] à lui.",
+              "Клара обратилась к нему."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Se renfermer",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Passé composé"
+                }
+              ],
+              "rows": [
+                [
+                  "je",
+                  "me suis renfermé(e)"
+                ],
+                [
+                  "tu",
+                  "t’es renfermé(e)"
+                ],
+                [
+                  "il / elle",
+                  "s’est renfermé / renfermée"
+                ],
+                [
+                  "nous",
+                  "nous sommes renfermé(e)s"
+                ],
+                [
+                  "vous",
+                  "vous êtes renfermé(e)(s)"
+                ],
+                [
+                  "ils / elles",
+                  "se sont renfermés / renfermées"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "etre-practice",
+          "title": "Возвратные глаголы в passé composé",
+          "instruction": "Выберите правильную форму для каждого предложения.",
+          "items": [
+            {
+              "q": "Elle ___ à sa mère.",
+              "answers": [
+                "s’est confiée"
+              ],
+              "options": [
+                "s’est confié",
+                "s’est confiée"
+              ]
+            },
+            {
+              "q": "Tom ___ après la dispute.",
+              "answers": [
+                "s’est renfermé"
+              ],
+              "options": [
+                "s’est renfermé",
+                "a renfermé"
+              ]
+            },
+            {
+              "q": "Mes filles ___ à moi.",
+              "answers": [
+                "se sont adressées"
+              ],
+              "options": [
+                "se sont adressées",
+                "se sont adressés"
+              ]
+            },
+            {
+              "q": "Il ___ de sa compagne.",
+              "answers": [
+                "s’est séparé"
+              ],
+              "options": [
+                "s’a séparé",
+                "s’est séparé"
+              ]
+            },
+            {
+              "q": "Clara ___ à elle.",
+              "answers": [
+                "s’est habituée"
+              ],
+              "options": [
+                "s’est habituée",
+                "s’est habitué"
+              ]
+            },
+            {
+              "q": "Mes parents ___ à lui.",
+              "answers": [
+                "se sont opposés"
+              ],
+              "options": [
+                "se sont opposé",
+                "se sont opposés"
+              ]
+            },
+            {
+              "q": "Je ___ à lui. (говорит девушка)",
+              "answers": [
+                "me suis adressée"
+              ],
+              "options": [
+                "me suis adressée",
+                "me suis adressé"
+              ]
+            },
+            {
+              "q": "Tu ___ à elle. (речь о юноше)",
+              "answers": [
+                "t’es confié"
+              ],
+              "options": [
+                "t’as confié",
+                "t’es confié"
+              ]
+            },
+            {
+              "q": "Nous ___ après la dispute. (две девушки)",
+              "answers": [
+                "nous sommes renfermées"
+              ],
+              "options": [
+                "nous sommes renfermés",
+                "nous sommes renfermées"
+              ]
+            },
+            {
+              "q": "Vous ___ de lui. (обращение к одной женщине)",
+              "answers": [
+                "vous êtes séparée"
+              ],
+              "options": [
+                "vous êtes séparée",
+                "vous êtes séparées"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "avoir",
+      "title": "Согласование причастия с avoir",
+      "rules": [
+        "Если прямое дополнение стоит перед avoir, согласуйте с ним причастие. Чтобы выбрать окончание после l’ или les, вспомните род и число заменённого слова."
+      ],
+      "examples": [
+        [
+          "Elle a établi certaines règles.",
+          "Она установила определённые правила."
+        ],
+        [
+          "Elle les a respectées.",
+          "Она их соблюдала."
+        ],
+        [
+          "Elle les a établies.",
+          "Она их установила."
+        ],
+        [
+          "Elle a respecté les règles.",
+          "Она соблюдала правила."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование причастия с avoir",
+          "text": "Если прямое дополнение стоит перед [[avoir]], согласуйте с ним причастие. Чтобы выбрать окончание после l’ или les, вспомните род и число заменённого слова.",
+          "examples": [
+            [
+              "Elle a [[établi]] certaines règles.",
+              "Она установила определённые правила."
+            ],
+            [
+              "Elle [[les]] a [[respectées]].",
+              "Она их соблюдала."
+            ],
+            [
+              "Elle [[les]] a [[établies]].",
+              "Она их установила."
+            ],
+            [
+              "Elle a [[respecté]] les règles.",
+              "Она соблюдала правила."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Окончания причастия",
+              "columns": [
+                {
+                  "label": "Род"
+                },
+                {
+                  "label": "Единственное число"
+                },
+                {
+                  "label": "Множественное число"
+                }
+              ],
+              "rows": [
+                [
+                  "Мужской",
+                  "respecté",
+                  "respectés"
+                ],
+                [
+                  "Женский",
+                  "respectée",
+                  "respectées"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "avoir-practice",
+          "title": "Согласование причастия с avoir",
+          "instruction": "Выберите правильную форму для каждого предложения.",
+          "items": [
+            {
+              "q": "Les règles ? Elle les a…",
+              "answers": [
+                "respectées"
+              ],
+              "options": [
+                "respecté",
+                "respectées"
+              ]
+            },
+            {
+              "q": "Les horaires ? Il les a…",
+              "answers": [
+                "respectés"
+              ],
+              "options": [
+                "respectés",
+                "respectées"
+              ]
+            },
+            {
+              "q": "La table ? Tom l’a…",
+              "answers": [
+                "mise"
+              ],
+              "options": [
+                "mise",
+                "mis"
+              ]
+            },
+            {
+              "q": "La chambre ? Clara l’a…",
+              "answers": [
+                "rangée"
+              ],
+              "options": [
+                "rangé",
+                "rangée"
+              ]
+            },
+            {
+              "q": "Le sujet ? Nous l’avons…",
+              "answers": [
+                "abordé"
+              ],
+              "options": [
+                "abordé",
+                "abordée"
+              ]
+            },
+            {
+              "q": "Les difficultés ? Elles les ont…",
+              "answers": [
+                "surmontées"
+              ],
+              "options": [
+                "surmontés",
+                "surmontées"
+              ]
+            },
+            {
+              "q": "Les crises ? Ils les ont…",
+              "answers": [
+                "traversées"
+              ],
+              "options": [
+                "traversé",
+                "traversées"
+              ]
+            },
+            {
+              "q": "Le conflit ? Elle l’a…",
+              "answers": [
+                "résolu"
+              ],
+              "options": [
+                "résolue",
+                "résolu"
+              ]
+            },
+            {
+              "q": "Les règles ? Nous les avons…",
+              "answers": [
+                "établies"
+              ],
+              "options": [
+                "établies",
+                "établi"
+              ]
+            },
+            {
+              "q": "Les parents ont ___ certaines règles.",
+              "answers": [
+                "établi"
+              ],
+              "options": [
+                "établi",
+                "établies"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "temps",
+          "title": "Время и местоимение",
+          "instruction": "Раскройте скобки и замените дополнение местоимением. Запишите только итоговое предложение, начиная с указанного подлежащего.",
+          "items": [
+            {
+              "q": "Au début, l’adolescent (s’opposer — présent) à ses parents. → Il…",
+              "answers": [
+                "Il s’oppose à eux."
+              ]
+            },
+            {
+              "q": "Virginie a établi des règles et Clara (respecter — passé composé) ces règles. → Elle…",
+              "answers": [
+                "Elle les a respectées."
+              ]
+            },
+            {
+              "q": "Ils ne vivent plus ensemble : elle (se séparer — passé composé) de son compagnon. → Elle…",
+              "answers": [
+                "Elle s’est séparée de lui."
+              ]
+            },
+            {
+              "q": "Mes parents me font confiance et je (se fier — présent) à mes parents. → Je…",
+              "answers": [
+                "Je me fie à eux."
+              ]
+            },
+            {
+              "q": "Tom ne parle plus à ses camarades : il (se désintéresser — présent) de ses camarades. → Il…",
+              "answers": [
+                "Il se désintéresse d’eux."
+              ]
+            },
+            {
+              "q": "Quand j’ai un souci, je (faire appel — présent) à ma meilleure amie. → Je…",
+              "answers": [
+                "Je fais appel à elle."
+              ]
+            },
+            {
+              "q": "Tom (se confier — passé composé) à son père. → Il…",
+              "answers": [
+                "Il s’est confié à lui."
+              ]
+            },
+            {
+              "q": "Les parents (respecter — passé composé) les horaires. → Ils…",
+              "answers": [
+                "Ils les ont respectés."
+              ]
+            },
+            {
+              "q": "Nous (penser — présent) au projet. → Nous…",
+              "answers": [
+                "Nous y pensons."
+              ]
+            },
+            {
+              "q": "Clara (s’adresser — passé composé) à sa mère. → Elle…",
+              "answers": [
+                "Elle s’est adressée à elle."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vouloir",
+      "title": "Vouloir + инфинитив",
+      "rules": [
+        "После vouloir ставьте инфинитив без предлога. Если у инфинитива есть местоимение-дополнение, поставьте его перед этим инфинитивом."
+      ],
+      "examples": [
+        [
+          "Ils veulent aller voir un psy.",
+          "Они хотят пойти к психологу."
+        ],
+        [
+          "Je ne veux pas tout leur raconter.",
+          "Я не хочу им всё рассказывать."
+        ],
+        [
+          "Je veux lui parler.",
+          "Я хочу с ним поговорить."
+        ],
+        [
+          "Nous voulons dialoguer.",
+          "Мы хотим вести диалог."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Vouloir + инфинитив",
+          "text": "После [[vouloir]] ставьте инфинитив без предлога. Если у инфинитива есть местоимение-дополнение, поставьте его перед этим инфинитивом.",
+          "examples": [
+            [
+              "Ils veulent [[aller]] voir un psy.",
+              "Они хотят пойти к психологу."
+            ],
+            [
+              "Je ne veux pas tout [[leur raconter]].",
+              "Я не хочу им всё рассказывать."
+            ],
+            [
+              "Je veux [[lui parler]].",
+              "Я хочу с ним поговорить."
+            ],
+            [
+              "Nous voulons [[dialoguer]].",
+              "Мы хотим вести диалог."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "vouloir-practice",
+          "title": "Vouloir + инфинитив",
+          "instruction": "Выберите правильную форму для каждого предложения.",
+          "items": [
+            {
+              "q": "Je veux…",
+              "answers": [
+                "lui parler"
+              ],
+              "options": [
+                "de lui parler",
+                "lui parler",
+                "à lui parler"
+              ]
+            },
+            {
+              "q": "Tu veux…",
+              "answers": [
+                "résoudre ce conflit"
+              ],
+              "options": [
+                "résoudre ce conflit",
+                "de résoudre ce conflit",
+                "à résoudre ce conflit"
+              ]
+            },
+            {
+              "q": "Il veut…",
+              "answers": [
+                "mettre la table"
+              ],
+              "options": [
+                "mettre la table",
+                "de mettre la table",
+                "à mettre la table"
+              ]
+            },
+            {
+              "q": "Elle veut…",
+              "answers": [
+                "se confier à moi"
+              ],
+              "options": [
+                "de se confier à moi",
+                "se confier à moi",
+                "à se confier à moi"
+              ]
+            },
+            {
+              "q": "Nous voulons…",
+              "answers": [
+                "rétablir le dialogue"
+              ],
+              "options": [
+                "de rétablir le dialogue",
+                "à rétablir le dialogue",
+                "rétablir le dialogue"
+              ]
+            },
+            {
+              "q": "Vous voulez…",
+              "answers": [
+                "aborder le sujet"
+              ],
+              "options": [
+                "d’aborder le sujet",
+                "à aborder le sujet",
+                "aborder le sujet"
+              ]
+            },
+            {
+              "q": "Ils veulent…",
+              "answers": [
+                "aller voir un psy"
+              ],
+              "options": [
+                "d’aller voir un psy",
+                "à aller voir un psy",
+                "aller voir un psy"
+              ]
+            },
+            {
+              "q": "Elles veulent…",
+              "answers": [
+                "établir des règles"
+              ],
+              "options": [
+                "établir des règles",
+                "de établir des règles",
+                "à établir des règles"
+              ]
+            },
+            {
+              "q": "Je ne veux pas…",
+              "answers": [
+                "leur répondre"
+              ],
+              "options": [
+                "leur répondre",
+                "de leur répondre",
+                "à leur répondre"
+              ]
+            },
+            {
+              "q": "Tom veut…",
+              "answers": [
+                "ranger sa chambre"
+              ],
+              "options": [
+                "ranger sa chambre",
+                "de ranger sa chambre",
+                "à ranger sa chambre"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "revision",
+          "title": "Повторение конструкций",
+          "instruction": "Найдите ошибку и перепишите правильно. В каждой учебной фразе исправьте одну конструкцию, сохранив смысл.",
+          "items": [
+            {
+              "q": "Je lui pense tous les jours.",
+              "answers": [
+                "Je pense à lui tous les jours.",
+                "Je pense à elle tous les jours.",
+                "Je pense tous les jours à lui.",
+                "Je pense tous les jours à elle."
+              ]
+            },
+            {
+              "q": "Elle se lui confie toujours.",
+              "answers": [
+                "Elle se confie toujours à lui.",
+                "Elle se confie toujours à elle."
+              ]
+            },
+            {
+              "q": "Ils veulent d’aller voir un psy.",
+              "answers": [
+                "Ils veulent aller voir un psy."
+              ]
+            },
+            {
+              "q": "Il n’a plus besoin à moi.",
+              "answers": [
+                "Il n’a plus besoin de moi."
+              ]
+            },
+            {
+              "q": "Je me souviens très bien à mes camarades de classe.",
+              "answers": [
+                "Je me souviens très bien de mes camarades de classe."
+              ]
+            },
+            {
+              "q": "Elle a renfermé quand on a abordé le sujet.",
+              "answers": [
+                "Elle s’est renfermée quand on a abordé le sujet."
+              ]
+            },
+            {
+              "q": "Elle se méfie à lui.",
+              "answers": [
+                "Elle se méfie de lui."
+              ]
+            },
+            {
+              "q": "Je leur fais appel.",
+              "answers": [
+                "Je fais appel à eux.",
+                "Je fais appel à elles."
+              ]
+            },
+            {
+              "q": "Nous voulons de dialoguer.",
+              "answers": [
+                "Nous voulons dialoguer."
+              ]
+            },
+            {
+              "q": "Les règles ? Elle les a respecté.",
+              "answers": [
+                "Les règles ? Elle les a respectées.",
+                "Elle les a respectées."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consultation",
+      "title": "Как сказать «пойти к психологу»",
+      "rules": [
+        "Если вы идёте сами, используйте aller voir или aller chez. Если ведёте кого-то, поставьте имя или обозначение человека между emmener и voir."
+      ],
+      "examples": [
+        [
+          "Ils veulent aller voir un psy.",
+          "Они хотят пойти к психологу."
+        ],
+        [
+          "Il a décidé d’emmener son fils voir un psy.",
+          "Он решил отвести сына к психологу."
+        ],
+        [
+          "Je vais chez le psy.",
+          "Я иду к психологу."
+        ],
+        [
+          "Elle va voir le médecin.",
+          "Она идёт к врачу."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сказать «пойти к психологу»",
+          "text": "Если вы идёте сами, используйте [[aller voir]] или [[aller chez]]. Если ведёте кого-то, поставьте имя или обозначение человека между [[emmener]] и [[voir]].",
+          "examples": [
+            [
+              "Ils veulent [[aller voir]] un psy.",
+              "Они хотят пойти к психологу."
+            ],
+            [
+              "Il a décidé d’[[emmener son fils voir]] un psy.",
+              "Он решил отвести сына к психологу."
+            ],
+            [
+              "Je vais [[chez le psy]].",
+              "Я иду к психологу."
+            ],
+            [
+              "Elle va [[voir le médecin]].",
+              "Она идёт к врачу."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "consultation-practice",
+          "title": "Как сказать «пойти к психологу»",
+          "instruction": "Соберите перевод из фрагментов.",
+          "items": [
+            {
+              "q": "Я иду к врачу.",
+              "answers": [
+                "Je vais voir le médecin."
+              ],
+              "pieces": [
+                "Je",
+                "vais",
+                "voir",
+                "le médecin."
+              ]
+            },
+            {
+              "q": "Она идёт к психологу.",
+              "answers": [
+                "Elle va chez le psy."
+              ],
+              "pieces": [
+                "Elle",
+                "va",
+                "chez",
+                "le psy."
+              ]
+            },
+            {
+              "q": "Мы хотим пойти к психологу.",
+              "answers": [
+                "Nous voulons aller voir un psy."
+              ],
+              "pieces": [
+                "Nous voulons",
+                "aller",
+                "voir",
+                "un psy."
+              ]
+            },
+            {
+              "q": "Он ведёт дочь к психологу.",
+              "answers": [
+                "Il emmène sa fille voir un psy."
+              ],
+              "pieces": [
+                "Il",
+                "emmène",
+                "sa fille",
+                "voir",
+                "un psy."
+              ]
+            },
+            {
+              "q": "Вы ведёте сына к врачу.",
+              "answers": [
+                "Vous emmenez votre fils voir le médecin."
+              ],
+              "pieces": [
+                "Vous",
+                "emmenez",
+                "votre fils",
+                "voir",
+                "le médecin."
+              ]
+            },
+            {
+              "q": "Они идут к детскому психиатру.",
+              "answers": [
+                "Ils vont chez le pédopsychiatre."
+              ],
+              "pieces": [
+                "Ils",
+                "vont",
+                "chez",
+                "le pédopsychiatre."
+              ]
+            },
+            {
+              "q": "Я хочу отвести дочь к врачу.",
+              "answers": [
+                "Je veux emmener ma fille voir le médecin."
+              ],
+              "pieces": [
+                "Je veux",
+                "emmener",
+                "ma fille",
+                "voir",
+                "le médecin."
+              ]
+            },
+            {
+              "q": "Она решила пойти к психологу.",
+              "answers": [
+                "Elle a décidé d’aller voir un psy."
+              ],
+              "pieces": [
+                "Elle a décidé",
+                "d’aller",
+                "voir",
+                "un psy."
+              ]
+            },
+            {
+              "q": "Мы ведём ребёнка к психиатру.",
+              "answers": [
+                "Nous emmenons notre enfant voir un psychiatre."
+              ],
+              "pieces": [
+                "Nous",
+                "emmenons",
+                "notre enfant",
+                "voir",
+                "un psychiatre."
+              ]
+            },
+            {
+              "q": "Ты хочешь пойти к врачу.",
+              "answers": [
+                "Tu veux aller chez le médecin."
+              ],
+              "pieces": [
+                "Tu veux",
+                "aller",
+                "chez",
+                "le médecin."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "errorExercises": [],
+  "warmup": {
+    "title": "Разминка",
+    "instruction": "За 3–5 минут выполните 8 заданий на лексику отношений, местоимения и прошедшее время.",
+    "items": [
+      {
+        "q": "Elle a un secret et elle…",
+        "answers": [
+          "se confie à lui"
+        ],
+        "options": [
+          "se lui confie",
+          "se confie à lui"
+        ]
+      },
+      {
+        "q": "Tu connais ce projet ? — Oui, j’___ souvent.",
+        "answers": [
+          "y pense"
+        ],
+        "options": [
+          "y pense",
+          "en pense"
+        ]
+      },
+      {
+        "q": "Il s’occupe beaucoup ___ (о ней, речь о маме).",
+        "answers": [
+          "d’elle"
+        ]
+      },
+      {
+        "q": "Après la dispute, Tom ___ (замкнулся в себе, se renfermer) et n’a plus parlé.",
+        "answers": [
+          "s’est renfermé"
+        ]
+      },
+      {
+        "q": "Как сказать «быть на одной волне»?",
+        "answers": [
+          "être sur la même longueur d’onde"
+        ]
+      },
+      {
+        "q": "Переведите «преодолевать трудности» с глаголом surmonter.",
+        "answers": [
+          "surmonter les difficultés",
+          "surmonter des difficultés"
+        ]
+      },
+      {
+        "q": "Какое выражение указывает на согласие?",
+        "answers": [
+          "se mettre d’accord"
+        ],
+        "options": [
+          "se mettre d’accord",
+          "se disputer",
+          "se méfier",
+          "être dans l’opposition"
+        ]
+      },
+      {
+        "q": "Соберите фразу о том, как мы договорились о некоторых правилах.",
+        "answers": [
+          "Nous nous sommes mis d’accord sur certaines règles.",
+          "Nous nous sommes mises d’accord sur certaines règles."
+        ],
+        "pieces": [
+          "Nous",
+          "nous",
+          "sommes",
+          "mis",
+          "d’accord",
+          "sur",
+          "certaines",
+          "règles."
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "Как преодолеть кризис в отношениях с родителями?",
+    "instruction": "Напишите по-французски 10–12 предложений. Используйте не менее четырёх выражений из лексики урока и 3–4 фразы с глаголами косвенного управления и местоимениями. Отправьте работу преподавателю на проверку.",
+    "prompts": [
+      "Почему в подростковом возрасте часто возникают кризисы в отношениях с родителями?",
+      "Как помогают диалог и правила?",
+      "Какую роль играют доверие и уважение личных границ?"
+    ]
+  },
+  "final": {
+    "title": "Как вернуть доверие",
+    "paragraphs": [
+      "À la maison, les relations entre Tom et ses parents sont {{0}}. Ses résultats {{1}} et, quand ses parents abordent le {{2}}, il se {{3}}. Il ne {{4}} répond plus. Après une {{5}}, sa mère a voulu {{6}} à ce problème. Elle {{7}} a beaucoup réfléchi.",
+      "Elle s’est {{8}} à un pédopsychiatre. Elle {{9}} a demandé comment rétablir le dialogue. Pour accompagner Tom, elle veut rester à l’{{10}} de son fils et se montrer {{11}}. Tom a besoin de ses parents, mais il ne veut pas tout {{12}} raconter. Il préfère se confier {{13}} sa grand-mère. Il se fie {{14}} elle.",
+      "Avec son aide, Tom et ses parents se sont mis {{15}} sur certaines règles. Tom les a {{16}}. Maintenant, il range sa {{17}} et met la {{18}}. La communication est plus {{19}}."
+    ],
+    "gaps": [
+      {
+        "answer": "tendues",
+        "options": [
+          "tendus",
+          "tendues",
+          "tendue"
+        ]
+      },
+      {
+        "answer": "baissent",
+        "options": [
+          "baisse",
+          "baissons",
+          "baissent"
+        ]
+      },
+      {
+        "answer": "sujet",
+        "options": [
+          "sujet",
+          "cri",
+          "mensonge"
+        ]
+      },
+      {
+        "answer": "renferme",
+        "options": [
+          "renferment",
+          "renferme",
+          "renfermer"
+        ]
+      },
+      {
+        "answer": "leur",
+        "options": [
+          "lui",
+          "les",
+          "leur"
+        ]
+      },
+      {
+        "answer": "dispute",
+        "options": [
+          "dispute",
+          "cri",
+          "comportement"
+        ]
+      },
+      {
+        "answer": "réfléchir",
+        "options": [
+          "de réfléchir",
+          "réfléchir",
+          "à réfléchir"
+        ]
+      },
+      {
+        "answer": "y",
+        "options": [
+          "en",
+          "lui",
+          "y"
+        ]
+      },
+      {
+        "answer": "adressée",
+        "options": [
+          "adressée",
+          "adressé",
+          "adressées"
+        ]
+      },
+      {
+        "answer": "lui",
+        "options": [
+          "leur",
+          "lui",
+          "le"
+        ]
+      },
+      {
+        "answer": "écoute",
+        "options": [
+          "opposition",
+          "autorité",
+          "écoute"
+        ]
+      },
+      {
+        "answer": "compréhensive",
+        "options": [
+          "compréhensive",
+          "compréhensif",
+          "compréhensives"
+        ]
+      },
+      {
+        "answer": "leur",
+        "options": [
+          "lui",
+          "leur",
+          "eux"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "de",
+          "chez",
+          "à"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "avec",
+          "sur"
+        ]
+      },
+      {
+        "answer": "d’accord",
+        "options": [
+          "à l’aise",
+          "d’accord",
+          "en tant que"
+        ]
+      },
+      {
+        "answer": "respectées",
+        "options": [
+          "respectés",
+          "respecté",
+          "respectées"
+        ]
+      },
+      {
+        "answer": "chambre",
+        "options": [
+          "chambre",
+          "tension",
+          "crise"
+        ]
+      },
+      {
+        "answer": "table",
+        "options": [
+          "dispute",
+          "table",
+          "règle"
+        ]
+      },
+      {
+        "answer": "fluide",
+        "options": [
+          "fluides",
+          "coopératif",
+          "fluide"
+        ]
+      }
+    ]
+  }
+}
