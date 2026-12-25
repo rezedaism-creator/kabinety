@@ -1,0 +1,1787 @@
+{
+  "id": "l20261224",
+  "sortDate": "2026-12-24",
+  "date": "24 декабря",
+  "art": "gallery",
+  "title": "Косвенные вопросы о жизни квартала",
+  "subtitle": "Потренируйтесь выяснять, где можно припарковаться и как мэрия собирается решать проблемы квартала.",
+  "book": "Mon alter ego 3 · Dossier 3 · Leçon 2 · с. 65, 68",
+  "vocab": [
+    [
+      "les riverains (m.)",
+      "местные жители, жители квартала"
+    ],
+    [
+      "la circulation",
+      "дорожное движение"
+    ],
+    [
+      "le trafic dense",
+      "плотное, интенсивное движение"
+    ],
+    [
+      "le bruit",
+      "шум"
+    ],
+    [
+      "le stationnement",
+      "парковка, стоянка (процесс)"
+    ],
+    [
+      "le stationnement anarchique",
+      "беспорядочная парковка"
+    ],
+    [
+      "se garer",
+      "парковаться, ставить машину"
+    ],
+    [
+      "une place de parking / de stationnement",
+      "парковочное место"
+    ],
+    [
+      "le parking",
+      "парковка, стоянка (место)"
+    ],
+    [
+      "un parking payant",
+      "платная парковка"
+    ],
+    [
+      "le disque de stationnement",
+      "парковочный диск"
+    ],
+    [
+      "gratuitement",
+      "бесплатно"
+    ],
+    [
+      "contrôler",
+      "проверять, контролировать"
+    ],
+    [
+      "une zone piétonne / une ville piétonne",
+      "пешеходная зона / город (центр), закрытый для машин"
+    ],
+    [
+      "un piéton",
+      "пешеход"
+    ],
+    [
+      "la place centrale",
+      "центральная площадь"
+    ],
+    [
+      "sur la place",
+      "на площади"
+    ],
+    [
+      "l’espace (m.)",
+      "пространство, место"
+    ],
+    [
+      "très peuplé(e)",
+      "густонаселённый"
+    ],
+    [
+      "par mètre carré",
+      "на квадратный метр"
+    ],
+    [
+      "à la campagne",
+      "за городом, в деревне"
+    ],
+    [
+      "en ville",
+      "в городе"
+    ],
+    [
+      "se déplacer",
+      "передвигаться"
+    ],
+    [
+      "les transports en commun / les transports publics",
+      "общественный транспорт"
+    ],
+    [
+      "bien desservi(e)",
+      "с хорошим транспортным сообщением"
+    ],
+    [
+      "un trajet",
+      "поездка, путь"
+    ],
+    [
+      "le centre-ville",
+      "центр города"
+    ],
+    [
+      "accéder à",
+      "добраться до, получить доступ к"
+    ],
+    [
+      "être construit(e)",
+      "быть построенным"
+    ],
+    [
+      "la mairie",
+      "мэрия"
+    ],
+    [
+      "une pétition",
+      "петиция"
+    ]
+  ],
+  "notes": [
+    [
+      "le rhume",
+      "насморк, простуда"
+    ],
+    [
+      "être enrhumé(e)",
+      "быть простуженным, с насморком"
+    ],
+    [
+      "un arrêt de maladie / un arrêt maladie",
+      "больничный (лист)"
+    ],
+    [
+      "un certificat médical",
+      "медицинская справка"
+    ],
+    [
+      "une loi",
+      "закон"
+    ],
+    [
+      "les employés",
+      "сотрудники, работники"
+    ],
+    [
+      "l’employeur (m.)",
+      "работодатель"
+    ],
+    [
+      "eux-mêmes",
+      "сами"
+    ],
+    [
+      "la pause déjeuner",
+      "обеденный перерыв"
+    ],
+    [
+      "être licencié(e)",
+      "быть уволенным"
+    ],
+    [
+      "licencier quelqu’un",
+      "уволить кого-либо"
+    ],
+    [
+      "démissionner",
+      "уволиться (по собственному желанию)"
+    ],
+    [
+      "une mauvaise nouvelle",
+      "плохая новость"
+    ],
+    [
+      "le taux de crédit",
+      "процентная ставка по кредиту"
+    ],
+    [
+      "le langage",
+      "язык (речь)"
+    ],
+    [
+      "crier",
+      "кричать"
+    ],
+    [
+      "sous-titres (m.)",
+      "субтитры"
+    ],
+    [
+      "un abonnement",
+      "подписка, абонемент"
+    ],
+    [
+      "s’abonner à",
+      "подписаться на"
+    ],
+    [
+      "peuplé(e)",
+      "населённый"
+    ],
+    [
+      "une amende",
+      "штраф"
+    ]
+  ],
+  "errors": [],
+  "errorExercises": [],
+  "topics": [
+    {
+      "id": "indirect",
+      "title": "Как ввести косвенный вопрос",
+      "rules": [
+        "После je me demande, j’aimerais savoir или dites-moi вопрос становится частью предложения. Если главная часть сама не является вопросом, в конце ставьте точку."
+      ],
+      "examples": [
+        [
+          "Je me demande pourquoi ils ne font rien.",
+          "Я спрашиваю себя, почему они ничего не делают."
+        ],
+        [
+          "Je ne sais pas s’il viendra.",
+          "Я не знаю, придёт ли он."
+        ],
+        [
+          "Dites-moi s’ils ont répondu.",
+          "Скажите мне, ответили ли они."
+        ],
+        [
+          "Je ne comprends pas ce que la mairie attend pour agir.",
+          "Я не понимаю, чего ждёт мэрия, чтобы начать действовать."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как ввести косвенный вопрос",
+          "text": "После [[je me demande]], [[j’aimerais savoir]] или [[dites-moi]] вопрос становится частью предложения. Если главная часть сама не является вопросом, в конце ставьте точку.",
+          "examples": [
+            [
+              "[[Je me demande]] pourquoi ils ne font rien.",
+              "Я спрашиваю себя, почему они ничего не делают."
+            ],
+            [
+              "[[Je ne sais pas]] s’il viendra.",
+              "Я не знаю, придёт ли он."
+            ],
+            [
+              "[[Dites-moi]] s’ils ont répondu.",
+              "Скажите мне, ответили ли они."
+            ],
+            [
+              "[[Je ne comprends pas]] ce que la mairie attend pour agir.",
+              "Я не понимаю, чего ждёт мэрия, чтобы начать действовать."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Qui a signé la pétition ?",
+                  "Je me demande qui a signé la pétition."
+                ],
+                [
+                  "Qu’est-ce que c’est ?",
+                  "Je ne sais pas ce que c’est."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "transform",
+          "title": "Что вы хотели бы узнать?",
+          "instruction": "Преобразуйте вопросы в косвенные. Начните каждую фразу с J’aimerais savoir…",
+          "items": [
+            {
+              "q": "Est-ce que la mairie a reçu notre lettre ?",
+              "answers": [
+                "J’aimerais savoir si la mairie a reçu notre lettre."
+              ]
+            },
+            {
+              "q": "Pourquoi les travaux ne commencent pas ?",
+              "answers": [
+                "J’aimerais savoir pourquoi les travaux ne commencent pas."
+              ]
+            },
+            {
+              "q": "Quand la réunion de quartier aura-t-elle lieu ?",
+              "answers": [
+                "J’aimerais savoir quand la réunion de quartier aura lieu."
+              ]
+            },
+            {
+              "q": "Qu’est-ce que les riverains demandent ?",
+              "answers": [
+                "J’aimerais savoir ce que les riverains demandent."
+              ]
+            },
+            {
+              "q": "Combien de voitures y a-t-il dans ce quartier ?",
+              "answers": [
+                "J’aimerais savoir combien de voitures il y a dans ce quartier."
+              ]
+            },
+            {
+              "q": "Qui est responsable du stationnement ?",
+              "answers": [
+                "J’aimerais savoir qui est responsable du stationnement."
+              ]
+            },
+            {
+              "q": "Est-ce qu’il y a un parking près de la place centrale ?",
+              "answers": [
+                "J’aimerais savoir s’il y a un parking près de la place centrale."
+              ]
+            },
+            {
+              "q": "Comment les riverains se déplacent-ils ?",
+              "answers": [
+                "J’aimerais savoir comment les riverains se déplacent."
+              ]
+            },
+            {
+              "q": "Qu’est-ce qui vous dérange ?",
+              "answers": [
+                "J’aimerais savoir ce qui vous dérange."
+              ]
+            },
+            {
+              "q": "Où peut-on se garer ?",
+              "answers": [
+                "J’aimerais savoir où on peut se garer.",
+                "J’aimerais savoir où l’on peut se garer."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ordre",
+      "title": "Порядок слов",
+      "rules": [
+        "Уберите инверсию местоимения и поставьте подлежащее перед глаголом. В обороте il y a восстановите обычный порядок слов. С существительным возможен и другой порядок, например où se trouve le parking."
+      ],
+      "examples": [
+        [
+          "J’aimerais savoir quand la mairie prendra des décisions.",
+          "Я хотела бы знать, когда мэрия примет решения."
+        ],
+        [
+          "J’aimerais savoir combien de personnes il y a à la réunion.",
+          "Я хотела бы знать, сколько человек на собрании."
+        ],
+        [
+          "Je me demande pourquoi ils ne font rien.",
+          "Я спрашиваю себя, почему они ничего не делают."
+        ],
+        [
+          "Je voudrais savoir où se trouve le parking.",
+          "Я хотела бы знать, где находится парковка."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Порядок слов",
+          "text": "Уберите инверсию местоимения и поставьте [[подлежащее перед глаголом]]. В обороте [[il y a]] восстановите обычный порядок слов. С существительным возможен и другой порядок, например [[où se trouve le parking]].",
+          "examples": [
+            [
+              "J’aimerais savoir quand [[la mairie prendra]] des décisions.",
+              "Я хотела бы знать, когда мэрия примет решения."
+            ],
+            [
+              "J’aimerais savoir combien de personnes [[il y a]] à la réunion.",
+              "Я хотела бы знать, сколько человек на собрании."
+            ],
+            [
+              "Je me demande pourquoi [[ils ne font rien]].",
+              "Я спрашиваю себя, почему они ничего не делают."
+            ],
+            [
+              "Je voudrais savoir où [[se trouve le parking]].",
+              "Я хотела бы знать, где находится парковка."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Quand la mairie prendra-t-elle des décisions ?",
+                  "J’aimerais savoir quand la mairie prendra des décisions."
+                ],
+                [
+                  "Combien de personnes y a-t-il à la réunion ?",
+                  "Dites-moi combien de personnes il y a à la réunion."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "ordre-phrases",
+          "title": "Проверьте порядок слов",
+          "instruction": "Перепишите фразу целиком. Исправьте порядок слов, если нужно. Верную фразу оставьте без изменений.",
+          "items": [
+            {
+              "q": "Je me demande pourquoi ne font-ils rien.",
+              "answers": [
+                "Je me demande pourquoi ils ne font rien."
+              ]
+            },
+            {
+              "q": "J’aimerais savoir quand prendra la mairie des décisions.",
+              "answers": [
+                "J’aimerais savoir quand la mairie prendra des décisions."
+              ]
+            },
+            {
+              "q": "Je ne sais pas si la mairie a l’intention de faire les travaux.",
+              "answers": [
+                "Je ne sais pas si la mairie a l’intention de faire les travaux."
+              ]
+            },
+            {
+              "q": "Dites-moi combien de personnes y a-t-il à la réunion.",
+              "answers": [
+                "Dites-moi combien de personnes il y a à la réunion."
+              ]
+            },
+            {
+              "q": "Je voudrais savoir où se trouve le parking.",
+              "answers": [
+                "Je voudrais savoir où se trouve le parking.",
+                "Je voudrais savoir où le parking se trouve."
+              ]
+            },
+            {
+              "q": "Je ne sais pas s’il viendra.",
+              "answers": [
+                "Je ne sais pas s’il viendra."
+              ]
+            },
+            {
+              "q": "Dites-moi où peut-on se garer.",
+              "answers": [
+                "Dites-moi où on peut se garer.",
+                "Dites-moi où l’on peut se garer."
+              ]
+            },
+            {
+              "q": "Je voudrais savoir comment faites-vous.",
+              "answers": [
+                "Je voudrais savoir comment vous faites."
+              ]
+            },
+            {
+              "q": "Je me demande quand vont-ils agir.",
+              "answers": [
+                "Je me demande quand ils vont agir."
+              ]
+            },
+            {
+              "q": "Je ne comprends pas pourquoi la mairie ne répond pas.",
+              "answers": [
+                "Je ne comprends pas pourquoi la mairie ne répond pas."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si",
+      "title": "Вопрос со значением «ли»",
+      "rules": [
+        "Если ответить можно «да» или «нет», используйте si. Перед il и ils пишите s’, перед elle, elles и on сохраняйте si."
+      ],
+      "examples": [
+        [
+          "J’aimerais savoir si on peut obtenir des réponses.",
+          "Я хотела бы знать, можно ли получить ответы."
+        ],
+        [
+          "Je ne sais pas s’il viendra.",
+          "Я не знаю, придёт ли он."
+        ],
+        [
+          "Dites-moi s’ils ont répondu.",
+          "Скажите мне, ответили ли они."
+        ],
+        [
+          "Je me demande si elle a reçu notre lettre.",
+          "Интересно, получила ли она наше письмо."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вопрос со значением «ли»",
+          "text": "Если ответить можно «да» или «нет», используйте [[si]]. Перед il и ils пишите [[s’]], перед elle, elles и on сохраняйте [[si]].",
+          "examples": [
+            [
+              "J’aimerais savoir [[si on]] peut obtenir des réponses.",
+              "Я хотела бы знать, можно ли получить ответы."
+            ],
+            [
+              "Je ne sais pas [[s’il]] viendra.",
+              "Я не знаю, придёт ли он."
+            ],
+            [
+              "Dites-moi [[s’ils]] ont répondu.",
+              "Скажите мне, ответили ли они."
+            ],
+            [
+              "Je me demande [[si elle]] a reçu notre lettre.",
+              "Интересно, получила ли она наше письмо."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Est-ce qu’on peut obtenir des réponses ?",
+                  "J’aimerais savoir si on peut obtenir des réponses."
+                ],
+                [
+                  "Il viendra ?",
+                  "Je ne sais pas s’il viendra."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "si-formes",
+          "title": "Получили ли жители ответ?",
+          "instruction": "Впишите si или s’ в значении «ли».",
+          "items": [
+            {
+              "q": "Je me demande ___ elle viendra.",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "Dites-moi ___ils vont agir.",
+              "answers": [
+                "s’"
+              ]
+            },
+            {
+              "q": "Je voudrais savoir ___ on peut se garer ici.",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "Je ne sais pas ___il a signé la pétition.",
+              "answers": [
+                "s’"
+              ]
+            },
+            {
+              "q": "Nous voudrions savoir ___ elles ont répondu.",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "Je me demande ___ la zone est piétonne.",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "Dites-moi ___il y a une réunion.",
+              "answers": [
+                "s’"
+              ]
+            },
+            {
+              "q": "Je ne sais pas ___ les travaux commencent.",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "J’aimerais savoir ___ils se déplacent en ville en voiture.",
+              "answers": [
+                "s’"
+              ]
+            },
+            {
+              "q": "Je me demande ___ le parking est payant.",
+              "answers": [
+                "si"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mots",
+      "title": "Вопросительные слова",
+      "rules": [
+        "Сохраните pourquoi, quand, où, comment, combien de, qui или quel с существительным. Сохраните и предлог в de quoi. Если qui само обозначает действующее лицо, сразу за ним идёт глагол."
+      ],
+      "examples": [
+        [
+          "Je me demande qui a signé la pétition.",
+          "Интересно, кто подписал петицию."
+        ],
+        [
+          "J’aimerais savoir qui nous devons prévenir de notre intention d’agir.",
+          "Я хотела бы знать, кого мы должны предупредить о нашем намерении действовать."
+        ],
+        [
+          "Je voudrais bien savoir quand ils vont se décider à agir.",
+          "Очень хотелось бы знать, когда они решатся действовать."
+        ],
+        [
+          "Je me demande pourquoi ils ne font rien.",
+          "Я спрашиваю себя, почему они ничего не делают."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вопросительные слова",
+          "text": "Сохраните [[pourquoi]], [[quand]], [[où]], [[comment]], [[combien de]], [[qui]] или [[quel]] с существительным. Сохраните и предлог в [[de quoi]]. Если qui само обозначает действующее лицо, сразу за ним идёт глагол.",
+          "examples": [
+            [
+              "Je me demande [[qui]] a signé la pétition.",
+              "Интересно, кто подписал петицию."
+            ],
+            [
+              "J’aimerais savoir [[qui]] nous devons prévenir de notre intention d’agir.",
+              "Я хотела бы знать, кого мы должны предупредить о нашем намерении действовать."
+            ],
+            [
+              "Je voudrais bien savoir [[quand]] ils vont se décider à agir.",
+              "Очень хотелось бы знать, когда они решатся действовать."
+            ],
+            [
+              "Je me demande [[pourquoi]] ils ne font rien.",
+              "Я спрашиваю себя, почему они ничего не делают."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Qui a signé la pétition ?",
+                  "Je me demande qui a signé la pétition."
+                ],
+                [
+                  "Qui devons-nous prévenir ?",
+                  "J’aimerais savoir qui nous devons prévenir."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "liaisons",
+          "title": "Как соединить две части?",
+          "instruction": "Ориентируйтесь на прямой вопрос в скобках. Впишите вопросительное слово, сочетание или союз. Перед il и ils учитывайте сокращения.",
+          "items": [
+            {
+              "q": "Je ne sais pas ___ la mairie va répondre. (Est-ce que la mairie va répondre ?)",
+              "answers": [
+                "si"
+              ]
+            },
+            {
+              "q": "Je me demande ___ les habitants se plaignent. (De quoi les habitants se plaignent-ils ?)",
+              "answers": [
+                "de quoi"
+              ]
+            },
+            {
+              "q": "Dites-moi ___ vous dérange le plus dans votre quartier. (Qu’est-ce qui vous dérange le plus ?)",
+              "answers": [
+                "ce qui"
+              ]
+            },
+            {
+              "q": "Je ne comprends pas ___ il ne répond pas. (Pourquoi ne répond-il pas ?)",
+              "answers": [
+                "pourquoi"
+              ]
+            },
+            {
+              "q": "Nous voudrions savoir ___ils ont l’intention de faire. (Qu’est-ce qu’ils ont l’intention de faire ?)",
+              "answers": [
+                "ce qu’"
+              ]
+            },
+            {
+              "q": "Je me demande ___ils ont reçu notre pétition. (Est-ce qu’ils ont reçu notre pétition ?)",
+              "answers": [
+                "s’"
+              ]
+            },
+            {
+              "q": "Dites-moi ___ la réunion commence. (Quand commence la réunion ?)",
+              "answers": [
+                "quand"
+              ]
+            },
+            {
+              "q": "Je me demande ___ on peut se garer. (Où peut-on se garer ?)",
+              "answers": [
+                "où"
+              ]
+            },
+            {
+              "q": "Je voudrais savoir ___ vous vous déplacez. (Comment vous déplacez-vous ?)",
+              "answers": [
+                "comment"
+              ]
+            },
+            {
+              "q": "Dites-moi ___ personnes ont signé. (Combien de personnes ont signé ?)",
+              "answers": [
+                "combien de"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "que-qui",
+      "title": "Ce que или ce qui",
+      "rules": [
+        "Если действие выполняет кто-то другой, «что» — дополнение. Замените qu’est-ce que на ce que или ce qu’ перед гласной. Если «что» само служит подлежащим, замените qu’est-ce qui на ce qui."
+      ],
+      "examples": [
+        [
+          "J’aimerais savoir ce que la demande des riverains signifie.",
+          "Я хотела бы знать, что означает просьба жителей."
+        ],
+        [
+          "Je ne comprends pas ce que la mairie attend pour agir.",
+          "Я не понимаю, чего ждёт мэрия, чтобы начать действовать."
+        ],
+        [
+          "Je me demande ce qui se passe dans ce quartier.",
+          "Интересно, что происходит в этом квартале."
+        ],
+        [
+          "Je ne sais pas ce que c’est.",
+          "Я не знаю, что это такое."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Ce que или ce qui",
+          "text": "Если действие выполняет кто-то другой, «что» — дополнение. Замените qu’est-ce que на [[ce que]] или [[ce qu’]] перед гласной. Если «что» само служит подлежащим, замените qu’est-ce qui на [[ce qui]].",
+          "examples": [
+            [
+              "J’aimerais savoir [[ce que]] la demande des riverains signifie.",
+              "Я хотела бы знать, что означает просьба жителей."
+            ],
+            [
+              "Je ne comprends pas [[ce que]] la mairie attend pour agir.",
+              "Я не понимаю, чего ждёт мэрия, чтобы начать действовать."
+            ],
+            [
+              "Je me demande [[ce qui]] se passe dans ce quartier.",
+              "Интересно, что происходит в этом квартале."
+            ],
+            [
+              "Je ne sais pas [[ce que c’est]].",
+              "Я не знаю, что это такое."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Qu’est-ce qu’ils ont l’intention de faire ?",
+                  "Nous voudrions savoir ce qu’ils ont l’intention de faire."
+                ],
+                [
+                  "Qu’est-ce qui vous dérange ?",
+                  "Dites-moi ce qui vous dérange."
+                ],
+                [
+                  "Qu’est-ce que c’est ?",
+                  "Je ne sais pas ce que c’est."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "fonction",
+          "title": "Что происходит и что делают жители?",
+          "instruction": "Передайте «что» или «чего». Выберите форму по роли слова в предложении.",
+          "items": [
+            {
+              "q": "Je voudrais savoir ___ les riverains demandent.",
+              "answers": [
+                "ce que"
+              ],
+              "options": [
+                "ce qui",
+                "ce qu’",
+                "ce que"
+              ],
+              "explanation": "В предложении уже есть подлежащее. «Что» служит дополнением."
+            },
+            {
+              "q": "Dites-moi ___ se passe sur la place.",
+              "answers": [
+                "ce qui"
+              ],
+              "options": [
+                "ce qui",
+                "ce que",
+                "ce qu’"
+              ],
+              "explanation": "Здесь «что» само служит подлежащим."
+            },
+            {
+              "q": "Je me demande ___ils vont faire.",
+              "answers": [
+                "ce qu’"
+              ],
+              "options": [
+                "ce que",
+                "ce qui",
+                "ce qu’"
+              ],
+              "explanation": "Перед гласной в начале местоимения ce que сокращается до ce qu’."
+            },
+            {
+              "q": "Je ne comprends pas ___ dérange les piétons.",
+              "answers": [
+                "ce qui"
+              ],
+              "options": [
+                "ce que",
+                "ce qu’",
+                "ce qui"
+              ],
+              "explanation": "Здесь «что» само служит подлежащим."
+            },
+            {
+              "q": "Je ne sais pas ___ c’est.",
+              "answers": [
+                "ce que"
+              ],
+              "options": [
+                "ce qui",
+                "ce que",
+                "ce qu’"
+              ],
+              "explanation": "В предложении уже есть подлежащее. «Что» служит дополнением."
+            },
+            {
+              "q": "Dites-moi ___ vous attendez.",
+              "answers": [
+                "ce que"
+              ],
+              "options": [
+                "ce qui",
+                "ce que",
+                "ce qu’"
+              ],
+              "explanation": "В предложении уже есть подлежащее. «Что» служит дополнением."
+            },
+            {
+              "q": "Je voudrais savoir ___ fait du bruit.",
+              "answers": [
+                "ce qui"
+              ],
+              "options": [
+                "ce que",
+                "ce qui",
+                "ce qu’"
+              ],
+              "explanation": "Здесь «что» само служит подлежащим."
+            },
+            {
+              "q": "Je me demande ___elle a signé.",
+              "answers": [
+                "ce qu’"
+              ],
+              "options": [
+                "ce qu’",
+                "ce que",
+                "ce qui"
+              ],
+              "explanation": "Перед гласной в начале местоимения ce que сокращается до ce qu’."
+            },
+            {
+              "q": "Je ne sais pas ___ a été construit ici.",
+              "answers": [
+                "ce qui"
+              ],
+              "options": [
+                "ce qui",
+                "ce que",
+                "ce qu’"
+              ],
+              "explanation": "Здесь «что» само служит подлежащим."
+            },
+            {
+              "q": "J’aimerais savoir ___ la mairie va répondre aux riverains.",
+              "answers": [
+                "ce que"
+              ],
+              "options": [
+                "ce qui",
+                "ce que",
+                "ce qu’"
+              ],
+              "explanation": "В предложении уже есть подлежащее. «Что» служит дополнением."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "title": "Три формы прямого вопроса",
+      "rules": [
+        "В разговоре можно сохранить порядок слов и задать вопрос интонацией. Est-ce que отмечает вопрос и отдельно не переводится. Более официальный вариант — инверсия. В разговорном вопросе quand можно поставить в конец, а pourquoi остаётся в начале."
+      ],
+      "examples": [
+        [
+          "Tu pars quand ?",
+          "Ты когда уезжаешь?"
+        ],
+        [
+          "Est-ce que tu pars ?",
+          "Ты уезжаешь?"
+        ],
+        [
+          "Pars-tu ?",
+          "Ты уезжаешь?"
+        ],
+        [
+          "Pourquoi tu pars ?",
+          "Почему ты уезжаешь?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Три формы прямого вопроса",
+          "text": "В разговоре можно сохранить порядок слов и задать вопрос интонацией. [[Est-ce que]] отмечает вопрос и отдельно не переводится. Более официальный вариант — инверсия. В разговорном вопросе quand можно поставить в конец, а [[pourquoi]] остаётся в начале.",
+          "examples": [
+            [
+              "Tu pars [[quand]] ?",
+              "Ты когда уезжаешь?"
+            ],
+            [
+              "[[Est-ce que]] tu pars ?",
+              "Ты уезжаешь?"
+            ],
+            [
+              "[[Pars-tu]] ?",
+              "Ты уезжаешь?"
+            ],
+            [
+              "[[Pourquoi]] tu pars ?",
+              "Почему ты уезжаешь?"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Сравните формы",
+              "columns": [
+                {
+                  "label": "Прямой вопрос",
+                  "lang": "fr"
+                },
+                {
+                  "label": "Косвенный вопрос",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "Tu pars ?",
+                  "Je me demande si tu pars."
+                ],
+                [
+                  "Est-ce que tu pars ?",
+                  "Je me demande si tu pars."
+                ],
+                [
+                  "Pars-tu ?",
+                  "Je me demande si tu pars."
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "assembler",
+          "title": "От прямого вопроса к косвенному",
+          "instruction": "Соберите фразу из фрагментов, соблюдая указанную форму.",
+          "items": [
+            {
+              "q": "Ты когда уезжаешь? Поставьте quand в конец.",
+              "answers": [
+                "Tu pars quand ?"
+              ],
+              "pieces": [
+                "Tu",
+                "pars",
+                "quand ?"
+              ]
+            },
+            {
+              "q": "Ты уезжаешь? Используйте est-ce que.",
+              "answers": [
+                "Est-ce que tu pars ?"
+              ],
+              "pieces": [
+                "Est-ce que",
+                "tu",
+                "pars ?"
+              ]
+            },
+            {
+              "q": "Почему они ничего не делают? Используйте инверсию.",
+              "answers": [
+                "Pourquoi ne font-ils rien ?"
+              ],
+              "pieces": [
+                "Pourquoi",
+                "ne",
+                "font-ils",
+                "rien ?"
+              ]
+            },
+            {
+              "q": "Что ты делаешь? Поставьте quoi в конец.",
+              "answers": [
+                "Tu fais quoi ?"
+              ],
+              "pieces": [
+                "Tu",
+                "fais",
+                "quoi ?"
+              ]
+            },
+            {
+              "q": "Мэрия получила наше письмо? Используйте est-ce que.",
+              "answers": [
+                "Est-ce que la mairie a reçu notre lettre ?"
+              ],
+              "pieces": [
+                "Est-ce que",
+                "la mairie",
+                "a reçu",
+                "notre lettre ?"
+              ]
+            },
+            {
+              "q": "Где можно припарковаться? Используйте инверсию.",
+              "answers": [
+                "Où peut-on se garer ?"
+              ],
+              "pieces": [
+                "Où",
+                "peut-on",
+                "se garer ?"
+              ]
+            },
+            {
+              "q": "Почему ты уезжаешь? Без инверсии.",
+              "answers": [
+                "Pourquoi tu pars ?"
+              ],
+              "pieces": [
+                "Pourquoi",
+                "tu",
+                "pars ?"
+              ]
+            },
+            {
+              "q": "Скажите мне, когда вы уезжаете.",
+              "answers": [
+                "Dites-moi quand vous partez."
+              ],
+              "pieces": [
+                "Dites-moi",
+                "quand",
+                "vous",
+                "partez."
+              ]
+            },
+            {
+              "q": "Я не знаю, подписали ли они петицию.",
+              "answers": [
+                "Je ne sais pas s’ils ont signé la pétition."
+              ],
+              "pieces": [
+                "Je ne sais pas",
+                "s’ils",
+                "ont signé",
+                "la pétition."
+              ]
+            },
+            {
+              "q": "Интересно, что происходит на площади.",
+              "answers": [
+                "Je me demande ce qui se passe sur la place."
+              ],
+              "pieces": [
+                "Je me demande",
+                "ce qui",
+                "se passe",
+                "sur la place."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabGroups": [
+    {
+      "title": "Жители и дорожное движение",
+      "size": 4
+    },
+    {
+      "title": "Парковка и контроль",
+      "size": 9
+    },
+    {
+      "title": "Площадь и пешеходная зона",
+      "size": 7
+    },
+    {
+      "title": "Как передвигаться по городу",
+      "size": 8
+    },
+    {
+      "title": "Строительство и местные инициативы",
+      "size": 3
+    }
+  ],
+  "warmup": {
+    "title": "Разминка",
+    "instruction": "Выполните 8 заданий за 3–5 минут. Выберите или впишите ответ, переведите фразу и соберите предложение.",
+    "items": [
+      {
+        "q": "Est-ce que la mairie va agir ? → Je me demande ___ la mairie va agir.",
+        "answers": [
+          "si"
+        ],
+        "options": [
+          "si",
+          "que",
+          "ce que"
+        ]
+      },
+      {
+        "q": "Qu’est-ce que la mairie attend ? → Je ne comprends pas ___ la mairie attend.",
+        "answers": [
+          "ce que"
+        ],
+        "options": [
+          "qu’est-ce que",
+          "ce que",
+          "si"
+        ]
+      },
+      {
+        "q": "Dites-moi ___il viendra à la réunion. (Est-ce qu’il viendra à la réunion ?)",
+        "answers": [
+          "s’"
+        ]
+      },
+      {
+        "q": "Выберите фразу, где подлежащее la réunion стоит перед глаголом без инверсии.",
+        "answers": [
+          "J’aimerais savoir quand la réunion commence."
+        ],
+        "options": [
+          "J’aimerais savoir quand commence la réunion.",
+          "J’aimerais savoir quand la réunion commence.",
+          "J’aimerais savoir quand commence-t-elle la réunion."
+        ]
+      },
+      {
+        "q": "Я не знаю, где находится парковка.",
+        "answers": [
+          "Je ne sais pas où se trouve le parking.",
+          "Je ne sais pas où est le parking.",
+          "Je ne sais pas où le parking se trouve.",
+          "Je ne sais pas où se situe le parking.",
+          "Je ne sais pas où le parking est situé."
+        ]
+      },
+      {
+        "q": "Что значит se garer ?",
+        "answers": [
+          "парковаться"
+        ],
+        "options": [
+          "парковаться",
+          "передвигаться",
+          "проверять"
+        ]
+      },
+      {
+        "q": "Как перевести Les riverains ont reçu une amende ?",
+        "answers": [
+          "Местные жители получили штраф."
+        ],
+        "options": [
+          "Пешеходы получили штраф.",
+          "Местные жители получили штраф.",
+          "Местные жители получили петицию."
+        ]
+      },
+      {
+        "q": "Я спрашиваю себя, почему они ничего не делают.",
+        "answers": [
+          "Je me demande pourquoi ils ne font rien."
+        ],
+        "pieces": [
+          "Je",
+          "me",
+          "demande",
+          "pourquoi",
+          "ils",
+          "ne font",
+          "rien."
+        ]
+      }
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "quartier",
+      "title": "На улицах города",
+      "instruction": "Впишите слово или выражение по подсказке.",
+      "items": [
+        {
+          "q": "Dans le centre-ville, la ___ (движение) est très dense le matin.",
+          "answers": [
+            "circulation",
+            "circulation routière"
+          ]
+        },
+        {
+          "q": "Il est difficile de ___ (припарковаться) près de la place centrale : il n’y a pas de place.",
+          "answers": [
+            "se garer"
+          ]
+        },
+        {
+          "q": "Les ___ (местные жители) du quartier se plaignent du bruit des voitures.",
+          "answers": [
+            "riverains"
+          ]
+        },
+        {
+          "q": "Nous avons trouvé une ___ (штраф) sur le pare-brise : nous étions restés trop longtemps.",
+          "answers": [
+            "amende"
+          ]
+        },
+        {
+          "q": "Le ___ (стоянка) dans cette rue est limité à deux heures avec un disque.",
+          "answers": [
+            "stationnement"
+          ]
+        },
+        {
+          "q": "Le centre de Namur devient une zone ___ (пешеходной).",
+          "answers": [
+            "piétonne"
+          ]
+        },
+        {
+          "q": "À Bruxelles, il est plus facile d’utiliser les ___ (общественный транспорт).",
+          "answers": [
+            "transports en commun",
+            "transports publics"
+          ]
+        },
+        {
+          "q": "Le ___ (путь) jusqu’au centre-ville dure vingt minutes.",
+          "answers": [
+            "trajet"
+          ]
+        },
+        {
+          "q": "Comment ___ (добраться до) la place centrale ?",
+          "answers": [
+            "accéder à",
+            "aller à",
+            "se rendre à"
+          ]
+        },
+        {
+          "q": "On peut se garer ___ (бесплатно) avec un disque.",
+          "answers": [
+            "gratuitement",
+            "sans payer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traduire",
+      "title": "Вопросы жителей",
+      "instruction": "Переведите на французский, используя выражения урока.",
+      "items": [
+        {
+          "q": "Я хотела бы знать, можно ли припарковаться рядом с домом.",
+          "answers": [
+            "Je voudrais savoir si on peut se garer près de la maison.",
+            "Je voudrais savoir si on peut se garer à côté de la maison.",
+            "Je voudrais savoir si l’on peut se garer près de la maison.",
+            "Je voudrais savoir si l’on peut se garer à côté de la maison.",
+            "Je voudrais savoir s’il est possible de se garer près de la maison.",
+            "Je voudrais savoir s’il est possible de se garer à côté de la maison.",
+            "J’aimerais savoir si on peut se garer près de la maison.",
+            "J’aimerais savoir si on peut se garer à côté de la maison.",
+            "J’aimerais savoir si l’on peut se garer près de la maison.",
+            "J’aimerais savoir si l’on peut se garer à côté de la maison.",
+            "J’aimerais savoir s’il est possible de se garer près de la maison.",
+            "J’aimerais savoir s’il est possible de se garer à côté de la maison."
+          ]
+        },
+        {
+          "q": "Я не понимаю, чего ждёт мэрия, чтобы начать работы.",
+          "answers": [
+            "Je ne comprends pas ce que la mairie attend pour commencer les travaux.",
+            "Je ne comprends pas ce qu’attend la mairie pour commencer les travaux.",
+            "Je ne comprends pas ce que la mairie attend pour débuter les travaux."
+          ]
+        },
+        {
+          "q": "Я спрашиваю себя, почему они ничего не делают.",
+          "answers": [
+            "Je me demande pourquoi ils ne font rien."
+          ]
+        },
+        {
+          "q": "В нашем квартале движение не очень плотное.",
+          "answers": [
+            "Dans notre quartier, la circulation n’est pas très dense.",
+            "la circulation n’est pas très dense dans notre quartier.",
+            "Dans notre quartier, le trafic n’est pas très dense.",
+            "le trafic n’est pas très dense dans notre quartier."
+          ]
+        },
+        {
+          "q": "Бельгия — густонаселённая страна.",
+          "answers": [
+            "La Belgique est un pays très peuplé.",
+            "La Belgique est très peuplée.",
+            "La Belgique est un pays densément peuplé."
+          ]
+        },
+        {
+          "q": "Это платная парковка.",
+          "answers": [
+            "C’est un parking payant.",
+            "Ce parking est payant.",
+            "Le parking est payant."
+          ]
+        },
+        {
+          "q": "Жители квартала жалуются на шум.",
+          "answers": [
+            "Les riverains se plaignent du bruit.",
+            "Les habitants du quartier se plaignent du bruit.",
+            "Les riverains du quartier se plaignent du bruit."
+          ]
+        },
+        {
+          "q": "Путь занимает двадцать минут. Используйте durer.",
+          "answers": [
+            "Le trajet dure vingt minutes.",
+            "Le trajet dure 20 minutes."
+          ]
+        },
+        {
+          "q": "Мы подписали петицию.",
+          "answers": [
+            "Nous avons signé la pétition.",
+            "On a signé la pétition.",
+            "Nous avons signé une pétition.",
+            "On a signé une pétition."
+          ]
+        },
+        {
+          "q": "Это пешеходная зона.",
+          "answers": [
+            "C’est une zone piétonne.",
+            "C’est une zone piétonnière."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situations",
+      "title": "Что вы скажете в этой ситуации?",
+      "instruction": "Выберите выражение, которое точнее всего передаёт смысл.",
+      "items": [
+        {
+          "q": "Вы нашли свободное место для одной машины.",
+          "answers": [
+            "une place de stationnement"
+          ],
+          "options": [
+            "une place de stationnement",
+            "le stationnement",
+            "la place centrale"
+          ]
+        },
+        {
+          "q": "Машины оставляют где попало. Как назвать эту проблему?",
+          "answers": [
+            "le stationnement anarchique"
+          ],
+          "options": [
+            "le trafic dense",
+            "le stationnement anarchique",
+            "le parking payant"
+          ]
+        },
+        {
+          "q": "Как назвать человека, который идёт пешком?",
+          "answers": [
+            "un piéton"
+          ],
+          "options": [
+            "un piéton",
+            "un trajet",
+            "un parking"
+          ]
+        },
+        {
+          "q": "Чтобы отметить время начала стоянки, вам нужен…",
+          "answers": [
+            "un disque de stationnement"
+          ],
+          "options": [
+            "un parking payant",
+            "un trajet",
+            "un disque de stationnement"
+          ]
+        },
+        {
+          "q": "В квартал удобно добираться на общественном транспорте. Le quartier est…",
+          "answers": [
+            "bien desservi"
+          ],
+          "options": [
+            "bien desservi",
+            "très peuplé",
+            "payant"
+          ]
+        },
+        {
+          "q": "Вы хотите сказать, что живёте за городом. J’habite…",
+          "answers": [
+            "à la campagne"
+          ],
+          "options": [
+            "à la campagne",
+            "en ville",
+            "sur la place"
+          ]
+        },
+        {
+          "q": "Где пройдёт собрание, если жители собираются на площади?",
+          "answers": [
+            "sur la place"
+          ],
+          "options": [
+            "par mètre carré",
+            "gratuitement",
+            "sur la place"
+          ]
+        },
+        {
+          "q": "Как уточнить, что вы имеете в виду центр города?",
+          "answers": [
+            "le centre-ville"
+          ],
+          "options": [
+            "le centre-ville",
+            "la mairie",
+            "la circulation"
+          ]
+        },
+        {
+          "q": "Вы говорите о количестве жителей на квадратный метр. Выберите единицу расчёта.",
+          "answers": [
+            "par mètre carré"
+          ],
+          "options": [
+            "par mètre carré",
+            "en ville",
+            "sur la place"
+          ]
+        },
+        {
+          "q": "Вы хотите узнать, где будет построена парковка. Où le parking va-t-il… ?",
+          "answers": [
+            "être construit"
+          ],
+          "options": [
+            "être construit",
+            "se déplacer",
+            "se garer"
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Транспорт и парковка в вашем квартале",
+    "instruction": "Напишите 6–8 предложений о вашем квартале или городе. Используйте косвенный вопрос с je me demande или je voudrais savoir. Пришлите текст преподавателю на проверку.",
+    "prompts": [
+      "Какие проблемы с движением и парковкой есть в вашем квартале или городе?",
+      "Как передвигаются жители?",
+      "Что можно улучшить?"
+    ]
+  },
+  "final": {
+    "title": "Собрание жителей квартала",
+    "paragraphs": [
+      "Dans notre {{0}}, la circulation est très {{1}} le matin. Les riverains se plaignent du {{2}} des voitures et du stationnement {{3}}. Près de la place {{4}}, il est difficile de {{5}}. Le seul parking est {{6}}, et les habitants voudraient pouvoir y stationner {{7}}.",
+      "À la réunion de quartier, je demande aux riverains {{8}} les dérange le plus. Une habitante voudrait savoir {{9}} la mairie a reçu notre pétition. Un piéton ne comprend pas {{10}} la mairie attend pour agir. D’autres se demandent pourquoi les travaux ne {{11}} pas et quand la place deviendra une zone {{12}}.",
+      "Nous écrivons à la mairie pour savoir {{13}}il y aura un nouveau parking et où il sera {{14}}. Nous demandons aussi comment {{15}} au centre-ville en transports en {{16}}. Le quartier est mal {{17}} et le {{18}} dure trop longtemps. Nous aimerions savoir {{19}} la mairie a l’intention de faire."
+    ],
+    "gaps": [
+      {
+        "answer": "quartier",
+        "options": [
+          "quartier",
+          "pétition",
+          "réunion"
+        ]
+      },
+      {
+        "answer": "dense",
+        "options": [
+          "peuplée",
+          "dense",
+          "payante"
+        ]
+      },
+      {
+        "answer": "bruit",
+        "options": [
+          "trajet",
+          "disque",
+          "bruit"
+        ]
+      },
+      {
+        "answer": "anarchique",
+        "options": [
+          "piétonne",
+          "anarchique",
+          "desservie"
+        ]
+      },
+      {
+        "answer": "centrale",
+        "options": [
+          "central",
+          "centraux",
+          "centrale"
+        ]
+      },
+      {
+        "answer": "se garer",
+        "options": [
+          "se garer",
+          "se gare",
+          "se garent"
+        ]
+      },
+      {
+        "answer": "payant",
+        "options": [
+          "payante",
+          "payants",
+          "payant"
+        ]
+      },
+      {
+        "answer": "gratuitement",
+        "options": [
+          "gratuitement",
+          "gratuit",
+          "gratuite"
+        ]
+      },
+      {
+        "answer": "ce qui",
+        "options": [
+          "ce que",
+          "ce qui",
+          "qu’est-ce qui"
+        ]
+      },
+      {
+        "answer": "si",
+        "options": [
+          "si",
+          "s’",
+          "est-ce que"
+        ]
+      },
+      {
+        "answer": "ce que",
+        "options": [
+          "ce qui",
+          "ce que",
+          "qu’est-ce que"
+        ]
+      },
+      {
+        "answer": "commencent",
+        "options": [
+          "commence",
+          "commencer",
+          "commencent"
+        ]
+      },
+      {
+        "answer": "piétonne",
+        "options": [
+          "piéton",
+          "piétonne",
+          "piétons"
+        ]
+      },
+      {
+        "answer": "s’",
+        "options": [
+          "si",
+          "est-ce qu’",
+          "s’"
+        ]
+      },
+      {
+        "answer": "construit",
+        "options": [
+          "construit",
+          "construite",
+          "construire"
+        ]
+      },
+      {
+        "answer": "accéder",
+        "options": [
+          "accède",
+          "accèdent",
+          "accéder"
+        ]
+      },
+      {
+        "answer": "commun",
+        "options": [
+          "commun",
+          "commune",
+          "communs"
+        ]
+      },
+      {
+        "answer": "desservi",
+        "options": [
+          "desservie",
+          "desservi",
+          "desservir"
+        ]
+      },
+      {
+        "answer": "trajet",
+        "options": [
+          "trajet",
+          "riverain",
+          "piéton"
+        ]
+      },
+      {
+        "answer": "ce que",
+        "options": [
+          "ce qui",
+          "ce que",
+          "qu’est-ce que"
+        ]
+      }
+    ]
+  }
+}

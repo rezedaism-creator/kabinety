@@ -1,0 +1,2340 @@
+{
+  "id": "l20261224",
+  "date": "24 декабря",
+  "sortDate": "2026-12-24",
+  "art": "street",
+  "title": "Открытка из Марселя",
+  "subtitle": "Вы расскажете об отдыхе, опишете погоду и потренируетесь выбирать между passé composé и imparfait.",
+  "book": "Édito A1 · Unité 9 «Bonnes vacances !» · Учебник, с. 137–138 · Рабочая тетрадь, с. 105–106",
+  "vocab": [
+    [
+      "à la mer",
+      "на море"
+    ],
+    [
+      "à la montagne",
+      "в горах"
+    ],
+    [
+      "à la campagne",
+      "за городом, в деревне"
+    ],
+    [
+      "en ville",
+      "в городе"
+    ],
+    [
+      "se baigner",
+      "купаться"
+    ],
+    [
+      "marcher sur la plage",
+      "гулять по пляжу"
+    ],
+    [
+      "visiter des musées",
+      "посещать музеи"
+    ],
+    [
+      "les paysages naturels (m.)",
+      "природные пейзажи"
+    ],
+    [
+      "un village traditionnel",
+      "традиционная деревня"
+    ],
+    [
+      "une carte postale",
+      "открытка"
+    ],
+    [
+      "être en vacances chez des amis",
+      "быть в отпуске у друзей"
+    ],
+    [
+      "les calanques (f.)",
+      "каланки (бухты между скалами у Марселя)"
+    ],
+    [
+      "bronzer",
+      "загорать"
+    ],
+    [
+      "il ne faisait pas beau",
+      "была плохая погода"
+    ],
+    [
+      "il y avait des nuages",
+      "были облака"
+    ],
+    [
+      "le château d’If",
+      "замок Иф"
+    ],
+    [
+      "savoir",
+      "знать"
+    ],
+    [
+      "un comte",
+      "граф"
+    ],
+    [
+      "un roman",
+      "роман"
+    ],
+    [
+      "se trouver",
+      "находиться"
+    ],
+    [
+      "une randonnée à cheval",
+      "прогулка верхом на лошади"
+    ],
+    [
+      "la Provence",
+      "Прованс"
+    ],
+    [
+      "découvrir",
+      "открывать для себя"
+    ],
+    [
+      "je n’en veux pas",
+      "я этого не хочу, мне этого не нужно"
+    ],
+    [
+      "des bijoux de chez Chanel",
+      "украшения от Chanel"
+    ],
+    [
+      "une limousine",
+      "лимузин"
+    ],
+    [
+      "offrir",
+      "дарить, предлагать"
+    ],
+    [
+      "offrez-moi",
+      "подарите мне"
+    ],
+    [
+      "la joie",
+      "радость"
+    ],
+    [
+      "la bonne humeur",
+      "хорошее настроение"
+    ],
+    [
+      "le bonheur",
+      "счастье"
+    ],
+    [
+      "crever (разг.)",
+      "умереть"
+    ],
+    [
+      "la main sur le cœur",
+      "положа руку на сердце"
+    ],
+    [
+      "bienvenue dans ma réalité",
+      "добро пожаловать в мою реальность"
+    ],
+    [
+      "je suis comme ça → “chuis comme ça” (разг.)",
+      "я такая"
+    ],
+    [
+      "je ne sais pas → “chais pas” (разг.)",
+      "я не знаю"
+    ],
+    [
+      "parler fort",
+      "говорить громко"
+    ],
+    [
+      "je me casse (разг.)",
+      "я ухожу, сваливаю"
+    ],
+    [
+      "le bois",
+      "дерево (материал); лес"
+    ],
+    [
+      "en vouloir à quelqu’un",
+      "сердиться, обижаться на кого-либо"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Места отдыха",
+      "size": 9
+    },
+    {
+      "title": "Открытка из Марселя",
+      "size": 14
+    },
+    {
+      "title": "Песня",
+      "size": 17
+    }
+  ],
+  "notes": [
+    [
+      "pourriez-vous répéter ?",
+      "не могли бы вы повторить?"
+    ],
+    [
+      "vous allez bien ?",
+      "как ваши дела? (на “вы”)"
+    ],
+    [
+      "comment allez-vous ?",
+      "как вы поживаете?"
+    ],
+    [
+      "quoi de neuf ?",
+      "что новенького?"
+    ],
+    [
+      "rien de spécial",
+      "ничего особенного"
+    ],
+    [
+      "jusqu’à",
+      "до"
+    ],
+    [
+      "à partir de",
+      "начиная с"
+    ],
+    [
+      "jusqu’à quelle date ?",
+      "до какого числа?"
+    ],
+    [
+      "faire de la randonnée",
+      "ходить в поход, на пешие прогулки"
+    ],
+    [
+      "la plongée",
+      "дайвинг"
+    ],
+    [
+      "lundi matin",
+      "в понедельник утром (без артикля и предлога)"
+    ],
+    [
+      "il faisait",
+      "было (о погоде), imparfait от faire"
+    ],
+    [
+      "il y avait",
+      "было, имелось (imparfait от il y a)"
+    ],
+    [
+      "un bateau",
+      "лодка, корабль"
+    ],
+    [
+      "tu sais",
+      "ты знаешь (от savoir — знать)"
+    ],
+    [
+      "une île",
+      "остров"
+    ],
+    [
+      "un manoir",
+      "особняк, усадьба"
+    ],
+    [
+      "l’argent (m.)",
+      "деньги"
+    ],
+    [
+      "oublier",
+      "забывать"
+    ],
+    [
+      "j’en ai marre",
+      "мне надоело"
+    ],
+    [
+      "l’hypocrisie (f.)",
+      "лицемерие"
+    ],
+    [
+      "une langue de bois",
+      "шаблонный, казённый язык"
+    ],
+    [
+      "de toute manière",
+      "в любом случае"
+    ]
+  ],
+  "errors": [],
+  "errorExercises": [],
+  "topics": [
+    {
+      "id": "request",
+      "title": "Вежливая просьба",
+      "rules": [
+        "После [[Pourriez-vous]] поставьте глагол в инфинитиве. Pourriez — форма pouvoir в условном наклонении.",
+        "В русском переводе есть «не», а во французской просьбе отрицание не нужно."
+      ],
+      "examples": [
+        [
+          "Pourriez-vous répéter ?",
+          "Не могли бы вы повторить?"
+        ],
+        [
+          "Pourriez-vous ouvrir la fenêtre ?",
+          "Не могли бы вы открыть окно?"
+        ],
+        [
+          "Pourriez-vous parler fort ?",
+          "Не могли бы вы говорить громко?"
+        ],
+        [
+          "Pourriez-vous appeler ma mère ?",
+          "Не могли бы вы позвонить моей маме?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Вежливая просьба",
+          "text": "После [[Pourriez-vous]] поставьте глагол в инфинитиве. Pourriez — форма pouvoir в условном наклонении. В русском переводе есть «не», а во французской просьбе отрицание не нужно.",
+          "examples": [
+            [
+              "[[Pourriez-vous répéter]] ?",
+              "Не могли бы вы повторить?"
+            ],
+            [
+              "[[Pourriez-vous ouvrir]] la fenêtre ?",
+              "Не могли бы вы открыть окно?"
+            ],
+            [
+              "[[Pourriez-vous parler]] fort ?",
+              "Не могли бы вы говорить громко?"
+            ],
+            [
+              "[[Pourriez-vous appeler]] ma mère ?",
+              "Не могли бы вы позвонить моей маме?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "requests",
+          "title": "Как попросить вежливо",
+          "instruction": "Выберите форму или соберите просьбу с pourriez-vous.",
+          "items": [
+            {
+              "q": "Pourriez-vous ___ la fenêtre ?",
+              "answers": [
+                "ouvrir"
+              ],
+              "options": [
+                "ouvrez",
+                "ouvrir",
+                "ouvert"
+              ]
+            },
+            {
+              "q": "Pourriez-vous ___ le nom du village ?",
+              "answers": [
+                "répéter"
+              ],
+              "options": [
+                "répétez",
+                "répété",
+                "répéter"
+              ]
+            },
+            {
+              "q": "___ parler fort ?",
+              "answers": [
+                "Pourriez-vous"
+              ],
+              "options": [
+                "Pourriez-vous",
+                "Vous êtes",
+                "Vous avez"
+              ]
+            },
+            {
+              "q": "Pourriez-vous ___ ma sœur ?",
+              "answers": [
+                "appeler"
+              ],
+              "options": [
+                "appelez",
+                "appeler",
+                "appelé"
+              ]
+            },
+            {
+              "q": "Pourriez-vous ___ à la gare ?",
+              "answers": [
+                "venir"
+              ],
+              "options": [
+                "venez",
+                "venu",
+                "venir"
+              ]
+            },
+            {
+              "q": "Не могли бы вы открыть окно?",
+              "answers": [
+                "Pourriez-vous ouvrir la fenêtre ?"
+              ],
+              "pieces": [
+                "Pourriez-vous",
+                "ouvrir",
+                "la",
+                "fenêtre",
+                "?"
+              ]
+            },
+            {
+              "q": "Не могли бы вы повторить дату?",
+              "answers": [
+                "Pourriez-vous répéter la date ?"
+              ],
+              "pieces": [
+                "Pourriez-vous",
+                "répéter",
+                "la",
+                "date",
+                "?"
+              ]
+            },
+            {
+              "q": "Не могли бы вы позвонить моему мужу?",
+              "answers": [
+                "Pourriez-vous appeler mon mari ?"
+              ],
+              "pieces": [
+                "Pourriez-vous",
+                "appeler",
+                "mon",
+                "mari",
+                "?"
+              ]
+            },
+            {
+              "q": "Не могли бы вы вернуться в понедельник?",
+              "answers": [
+                "Pourriez-vous revenir lundi ?"
+              ],
+              "pieces": [
+                "Pourriez-vous",
+                "revenir",
+                "lundi ?"
+              ]
+            },
+            {
+              "q": "Не могли бы вы остаться до вечера?",
+              "answers": [
+                "Pourriez-vous rester jusqu’au soir ?"
+              ],
+              "pieces": [
+                "Pourriez-vous",
+                "rester",
+                "jusqu’au soir ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Начало и конец поездки",
+      "rules": [
+        "[[À partir de]] указывает, с какого момента или места что-то начинается. [[Jusqu’à]] обозначает конечную точку.",
+        "С артиклем le получаются [[du]] и [[au]]. Перед гласной сохраняйте l’ в сочетании jusqu’à l’aéroport."
+      ],
+      "examples": [
+        [
+          "À partir du 30 décembre",
+          "С 30 декабря"
+        ],
+        [
+          "Jusqu’au 4 janvier",
+          "До 4 января"
+        ],
+        [
+          "Jusqu’à quelle date ?",
+          "До какого числа?"
+        ],
+        [
+          "Jusqu’à la gare",
+          "До вокзала"
+        ],
+        [
+          "Jusqu’à l’aéroport",
+          "До аэропорта"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Начало и конец поездки",
+          "text": "[[À partir de]] указывает, с какого момента или места что-то начинается. [[Jusqu’à]] обозначает конечную точку. С артиклем le получаются [[du]] и [[au]]. Перед гласной сохраняйте l’ в сочетании jusqu’à l’aéroport.",
+          "examples": [
+            [
+              "[[À partir du]] 30 décembre",
+              "С 30 декабря"
+            ],
+            [
+              "[[Jusqu’au]] 4 janvier",
+              "До 4 января"
+            ],
+            [
+              "[[Jusqu’à]] quelle date ?",
+              "До какого числа?"
+            ],
+            [
+              "[[Jusqu’à la]] gare",
+              "До вокзала"
+            ],
+            [
+              "[[Jusqu’à l’]]aéroport",
+              "До аэропорта"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "bounds",
+          "title": "Укажите границы",
+          "instruction": "Выберите начало или конец периода и обратите внимание на артикль.",
+          "items": [
+            {
+              "q": "Je suis en vacances ___ 30 décembre. (начиная с)",
+              "answers": [
+                "à partir du"
+              ],
+              "options": [
+                "à partir de",
+                "à partir du",
+                "jusqu’au"
+              ]
+            },
+            {
+              "q": "Nous restons ici ___ 4 janvier. (до)",
+              "answers": [
+                "jusqu’au"
+              ],
+              "options": [
+                "jusqu’à",
+                "à partir du",
+                "jusqu’au"
+              ]
+            },
+            {
+              "q": "Vous êtes à Marseille ___ quelle date ? (до)",
+              "answers": [
+                "jusqu’à"
+              ],
+              "options": [
+                "jusqu’à",
+                "jusqu’au",
+                "à partir de"
+              ]
+            },
+            {
+              "q": "Je marche ___ gare. (до вокзала)",
+              "answers": [
+                "jusqu’à la"
+              ],
+              "options": [
+                "jusqu’au",
+                "jusqu’à la",
+                "à partir de la"
+              ]
+            },
+            {
+              "q": "On va ___ (до аэропорта).",
+              "answers": [
+                "jusqu’à l’aéroport"
+              ],
+              "options": [
+                "jusqu’au aéroport",
+                "jusqu’à l’aéroport",
+                "à partir de l’aéroport"
+              ]
+            },
+            {
+              "q": "La randonnée commence ici. On marche ___ village. (до деревни)",
+              "answers": [
+                "jusqu’au"
+              ],
+              "options": [
+                "jusqu’au",
+                "jusqu’à la",
+                "à partir du"
+              ]
+            },
+            {
+              "q": "On visite les musées ___ lundi. (начиная с понедельника)",
+              "answers": [
+                "à partir de"
+              ],
+              "options": [
+                "à partir du",
+                "à partir de",
+                "jusqu’au"
+              ]
+            },
+            {
+              "q": "Elle est en vacances ___ 3 janvier. (с)",
+              "answers": [
+                "à partir du"
+              ],
+              "options": [
+                "jusqu’au",
+                "à partir de",
+                "à partir du"
+              ]
+            },
+            {
+              "q": "Nous allons à cheval ___ plage. (до пляжа)",
+              "answers": [
+                "jusqu’à la"
+              ],
+              "options": [
+                "jusqu’à la",
+                "jusqu’au",
+                "à partir de la"
+              ]
+            },
+            {
+              "q": "On marche ___ château. (начиная от замка)",
+              "answers": [
+                "à partir du"
+              ],
+              "options": [
+                "à partir de",
+                "à partir du",
+                "jusqu’au"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "auxiliary",
+      "title": "Passé composé — выбор avoir или être",
+      "rules": [
+        "Поставьте [[avoir]] или [[être]] в настоящем времени и добавьте причастие. Большинство глаголов употребляется с avoir. Возвратные глаголы и ряд глаголов движения и изменения состояния требуют être.",
+        "В значениях движения без прямого дополнения запомните aller, venir, arriver, partir, entrer, sortir, monter, descendre, retourner, passer. С être также употребляются naître, mourir, rester, tomber, rentrer, devenir, revenir. У глаголов на -er причастие оканчивается на -é. Формы parti, sorti, pris запомните отдельно."
+      ],
+      "examples": [
+        [
+          "Elle a dormi.",
+          "Она поспала."
+        ],
+        [
+          "Elle a pris l’avion.",
+          "Она полетела на самолёте."
+        ],
+        [
+          "Il est tombé.",
+          "Он упал."
+        ],
+        [
+          "Elle est partie.",
+          "Она уехала."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Passé composé — выбор avoir или être",
+          "text": "Поставьте [[avoir]] или [[être]] в настоящем времени и добавьте причастие. Большинство глаголов употребляется с avoir. Возвратные глаголы и ряд глаголов движения и изменения состояния требуют être. В значениях движения без прямого дополнения запомните aller, venir, arriver, partir, entrer, sortir, monter, descendre, retourner, passer. С être также употребляются naître, mourir, rester, tomber, rentrer, devenir, revenir. У глаголов на -er причастие оканчивается на -é. Формы parti, sorti, pris запомните отдельно.",
+          "examples": [
+            [
+              "Elle [[a dormi]].",
+              "Она поспала."
+            ],
+            [
+              "Elle [[a pris]] l’avion.",
+              "Она полетела на самолёте."
+            ],
+            [
+              "Il [[est tombé]].",
+              "Он упал."
+            ],
+            [
+              "Elle [[est partie]].",
+              "Она уехала."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "julia",
+          "title": "Каникулы Жюлии",
+          "instruction": "Впишите обе части passé composé. Следите за родом и числом.",
+          "items": [
+            {
+              "q": "Elle ___ (partir) de Paris lundi matin.",
+              "answers": [
+                "est partie"
+              ]
+            },
+            {
+              "q": "Elle ___ (arriver) à Tokyo le soir.",
+              "answers": [
+                "est arrivée"
+              ]
+            },
+            {
+              "q": "Elle ___ (dormir) dans un petit hôtel.",
+              "answers": [
+                "a dormi"
+              ]
+            },
+            {
+              "q": "Mardi, elle ___ (sortir) tôt.",
+              "answers": [
+                "est sortie"
+              ]
+            },
+            {
+              "q": "Puis elle ___ (aller) visiter les principaux monuments.",
+              "answers": [
+                "est allée"
+              ]
+            },
+            {
+              "q": "Mercredi, elle ___ (monter) sur le mont Fuji.",
+              "answers": [
+                "est montée"
+              ]
+            },
+            {
+              "q": "Jeudi, elle ___ (prendre) l’avion.",
+              "answers": [
+                "a pris"
+              ]
+            },
+            {
+              "q": "Elle ___ (rentrer) en France.",
+              "answers": [
+                "est rentrée"
+              ]
+            },
+            {
+              "q": "Ses amies ___ (rester) à Tokyo.",
+              "answers": [
+                "sont restées"
+              ]
+            },
+            {
+              "q": "Elles ___ (visiter) des musées.",
+              "answers": [
+                "ont visité"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "agreement",
+      "title": "Согласование причастия с être",
+      "rules": [
+        "У невозвратных глаголов с [[être]] согласуйте причастие с подлежащим. Добавьте -e для женского рода, -s для мужского множественного и -es для женского множественного. Для смешанной группы используйте -s.",
+        "С [[avoir]] согласования с подлежащим нет. Окончания обычно не слышны, но в morte слышно конечное «т», а в mort оно не звучит."
+      ],
+      "examples": [
+        [
+          "Il est parti.",
+          "Он уехал."
+        ],
+        [
+          "Elle est partie.",
+          "Она уехала."
+        ],
+        [
+          "Mes parents sont allés en Martinique.",
+          "Мои родители поехали на Мартинику."
+        ],
+        [
+          "Elles sont rentrées de la plage.",
+          "Они вернулись с пляжа."
+        ],
+        [
+          "Elle a pensé.",
+          "Она подумала."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Согласование причастия с être",
+          "text": "У невозвратных глаголов с [[être]] согласуйте причастие с подлежащим. Добавьте -e для женского рода, -s для мужского множественного и -es для женского множественного. Для смешанной группы используйте -s. С [[avoir]] согласования с подлежащим нет. Окончания обычно не слышны, но в morte слышно конечное «т», а в mort оно не звучит.",
+          "examples": [
+            [
+              "Il est [[parti]].",
+              "Он уехал."
+            ],
+            [
+              "Elle est [[partie]].",
+              "Она уехала."
+            ],
+            [
+              "Mes parents sont [[allés]] en Martinique.",
+              "Мои родители поехали на Мартинику."
+            ],
+            [
+              "Elles sont [[rentrées]] de la plage.",
+              "Они вернулись с пляжа."
+            ],
+            [
+              "Elle a [[pensé]].",
+              "Она подумала."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Формы partir",
+              "columns": [
+                {
+                  "label": "Подлежащее"
+                },
+                {
+                  "label": "Окончание"
+                },
+                {
+                  "label": "Passé composé"
+                }
+              ],
+              "rows": [
+                [
+                  "il",
+                  "—",
+                  "il est parti"
+                ],
+                [
+                  "elle",
+                  "-e",
+                  "elle est partie"
+                ],
+                [
+                  "ils",
+                  "-s",
+                  "ils sont partis"
+                ],
+                [
+                  "elles",
+                  "-es",
+                  "elles sont parties"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "participles",
+          "title": "Проверьте окончания",
+          "instruction": "Впишите причастие целиком. Если окончание добавлять не нужно, сохраните исходную форму.",
+          "items": [
+            {
+              "q": "Mes parents sont ___ (allé) en Martinique pendant les vacances.",
+              "answers": [
+                "allés"
+              ]
+            },
+            {
+              "q": "Mon mari et moi sommes ___ (parti) à Venise pour notre anniversaire de mariage.",
+              "answers": [
+                "partis"
+              ]
+            },
+            {
+              "q": "À Venise, nous avons ___ (adoré) !",
+              "answers": [
+                "adoré"
+              ]
+            },
+            {
+              "q": "Elles sont ___ (rentré) de la plage à quelle heure ?",
+              "answers": [
+                "rentrées"
+              ]
+            },
+            {
+              "q": "Aïcha, tu as ___ (fait) de la plongée pendant tes vacances ?",
+              "answers": [
+                "fait"
+              ]
+            },
+            {
+              "q": "Qu’est-ce qu’elle a ___ (pensé) de son voyage ?",
+              "answers": [
+                "pensé"
+              ]
+            },
+            {
+              "q": "Ma sœur est ___ (arrivé) à Tokyo le soir.",
+              "answers": [
+                "arrivée"
+              ]
+            },
+            {
+              "q": "Mes amies sont ___ (revenu) de Marseille.",
+              "answers": [
+                "revenues"
+              ]
+            },
+            {
+              "q": "Mon mari est ___ (sorti) tôt.",
+              "answers": [
+                "sorti"
+              ]
+            },
+            {
+              "q": "Ma mère et ma sœur sont ___ (resté) à la campagne.",
+              "answers": [
+                "restées"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past",
+      "title": "Событие или описание?",
+      "rules": [
+        "Для завершённого события выбирайте [[passé composé]]. Для фона, состояния или привычки в прошлом используйте [[imparfait]].",
+        "Одно и то же явление можно представить как факт или как фон. Слово hier само по себе не определяет время."
+      ],
+      "examples": [
+        [
+          "J’ai visité le château d’If.",
+          "Я посетил замок Иф."
+        ],
+        [
+          "Chaque jour, j’appelais ma mère.",
+          "Каждый день я звонил маме."
+        ],
+        [
+          "Quand je suis entré dans la chambre, le chat dormait.",
+          "Когда я вошёл в комнату, кот спал."
+        ],
+        [
+          "Hier, il a plu.",
+          "Вчера прошёл дождь."
+        ],
+        [
+          "Hier, il pleuvait.",
+          "Вчера шёл дождь."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Событие или описание?",
+          "text": "Для завершённого события выбирайте [[passé composé]]. Для фона, состояния или привычки в прошлом используйте [[imparfait]]. Одно и то же явление можно представить как факт или как фон. Слово hier само по себе не определяет время.",
+          "examples": [
+            [
+              "J’[[ai visité]] le château d’If.",
+              "Я посетил замок Иф."
+            ],
+            [
+              "Chaque jour, j’[[appelais]] ma mère.",
+              "Каждый день я звонил маме."
+            ],
+            [
+              "Quand je [[suis entré]] dans la chambre, le chat [[dormait]].",
+              "Когда я вошёл в комнату, кот спал."
+            ],
+            [
+              "Hier, il [[a plu]].",
+              "Вчера прошёл дождь."
+            ],
+            [
+              "Hier, il [[pleuvait]].",
+              "Вчера шёл дождь."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "contrast",
+          "title": "Что произошло и как было",
+          "instruction": "Впишите форму указанного глагола. Апостроф перед гласной уже стоит в тексте.",
+          "items": [
+            {
+              "q": "Hier, il ne ___ (faire) pas beau. Опишите погоду.",
+              "answers": [
+                "faisait"
+              ]
+            },
+            {
+              "q": "Et il y ___ (avoir) des nuages. Продолжите описание.",
+              "answers": [
+                "avait"
+              ]
+            },
+            {
+              "q": "Hier, j’___ (visiter) le château d’If. Визит завершён.",
+              "answers": [
+                "ai visité"
+              ]
+            },
+            {
+              "q": "Quand je ___ (entrer) dans la chambre, le chat dormait. Разовое действие.",
+              "answers": [
+                "suis entré",
+                "suis entrée"
+              ]
+            },
+            {
+              "q": "Quand je suis entrée dans la chambre, le chat ___ (dormir). Фон.",
+              "answers": [
+                "dormait"
+              ]
+            },
+            {
+              "q": "Chaque été, nous ___ (aller) à la mer. Привычка в прошлом.",
+              "answers": [
+                "allions"
+              ]
+            },
+            {
+              "q": "Samedi dernier, elle ___ (offrir) un cadeau à son amie. Разовый подарок.",
+              "answers": [
+                "a offert"
+              ]
+            },
+            {
+              "q": "La ville ___ (être) très belle. Описание города в прошлом.",
+              "answers": [
+                "était"
+              ]
+            },
+            {
+              "q": "Chaque jour, j’___ (appeler) ma mère. Так было каждое лето.",
+              "answers": [
+                "appelais"
+              ]
+            },
+            {
+              "q": "Hier, il ___ (tomber) sur la plage. Он один раз упал.",
+              "answers": [
+                "est tombé"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "imperfect",
+      "title": "Как образовать imparfait",
+      "rules": [
+        "Возьмите форму [[nous]] настоящего времени, уберите -ons и добавьте окончание из таблицы. Например, faisons даёт fais-, prenons даёт pren-. У [[être]] особая основа ét-.",
+        "Окончания -ais, -ait и -aient звучат одинаково, как открытое «э». В -ions и -iez произносите короткий «й», чтобы отличить nous parlions от nous parlons. В ils étaient конечная s перед гласной звучит как «з»."
+      ],
+      "examples": [
+        [
+          "Je parlais.",
+          "Я говорил."
+        ],
+        [
+          "Nous finissions.",
+          "Мы заканчивали."
+        ],
+        [
+          "Vous aviez un chien.",
+          "У вас была собака."
+        ],
+        [
+          "Ils étaient en vacances.",
+          "Они были в отпуске."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как образовать imparfait",
+          "text": "Возьмите форму [[nous]] настоящего времени, уберите -ons и добавьте окончание из таблицы. Например, faisons даёт fais-, prenons даёт pren-. У [[être]] особая основа ét-. Окончания -ais, -ait и -aient звучат одинаково, как открытое «э». В -ions и -iez произносите короткий «й», чтобы отличить nous parlions от nous parlons. В ils étaient конечная s перед гласной звучит как «з».",
+          "examples": [
+            [
+              "Je [[parlais]].",
+              "Я говорил."
+            ],
+            [
+              "Nous [[finissions]].",
+              "Мы заканчивали."
+            ],
+            [
+              "Vous [[aviez]] un chien.",
+              "У вас была собака."
+            ],
+            [
+              "Ils [[étaient]] en vacances.",
+              "Они были в отпуске."
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Спряжение в imparfait",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "Окончание"
+                },
+                {
+                  "label": "parler"
+                },
+                {
+                  "label": "finir"
+                },
+                {
+                  "label": "avoir"
+                },
+                {
+                  "label": "être"
+                }
+              ],
+              "rows": [
+                [
+                  "je / j’",
+                  "-ais",
+                  "parlais",
+                  "finissais",
+                  "avais",
+                  "étais"
+                ],
+                [
+                  "tu",
+                  "-ais",
+                  "parlais",
+                  "finissais",
+                  "avais",
+                  "étais"
+                ],
+                [
+                  "il / elle / on",
+                  "-ait",
+                  "parlait",
+                  "finissait",
+                  "avait",
+                  "était"
+                ],
+                [
+                  "nous",
+                  "-ions",
+                  "parlions",
+                  "finissions",
+                  "avions",
+                  "étions"
+                ],
+                [
+                  "vous",
+                  "-iez",
+                  "parliez",
+                  "finissiez",
+                  "aviez",
+                  "étiez"
+                ],
+                [
+                  "ils / elles",
+                  "-aient",
+                  "parlaient",
+                  "finissaient",
+                  "avaient",
+                  "étaient"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "stems",
+          "title": "Основа и окончание",
+          "instruction": "Поставьте глагол в imparfait.",
+          "items": [
+            {
+              "q": "Je ___ (parler) fort.",
+              "answers": [
+                "parlais"
+              ]
+            },
+            {
+              "q": "Tu ___ (finir) ta carte postale.",
+              "answers": [
+                "finissais"
+              ]
+            },
+            {
+              "q": "Elle ___ (avoir) un chien.",
+              "answers": [
+                "avait"
+              ]
+            },
+            {
+              "q": "Nous ___ (parler) de nos vacances.",
+              "answers": [
+                "parlions"
+              ]
+            },
+            {
+              "q": "Vous ___ (finir) votre randonnée.",
+              "answers": [
+                "finissiez"
+              ]
+            },
+            {
+              "q": "Ils ___ (être) chez des amis.",
+              "answers": [
+                "étaient"
+              ]
+            },
+            {
+              "q": "Nous ___ (faire) de la plongée.",
+              "answers": [
+                "faisions"
+              ]
+            },
+            {
+              "q": "Vous ___ (prendre) le bateau.",
+              "answers": [
+                "preniez"
+              ]
+            },
+            {
+              "q": "J’___ (être) à la montagne.",
+              "answers": [
+                "étais"
+              ]
+            },
+            {
+              "q": "Elles ___ (avoir) beaucoup d’amis.",
+              "answers": [
+                "avaient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "title": "Погода и обстановка в imparfait",
+      "rules": [
+        "Для погоды используйте [[il faisait]], для того, что было вокруг, — [[il y avait]]. С помощью [[c’était]] дайте оценку.",
+        "В отрицании поставьте ne перед faisait и pas после него. В il y avait форма avait остаётся в единственном числе даже перед des nuages."
+      ],
+      "examples": [
+        [
+          "Il faisait beau.",
+          "Была хорошая погода."
+        ],
+        [
+          "Hier, il ne faisait pas beau.",
+          "Вчера была плохая погода."
+        ],
+        [
+          "Il y avait des nuages.",
+          "Были облака."
+        ],
+        [
+          "C’était très intéressant.",
+          "Было очень интересно."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Погода и обстановка в imparfait",
+          "text": "Для погоды используйте [[il faisait]], для того, что было вокруг, — [[il y avait]]. С помощью [[c’était]] дайте оценку. В отрицании поставьте ne перед faisait и pas после него. В il y avait форма avait остаётся в единственном числе даже перед des nuages.",
+          "examples": [
+            [
+              "[[Il faisait beau]].",
+              "Была хорошая погода."
+            ],
+            [
+              "Hier, [[il ne faisait pas beau]].",
+              "Вчера была плохая погода."
+            ],
+            [
+              "[[Il y avait]] des nuages.",
+              "Были облака."
+            ],
+            [
+              "[[C’était]] très intéressant.",
+              "Было очень интересно."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "scene",
+          "title": "Опишите день в Марселе",
+          "instruction": "Выберите выражение по смыслу и форме продолжения.",
+          "items": [
+            {
+              "q": "Hier, ___ beau à Marseille.",
+              "answers": [
+                "il faisait"
+              ],
+              "options": [
+                "il y avait",
+                "il faisait",
+                "il étaient"
+              ]
+            },
+            {
+              "q": "Lundi, ___ des nuages dans le ciel.",
+              "answers": [
+                "il y avait"
+              ],
+              "options": [
+                "il faisait",
+                "ils avaient",
+                "il y avait"
+              ]
+            },
+            {
+              "q": "La randonnée à cheval ? ___ très intéressant !",
+              "answers": [
+                "C’était"
+              ],
+              "options": [
+                "C’était",
+                "Il y avait",
+                "Il était"
+              ]
+            },
+            {
+              "q": "À la plage, ___ un bateau.",
+              "answers": [
+                "il y avait"
+              ],
+              "options": [
+                "il faisait",
+                "il y avait",
+                "il était"
+              ]
+            },
+            {
+              "q": "Le matin, ___ beau. (была плохая погода)",
+              "answers": [
+                "il ne faisait pas"
+              ],
+              "options": [
+                "il n’y avait pas",
+                "il faisait",
+                "il ne faisait pas"
+              ]
+            },
+            {
+              "q": "Sur l’île, ___ un château.",
+              "answers": [
+                "il y avait"
+              ],
+              "options": [
+                "il y avait",
+                "il faisait",
+                "ils étaient"
+              ]
+            },
+            {
+              "q": "Les calanques ? ___ très beau ! (общая оценка)",
+              "answers": [
+                "C’était"
+              ],
+              "options": [
+                "Il y avait",
+                "C’était",
+                "Elles étaient"
+              ]
+            },
+            {
+              "q": "En ville, ___ beaucoup de musées.",
+              "answers": [
+                "il y avait"
+              ],
+              "options": [
+                "il faisait",
+                "il y avaient",
+                "il y avait"
+              ]
+            },
+            {
+              "q": "À la montagne, ___ beau. (о погоде)",
+              "answers": [
+                "il faisait"
+              ],
+              "options": [
+                "il faisait",
+                "il avait",
+                "il y avait"
+              ]
+            },
+            {
+              "q": "Dans la chambre, ___ un chat.",
+              "answers": [
+                "il y avait"
+              ],
+              "options": [
+                "il faisait",
+                "il y avait",
+                "ils avaient"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantity",
+      "title": "Количество с beaucoup de",
+      "rules": [
+        "Перед существительным после beaucoup поставьте [[de]] без артикля.",
+        "Перед гласной de сокращается до [[d’]]. Смотрите на начало следующего слова."
+      ],
+      "examples": [
+        [
+          "J’avais beaucoup d’amis.",
+          "У меня было много друзей."
+        ],
+        [
+          "On a visité beaucoup de musées.",
+          "Мы посетили много музеев."
+        ],
+        [
+          "Il y avait beaucoup de nuages.",
+          "Было много облаков."
+        ],
+        [
+          "Elle a beaucoup d’argent.",
+          "У неё много денег."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Количество с beaucoup de",
+          "text": "Перед существительным после beaucoup поставьте [[de]] без артикля. Перед гласной de сокращается до [[d’]]. Смотрите на начало следующего слова.",
+          "examples": [
+            [
+              "J’avais [[beaucoup d’amis]].",
+              "У меня было много друзей."
+            ],
+            [
+              "On a visité [[beaucoup de musées]].",
+              "Мы посетили много музеев."
+            ],
+            [
+              "Il y avait [[beaucoup de nuages]].",
+              "Было много облаков."
+            ],
+            [
+              "Elle a [[beaucoup d’argent]].",
+              "У неё много денег."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "amount",
+          "title": "Много друзей, мест и впечатлений",
+          "instruction": "Выберите сочетание со значением «много».",
+          "items": [
+            {
+              "q": "À Marseille, j’avais ___ (amis).",
+              "answers": [
+                "beaucoup d’amis"
+              ],
+              "options": [
+                "beaucoup de amis",
+                "beaucoup d’amis",
+                "beaucoup des amis"
+              ]
+            },
+            {
+              "q": "Nous avons visité ___ (musées).",
+              "answers": [
+                "beaucoup de musées"
+              ],
+              "options": [
+                "beaucoup des musées",
+                "beaucoup d’musées",
+                "beaucoup de musées"
+              ]
+            },
+            {
+              "q": "Il y avait ___ (nuages).",
+              "answers": [
+                "beaucoup de nuages"
+              ],
+              "options": [
+                "beaucoup de nuages",
+                "beaucoup des nuages",
+                "beaucoup du nuages"
+              ]
+            },
+            {
+              "q": "Elle avait ___ (argent).",
+              "answers": [
+                "beaucoup d’argent"
+              ],
+              "options": [
+                "beaucoup de argent",
+                "beaucoup d’argent",
+                "beaucoup de l’argent"
+              ]
+            },
+            {
+              "q": "On a découvert ___ (villages traditionnels).",
+              "answers": [
+                "beaucoup de villages traditionnels"
+              ],
+              "options": [
+                "beaucoup des villages traditionnels",
+                "beaucoup d’villages traditionnels",
+                "beaucoup de villages traditionnels"
+              ]
+            },
+            {
+              "q": "Il y avait ___ (îles).",
+              "answers": [
+                "beaucoup d’îles"
+              ],
+              "options": [
+                "beaucoup d’îles",
+                "beaucoup de îles",
+                "beaucoup des îles"
+              ]
+            },
+            {
+              "q": "Elle a offert ___ (cartes postales).",
+              "answers": [
+                "beaucoup de cartes postales"
+              ],
+              "options": [
+                "beaucoup des cartes postales",
+                "beaucoup de cartes postales",
+                "beaucoup d’cartes postales"
+              ]
+            },
+            {
+              "q": "En ville, on visite ___ (monuments).",
+              "answers": [
+                "beaucoup de monuments"
+              ],
+              "options": [
+                "beaucoup des monuments",
+                "beaucoup de monuments",
+                "beaucoup du monuments"
+              ]
+            },
+            {
+              "q": "Elle a offert ___ (romans).",
+              "answers": [
+                "beaucoup de romans"
+              ],
+              "options": [
+                "beaucoup de romans",
+                "beaucoup des romans",
+                "beaucoup du romans"
+              ]
+            },
+            {
+              "q": "Il a offert ___ (fleurs à son amie).",
+              "answers": [
+                "beaucoup de fleurs à son amie"
+              ],
+              "options": [
+                "beaucoup des fleurs à son amie",
+                "beaucoup de fleurs à son amie",
+                "beaucoup d’fleurs à son amie"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "vocabularyExercises": [
+    {
+      "id": "places",
+      "title": "Где вы отдыхаете?",
+      "instruction": "Прочитайте описание и выберите подходящее место.",
+      "items": [
+        {
+          "q": "J’ai fait de la randonnée toute la semaine, on est monté à 2 600 m.",
+          "answers": [
+            "à la montagne"
+          ],
+          "options": [
+            "à la mer",
+            "à la montagne",
+            "en ville",
+            "à la campagne"
+          ]
+        },
+        {
+          "q": "Je me baigne tous les jours et je marche sur la plage.",
+          "answers": [
+            "à la mer"
+          ],
+          "options": [
+            "à la montagne",
+            "en ville",
+            "à la mer",
+            "à la campagne"
+          ]
+        },
+        {
+          "q": "On a visité beaucoup de musées. J’ai adoré.",
+          "answers": [
+            "en ville"
+          ],
+          "options": [
+            "à la campagne",
+            "à la montagne",
+            "à la mer",
+            "en ville"
+          ]
+        },
+        {
+          "q": "On visite les petits villages traditionnels et les fermes.",
+          "answers": [
+            "à la campagne"
+          ],
+          "options": [
+            "à la campagne",
+            "en ville",
+            "à la mer",
+            "à la montagne"
+          ]
+        },
+        {
+          "q": "Je prends le bateau pour découvrir les calanques de Marseille.",
+          "answers": [
+            "à la mer"
+          ],
+          "options": [
+            "à la montagne",
+            "à la campagne",
+            "à la mer"
+          ]
+        },
+        {
+          "q": "Nous sommes montés sur le mont Fuji.",
+          "answers": [
+            "à la montagne"
+          ],
+          "options": [
+            "à la montagne",
+            "en ville",
+            "à la mer"
+          ]
+        },
+        {
+          "q": "Je suis dans un petit hôtel près des principaux monuments de Paris.",
+          "answers": [
+            "en ville"
+          ],
+          "options": [
+            "à la montagne",
+            "en ville",
+            "à la campagne"
+          ]
+        },
+        {
+          "q": "Nous sommes chez des amis dans une ferme, près d’un petit village.",
+          "answers": [
+            "à la campagne"
+          ],
+          "options": [
+            "en ville",
+            "à la mer",
+            "à la campagne"
+          ]
+        },
+        {
+          "q": "Je bronze sur la plage et je fais de la plongée dans les calanques.",
+          "answers": [
+            "à la mer"
+          ],
+          "options": [
+            "à la mer",
+            "à la campagne",
+            "en ville"
+          ]
+        },
+        {
+          "q": "À Tokyo, je visite les musées et les monuments.",
+          "answers": [
+            "en ville"
+          ],
+          "options": [
+            "à la campagne",
+            "en ville",
+            "à la montagne"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postcard",
+      "title": "Открытка и прогулки",
+      "instruction": "Впишите слово по подсказке. Если нужно, измените форму слова.",
+      "items": [
+        {
+          "q": "« Salut Mehdi ! Je suis en vacances chez des amis à Marseille. » C’est le début d’une ___ (открытка).",
+          "answers": [
+            "carte postale"
+          ]
+        },
+        {
+          "q": "Hier, il y avait des ___ (облака) dans le ciel.",
+          "answers": [
+            "nuages"
+          ]
+        },
+        {
+          "q": "J’ai pris le ___ (корабль) pour visiter le château d’If.",
+          "answers": [
+            "bateau"
+          ]
+        },
+        {
+          "q": "J’ai pris le bateau pour visiter le ___ (замок) d’If.",
+          "answers": [
+            "château"
+          ]
+        },
+        {
+          "q": "Le château d’If se trouve sur une ___ (остров) à 4 kilomètres de Marseille.",
+          "answers": [
+            "île"
+          ]
+        },
+        {
+          "q": "Dans les Calanques, je me baigne et je ___ (загораю).",
+          "answers": [
+            "bronze"
+          ]
+        },
+        {
+          "q": "Demain, je vais faire une ___ (прогулка) à cheval avec mes amis.",
+          "answers": [
+            "randonnée"
+          ]
+        },
+        {
+          "q": "Je n’aime pas ___ (забывать) mes clés à l’hôtel.",
+          "answers": [
+            "oublier"
+          ]
+        },
+        {
+          "q": "À la campagne, on visite un ___ (деревня) traditionnel.",
+          "answers": [
+            "village"
+          ]
+        },
+        {
+          "q": "J’aime découvrir les paysages ___ (природные) de la Provence.",
+          "answers": [
+            "naturels"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "title": "Отдых в коротких фразах",
+      "instruction": "Переведите фразу, собрав её из предложенных фрагментов.",
+      "items": [
+        {
+          "q": "Я в отпуске у друзей.",
+          "answers": [
+            "Je suis en vacances chez des amis."
+          ],
+          "pieces": [
+            "Je",
+            "suis",
+            "en",
+            "vacances",
+            "chez",
+            "des",
+            "amis."
+          ]
+        },
+        {
+          "q": "Мы гуляем по пляжу.",
+          "answers": [
+            "Nous marchons sur la plage."
+          ],
+          "pieces": [
+            "Nous",
+            "marchons",
+            "sur",
+            "la",
+            "plage."
+          ]
+        },
+        {
+          "q": "Она любит посещать музеи.",
+          "answers": [
+            "Elle aime visiter des musées."
+          ],
+          "pieces": [
+            "Elle",
+            "aime",
+            "visiter",
+            "des",
+            "musées."
+          ]
+        },
+        {
+          "q": "Вы открываете для себя Прованс.",
+          "answers": [
+            "Vous découvrez la Provence."
+          ],
+          "pieces": [
+            "Vous",
+            "découvrez",
+            "la",
+            "Provence."
+          ]
+        },
+        {
+          "q": "Я купаюсь в каланках.",
+          "answers": [
+            "Je me baigne dans les calanques."
+          ],
+          "pieces": [
+            "Je",
+            "me",
+            "baigne",
+            "dans",
+            "les",
+            "calanques."
+          ]
+        },
+        {
+          "q": "Замок Иф находится на острове.",
+          "answers": [
+            "Le château d’If se trouve sur une île."
+          ],
+          "pieces": [
+            "Le",
+            "château",
+            "d’If",
+            "se",
+            "trouve",
+            "sur",
+            "une",
+            "île."
+          ]
+        },
+        {
+          "q": "Мы собираемся покататься верхом.",
+          "answers": [
+            "Nous allons faire une randonnée à cheval."
+          ],
+          "pieces": [
+            "Nous",
+            "allons",
+            "faire",
+            "une",
+            "randonnée",
+            "à",
+            "cheval."
+          ]
+        },
+        {
+          "q": "Она дарит мне роман.",
+          "answers": [
+            "Elle m’offre un roman."
+          ],
+          "pieces": [
+            "Elle",
+            "m’offre",
+            "un roman."
+          ]
+        },
+        {
+          "q": "Я хочу загорать на пляже.",
+          "answers": [
+            "Je veux bronzer sur la plage."
+          ],
+          "pieces": [
+            "Je",
+            "veux",
+            "bronzer",
+            "sur",
+            "la",
+            "plage."
+          ]
+        },
+        {
+          "q": "Вы знаете, где находится замок?",
+          "answers": [
+            "Vous savez où se trouve le château ?",
+            "Vous savez où le château se trouve ?"
+          ],
+          "pieces": [
+            "Vous savez",
+            "où",
+            "se trouve",
+            "le château",
+            "?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "song",
+      "title": "Разговорные выражения и подарки",
+      "instruction": "Выберите перевод, который подходит по смыслу реплики.",
+      "items": [
+        {
+          "q": "Вам предлагают лимузин. « Je n’en veux pas. »",
+          "answers": [
+            "Мне этого не нужно."
+          ],
+          "options": [
+            "Я ухожу.",
+            "Мне этого не нужно.",
+            "Я не знаю."
+          ]
+        },
+        {
+          "q": "« Offrez-moi des bijoux de chez Chanel. » О чём просят?",
+          "answers": [
+            "Подарите мне украшения от Chanel."
+          ],
+          "options": [
+            "Подарите мне особняк.",
+            "Подарите мне лимузин.",
+            "Подарите мне украшения от Chanel."
+          ]
+        },
+        {
+          "q": "« J’aime sa bonne humeur. » Что вам нравится?",
+          "answers": [
+            "Его хорошее настроение."
+          ],
+          "options": [
+            "Его хорошее настроение.",
+            "Его богатство.",
+            "Его лицемерие."
+          ]
+        },
+        {
+          "q": "« L’argent, ce n’est pas le bonheur. »",
+          "answers": [
+            "Деньги — это не счастье."
+          ],
+          "options": [
+            "Деньги — это радость.",
+            "Деньги — это не счастье.",
+            "Мне надоели деньги."
+          ]
+        },
+        {
+          "q": "« Je suis comme ça. » Как это звучит в быстрой разговорной речи?",
+          "answers": [
+            "Chuis comme ça."
+          ],
+          "options": [
+            "Chais pas.",
+            "Je me casse.",
+            "Chuis comme ça."
+          ]
+        },
+        {
+          "q": "Вас спросили, где особняк. Вы не знаете. Как ответить разговорно?",
+          "answers": [
+            "Chais pas."
+          ],
+          "options": [
+            "Chais pas.",
+            "J’en ai marre.",
+            "Je me casse."
+          ]
+        },
+        {
+          "q": "« Tu parles fort ! » Что замечает собеседник?",
+          "answers": [
+            "Ты говоришь громко."
+          ],
+          "options": [
+            "Ты говоришь шаблонами.",
+            "Ты говоришь громко.",
+            "Ты сердишься."
+          ]
+        },
+        {
+          "q": "« Je ne t’en veux pas. »",
+          "answers": [
+            "Я на тебя не сержусь."
+          ],
+          "options": [
+            "Я этого не хочу.",
+            "Я не знаю.",
+            "Я на тебя не сержусь."
+          ]
+        },
+        {
+          "q": "« Je me casse. » Как передать резкий тон?",
+          "answers": [
+            "Я сваливаю."
+          ],
+          "options": [
+            "Я сваливаю.",
+            "Я такая.",
+            "Мне надоело."
+          ]
+        },
+        {
+          "q": "« La main sur le cœur, je ne sais pas. »",
+          "answers": [
+            "Положа руку на сердце, я не знаю."
+          ],
+          "options": [
+            "В любом случае я ухожу.",
+            "Положа руку на сердце, я не знаю.",
+            "Я этого не хочу."
+          ]
+        },
+        {
+          "q": "« Bienvenue dans ma réalité ! »",
+          "answers": [
+            "Добро пожаловать в мою реальность!"
+          ],
+          "options": [
+            "Подарите мне радость!",
+            "Я такая.",
+            "Добро пожаловать в мою реальность!"
+          ]
+        },
+        {
+          "q": "В описании особняка сказано « en bois ». Из чего он сделан?",
+          "answers": [
+            "Из дерева."
+          ],
+          "options": [
+            "Из дерева.",
+            "Из украшений.",
+            "Из денег."
+          ]
+        },
+        {
+          "q": "Какой глагол означает «умереть» в грубой разговорной речи?",
+          "answers": [
+            "crever"
+          ],
+          "options": [
+            "offrir",
+            "crever",
+            "savoir"
+          ]
+        },
+        {
+          "q": "« Quelle joie de découvrir la Provence ! »",
+          "answers": [
+            "Какая радость открывать для себя Прованс!"
+          ],
+          "options": [
+            "Как надоело гулять по Провансу!",
+            "Какое счастье вернуться домой!",
+            "Какая радость открывать для себя Прованс!"
+          ]
+        }
+      ]
+    }
+  ],
+  "warmup": {
+    "title": "Разминка",
+    "instruction": "Выполните 8 заданий за 3–5 минут. Выберите или впишите ответ, переведите фразы и соберите предложение.",
+    "items": [
+      {
+        "q": "Elle ___ arrivée hier soir.",
+        "answers": [
+          "est"
+        ],
+        "options": [
+          "a",
+          "est",
+          "ont"
+        ]
+      },
+      {
+        "q": "Mes amies sont ___ en vacances. Впишите причастие partir целиком.",
+        "answers": [
+          "parties"
+        ]
+      },
+      {
+        "q": "Каждое воскресенье мы ездили к бабушке. Chaque dimanche, nous ___ chez ma grand-mère.",
+        "answers": [
+          "allions"
+        ],
+        "options": [
+          "allions",
+          "sommes allés",
+          "allez"
+        ]
+      },
+      {
+        "q": "Quand j’étais petit(e), j’___ (avoir) un chien.",
+        "answers": [
+          "avais"
+        ]
+      },
+      {
+        "q": "Переведите с помощью pouvoir в условном наклонении. Не могли бы вы повторить?",
+        "answers": [
+          "Pourriez-vous répéter ?",
+          "Vous pourriez répéter ?",
+          "Est-ce que vous pourriez répéter ?"
+        ]
+      },
+      {
+        "q": "Как переводятся jusqu’à и à la campagne по отдельности?",
+        "answers": [
+          "до / за городом, в деревне"
+        ],
+        "options": [
+          "начиная с / в горах",
+          "до / за городом, в деревне",
+          "до / в городе"
+        ]
+      },
+      {
+        "q": "Что значит un bateau?",
+        "answers": [
+          "Лодка, корабль."
+        ],
+        "options": [
+          "Остров.",
+          "Лодка, корабль.",
+          "Замок."
+        ]
+      },
+      {
+        "q": "Соберите фразу «Вчера были облака».",
+        "answers": [
+          "Hier, il y avait des nuages.",
+          "Il y avait des nuages hier."
+        ],
+        "pieces": [
+          "Hier,",
+          "il",
+          "y",
+          "avait",
+          "des",
+          "nuages."
+        ]
+      }
+    ]
+  },
+  "homework": {
+    "title": "Открытка другу",
+    "instruction": "Напишите другу открытку на французском языке (40–60 слов). Используйте présent, passé composé, imparfait и futur proche. Пришлите открытку преподавателю на проверку.",
+    "prompts": [
+      "Где вы отдыхаете?",
+      "Что вы делаете каждый день?",
+      "Что вы уже сделали?",
+      "Какая была погода?",
+      "Что вы будете делать завтра?"
+    ]
+  },
+  "final": {
+    "title": "Два дня в Марселе",
+    "paragraphs": [
+      "Salut ! Je {{0}} en vacances {{1}} des amis à Marseille. Lundi matin, ma sœur est {{2}} de Paris avec moi. Toutes les deux, nous sommes {{3}} à Marseille le soir. Il ne {{4}} pas beau et il y {{5}} beaucoup {{6}} nuages. Nous sommes donc {{7}} chez nos amis.",
+      "Mardi matin, il {{8}} beau. Nous avons {{9}} le bateau pour visiter le {{10}} d’If. Il se {{11}} sur une {{12}}. C’{{13}} très intéressant ! Puis nous sommes {{14}} à la plage. Ma sœur a {{15}} et moi, je me suis {{16}}.",
+      "Demain, nous {{17}} faire une randonnée à {{18}} pour découvrir les paysages {{19}} de la Provence. À bientôt !"
+    ],
+    "gaps": [
+      {
+        "answer": "suis",
+        "options": [
+          "es",
+          "est",
+          "suis"
+        ]
+      },
+      {
+        "answer": "chez",
+        "options": [
+          "chez",
+          "sur",
+          "dans"
+        ]
+      },
+      {
+        "answer": "partie",
+        "options": [
+          "parties",
+          "partie",
+          "parti"
+        ]
+      },
+      {
+        "answer": "arrivées",
+        "options": [
+          "arrivée",
+          "arrivés",
+          "arrivées"
+        ]
+      },
+      {
+        "answer": "faisait",
+        "options": [
+          "faisait",
+          "faisaient",
+          "avait"
+        ]
+      },
+      {
+        "answer": "avait",
+        "options": [
+          "étaient",
+          "avait",
+          "faisait"
+        ]
+      },
+      {
+        "answer": "de",
+        "options": [
+          "des",
+          "du",
+          "de"
+        ]
+      },
+      {
+        "answer": "restées",
+        "options": [
+          "restées",
+          "restée",
+          "restés"
+        ]
+      },
+      {
+        "answer": "faisait",
+        "options": [
+          "avait",
+          "faisait",
+          "faisaient"
+        ]
+      },
+      {
+        "answer": "pris",
+        "options": [
+          "prendre",
+          "prises",
+          "pris"
+        ]
+      },
+      {
+        "answer": "château",
+        "options": [
+          "roman",
+          "château",
+          "comte"
+        ]
+      },
+      {
+        "answer": "trouve",
+        "options": [
+          "trouvent",
+          "trouve",
+          "trouver"
+        ]
+      },
+      {
+        "answer": "île",
+        "options": [
+          "mer",
+          "montagne",
+          "île"
+        ]
+      },
+      {
+        "answer": "était",
+        "options": [
+          "était",
+          "étaient",
+          "avais"
+        ]
+      },
+      {
+        "answer": "allées",
+        "options": [
+          "allée",
+          "allées",
+          "allés"
+        ]
+      },
+      {
+        "answer": "bronzé",
+        "options": [
+          "bronzée",
+          "bronzer",
+          "bronzé"
+        ]
+      },
+      {
+        "answer": "baignée",
+        "options": [
+          "baignée",
+          "baignées",
+          "baigner"
+        ]
+      },
+      {
+        "answer": "allons",
+        "options": [
+          "allez",
+          "allons",
+          "vont"
+        ]
+      },
+      {
+        "answer": "cheval",
+        "options": [
+          "bateau",
+          "plage",
+          "cheval"
+        ]
+      },
+      {
+        "answer": "naturels",
+        "options": [
+          "naturels",
+          "naturelles",
+          "naturel"
+        ]
+      }
+    ]
+  }
+}
