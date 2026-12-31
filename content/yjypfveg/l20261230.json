@@ -1,0 +1,3087 @@
+{
+  "id": "l20261230",
+  "sortDate": "2026-12-30",
+  "date": "30 декабря",
+  "art": "gallery",
+  "title": "Родители и дети раньше и сейчас",
+  "subtitle": "Потренируйтесь сравнивать подходы к воспитанию, задавать вопросы и выражать уступку.",
+  "book": "Mon alter ego 3 · Dossier 4 · Perspectives · с. 75",
+  "topics": [
+    {
+      "id": "concession",
+      "title": "Уступка с que … ou …",
+      "rules": [
+        "Когда результат одинаков в обоих случаях, используйте [[que + subjonctif … ou …]]. Если второй случай противоположен первому, достаточно [[ou non]]. Перед гласной que сокращается до qu’."
+      ],
+      "examples": [
+        [
+          "Que vous soyez d’accord ou non, il faut en discuter.",
+          "Согласны вы или нет, нужно это обсудить."
+        ],
+        [
+          "Jamais on ne devait ajouter un mot, que les parents aient tort ou raison.",
+          "Никогда нельзя было добавить ни слова, правы родители или нет."
+        ],
+        [
+          "Qu’il pleuve ou qu’il fasse beau, nous partons.",
+          "Идёт дождь или стоит хорошая погода, мы уезжаем."
+        ],
+        [
+          "Que tu aies tort ou raison, écoute ton interlocuteur.",
+          "Правы вы или нет, выслушайте собеседника."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Уступка с que … ou …",
+          "text": "Когда результат одинаков в обоих случаях, используйте [[que + subjonctif … ou …]]. Если второй случай противоположен первому, достаточно [[ou non]]. Перед гласной que сокращается до qu’.",
+          "examples": [
+            [
+              "[[Que vous soyez d’accord ou non]], il faut en discuter.",
+              "Согласны вы или нет, нужно это обсудить."
+            ],
+            [
+              "Jamais on ne devait ajouter un mot, [[que les parents aient tort ou raison]].",
+              "Никогда нельзя было добавить ни слова, правы родители или нет."
+            ],
+            [
+              "[[Qu’il pleuve ou qu’il fasse beau]], nous partons.",
+              "Идёт дождь или стоит хорошая погода, мы уезжаем."
+            ],
+            [
+              "[[Que tu aies tort ou raison]], écoute ton interlocuteur.",
+              "Правы вы или нет, выслушайте собеседника."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "concession-practice",
+          "title": "Уступка с que … ou …",
+          "instruction": "Поставьте глагол в скобках в subjonctif présent.",
+          "items": [
+            {
+              "q": "Que tu ___ (avoir) tort ou raison, écoute ton interlocuteur.",
+              "answers": [
+                "aies"
+              ]
+            },
+            {
+              "q": "Que l’enfant ___ (être) timide ou bavard, il a besoin d’attention.",
+              "answers": [
+                "soit"
+              ]
+            },
+            {
+              "q": "Que vous ___ (pouvoir) venir ou non, prévenez-nous.",
+              "answers": [
+                "puissiez"
+              ]
+            },
+            {
+              "q": "Que nous ___ (aimer) cette règle ou non, il faut la respecter.",
+              "answers": [
+                "aimions"
+              ]
+            },
+            {
+              "q": "Que les enfants ___ (comprendre) ou non, leurs parents doivent expliquer.",
+              "answers": [
+                "comprennent"
+              ]
+            },
+            {
+              "q": "Que je ___ (être) d’accord ou non, il faut en discuter.",
+              "answers": [
+                "sois"
+              ]
+            },
+            {
+              "q": "Qu’il ___ (pleuvoir) ou non, nous partons.",
+              "answers": [
+                "pleuve"
+              ]
+            },
+            {
+              "q": "Que les parents ___ (avoir) tort ou raison, les enfants doivent obéir.",
+              "answers": [
+                "aient"
+              ]
+            },
+            {
+              "q": "Que vous ___ (être) stricts ou non, fixez des limites.",
+              "answers": [
+                "soyez"
+              ]
+            },
+            {
+              "q": "Qu’il ___ (faire) beau ou non, nous allons les voir.",
+              "answers": [
+                "fasse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "subjonctif",
+      "title": "Формы subjonctif présent",
+      "rules": [
+        "Для je, tu, il и ils уберите -ent у формы ils в présent. Для nous и vous возьмите основу imparfait. Окончания по порядку — [[-e, -es, -e, -ions, -iez, -ent]]. У avoir и être особые формы."
+      ],
+      "examples": [
+        [
+          "que je parle",
+          "чтобы я говорил"
+        ],
+        [
+          "que nous parlions",
+          "чтобы мы говорили"
+        ],
+        [
+          "que vous parliez",
+          "чтобы вы говорили"
+        ],
+        [
+          "qu’ils aient raison",
+          "чтобы они были правы"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Формы subjonctif présent",
+          "text": "Для je, tu, il и ils уберите -ent у формы ils в présent. Для nous и vous возьмите основу imparfait. Окончания по порядку — [[-e, -es, -e, -ions, -iez, -ent]]. У avoir и être особые формы.",
+          "examples": [
+            [
+              "que je [[parle]]",
+              "чтобы я говорил"
+            ],
+            [
+              "que nous [[parlions]]",
+              "чтобы мы говорили"
+            ],
+            [
+              "que vous [[parliez]]",
+              "чтобы вы говорили"
+            ],
+            [
+              "qu’ils [[aient]] raison",
+              "чтобы они были правы"
+            ]
+          ],
+          "tables": [
+            {
+              "title": "Avoir и être",
+              "columns": [
+                {
+                  "label": "Лицо"
+                },
+                {
+                  "label": "avoir — subjonctif présent",
+                  "lang": "fr"
+                },
+                {
+                  "label": "être — subjonctif présent",
+                  "lang": "fr"
+                }
+              ],
+              "rows": [
+                [
+                  "я",
+                  "que j’aie",
+                  "que je sois"
+                ],
+                [
+                  "ты",
+                  "que tu aies",
+                  "que tu sois"
+                ],
+                [
+                  "он, она",
+                  "qu’il / qu’elle / qu’on ait",
+                  "qu’il / qu’elle / qu’on soit"
+                ],
+                [
+                  "мы",
+                  "que nous ayons",
+                  "que nous soyons"
+                ],
+                [
+                  "вы",
+                  "que vous ayez",
+                  "que vous soyez"
+                ],
+                [
+                  "они",
+                  "qu’ils / qu’elles aient",
+                  "qu’ils / qu’elles soient"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "subjonctif-practice",
+          "title": "Формы subjonctif présent",
+          "instruction": "Впишите форму subjonctif présent указанного глагола.",
+          "items": [
+            {
+              "q": "que j’___ raison (avoir)",
+              "answers": [
+                "aie"
+              ]
+            },
+            {
+              "q": "que tu ___ à l’écoute (être)",
+              "answers": [
+                "sois"
+              ]
+            },
+            {
+              "q": "qu’on ___ tort (avoir)",
+              "answers": [
+                "ait"
+              ]
+            },
+            {
+              "q": "que nous ___ des limites (avoir)",
+              "answers": [
+                "ayons"
+              ]
+            },
+            {
+              "q": "que vous ___ confiance (avoir)",
+              "answers": [
+                "ayez"
+              ]
+            },
+            {
+              "q": "qu’elles ___ autonomes (être)",
+              "answers": [
+                "soient"
+              ]
+            },
+            {
+              "q": "que nous ___ d’accord (être)",
+              "answers": [
+                "soyons"
+              ]
+            },
+            {
+              "q": "que je ___ de mon enfant (parler)",
+              "answers": [
+                "parle"
+              ]
+            },
+            {
+              "q": "que vous ___ de vos parents (parler)",
+              "answers": [
+                "parliez"
+              ]
+            },
+            {
+              "q": "que nous ___ les enfants (écouter)",
+              "answers": [
+                "écoutions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inversion",
+      "title": "Сложная инверсия",
+      "rules": [
+        "Оставьте существительное перед глаголом и повторите его местоимением через дефис после спрягаемой формы. Перед il, elle, on после -a или -e вставьте [[-t-]]. В нейтральном вопросе можно использовать est-ce que. Если само вопросительное слово служит подлежащим, инверсии нет."
+      ],
+      "examples": [
+        [
+          "Par quoi l’autorité ancienne a-t-elle été remplacée ?",
+          "Чем заменили прежнюю власть?"
+        ],
+        [
+          "Pourquoi les enfants doivent-ils obéir ?",
+          "Почему дети должны слушаться?"
+        ],
+        [
+          "Pourquoi ce père impose-t-il des règles ?",
+          "Почему этот отец навязывает правила?"
+        ],
+        [
+          "Qu’est-ce qui a remplacé l’autorité ancienne ?",
+          "Что пришло на смену прежней власти?"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Сложная инверсия",
+          "text": "Оставьте существительное перед глаголом и повторите его местоимением через дефис после спрягаемой формы. Перед il, elle, on после -a или -e вставьте [[-t-]]. В нейтральном вопросе можно использовать est-ce que. Если само вопросительное слово служит подлежащим, инверсии нет.",
+          "examples": [
+            [
+              "Par quoi l’autorité ancienne [[a-t-elle]] été remplacée ?",
+              "Чем заменили прежнюю власть?"
+            ],
+            [
+              "Pourquoi les enfants [[doivent-ils]] obéir ?",
+              "Почему дети должны слушаться?"
+            ],
+            [
+              "Pourquoi ce père [[impose-t-il]] des règles ?",
+              "Почему этот отец навязывает правила?"
+            ],
+            [
+              "[[Qu’est-ce qui]] a remplacé l’autorité ancienne ?",
+              "Что пришло на смену прежней власти?"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "inversion-practice",
+          "title": "Сложная инверсия",
+          "instruction": "Перепишите вопрос целиком со сложной инверсией. Сохраните вопросительное слово.",
+          "items": [
+            {
+              "q": "Pourquoi est-ce que les parents fixent des limites ?",
+              "answers": [
+                "Pourquoi les parents fixent-ils des limites ?"
+              ]
+            },
+            {
+              "q": "Comment est-ce que l’éducation a changé ?",
+              "answers": [
+                "Comment l’éducation a-t-elle changé ?"
+              ]
+            },
+            {
+              "q": "Quand est-ce que les relations se sont améliorées ?",
+              "answers": [
+                "Quand les relations se sont-elles améliorées ?"
+              ]
+            },
+            {
+              "q": "Où est-ce que cette mère a trouvé de l’aide ?",
+              "answers": [
+                "Où cette mère a-t-elle trouvé de l’aide ?"
+              ]
+            },
+            {
+              "q": "Pourquoi est-ce que ce père impose des règles ?",
+              "answers": [
+                "Pourquoi ce père impose-t-il des règles ?"
+              ]
+            },
+            {
+              "q": "Comment est-ce que les enfants se comportent ?",
+              "answers": [
+                "Comment les enfants se comportent-ils ?"
+              ]
+            },
+            {
+              "q": "Par quoi est-ce que l’autorité ancienne a été remplacée ?",
+              "answers": [
+                "Par quoi l’autorité ancienne a-t-elle été remplacée ?"
+              ]
+            },
+            {
+              "q": "Quand est-ce que les parents ont changé les règles ?",
+              "answers": [
+                "Quand les parents ont-ils changé les règles ?"
+              ]
+            },
+            {
+              "q": "Pourquoi est-ce que cette mère écoute son enfant ?",
+              "answers": [
+                "Pourquoi cette mère écoute-t-elle son enfant ?"
+              ]
+            },
+            {
+              "q": "Comment est-ce que les relations s’établissent ?",
+              "answers": [
+                "Comment les relations s’établissent-elles ?"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "Страдательный залог",
+      "rules": [
+        "Поставьте [[être]] в нужное время и согласуйте причастие с подлежащим в роде и числе. В passé composé используйте a été или ont été. Перед тем, кто совершил действие, обычно ставится par."
+      ],
+      "examples": [
+        [
+          "L’autorité a été remplacée.",
+          "Прежнюю власть заменили."
+        ],
+        [
+          "Les règles ont été changées.",
+          "Правила изменили."
+        ],
+        [
+          "Cette maison a été construite par mon grand-père.",
+          "Этот дом построил мой дедушка."
+        ],
+        [
+          "L’opinion des enfants était considérée.",
+          "Мнение детей принималось во внимание."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Страдательный залог",
+          "text": "Поставьте [[être]] в нужное время и согласуйте причастие с подлежащим в роде и числе. В passé composé используйте a été или ont été. Перед тем, кто совершил действие, обычно ставится par.",
+          "examples": [
+            [
+              "L’autorité [[a été remplacée]].",
+              "Прежнюю власть заменили."
+            ],
+            [
+              "Les règles [[ont été changées]].",
+              "Правила изменили."
+            ],
+            [
+              "Cette maison [[a été construite]] par mon grand-père.",
+              "Этот дом построил мой дедушка."
+            ],
+            [
+              "L’opinion des enfants [[était considérée]].",
+              "Мнение детей принималось во внимание."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "passive-practice",
+          "title": "Страдательный залог",
+          "instruction": "Впишите только причастие в нужной форме.",
+          "items": [
+            {
+              "q": "La punition a été ___ par le dialogue. (remplacer)",
+              "answers": [
+                "remplacée"
+              ]
+            },
+            {
+              "q": "Les limites ont été ___ par les parents. (fixer)",
+              "answers": [
+                "fixées"
+              ]
+            },
+            {
+              "q": "Un ordre a été ___ par le père. (donner)",
+              "answers": [
+                "donné"
+              ]
+            },
+            {
+              "q": "Les règles ont été ___ à la maison. (établir)",
+              "answers": [
+                "établies"
+              ]
+            },
+            {
+              "q": "Les enfants sont ___ par leurs parents. (écouter)",
+              "answers": [
+                "écoutés"
+              ]
+            },
+            {
+              "q": "La maison a été ___ par mon grand-père. (construire)",
+              "answers": [
+                "construite"
+              ]
+            },
+            {
+              "q": "Les rapports ont été ___ entre les générations. (rétablir)",
+              "answers": [
+                "rétablis"
+              ]
+            },
+            {
+              "q": "Cette règle a été ___. (changer)",
+              "answers": [
+                "changée"
+              ]
+            },
+            {
+              "q": "Les questions ont été ___ à table. (poser)",
+              "answers": [
+                "posées"
+              ]
+            },
+            {
+              "q": "Le comportement de l’enfant a été ___ en question. (remettre)",
+              "answers": [
+                "remis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "group-two",
+      "title": "Глаголы II группы",
+      "rules": [
+        "У глаголов II группы на -ir во множественном числе présent появляется [[-iss-]]. В imparfait этот суффикс есть во всех лицах."
+      ],
+      "examples": [
+        [
+          "j’établis",
+          "я устанавливаю"
+        ],
+        [
+          "nous établissons",
+          "мы устанавливаем"
+        ],
+        [
+          "ils subissent",
+          "они подвергаются воздействию"
+        ],
+        [
+          "nous obéissons",
+          "мы слушаемся"
+        ],
+        [
+          "Les relations s’établissaient peu à peu.",
+          "Отношения складывались постепенно."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Глаголы II группы",
+          "text": "У глаголов II группы на -ir во множественном числе présent появляется [[-iss-]]. В imparfait этот суффикс есть во всех лицах.",
+          "examples": [
+            [
+              "j’[[établis]]",
+              "я устанавливаю"
+            ],
+            [
+              "nous [[établissons]]",
+              "мы устанавливаем"
+            ],
+            [
+              "ils [[subissent]]",
+              "они подвергаются воздействию"
+            ],
+            [
+              "nous [[obéissons]]",
+              "мы слушаемся"
+            ],
+            [
+              "Les relations [[s’établissaient]] peu à peu.",
+              "Отношения складывались постепенно."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "group-two-practice",
+          "title": "Глаголы II группы",
+          "instruction": "Впишите форму глагола в указанном времени.",
+          "items": [
+            {
+              "q": "J’___ des règles. (établir, présent)",
+              "answers": [
+                "établis"
+              ]
+            },
+            {
+              "q": "Tu ___ à tes parents. (obéir, présent)",
+              "answers": [
+                "obéis"
+              ]
+            },
+            {
+              "q": "Elle ___ la domination paternelle. (subir, présent)",
+              "answers": [
+                "subit"
+              ]
+            },
+            {
+              "q": "Nous ___ des limites. (établir, présent)",
+              "answers": [
+                "établissons"
+              ]
+            },
+            {
+              "q": "Vous ___ à cet ordre. (obéir, présent)",
+              "answers": [
+                "obéissez"
+              ]
+            },
+            {
+              "q": "Ils ___ une punition. (subir, présent)",
+              "answers": [
+                "subissent"
+              ]
+            },
+            {
+              "q": "Autrefois, j’___ à mon père. (obéir, imparfait)",
+              "answers": [
+                "obéissais"
+              ]
+            },
+            {
+              "q": "Les rapports s’___ peu à peu. (établir, imparfait)",
+              "answers": [
+                "établissaient"
+              ]
+            },
+            {
+              "q": "Nous ___ la domination paternelle. (subir, imparfait)",
+              "answers": [
+                "subissions"
+              ]
+            },
+            {
+              "q": "Vous ___ les règles. (établir, imparfait)",
+              "answers": [
+                "établissiez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "establish",
+      "title": "Établir, s’établir и rétablir",
+      "rules": [
+        "[[Établir]] — устанавливать. Если отношения складываются сами, используйте [[s’établir]]. Для восстановления прежнего состояния подходит [[rétablir]]."
+      ],
+      "examples": [
+        [
+          "établir des règles",
+          "установить правила"
+        ],
+        [
+          "Les relations s’établissaient peu à peu.",
+          "Отношения складывались постепенно."
+        ],
+        [
+          "Les relations entre parents et enfants s’établissaient sous la domination paternelle.",
+          "Отношения между родителями и детьми складывались под властью отца."
+        ],
+        [
+          "rétablir sa santé",
+          "восстановить здоровье"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Établir, s’établir и rétablir",
+          "text": "[[Établir]] — устанавливать. Если отношения складываются сами, используйте [[s’établir]]. Для восстановления прежнего состояния подходит [[rétablir]].",
+          "examples": [
+            [
+              "[[établir]] des règles",
+              "установить правила"
+            ],
+            [
+              "Les relations [[s’établissaient]] peu à peu.",
+              "Отношения складывались постепенно."
+            ],
+            [
+              "Les relations entre parents et enfants [[s’établissaient]] sous la domination paternelle.",
+              "Отношения между родителями и детьми складывались под властью отца."
+            ],
+            [
+              "[[rétablir]] sa santé",
+              "восстановить здоровье"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "establish-practice",
+          "title": "Établir, s’établir и rétablir",
+          "instruction": "Выберите подходящий вариант для каждого пропуска.",
+          "items": [
+            {
+              "q": "Впервые ввести правила дома. Il faut ___ des règles à la maison.",
+              "answers": [
+                "établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Восстановить здоровье. Elle doit ___ sa santé.",
+              "answers": [
+                "rétablir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Отношения могут сложиться. Les relations peuvent ___.",
+              "answers": [
+                "s’établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Вернуть прежние правила. Nous allons ___ les anciennes règles.",
+              "answers": [
+                "rétablir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Установить новые границы. Les parents veulent ___ de nouvelles limites.",
+              "answers": [
+                "établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Связи начинают складываться. Des liens commencent à ___.",
+              "answers": [
+                "s’établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Возобновить диалог. Il faut ___ le dialogue.",
+              "answers": [
+                "rétablir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Впервые наладить связи. Comment ___ des liens entre les générations ?",
+              "answers": [
+                "établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Доверие должно возникнуть постепенно. La confiance doit ___ peu à peu.",
+              "answers": [
+                "s’établir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            },
+            {
+              "q": "Вернуть доверие детей. Comment ___ la confiance des enfants ?",
+              "answers": [
+                "rétablir"
+              ],
+              "options": [
+                "établir",
+                "s’établir",
+                "rétablir"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Предлоги после глаголов",
+      "rules": [
+        "Запоминайте глагол вместе с дополнением. Сравните [[téléphoner à]] и [[appeler]] без предлога, adapter quelque chose и s’adapter à quelque chose. В конструкции remplacer A par B второе дополнение обозначает замену."
+      ],
+      "examples": [
+        [
+          "obéir à ses parents",
+          "слушаться родителей"
+        ],
+        [
+          "tenir compte de l’opinion de son enfant",
+          "учитывать мнение своего ребёнка"
+        ],
+        [
+          "être à l’écoute de ses enfants",
+          "прислушиваться к своим детям"
+        ],
+        [
+          "avoir recours à la punition",
+          "прибегать к наказанию"
+        ],
+        [
+          "remplacer la punition par le dialogue",
+          "заменить наказание диалогом"
+        ],
+        [
+          "confondre la fermeté avec la méchanceté",
+          "путать твёрдость со злостью"
+        ],
+        [
+          "encourager un enfant à devenir autonome",
+          "поощрять ребёнка становиться самостоятельным"
+        ],
+        [
+          "par rapport à autrefois",
+          "по сравнению с прежними временами"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Предлоги после глаголов",
+          "text": "Запоминайте глагол вместе с дополнением. Сравните [[téléphoner à]] и [[appeler]] без предлога, adapter quelque chose и s’adapter à quelque chose. В конструкции remplacer A par B второе дополнение обозначает замену.",
+          "examples": [
+            [
+              "[[obéir à]] ses parents",
+              "слушаться родителей"
+            ],
+            [
+              "[[tenir compte de]] l’opinion de son enfant",
+              "учитывать мнение своего ребёнка"
+            ],
+            [
+              "[[être à l’écoute de]] ses enfants",
+              "прислушиваться к своим детям"
+            ],
+            [
+              "[[avoir recours à]] la punition",
+              "прибегать к наказанию"
+            ],
+            [
+              "[[remplacer]] la punition [[par]] le dialogue",
+              "заменить наказание диалогом"
+            ],
+            [
+              "[[confondre]] la fermeté [[avec]] la méchanceté",
+              "путать твёрдость со злостью"
+            ],
+            [
+              "[[encourager]] un enfant [[à]] devenir autonome",
+              "поощрять ребёнка становиться самостоятельным"
+            ],
+            [
+              "[[par rapport à]] autrefois",
+              "по сравнению с прежними временами"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "prepositions-practice",
+          "title": "Предлоги после глаголов",
+          "instruction": "Выберите предлог или знак «—», если предлог не нужен.",
+          "items": [
+            {
+              "q": "Les enfants doivent obéir ___ leurs parents.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Il faut tenir compte ___ l’âge de l’enfant.",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Demain, j’appellerai ___ ma sœur.",
+              "answers": [
+                "—"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Ne confondez pas la fermeté ___ la méchanceté.",
+              "answers": [
+                "avec"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Ce professeur aide ___ ses élèves.",
+              "answers": [
+                "—"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Certains parents ont recours ___ la punition.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Les adultes peuvent encourager les jeunes ___ lire.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "On a remplacé les anciennes règles ___ de nouvelles règles.",
+              "answers": [
+                "par"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "Il faut s’adapter ___ son enfant.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            },
+            {
+              "q": "On peut adapter ___ cette règle.",
+              "answers": [
+                "—"
+              ],
+              "options": [
+                "à",
+                "de",
+                "avec",
+                "par",
+                "—"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Прямое и косвенное дополнение",
+      "rules": [
+        "После appeler и aider предлога нет. Для одного человека используйте [[le, la]] или [[l’]] перед гласной, для нескольких — les. В téléphoner à quelqu’un дополнение заменяется на [[lui]] или [[leur]]."
+      ],
+      "examples": [
+        [
+          "Je l’appelle.",
+          "Я ему звоню."
+        ],
+        [
+          "Je l’aide.",
+          "Я ему помогаю."
+        ],
+        [
+          "Je lui téléphone.",
+          "Я ему звоню."
+        ],
+        [
+          "Nous sommes allés les voir.",
+          "Мы пошли их навестить."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Прямое и косвенное дополнение",
+          "text": "После appeler и aider предлога нет. Для одного человека используйте [[le, la]] или [[l’]] перед гласной, для нескольких — les. В téléphoner à quelqu’un дополнение заменяется на [[lui]] или [[leur]].",
+          "examples": [
+            [
+              "Je [[l’]]appelle.",
+              "Я ему звоню."
+            ],
+            [
+              "Je [[l’]]aide.",
+              "Я ему помогаю."
+            ],
+            [
+              "Je [[lui]] téléphone.",
+              "Я ему звоню."
+            ],
+            [
+              "Nous sommes allés [[les]] voir.",
+              "Мы пошли их навестить."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "pronouns-practice",
+          "title": "Прямое и косвенное дополнение",
+          "instruction": "Выберите подходящий вариант для каждого пропуска.",
+          "items": [
+            {
+              "q": "J’appelle mon père. → Je ___appelle.",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Je téléphone à ma mère. → Je ___ téléphone.",
+              "answers": [
+                "lui"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Nous aidons nos enfants. → Nous ___ aidons.",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Vous téléphonez à vos parents. → Vous ___ téléphonez.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Elle aide son enfant. → Elle ___aide.",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Ils appellent leurs grands-parents. → Ils ___ appellent.",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Tu téléphones à ta sœur. → Tu ___ téléphones.",
+              "answers": [
+                "lui"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Il aide sa mère. → Il ___aide.",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Nous téléphonons aux enfants. → Nous ___ téléphonons.",
+              "answers": [
+                "leur"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            },
+            {
+              "q": "Vous appelez vos élèves. → Vous ___ appelez.",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "l’",
+                "lui",
+                "les",
+                "leur"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "majority",
+      "title": "Большинство и частотность",
+      "rules": [
+        "[[La plupart des]] перед существительным во множественном числе означает «большинство». Глагол обычно тоже во множественном числе. [[La plupart du temps]] означает «чаще всего»."
+      ],
+      "examples": [
+        [
+          "La plupart des enfants ont besoin de limites.",
+          "Большинству детей нужны границы."
+        ],
+        [
+          "La plupart des parents éduquent leurs enfants différemment.",
+          "Большинство родителей воспитывают детей по-разному."
+        ],
+        [
+          "La plupart des enfants obéissent.",
+          "Большинство детей слушаются."
+        ],
+        [
+          "La plupart du temps, ils discutent.",
+          "Чаще всего они обсуждают это."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Большинство и частотность",
+          "text": "[[La plupart des]] перед существительным во множественном числе означает «большинство». Глагол обычно тоже во множественном числе. [[La plupart du temps]] означает «чаще всего».",
+          "examples": [
+            [
+              "[[La plupart des]] enfants ont besoin de limites.",
+              "Большинству детей нужны границы."
+            ],
+            [
+              "[[La plupart des]] parents éduquent leurs enfants différemment.",
+              "Большинство родителей воспитывают детей по-разному."
+            ],
+            [
+              "[[La plupart des]] enfants obéissent.",
+              "Большинство детей слушаются."
+            ],
+            [
+              "[[La plupart du temps]], ils discutent.",
+              "Чаще всего они обсуждают это."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "majority-practice",
+          "title": "Большинство и частотность",
+          "instruction": "Выберите подходящий вариант для каждого пропуска.",
+          "items": [
+            {
+              "q": "La plupart ___ parents fixent des limites.",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "des",
+                "du"
+              ]
+            },
+            {
+              "q": "La plupart ___ temps, on en discute.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "des",
+                "du"
+              ]
+            },
+            {
+              "q": "La plupart des enfants ___ besoin d’attention.",
+              "answers": [
+                "ont"
+              ],
+              "options": [
+                "a",
+                "ont"
+              ]
+            },
+            {
+              "q": "La plupart des règles ___ changé.",
+              "answers": [
+                "ont"
+              ],
+              "options": [
+                "ont",
+                "a"
+              ]
+            },
+            {
+              "q": "La plupart ___ adultes écoutent les enfants.",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "des",
+                "du"
+              ]
+            },
+            {
+              "q": "La plupart des adolescents ___ devenir autonomes.",
+              "answers": [
+                "veulent"
+              ],
+              "options": [
+                "veut",
+                "veulent"
+              ]
+            },
+            {
+              "q": "La plupart ___ temps, les enfants participent à la conversation.",
+              "answers": [
+                "du"
+              ],
+              "options": [
+                "des",
+                "du"
+              ]
+            },
+            {
+              "q": "La plupart des parents ___ à l’écoute.",
+              "answers": [
+                "sont"
+              ],
+              "options": [
+                "sont",
+                "est"
+              ]
+            },
+            {
+              "q": "La plupart des enfants ___ à leurs parents.",
+              "answers": [
+                "obéissent"
+              ],
+              "options": [
+                "obéit",
+                "obéissent"
+              ]
+            },
+            {
+              "q": "La plupart ___ familles évitent les extrêmes.",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "des",
+                "du"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equal",
+      "title": "Разговор на равных",
+      "rules": [
+        "В выражении [[d’égal à égal]] артиклей нет. Чтобы подчеркнуть, что собеседники говорят друг с другом, используйте se parler."
+      ],
+      "examples": [
+        [
+          "parler d’égal à égal",
+          "говорить на равных"
+        ],
+        [
+          "se parler d’égal à égal",
+          "разговаривать друг с другом на равных"
+        ],
+        [
+          "Les parents et les adolescents peuvent se parler d’égal à égal.",
+          "Родители и подростки могут разговаривать на равных."
+        ],
+        [
+          "Ils se parlent d’égal à égal.",
+          "Они говорят друг с другом на равных."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Разговор на равных",
+          "text": "В выражении [[d’égal à égal]] артиклей нет. Чтобы подчеркнуть, что собеседники говорят друг с другом, используйте se parler.",
+          "examples": [
+            [
+              "[[parler d’égal à égal]]",
+              "говорить на равных"
+            ],
+            [
+              "[[se parler d’égal à égal]]",
+              "разговаривать друг с другом на равных"
+            ],
+            [
+              "Les parents et les adolescents peuvent [[se parler d’égal à égal]].",
+              "Родители и подростки могут разговаривать на равных."
+            ],
+            [
+              "Ils [[se parlent d’égal à égal]].",
+              "Они говорят друг с другом на равных."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "equal-practice",
+          "title": "Разговор на равных",
+          "instruction": "Соберите французскую фразу по переводу.",
+          "items": [
+            {
+              "q": "Мы говорим на равных.",
+              "answers": [
+                "Nous parlons d’égal à égal."
+              ],
+              "pieces": [
+                "Nous",
+                "parlons",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Они говорят друг с другом на равных.",
+              "answers": [
+                "Ils se parlent d’égal à égal."
+              ],
+              "pieces": [
+                "Ils",
+                "se parlent",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Можно говорить на равных.",
+              "answers": [
+                "On peut parler d’égal à égal."
+              ],
+              "pieces": [
+                "On",
+                "peut",
+                "parler",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Раньше мы редко говорили на равных.",
+              "answers": [
+                "Autrefois, nous parlions rarement d’égal à égal."
+              ],
+              "pieces": [
+                "Autrefois,",
+                "nous parlions",
+                "rarement",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Дети хотят говорить на равных.",
+              "answers": [
+                "Les enfants veulent parler d’égal à égal."
+              ],
+              "pieces": [
+                "Les enfants",
+                "veulent",
+                "parler",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Как говорить на равных?",
+              "answers": [
+                "Comment parler d’égal à égal ?"
+              ],
+              "pieces": [
+                "Comment",
+                "parler",
+                "d’égal",
+                "à",
+                "égal",
+                "?"
+              ]
+            },
+            {
+              "q": "Нужно говорить друг с другом на равных.",
+              "answers": [
+                "Il faut se parler d’égal à égal."
+              ],
+              "pieces": [
+                "Il faut",
+                "se parler",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Вы можете говорить на равных.",
+              "answers": [
+                "Vous pouvez parler d’égal à égal."
+              ],
+              "pieces": [
+                "Vous",
+                "pouvez",
+                "parler",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            },
+            {
+              "q": "Почему они говорят друг с другом на равных?",
+              "answers": [
+                "Pourquoi se parlent-ils d’égal à égal ?"
+              ],
+              "pieces": [
+                "Pourquoi",
+                "se parlent-ils",
+                "d’égal",
+                "à",
+                "égal",
+                "?"
+              ]
+            },
+            {
+              "q": "Родители и дети разговаривали на равных.",
+              "answers": [
+                "Les parents et les enfants se parlaient d’égal à égal."
+              ],
+              "pieces": [
+                "Les parents et les enfants",
+                "se parlaient",
+                "d’égal",
+                "à",
+                "égal."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative",
+      "title": "Отрицание инфинитива",
+      "rules": [
+        "Ставьте обе части отрицания [[ne pas]] перед инфинитивом. Перед возвратным глаголом сохраните se после pas."
+      ],
+      "examples": [
+        [
+          "ne pas avoir de limites",
+          "не иметь границ"
+        ],
+        [
+          "ne pas obéir à un ordre",
+          "не подчиняться приказу"
+        ],
+        [
+          "ne pas se poser de questions",
+          "не задаваться вопросами"
+        ],
+        [
+          "ne pas gâter les enfants",
+          "не баловать детей"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Отрицание инфинитива",
+          "text": "Ставьте обе части отрицания [[ne pas]] перед инфинитивом. Перед возвратным глаголом сохраните se после pas.",
+          "examples": [
+            [
+              "[[ne pas avoir]] de limites",
+              "не иметь границ"
+            ],
+            [
+              "[[ne pas obéir]] à un ordre",
+              "не подчиняться приказу"
+            ],
+            [
+              "[[ne pas se poser]] de questions",
+              "не задаваться вопросами"
+            ],
+            [
+              "[[ne pas gâter]] les enfants",
+              "не баловать детей"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "negative-practice",
+          "title": "Отрицание инфинитива",
+          "instruction": "Соберите французскую фразу по переводу.",
+          "items": [
+            {
+              "q": "Не иметь границ.",
+              "answers": [
+                "ne pas avoir de limites"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "avoir",
+                "de limites"
+              ]
+            },
+            {
+              "q": "Не оспаривать авторитет.",
+              "answers": [
+                "ne pas remettre en question l’autorité"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "remettre en question",
+                "l’autorité"
+              ]
+            },
+            {
+              "q": "Не отдавать приказов.",
+              "answers": [
+                "ne pas donner d’ordres"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "donner",
+                "d’ordres"
+              ]
+            },
+            {
+              "q": "Не баловать детей.",
+              "answers": [
+                "ne pas gâter les enfants"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "gâter",
+                "les enfants"
+              ]
+            },
+            {
+              "q": "Не прибегать к наказанию.",
+              "answers": [
+                "ne pas avoir recours à la punition"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "avoir recours",
+                "à la punition"
+              ]
+            },
+            {
+              "q": "Не причинять вреда самооценке.",
+              "answers": [
+                "ne pas nuire à l’estime de soi"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "nuire",
+                "à l’estime de soi"
+              ]
+            },
+            {
+              "q": "Не задаваться вопросами.",
+              "answers": [
+                "ne pas se poser de questions"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "se poser",
+                "de questions"
+              ]
+            },
+            {
+              "q": "Не противиться приказу.",
+              "answers": [
+                "ne pas résister à un ordre"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "résister",
+                "à un ordre"
+              ]
+            },
+            {
+              "q": "Не быть слишком строгим.",
+              "answers": [
+                "ne pas être trop strict"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "être",
+                "trop strict"
+              ]
+            },
+            {
+              "q": "Не путать доброжелательность с попустительством.",
+              "answers": [
+                "ne pas confondre la bienveillance avec le laxisme"
+              ],
+              "pieces": [
+                "ne",
+                "pas",
+                "confondre",
+                "la bienveillance",
+                "avec le laxisme"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "Артикли при отрицании",
+      "rules": [
+        "При отрицании неопределённые артикли un, une, des перед прямым дополнением обычно меняются на [[de]] или [[d’]] перед гласной. Определённый артикль сохраняется."
+      ],
+      "examples": [
+        [
+          "avoir des limites",
+          "иметь границы"
+        ],
+        [
+          "ne pas avoir de limites",
+          "не иметь границ"
+        ],
+        [
+          "ne pas donner d’ordre",
+          "не отдавать приказа"
+        ],
+        [
+          "ne pas gâter les enfants",
+          "не баловать детей"
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Артикли при отрицании",
+          "text": "При отрицании неопределённые артикли un, une, des перед прямым дополнением обычно меняются на [[de]] или [[d’]] перед гласной. Определённый артикль сохраняется.",
+          "examples": [
+            [
+              "avoir [[des]] limites",
+              "иметь границы"
+            ],
+            [
+              "ne pas avoir [[de]] limites",
+              "не иметь границ"
+            ],
+            [
+              "ne pas donner [[d’]]ordre",
+              "не отдавать приказа"
+            ],
+            [
+              "ne pas gâter [[les]] enfants",
+              "не баловать детей"
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "articles-practice",
+          "title": "Артикли при отрицании",
+          "instruction": "Выберите подходящий вариант для каждого пропуска.",
+          "items": [
+            {
+              "q": "avoir ___ limites",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "de",
+                "des"
+              ]
+            },
+            {
+              "q": "ne pas fixer ___ limites",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "des"
+              ]
+            },
+            {
+              "q": "ne pas poser ___ question",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "une"
+              ]
+            },
+            {
+              "q": "donner ___ ordres",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "de",
+                "des"
+              ]
+            },
+            {
+              "q": "ne pas donner ___ordres",
+              "answers": [
+                "d’"
+              ],
+              "options": [
+                "d’",
+                "des"
+              ]
+            },
+            {
+              "q": "établir ___ règles",
+              "answers": [
+                "des"
+              ],
+              "options": [
+                "de",
+                "des"
+              ]
+            },
+            {
+              "q": "ne pas établir ___ règles",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "des"
+              ]
+            },
+            {
+              "q": "ne pas lancer ___ défi",
+              "answers": [
+                "de"
+              ],
+              "options": [
+                "de",
+                "un"
+              ]
+            },
+            {
+              "q": "ne pas remettre en question ___ autorité des parents (конкретный авторитет)",
+              "answers": [
+                "l’"
+              ],
+              "options": [
+                "d’",
+                "l’"
+              ]
+            },
+            {
+              "q": "ne pas appeler ___ parents de cet enfant",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "de",
+                "les"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "depuis",
+      "title": "Состояние, которое продолжается",
+      "rules": [
+        "Если состояние началось в прошлом и продолжается сейчас, поставьте глагол в [[présent]] и укажите срок после [[depuis]]."
+      ],
+      "examples": [
+        [
+          "Elle est retraitée depuis un an.",
+          "Она на пенсии уже год."
+        ],
+        [
+          "Il est autonome depuis un an.",
+          "Он самостоятелен уже год."
+        ],
+        [
+          "Nous sommes d’accord depuis un an.",
+          "Мы согласны друг с другом уже год."
+        ],
+        [
+          "Ils se parlent d’égal à égal depuis un an.",
+          "Они разговаривают на равных уже год."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Состояние, которое продолжается",
+          "text": "Если состояние началось в прошлом и продолжается сейчас, поставьте глагол в [[présent]] и укажите срок после [[depuis]].",
+          "examples": [
+            [
+              "Elle [[est]] retraitée [[depuis]] un an.",
+              "Она на пенсии уже год."
+            ],
+            [
+              "Il [[est]] autonome [[depuis]] un an.",
+              "Он самостоятелен уже год."
+            ],
+            [
+              "Nous [[sommes]] d’accord [[depuis]] un an.",
+              "Мы согласны друг с другом уже год."
+            ],
+            [
+              "Ils [[se parlent]] d’égal à égal [[depuis]] un an.",
+              "Они разговаривают на равных уже год."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "depuis-practice",
+          "title": "Состояние, которое продолжается",
+          "instruction": "Выберите вариант, который показывает, что ситуация сохраняется сейчас.",
+          "items": [
+            {
+              "q": "Elle est retraitée ___ un an.",
+              "answers": [
+                "depuis"
+              ],
+              "options": [
+                "depuis",
+                "par",
+                "avec"
+              ]
+            },
+            {
+              "q": "Nous ___ à l’écoute des enfants depuis un an.",
+              "answers": [
+                "sommes"
+              ],
+              "options": [
+                "étions",
+                "sommes"
+              ]
+            },
+            {
+              "q": "Ils se parlent d’égal à égal ___ deux ans.",
+              "answers": [
+                "depuis"
+              ],
+              "options": [
+                "depuis",
+                "par",
+                "avec"
+              ]
+            },
+            {
+              "q": "Il ___ autonome depuis un an.",
+              "answers": [
+                "est"
+              ],
+              "options": [
+                "est",
+                "était"
+              ]
+            },
+            {
+              "q": "Les parents fixent des limites ___ un an.",
+              "answers": [
+                "depuis"
+              ],
+              "options": [
+                "depuis",
+                "par",
+                "avec"
+              ]
+            },
+            {
+              "q": "Tu ___ des liens avec eux depuis deux ans.",
+              "answers": [
+                "entretiens"
+              ],
+              "options": [
+                "entretenais",
+                "entretiens"
+              ]
+            },
+            {
+              "q": "Ma sœur est retraitée ___ deux ans.",
+              "answers": [
+                "depuis"
+              ],
+              "options": [
+                "depuis",
+                "par",
+                "avec"
+              ]
+            },
+            {
+              "q": "Elles ___ d’accord depuis un an.",
+              "answers": [
+                "sont"
+              ],
+              "options": [
+                "sont",
+                "étaient"
+              ]
+            },
+            {
+              "q": "On se téléphone ___ un an.",
+              "answers": [
+                "depuis"
+              ],
+              "options": [
+                "depuis",
+                "par",
+                "avec"
+              ]
+            },
+            {
+              "q": "Vous ___ cette règle depuis deux ans.",
+              "answers": [
+                "respectez"
+              ],
+              "options": [
+                "respectiez",
+                "respectez"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visits",
+      "title": "Как сказать «навестить»",
+      "rules": [
+        "С местом используйте [[visiter]]. Чтобы сказать, что вы навещаете человека, выберите [[aller voir]] без предлога или [[rendre visite à]]."
+      ],
+      "examples": [
+        [
+          "visiter un musée",
+          "посетить музей"
+        ],
+        [
+          "aller voir ses parents",
+          "навестить родителей"
+        ],
+        [
+          "rendre visite à sa sœur",
+          "навестить сестру"
+        ],
+        [
+          "Nous sommes allés les voir.",
+          "Мы пошли их навестить."
+        ]
+      ],
+      "ruleCards": [
+        {
+          "title": "Как сказать «навестить»",
+          "text": "С местом используйте [[visiter]]. Чтобы сказать, что вы навещаете человека, выберите [[aller voir]] без предлога или [[rendre visite à]].",
+          "examples": [
+            [
+              "[[visiter]] un musée",
+              "посетить музей"
+            ],
+            [
+              "[[aller voir]] ses parents",
+              "навестить родителей"
+            ],
+            [
+              "[[rendre visite à]] sa sœur",
+              "навестить сестру"
+            ],
+            [
+              "Nous sommes allés [[les voir]].",
+              "Мы пошли их навестить."
+            ]
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "id": "visits-practice",
+          "title": "Как сказать «навестить»",
+          "instruction": "Выберите подходящую конструкцию. Знак «—» означает отсутствие предлога.",
+          "items": [
+            {
+              "q": "Мы хотим осмотреть музей. Nous voulons ___ un musée.",
+              "answers": [
+                "visiter"
+              ],
+              "options": [
+                "visiter",
+                "rendre visite à"
+              ]
+            },
+            {
+              "q": "Я хочу навестить сестру. Je veux ___ ma sœur.",
+              "answers": [
+                "rendre visite à"
+              ],
+              "options": [
+                "visiter",
+                "rendre visite à"
+              ]
+            },
+            {
+              "q": "Nous allons rendre visite ___ nos grands-parents.",
+              "answers": [
+                "à"
+              ],
+              "options": [
+                "à",
+                "de"
+              ]
+            },
+            {
+              "q": "Ils vont voir ___ leurs enfants.",
+              "answers": [
+                "—"
+              ],
+              "options": [
+                "à",
+                "—"
+              ]
+            },
+            {
+              "q": "Elle veut ___ son grand-père.",
+              "answers": [
+                "rendre visite à"
+              ],
+              "options": [
+                "visiter",
+                "rendre visite à"
+              ]
+            },
+            {
+              "q": "Vous pouvez ___ ce musée.",
+              "answers": [
+                "visiter"
+              ],
+              "options": [
+                "visiter",
+                "rendre visite à"
+              ]
+            },
+            {
+              "q": "Nous sommes allés ___ voir. (родителей)",
+              "answers": [
+                "les"
+              ],
+              "options": [
+                "leur",
+                "les"
+              ]
+            },
+            {
+              "q": "Je vais rendre visite ___ père de cet enfant.",
+              "answers": [
+                "au"
+              ],
+              "options": [
+                "au",
+                "à le"
+              ]
+            },
+            {
+              "q": "Elle va rendre visite ___ enfants.",
+              "answers": [
+                "aux"
+              ],
+              "options": [
+                "à les",
+                "aux"
+              ]
+            },
+            {
+              "q": "Tu veux ___ ta mère ?",
+              "answers": [
+                "aller voir"
+              ],
+              "options": [
+                "aller voir",
+                "aller voir à"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "vocab": [
+    [
+      "les parents autoritaires",
+      "авторитарные родители"
+    ],
+    [
+      "autrefois",
+      "раньше, в прежние времена (более книжный синоним avant)"
+    ],
+    [
+      "reculer les aiguilles (f.) de nos horloges",
+      "перевести стрелки наших часов назад"
+    ],
+    [
+      "une horloge",
+      "часы (настенные, башенные)"
+    ],
+    [
+      "retourner deux générations en arrière",
+      "вернуться на два поколения назад"
+    ],
+    [
+      "au temps de nos grands-parents",
+      "во времена наших бабушек и дедушек"
+    ],
+    [
+      "la plupart des enfants",
+      "большинство детей"
+    ],
+    [
+      "remettre en question l’autorité",
+      "ставить под сомнение, оспаривать авторитет"
+    ],
+    [
+      "à la maison comme à l’école",
+      "как дома, так и в школе"
+    ],
+    [
+      "le comportement / se comporter",
+      "поведение / вести себя"
+    ],
+    [
+      "résister à un ordre",
+      "противиться приказу"
+    ],
+    [
+      "défier du regard",
+      "бросать вызывающий взгляд"
+    ],
+    [
+      "un défi / lancer un défi",
+      "вызов / бросать вызов"
+    ],
+    [
+      "un sacrilège",
+      "святотатство"
+    ],
+    [
+      "avoir tort / avoir raison",
+      "быть неправым / быть правым"
+    ],
+    [
+      "un point, c’est tout",
+      "и точка"
+    ],
+    [
+      "les relations (f.) entre parents et enfants",
+      "отношения между родителями и детьми"
+    ],
+    [
+      "sous la domination paternelle",
+      "под властью отца"
+    ],
+    [
+      "rarement",
+      "редко"
+    ],
+    [
+      "se parler d’égal à égal",
+      "разговаривать друг с другом на равных"
+    ],
+    [
+      "l’opinion (f.) des enfants était considérée",
+      "мнение детей принималось во внимание"
+    ],
+    [
+      "réajuster nos horloges",
+      "перенастроить наши часы"
+    ],
+    [
+      "les temps ont changé",
+      "времена изменились"
+    ],
+    [
+      "éduquer / l’éducation (f.)",
+      "воспитывать / воспитание; образование"
+    ],
+    [
+      "subir",
+      "подвергаться, испытывать (обычно неприятное воздействие извне)"
+    ],
+    [
+      "les rapports (m.)",
+      "отношения"
+    ],
+    [
+      "se poser une question",
+      "задаваться вопросом"
+    ],
+    [
+      "se laver les dents",
+      "чистить зубы"
+    ],
+    [
+      "immédiatement",
+      "немедленно"
+    ],
+    [
+      "une brosse à dents",
+      "зубная щётка"
+    ],
+    [
+      "le dentifrice",
+      "зубная паста"
+    ],
+    [
+      "ludique : une éducation ludique",
+      "игровой: воспитание через игру"
+    ],
+    [
+      "strict, stricte",
+      "строгий"
+    ],
+    [
+      "exigeant, exigeante",
+      "требовательный"
+    ],
+    [
+      "sévère",
+      "суровый, строгий"
+    ],
+    [
+      "permissif, permissive",
+      "позволяющий многое, почти не ограничивающий"
+    ],
+    [
+      "laxiste / le laxisme",
+      "попустительский / попустительство, вседозволенность"
+    ],
+    [
+      "bienveillant, bienveillante / la bienveillance",
+      "доброжелательный / доброжелательность"
+    ],
+    [
+      "doux, douce",
+      "мягкий"
+    ],
+    [
+      "obéir à ses parents",
+      "слушаться родителей"
+    ],
+    [
+      "tenir compte de l’opinion de son enfant",
+      "учитывать мнение своего ребёнка"
+    ],
+    [
+      "être à l’écoute de ses enfants",
+      "прислушиваться к своим детям"
+    ],
+    [
+      "avoir recours à la punition",
+      "прибегать к наказанию"
+    ],
+    [
+      "nuire à l’estime de soi",
+      "вредить самооценке"
+    ],
+    [
+      "encourager un enfant à devenir autonome",
+      "поощрять ребёнка становиться самостоятельным"
+    ],
+    [
+      "une limite / fixer des limites",
+      "граница, ограничение / устанавливать границы"
+    ],
+    [
+      "trouver le juste milieu",
+      "найти золотую середину"
+    ],
+    [
+      "éviter les extrêmes (m.)",
+      "избегать крайностей"
+    ],
+    [
+      "gâter les enfants",
+      "баловать детей"
+    ],
+    [
+      "s’adapter à quelque chose",
+      "приспосабливаться, адаптироваться к чему-либо"
+    ],
+    [
+      "s’épanouir",
+      "раскрываться, расцветать (о личности)"
+    ],
+    [
+      "donner un ordre",
+      "приказывать, отдавать приказ"
+    ],
+    [
+      "faire face à des difficultés",
+      "сталкиваться с трудностями, справляться с ними"
+    ],
+    [
+      "entretenir des liens (m.)",
+      "поддерживать связи"
+    ]
+  ],
+  "notes": [
+    [
+      "Ça doit avoir des conséquences.",
+      "Это должно иметь последствия."
+    ],
+    [
+      "agressif, agressive / méchant, méchante",
+      "агрессивный / злой"
+    ],
+    [
+      "une frontière",
+      "граница"
+    ],
+    [
+      "une aiguille",
+      "стрелка; игла"
+    ],
+    [
+      "l’accent (m.) aigu / l’accent (m.) grave",
+      "акут (é), острое ударение / гравис (è, à, ù)"
+    ]
+  ],
+  "vocabGroups": [
+    {
+      "title": "Текст и рисунки, с. 75",
+      "size": 32
+    },
+    {
+      "title": "Дополнительная лексика урока",
+      "size": 22
+    }
+  ],
+  "warmup": {
+    "title": "Разминка",
+    "instruction": "Выполните 8 заданий за 3–5 минут. Выберите или впишите ответ, соберите вопрос и переведите фразы.",
+    "items": [
+      {
+        "q": "Какие родители почти всё разрешают ребёнку и не вмешиваются, даже когда это нужно?",
+        "answers": [
+          "laxistes"
+        ],
+        "options": [
+          "stricts",
+          "laxistes",
+          "exigeants"
+        ]
+      },
+      {
+        "q": "Que vous ___ prêts ou non, nous partons.",
+        "answers": [
+          "soyez"
+        ],
+        "options": [
+          "êtes",
+          "serez",
+          "soyez"
+        ]
+      },
+      {
+        "q": "Regarde les ___ (стрелки) de cette horloge : il est déjà midi.",
+        "answers": [
+          "aiguilles"
+        ]
+      },
+      {
+        "q": "Ce manque de respect nuit ___ la confiance.",
+        "answers": [
+          "à"
+        ],
+        "options": [
+          "de",
+          "à",
+          "avec"
+        ]
+      },
+      {
+        "q": "Les parents ___ (établir, настоящее время) des règles claires.",
+        "answers": [
+          "établissent"
+        ]
+      },
+      {
+        "q": "Переведите в инфинитиве «бросить вызов».",
+        "answers": [
+          "lancer un défi",
+          "défier"
+        ]
+      },
+      {
+        "q": "Соберите вопрос со сложной инверсией. Когда дети должны ложиться спать?",
+        "answers": [
+          "Quand les enfants doivent-ils se coucher ?"
+        ],
+        "pieces": [
+          "Quand",
+          "les enfants",
+          "doivent-ils",
+          "se coucher",
+          "?"
+        ]
+      },
+      {
+        "q": "Переведите «Он плохо себя ведёт».",
+        "answers": [
+          "Il se comporte mal.",
+          "Il ne se comporte pas bien.",
+          "Il se conduit mal.",
+          "Il ne se conduit pas bien.",
+          "Il se tient mal."
+        ]
+      }
+    ]
+  },
+  "vocabularyExercises": [
+    {
+      "id": "context",
+      "title": "Слова в контексте",
+      "instruction": "Вставьте подходящее слово или выражение. Используйте каждое один раз и согласуйте прилагательные по смыслу. Список слов — autrefois, juste milieu, ludique, remise en question, rapports, exigeante, sacrilège, s’épanouir, dentifrice, immédiatement.",
+      "items": [
+        {
+          "q": "___, les enfants devaient se taire à table ; aujourd’hui, ils participent à la conversation.",
+          "answers": [
+            "Autrefois"
+          ]
+        },
+        {
+          "q": "Grâce aux activités ___, l’apprentissage devient un jeu pour les petits.",
+          "answers": [
+            "ludiques"
+          ]
+        },
+        {
+          "q": "Ma mère était très ___ : elle attendait toujours de nous les meilleures notes.",
+          "answers": [
+            "exigeante"
+          ]
+        },
+        {
+          "q": "Les jeunes parlent de la ___ de certaines traditions.",
+          "answers": [
+            "remise en question"
+          ]
+        },
+        {
+          "q": "Les enfants ont des ___ plus détendus avec leurs grands-parents.",
+          "answers": [
+            "rapports"
+          ]
+        },
+        {
+          "q": "Entre trop de sévérité et trop de liberté, il faut trouver le ___.",
+          "answers": [
+            "juste milieu"
+          ]
+        },
+        {
+          "q": "Les enfants ont besoin de confiance pour ___.",
+          "answers": [
+            "s’épanouir"
+          ]
+        },
+        {
+          "q": "Pour ce collectionneur, jeter un vieux livre est un vrai ___.",
+          "answers": [
+            "sacrilège"
+          ]
+        },
+        {
+          "q": "Il met du ___ sur sa brosse à dents.",
+          "answers": [
+            "dentifrice"
+          ]
+        },
+        {
+          "q": "« Pas demain, pas dans une heure ! Fais-le ___ ! »",
+          "answers": [
+            "immédiatement"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translate",
+      "title": "Разговор о воспитании",
+      "instruction": "Переведите фразы на французский. Используйте выражения урока.",
+      "items": [
+        {
+          "q": "Мы должны прислушиваться к детям.",
+          "answers": [
+            "Nous devons être à l’écoute des enfants.",
+            "Nous devons écouter les enfants.",
+            "On doit écouter les enfants.",
+            "On doit être à l’écoute des enfants."
+          ]
+        },
+        {
+          "q": "Большинство родителей воспитывают своих детей по-разному.",
+          "answers": [
+            "La plupart des parents éduquent leurs enfants différemment.",
+            "La plupart des parents élèvent leurs enfants de différentes manières.",
+            "La plupart des parents élèvent leurs enfants différemment.",
+            "La plupart des parents éduquent leurs enfants de différentes manières.",
+            "La plupart des parents éduquent leurs enfants de différentes façons.",
+            "La plupart des parents élèvent leurs enfants de différentes façons."
+          ]
+        },
+        {
+          "q": "Раньше дети не оспаривали авторитет взрослых. (autrefois, remettre en question)",
+          "answers": [
+            "Autrefois, les enfants ne remettaient pas en question l’autorité des adultes.",
+            "Les enfants ne remettaient pas en question l’autorité des adultes autrefois."
+          ]
+        },
+        {
+          "q": "Она не права или права — это не важно. Начните с Qu’elle …",
+          "answers": [
+            "Qu’elle ait tort ou raison, ce n’est pas important.",
+            "Qu’elle ait tort ou raison, c’est sans importance.",
+            "Qu’elle ait tort ou raison, peu importe.",
+            "Qu’elle ait raison ou tort, ce n’est pas important.",
+            "Qu’elle ait raison ou tort, c’est sans importance.",
+            "Qu’elle ait raison ou tort, peu importe."
+          ]
+        },
+        {
+          "q": "Родители и подростки могут разговаривать на равных.",
+          "answers": [
+            "Les parents et les adolescents peuvent se parler d’égal à égal.",
+            "Les parents et les adolescents peuvent parler d’égal à égal.",
+            "Les parents et les ados peuvent se parler d’égal à égal."
+          ]
+        },
+        {
+          "q": "Времена изменились.",
+          "answers": [
+            "Les temps ont changé."
+          ]
+        },
+        {
+          "q": "Дети должны слушаться родителей. (obéir)",
+          "answers": [
+            "Les enfants doivent obéir à leurs parents.",
+            "Les enfants doivent obéir aux parents."
+          ]
+        },
+        {
+          "q": "Нужно избегать крайностей. (il faut)",
+          "answers": [
+            "Il faut éviter les extrêmes."
+          ]
+        },
+        {
+          "q": "Нужно найти золотую середину. (il faut)",
+          "answers": [
+            "Il faut trouver le juste milieu."
+          ]
+        },
+        {
+          "q": "Она задаётся вопросом. (se poser)",
+          "answers": [
+            "Elle se pose une question."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "situations",
+      "title": "Семейные ситуации",
+      "instruction": "Выберите выражение, которое точнее всего описывает ситуацию.",
+      "items": [
+        {
+          "q": "Отец требует от детей самых высоких оценок.",
+          "answers": [
+            "Il est exigeant."
+          ],
+          "options": [
+            "Il est exigeant.",
+            "Il est permissif.",
+            "Il est laxiste."
+          ]
+        },
+        {
+          "q": "Мать почти ничего не запрещает.",
+          "answers": [
+            "Elle est permissive."
+          ],
+          "options": [
+            "Elle est stricte.",
+            "Elle est permissive.",
+            "Elle est sévère."
+          ]
+        },
+        {
+          "q": "Ребёнок смотрит на отца с вызовом.",
+          "answers": [
+            "Il le défie du regard."
+          ],
+          "options": [
+            "Il lui obéit.",
+            "Il le défie du regard.",
+            "Il l’aide."
+          ]
+        },
+        {
+          "q": "Родители выслушивают детей и стараются их понять.",
+          "answers": [
+            "Ils sont à l’écoute de leurs enfants."
+          ],
+          "options": [
+            "Ils gâtent leurs enfants.",
+            "Ils sont à l’écoute de leurs enfants."
+          ]
+        },
+        {
+          "q": "Ребёнок отказывается выполнить приказ.",
+          "answers": [
+            "Il résiste à un ordre."
+          ],
+          "options": [
+            "Il donne un ordre.",
+            "Il résiste à un ordre."
+          ]
+        },
+        {
+          "q": "Нужно назвать предмет, на который наносят пасту.",
+          "answers": [
+            "une brosse à dents"
+          ],
+          "options": [
+            "une horloge",
+            "le dentifrice",
+            "une brosse à dents"
+          ]
+        },
+        {
+          "q": "Взрослый заканчивает спор словами «И точка».",
+          "answers": [
+            "Un point, c’est tout !"
+          ],
+          "options": [
+            "Les temps ont changé !",
+            "Un point, c’est tout !"
+          ]
+        },
+        {
+          "q": "Бабушка и внуки регулярно звонят друг другу, чтобы оставаться на связи.",
+          "answers": [
+            "Ils entretiennent des liens."
+          ],
+          "options": [
+            "Ils entretiennent des liens.",
+            "Ils évitent les extrêmes."
+          ]
+        },
+        {
+          "q": "В семье договорились, что можно делать, а что нельзя.",
+          "answers": [
+            "Les parents ont fixé des limites."
+          ],
+          "options": [
+            "Les parents ont fixé des limites.",
+            "Les parents ont gâté les enfants."
+          ]
+        },
+        {
+          "q": "Родители предлагают ребёнку самому решать свои задачи.",
+          "answers": [
+            "Ils l’encouragent à devenir autonome."
+          ],
+          "options": [
+            "Ils ont recours à la punition.",
+            "Ils l’encouragent à devenir autonome."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expressions",
+      "title": "Выражения целиком",
+      "instruction": "Впишите выражение из урока целиком в инфинитиве, включая глагол и предлог, если он нужен.",
+      "items": [
+        {
+          "q": "Il faut ___ (учитывать мнение своего ребёнка).",
+          "answers": [
+            "tenir compte de l’opinion de son enfant",
+            "prendre en compte l’opinion de son enfant",
+            "tenir compte de l’avis de son enfant",
+            "prendre en compte l’avis de son enfant"
+          ]
+        },
+        {
+          "q": "Les parents veulent ___ (найти золотую середину).",
+          "answers": [
+            "trouver le juste milieu",
+            "trouver un juste milieu"
+          ]
+        },
+        {
+          "q": "On peut ___ (противиться приказу).",
+          "answers": [
+            "résister à un ordre"
+          ]
+        },
+        {
+          "q": "Les adultes doivent ___ (прислушиваться к своим детям).",
+          "answers": [
+            "être à l’écoute de leurs enfants",
+            "écouter leurs enfants"
+          ]
+        },
+        {
+          "q": "Comment ___ (поддерживать связи) entre les générations ?",
+          "answers": [
+            "entretenir des liens",
+            "maintenir des liens",
+            "garder des liens"
+          ]
+        },
+        {
+          "q": "Cette punition peut ___ (вредить самооценке).",
+          "answers": [
+            "nuire à l’estime de soi"
+          ]
+        },
+        {
+          "q": "Certains parents préfèrent ___ (избегать крайностей).",
+          "answers": [
+            "éviter les extrêmes"
+          ]
+        },
+        {
+          "q": "Les adolescents peuvent ___ (оспаривать авторитет) des adultes.",
+          "answers": [
+            "remettre en question l’autorité",
+            "contester l’autorité",
+            "remettre en cause l’autorité"
+          ]
+        },
+        {
+          "q": "Les enfants vont ___ (чистить зубы).",
+          "answers": [
+            "se laver les dents",
+            "se brosser les dents"
+          ]
+        },
+        {
+          "q": "Nous devons parfois ___ (сталкиваться с трудностями).",
+          "answers": [
+            "faire face à des difficultés",
+            "affronter des difficultés",
+            "rencontrer des difficultés"
+          ]
+        }
+      ]
+    }
+  ],
+  "homework": {
+    "title": "Отношения между поколениями",
+    "instruction": "Напишите 4–5 предложений на французском и отправьте текст преподавателю на проверку.",
+    "prompts": [
+      "Как изменились отношения между людьми разных поколений?"
+    ]
+  },
+  "final": {
+    "title": "Разговор с бабушкой",
+    "paragraphs": [
+      "Ma grand-mère {{0}} retraitée {{1}} un an. Hier, nous sommes allés {{2}} voir. À table, je lui ai demandé comment les enfants se comportaient {{3}}, au temps de ses parents. « À la maison comme à l’école, la plupart {{4}} enfants devaient obéir {{5}} adultes. Résister à un {{6}}, c’était un vrai {{7}} ! Que nos parents {{8}} tort ou raison, on devait se taire. »",
+      "« Mais les temps ont {{9}}, a-t-elle ajouté. Comment les relations entre parents et enfants se sont-{{10}} améliorées chez vous ? » Je lui ai expliqué que, chez nous, les règles sont {{11}} ensemble. Nous tenons {{12}} de l’opinion des enfants et nous essayons de nous parler d’égal {{13}} égal.",
+      "« Et quand les enfants ne veulent pas se laver les {{14}} ? » J’ai souri. « On met du {{15}} sur la brosse à dents et on en fait un jeu. C’est une approche {{16}}. On peut fixer des {{17}} sans avoir recours {{18}} la punition. Pour nous, c’est ça, le juste {{19}} ! »"
+    ],
+    "gaps": [
+      {
+        "answer": "est",
+        "options": [
+          "est",
+          "sont",
+          "sommes"
+        ]
+      },
+      {
+        "answer": "depuis",
+        "options": [
+          "avec",
+          "depuis",
+          "par"
+        ]
+      },
+      {
+        "answer": "la",
+        "options": [
+          "lui",
+          "leur",
+          "la"
+        ]
+      },
+      {
+        "answer": "autrefois",
+        "options": [
+          "immédiatement",
+          "autrefois",
+          "demain"
+        ]
+      },
+      {
+        "answer": "des",
+        "options": [
+          "du",
+          "de",
+          "des"
+        ]
+      },
+      {
+        "answer": "aux",
+        "options": [
+          "aux",
+          "les",
+          "des"
+        ]
+      },
+      {
+        "answer": "ordre",
+        "options": [
+          "horloge",
+          "opinion",
+          "ordre"
+        ]
+      },
+      {
+        "answer": "sacrilège",
+        "options": [
+          "sacrilège",
+          "dentifrice",
+          "milieu"
+        ]
+      },
+      {
+        "answer": "aient",
+        "options": [
+          "ont",
+          "aient",
+          "avaient"
+        ]
+      },
+      {
+        "answer": "changé",
+        "options": [
+          "changé",
+          "changés",
+          "changer"
+        ]
+      },
+      {
+        "answer": "elles",
+        "options": [
+          "ils",
+          "elles",
+          "elle"
+        ]
+      },
+      {
+        "answer": "établies",
+        "options": [
+          "établi",
+          "établis",
+          "établies"
+        ]
+      },
+      {
+        "answer": "compte",
+        "options": [
+          "recours",
+          "compte",
+          "défi"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "de",
+          "avec",
+          "à"
+        ]
+      },
+      {
+        "answer": "dents",
+        "options": [
+          "dents",
+          "horloges",
+          "règles"
+        ]
+      },
+      {
+        "answer": "dentifrice",
+        "options": [
+          "comportement",
+          "laxisme",
+          "dentifrice"
+        ]
+      },
+      {
+        "answer": "ludique",
+        "options": [
+          "ludiques",
+          "ludique",
+          "jeu"
+        ]
+      },
+      {
+        "answer": "limites",
+        "options": [
+          "rapports",
+          "limites",
+          "aiguilles"
+        ]
+      },
+      {
+        "answer": "à",
+        "options": [
+          "à",
+          "de",
+          "par"
+        ]
+      },
+      {
+        "answer": "milieu",
+        "options": [
+          "ordre",
+          "milieu",
+          "regard"
+        ]
+      }
+    ]
+  }
+}
